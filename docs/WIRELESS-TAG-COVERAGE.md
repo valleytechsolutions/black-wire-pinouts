@@ -1,0 +1,153 @@
+# Wireless-Tag source coverage
+
+First Edition / 2026 · Collection 2026.11.5
+
+Reviewed the manufacturer’s English and Chinese product indexes (57 and 114 pages), its 44-listing storefront, board wiki and public hardware repositories. Affiliate sources include 69 Smart Panlee product pages and 77 PanelLan documentation pages. The source register also covers the 196 wiki sitemap entries and 61 manufacturer repository entries. Its 618 rows include translations, repeated products, firmware and manuals.
+
+The page-level register records which catalog entries could be associated with each source. It keeps pages with unresolved models and firmware-only material visible. Private, withdrawn and unindexed drawings may exist. [Page-level evidence](../catalog/wireless-tag-source-coverage-2026.11.5.json).
+
+## Guide index
+
+- [ESP32 Agent Dev Kit](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-esp32-agent-dev-kit) · Wireless-Tag
+- [IDO-EVB3022-V2A](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-ido-evb3022-v2a) · Wireless-Tag
+- [IDO-EVB3562-V1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-ido-evb3562-v1) · Wireless-Tag
+- [IDO-EVB5301-V1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-ido-evb5301-v1) · Industio
+- [IDO-SMLCD72-V1-2EC](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-ido-smlcd72-v1-2ec) · Wireless-Tag
+- [IDO-SOM2708-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som2708-s1) · Industio
+- [IDO-SOM2D01](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som2d01) · Industio
+- [IDO-SOM3022](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som3022) · Industio
+- [IDO-SOM3506-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som3506-s1) · Industio
+- [IDO-SOM5301-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som5301-s1) · Industio
+- [Purple Pi OH3566](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-purple-pi-oh3566) · Wireless-Tag
+- [WT013261-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt013261-s5) · Wireless-Tag
+- [WT0132C5-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c5-s5) · Wireless-Tag
+- [WT0132C5-S6 / S6U](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c5-s6) · Wireless-Tag
+- [WT0132C6-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c6-s5) · Wireless-Tag
+- [WT0132P4-A1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132p4-a1) · Wireless-Tag
+- [WT0132S3-AI-1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132s3-ai-1) · Wireless-Tag
+- [WT0132S31-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132s31-s1) · Wireless-Tag
+- [WT018684-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt018684-s1) · Wireless-Tag
+- [WT018684-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt018684-s5) · Wireless-Tag
+- [WT01C202-AI-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01c202-ai-s1) · Wireless-Tag
+- [WT01C302-AI-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01c302-ai-s1) · Wireless-Tag
+- [WT01P461-S1 core module](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01p461-s1) · Wireless-Tag
+- [WT01P4C5-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01p4c5-s1) · Wireless-Tag
+- [WT271](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt271) · Wireless-Tag
+- [WT32-ETH01](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32-eth01) · Wireless-Tag
+- [WT32-ETH01 PRO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32-eth01-pro) · Wireless-Tag
+- [WT32-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s1) · Wireless-Tag
+- [WT32-S3-WROVER](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s3-wrover) · Wireless-Tag
+- [WT32-S3-WROVER-I](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s3-wrover-i) · Wireless-Tag
+- [WT32-SC01](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32-sc01) · Wireless-Tag
+- [WT32-SC01 PLUS](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32-sc01-plus) · Wireless-Tag
+- [WT32C3-01N](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-01n) · Wireless-Tag
+- [WT32C3-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s1) · Wireless-Tag
+- [WT32C3-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s5) · Wireless-Tag
+- [WT32C3-S6](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s6) · Wireless-Tag
+- [WT32C61-28S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32c61-28s) · Wireless-Tag
+- [WT32P4-43S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32p4-43s) · Wireless-Tag
+- [WT32P4C5-43S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32p4c5-43s) · Wireless-Tag
+- [WT32S3-07S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-07s) · Wireless-Tag
+- [WT32S3-21S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-21s) · Wireless-Tag
+- [WT32S3-28S PLUS](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-28s-plus) · Wireless-Tag
+- [WT32S3-28S PRO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-28s-pro) · Wireless-Tag
+- [WT32S3-43H](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-43h) · Wireless-Tag
+- [WT32S3-86S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt32s3-86s) · Wireless-Tag
+- [WT51822-S4AT](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt51822-s4at) · Wireless-Tag
+- [WT8266-S1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s1) · Wireless-Tag
+- [WT8266-S2](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s2) · Wireless-Tag
+- [WT8266-S3](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s3) · Wireless-Tag
+- [WT8266-S5](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s5) · Wireless-Tag
+- [WT8266-S6](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s6) · Wireless-Tag
+- [WT9932C2 (SN2 development board)](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c2-sn2) · Wireless-Tag
+- [WT9932C2-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c2-tiny) · Wireless-Tag
+- [WT9932C3 (SN2 development board)](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c3-sn2) · Wireless-Tag
+- [WT9932C3-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c3-tiny) · Wireless-Tag
+- [WT9932C5-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-esp32-wt9932c5-tiny) · Wireless-Tag
+- [WT9932C6 Development Board](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c6-development-board) · Wireless-Tag
+- [WT9932C61-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932c61-tiny) · Wireless-Tag
+- [WT9932P4-MINI-A1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932p4-mini-a1) · Wireless-Tag
+- [WT9932P4-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932p4-tiny) · Wireless-Tag
+- [WT9932P4C61-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932p4c61-tiny) · Wireless-Tag
+- [WT9932P4X-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932p4x-tiny) · Wireless-Tag
+- [WT9932S3-NANO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932s3-nano) · Wireless-Tag
+- [WT9932S31-TINY](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt9932s31-tiny) · Wireless-Tag
+- [WT99C202-AI-S2](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99c202-ai-s2) · Wireless-Tag
+- [WT99C262-SG1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99c262-sg1) · Wireless-Tag
+- [WT99C262-SG2](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99c262-sg2) · Wireless-Tag
+- [WT99C262-SG3](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99c262-sg3) · Wireless-Tag
+- [WT99C302-AI-S2](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99c302-ai-s2) · Wireless-Tag
+- [WT99P461-S1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99p461-s1) · Wireless-Tag
+- [WT99P4C5-S1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wt99p4c5-s1) · Wireless-Tag
+- [WTDKP4C5-S1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-wtdkp4c5-s1) · Wireless-Tag
+- [WTLRC262-SG series](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtlrc262-sg-series) · Wireless-Tag
+- [WTP4C5MP07S](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4c5mp07s) · Wireless-Tag
+- [WTP4MINI-POE](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4mini-poe) · Wireless-Tag
+- [WTP4MINI-PWR](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4mini-pwr) · Wireless-Tag
+- [ZX154-S2MI1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx154-s2mi1) · Smart Panlee
+- [ZX1D30N2424SE09L](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d30n2424se09l) · Smart Panlee
+- [ZX1D54NE05S-2424](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx1d54ne05s-2424) · Smart Panlee
+- [ZX1D54NE06S-U-2424](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx1d54ne06s-u-2424) · Smart Panlee
+- [ZX1D60N4040RG16Q](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d60n4040rg16q) · Smart Panlee
+- [ZX2D00N2432IB016](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d00n2432ib016) · Smart Panlee
+- [ZX2D00NE06S-U-2432](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d00ne06s-u-2432) · Smart Panlee
+- [ZX2D10G4848RG001](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d10g4848rg001) · Smart Panlee
+- [ZX2D10GE01R-V4848](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d10ge01r-v4848) · Smart Panlee
+- [ZX2D40NE06S-US-3224](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d40ne06s-us-3224) · Smart Panlee
+- [ZX2D80CEC22COF](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d80cec22cof) · Smart Panlee
+- [ZX2D80CEC22COF-AIO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d80cec22cof-aio) · Smart Panlee
+- [ZX2D80N3224I-4107](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d80n3224i-4107) · Smart Panlee
+- [ZX2D80NE06S-S-3224](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d80ne06s-s-3224) · Smart Panlee
+- [ZX3D50C3248RD024](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx3d50c3248rd024) · Smart Panlee
+- [ZX3D50CEAIS](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d50ceais) · Wireless-Tag
+- [ZX3D50NEC22EYE_V10_UA](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d50nec22eye-v10-ua) · Smart Panlee
+- [ZX3D92C3232IFN01](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx3d92c3232ifn01) · Smart Panlee
+- [ZX3D95C4848R006A](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx3d95c4848r006a) · Smart Panlee
+- [ZX3D95C4848RE05P](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx3d95c4848re05p) · Smart Panlee
+- [ZX3D95CE01S-AR-4848](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d95ce01s-ar-4848) · Smart Panlee
+- [ZX3D95CE01S-UR-4848](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d95ce01s-ur-4848) · Smart Panlee
+- [ZX3D95CE30S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d95ce30s) · Smart Panlee
+- [ZX3D95CE31S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d95ce31s) · Smart Panlee
+- [ZX3D95CM20S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx3d95cm20s) · Smart Panlee
+- [ZX4D30NE01S-UR-4827](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx4d30ne01s-ur-4827) · Smart Panlee
+- [ZX4D30R4827RB009](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx4d30r4827rb009) · Smart Panlee
+- [ZX4D58N3296QG825](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx4d58n3296qg825) · Smart Panlee
+- [ZX5D00C8048RC001-cRD](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx5d00c8048rc001-crd) · Smart Panlee
+- [ZX5D00N8048RE18L](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx5d00n8048re18l) · Smart Panlee
+- [ZX7621 4G/5G CPE](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7621-4g-5g-cpe) · Smart Panlee
+- [ZX7621 4G/5G router motherboard](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7621-4g-5g-router-motherboard) · Smart Panlee
+- [ZX7621 CAT12 CPE](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7621-cat12-cpe) · Smart Panlee
+- [ZX7981EP development board](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7981ep-development-board) · Smart Panlee
+- [ZX7981EP router](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7981ep-router) · Smart Panlee
+- [ZX7987BP 5G CPE motherboard](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7987bp-5g-cpe-motherboard) · Smart Panlee
+- [ZX7987BP 5G CPE router](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7987bp-5g-cpe-router) · Smart Panlee
+- [ZX7D00CM21S-EVO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm21s-evo) · Smart Panlee
+- [ZX7D00CM30S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm30s) · Smart Panlee
+- [ZX7D00CM40S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm40s) · Smart Panlee
+- [ZXAIEC43A](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxaiec43a) · Wireless-Tag
+- [ZXBE6500](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxbe6500) · Smart Panlee
+- [ZXBE9300](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxbe9300) · Smart Panlee
+- [ZXM3R8CT](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zxm3r8ct) · Smart Panlee
+- [ZXM4R64CT-V1](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zxm4r64ct-v1) · Smart Panlee
+
+## Unresolved drawings and scope checks
+
+- **Purple Pi R1 / IDO-SBC2D06-V2A-22W**. The product page names V2A, the PDF filename names V2B, and the J12 photograph on PDF page 11 shows a V1B PCB. The manufacturer has not established identical contact assignments across those revisions. [Source](https://en.wireless-tag.com/product-item-34.html)
+- **IDO-SMLCD72-V1-2EC extension header**. The six-position extension in figure 14 on page 16 marks pin 1 at the opposite end from the order implied by the printed GPIO labels and table 13. The independent J12 debug diagram is included. [Source](https://img03.71360.com/file/read/www2/M00/57/9B/rBwBEmRvKviASksXAAly1MWP7KA498.pdf#page=16)
+- **IDO-EVB3562-V1 J44 and J56 expansion headers**. The hardware manual shows the same marked connector position in the J44 and J56 sections. The Linux manual uses J44 and assigns different functions to some positions. Use the separate J28 debug diagram for the reviewed connector. [Source](https://img03.71360.com/w3/77q677/20251024/2635de44a72d3dc428fc5669f5701045.pdf#page=36)
+- **WT32-ETH01 EVO**. Held on a power/signal label. The rear view (PDF p4) marks expansion B pin 3 IO09. Its table (p6) also lists VCC for this pin. Table B12 also describes a 5V input despite the NC marking. The p9 sheet shows the C3 chip and B3 tied to C3_IO9, but bears a conflicting ETH01 Pro title and different revision. Confirm exact PCB and referenced schematic before wiring. [Source](https://en.wireless-tag.com/product-item-59.html)
+- **ETH01-POE**. Distinct expansion accessory. The Jan 31, 2024 one-page SmartPanlee drawing shows 64.11 × 25.40 mm assembly geometry and contact pitch. No electrical pad names or connector-order assignments. [Source](https://www.smartpanle.com/product-item-92.html)
+- **WT9932P4X-TINY standalone pinout**. Exact model confirmed on page 7 of the joint P4 user guide. A standalone contact map explicitly marked for P4X remains unverified. [Source](https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/board_resources.html)
+- **WT-P4-Gripper-Control / Yix_Motorhand / WT_USB_Display**. Board firmware/examples, not evidence of new host boards with separate pinout artwork. [Source](https://github.com/wireless-tag-com/WT-P4-Gripper-Control)
+- **ZX7981PA整机规格书中文版**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-69.html)
+- **ZXN300**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-70.html)
+- **ZX7621C6-CPE 产品规格书(1)**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-84.html)
+- **ZX7628双模4G路由器规格书**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-88.html)
+- **ZX7628R5G全网通插卡路由器规格书**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-89.html)
+- **ZX7628D5G4G路由器规格书**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-90.html)
+- **ZX7981POW 5G CPE 产品规格书**. The product specification contains a product photograph and interface specifications. No diagram identifying individual board contacts was verified. [Source](https://www.smartpanle.com/product-item-93.html)
+- **ZX7D00CE30S**. The November 13, 2026 user guide identifies an ESP32-S31 board. Its page 9 interface figure is marked ZX7D00CM30S-V10. The exact-model schematic is linked by the publisher, but the physical drawing needs revision confirmation. [Source](https://www.smartpanle.com/product-item-99.html)
+- **ZX3D50CE08S-USRC-4832**. The 08S-named SC01 PLUS specification illustrates a rear PCB marked ZX3D50CE02S-V13. The guide includes the separately documented 02S drawing. The exact 08S board artwork remains unconfirmed. [Source](https://en.wireless-tag.com/product-item-26.html)
+- **ZXM22R4WT / ZXM22RWT**. The Model 3E radio core datasheet and its download filename use different model spellings, while internal pages carry the ZXM4R64CT-V1 header. The module photograph and numbered table do not resolve the exact drawing identity. [Source](https://www.smartpanle.com/product-item-48.html)
+
+[Release register](EXPANSION-2026.11.5.md) · [Manufacturer wiki](https://wiki.wireless-tag.com/) · [Wireless-Tag repositories](https://github.com/wireless-tag-com) · [PanelLan documentation](https://doc.panel-tag.com/).

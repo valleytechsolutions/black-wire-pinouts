@@ -280,6 +280,56 @@ Seeed Studio · Source review pending
 
 Source rights not yet established
 
+## IDO-SOM2708-S1
+
+Industio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som2708-s1)
+
+[IDO-SOM2708-S1 pin-function diagram, PDF page 12](https://img03.71360.com/w3/4e1e0o/20260427/67cfd9ec3aeedce0e2512a4217f55d93.pdf#page=12) · manufacturer-hosted
+
+Shenzhen Tactile Intelligent Technology (Industio) manufacturer artwork. Public reproduction rights are unconfirmed. Link to the original PDF.
+
+## IDO-SOM2D01
+
+Industio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som2d01)
+
+[IDO-SOM2D01 pin-function diagram, PDF page 4](https://img03.71360.com/file/read/www2/M00/55/BF/rBwBEmRtyT6ACO22AAcJq_BMUIo229.pdf#page=4) · manufacturer-hosted
+
+Shenzhen Tactile Intelligent Technology (Industio) manufacturer artwork. Public reproduction rights are unconfirmed. Link to the original PDF.
+
+## IDO-SOM3022
+
+Industio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som3022)
+
+[IDO-SOM3022 pin-function diagram, PDF page 13](https://img03.71360.com/w3/77q677/20240620/9f3662f1a54aa277bfd4e5d277b1673a.pdf#page=13) · manufacturer-hosted
+
+Shenzhen Tactile Intelligent Technology (Industio) manufacturer artwork. Public reproduction rights are unconfirmed. Link to the original PDF.
+
+## IDO-SOM3506-S1
+
+Industio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som3506-s1)
+
+[IDO-SOM3506-S1 pin-function diagram, PDF page 13](https://img03.71360.com/w3/77q677/20251024/fec08bdb3104561c5a1d8ba14c7efbd7.pdf#page=13) · manufacturer-hosted
+
+Shenzhen Tactile Intelligent Technology (Industio) manufacturer artwork. Public reproduction rights are unconfirmed. Link to the original PDF.
+
+## IDO-SOM5301-S1
+
+Industio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=industio-ido-som5301-s1)
+
+[IDO-SOM5301-S1 pin-function diagram, PDF page 11](https://img03.71360.com/w3/4e1e0o/20251208/c82b503dfc995a7b34774b814c7e6c35.pdf#page=11) · manufacturer-hosted
+
+Shenzhen Tactile Intelligent Technology (Industio) manufacturer artwork. Public reproduction rights are unconfirmed. Link to the original PDF.
+
 ## Inland 37 Assorted Sensors Kit - For Arduino and Raspberry Pi; Heartbeat Sensor; Temperature Sensor; IR Receiver; Touch Sensor
 
 Inland · Manufacturer documentation recorded
@@ -1908,15 +1958,35 @@ Seeed Studio · Source review pending
 
 Not established; source attribution retained
 
+## WT0132P4-A1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132p4-a1)
+
+[WT0132P4-A1 module pin layout, PDF page 9](https://img03.71360.com/w3/77q677/20250728/c8ecd8631c7db50fab3f3c04a1f7064d.pdf#page=9) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
 ## WT01P461-S1 core module
 
 Wireless-Tag · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01p461-s1)
 
-[88-pad core-module pin layout and numbered signal key, PDF pp.10–14](https://img03.71360.com/w3/77q677/20260408/08a2260ff4c4227e03ce6ef5bd303e97.pdf?dl=1&dlf=WT01P461-S1_datasheet_V1.0.pdf#page=10) · manufacturer-hosted
+[88-pad core-module pin layout and numbered signal key, PDF pp.10–14](https://img03.71360.com/w3/77q677/20260408/08a2260ff4c4227e03ce6ef5bd303e97.pdf#page=10) · manufacturer-hosted
 
 Wireless-Tag datasheet p.2 disclaims an express or implied IP license. Link manufacturer original.
+
+## WT01P4C5-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01p4c5-s1)
+
+[WT01P4C5-S1 module pin layout, PDF page 10](https://img03.71360.com/w3/77q677/20260127/9a1f9a9cd53575eaf50a76b38847ef97.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
 
 ## XIAO Debug Mate
 

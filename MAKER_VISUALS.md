@@ -4,6 +4,7 @@ Images are source references, with their own credits and review status. Photos d
 
 - [Audio](docs/maker-visuals/audio.md)
 - [Communication](docs/maker-visuals/communication.md)
+- [Compute modules](docs/maker-visuals/compute-modules.md)
 - [Displays](docs/maker-visuals/displays.md)
 - [FPGA](docs/maker-visuals/fpga.md)
 - [Input controls](docs/maker-visuals/input-controls.md)

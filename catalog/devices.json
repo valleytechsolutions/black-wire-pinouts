@@ -4323,6 +4323,558 @@
       ],
       "source": "https://www.waveshare.com/esp32-c6-relay-1ch-u.htm",
       "note": "The upright enclosure and terminal ends show supply VCC/GND, relay NO/COM, RS485 B−/A+ and the adjacent four-pin SH1.0 socket legend. Use the manufacturer specifications for load ratings."
+    },
+    {
+      "boardId": "wireless-tag-esp32-agent-dev-kit",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-65.html",
+      "note": "Rear view with BOOT at the bottom. Both eight-position mikroBUS rows are labeled with GPIOs, power and ground. GPIO1/2/42/41/40/39 appear on the left and GPIO46/11/20/19/38/48 on the right."
+    },
+    {
+      "boardId": "wireless-tag-zx3d50ceais",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.wireless-tag.com/product-item-146.html",
+      "note": "Front view of the board marked ZX3D50CEAIS-V10. Each contact of the right-hand J3 is labeled. Six rows run from G19/G02 at the top to 3V3/5V at the bottom. Page 9 gives the numbered 12-position expansion table."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-07s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-24.html",
+      "note": "Rear face with both expansion headers at upper right, contact legends directly below, and the debug contact row at left. Use the numbered extended-IO table beginning on PDF page 5."
+    },
+    {
+      "boardId": "wireless-tag-wt32-sc01",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-25.html",
+      "note": "Physical board outline shows the two perpendicular, dual-row expansion headers and their signals. The USB-C end is at left and the ESP32-WROVER-B module is at the top."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-86s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-29.html",
+      "note": "The seven debug contacts at right are labelled from ground at the top to 5 V at the square lower pad. The two-column sub-board key accompanies the adjacent physical connector. Tables 1 and 2 give the numbered signals."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-43h",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-49.html",
+      "note": "Rear view shows the individually labelled external power, RS485, CAN and UART contacts at left. The upper-middle two-row header aligns to the printed 5 V, ground, IO and 3.3 V labels. Only populated or explicitly labelled positions are covered."
+    },
+    {
+      "boardId": "wireless-tag-wt32p4-43s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-60.html",
+      "note": "Manufacturer rear drawing places a two-column pin legend directly under the expansion contacts at the right edge. The numbered expansion key is on PDF page 3. Camera, LCD and network location labels alone do not provide every contact."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-28s-pro",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-68.html",
+      "note": "Rear view aligns RS485 A/B and power labels with the left connector and an EXT IO pin key with the right-hand connector along the bottom. Tabs. 1, 2 and 4 give debug, extension and RS485 contact numbering."
+    },
+    {
+      "boardId": "wireless-tag-wt99c262-sg1",
+      "category": "Radio nodes & LoRa",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Radio nodes & LoRa"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-45.html",
+      "note": "The maker identifies three frequency variants in the same datasheet. The drawing locates the header contacts and signals. Consult PDF pages 4–6 for the header definitions and verify the variant on the board."
+    },
+    {
+      "boardId": "wireless-tag-wt99c262-sg2",
+      "category": "Radio nodes & LoRa",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Radio nodes & LoRa"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-45.html",
+      "note": "The maker identifies three frequency variants in the same datasheet. The drawing locates the header contacts and signals. Consult PDF pages 4–6 for the header definitions and verify the variant on the board."
+    },
+    {
+      "boardId": "wireless-tag-wt99c262-sg3",
+      "category": "Radio nodes & LoRa",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Radio nodes & LoRa"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-45.html",
+      "note": "The maker identifies three frequency variants in the same datasheet. The drawing locates the header contacts and signals. Consult PDF pages 4–6 for the header definitions and verify the variant on the board."
+    },
+    {
+      "boardId": "wireless-tag-zx2d00ne06s-u-2432",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-C3/board.html",
+      "note": "Rear view aligns the edge debug and extension contacts with the PCB legends."
+    },
+    {
+      "boardId": "wireless-tag-zx2d40ne06s-us-3224",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-C3/board.html",
+      "note": "Rear debug contacts are individually marked power, TXD, RXD, EN, IO9 and ground. The drawing also locates the expansion and speaker contacts."
+    },
+    {
+      "boardId": "wireless-tag-zx2d80ne06s-s-3224",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-C3/board.html",
+      "note": "The bottom debug row and the side extension connector show contact-level markings. The speaker connector is polarity marked."
+    },
+    {
+      "boardId": "wireless-tag-zx154-s2mi1",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-S2/board.html",
+      "note": "The PCB connector drawing associates the programming and expansion contacts with labeled signals. The preceding page locates the display FPC."
+    },
+    {
+      "boardId": "wireless-tag-wt32-sc01-plus",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-S3/board.html",
+      "note": "The drawing marks pin 1 on the connectors and locates them on the rear PCB. Follow the individual numbered interface tables. Confirm the 02S revision before using this view."
+    },
+    {
+      "boardId": "wireless-tag-zx3d95ce01s-ur-4848",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-S3/board.html",
+      "note": "The rear assembly drawing positions the six labeled debug contacts on the top edge and keys the two-column sub-board connector. See the numbered interface tables on subsequent pages."
+    },
+    {
+      "boardId": "wireless-tag-zx3d95ce01s-ar-4848",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-S3/board.html",
+      "note": "The rear assembly drawing positions the six labeled debug contacts on the top edge and keys the two-column sub-board connector. See the numbered interface tables on subsequent pages."
+    },
+    {
+      "boardId": "wireless-tag-zx4d30ne01s-ur-4827",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-S3/board.html",
+      "note": "The six debug pads on the left edge of the rear artwork have individual signal labels. Follow the interface tables for the numbering."
+    },
+    {
+      "boardId": "wireless-tag-wt32c61-28s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://shop.wireless-tag.com/products/240x320-wi-fi-6-2-8inch-lcd-touch-screen-wt32c61-28s-esp32-display-wifi-dual-mode-ble-module-with-esp32-c61-mcu-rs485-lcd-display",
+      "note": "The photograph shows the RS485 A/B and power positions at the lower left and the individual power, GPIO and NC key alongside the lower-right expansion connector."
+    },
+    {
+      "boardId": "wireless-tag-wt32p4c5-43s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-94.html",
+      "note": "The rear-board artwork shows the expansion header and two-column power, ground and signal key alongside the contacts. The manufacturer also provides numbered interface tables."
+    },
+    {
+      "boardId": "wireless-tag-zx3d95ce30s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-98.html",
+      "note": "The four rear terminals are individually identified by arrows for RS485 B, RS485 A, ground and supply. Confirm the baseboard configuration before wiring."
+    },
+    {
+      "boardId": "wireless-tag-zx3d50nec22eye-v10-ua",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-27.html",
+      "note": "Physical connector callouts and pin-one indicators identify the connector orientation. The numbered debug and interface tables start on PDF page 4."
+    },
+    {
+      "boardId": "wireless-tag-zx3d95cm20s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-24.html",
+      "note": "The rear drawing places a two-column signal key beside the expansion header. The lower power and ground contacts are separately labeled."
+    },
+    {
+      "boardId": "wireless-tag-zx7d00cm21s-evo",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-50.html",
+      "note": "The left edge connector has individually aligned supply, RS485, CAN and serial signals. The top-right debug contacts have a printed contact key."
+    },
+    {
+      "boardId": "wireless-tag-zx2d10ge01r-v4848",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-28.html",
+      "note": "The six bottom programming pads have individual contact legends. This reference is scoped to that row."
+    },
+    {
+      "boardId": "wireless-tag-zx3d95ce31s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-98.html",
+      "note": "Shared base connection diagram, Fig. 4. The arrows give RS485 B, RS485 A, ground and supply contact locations. Check baseboard configuration before wiring."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-21s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-28.html",
+      "note": "The rear rendering aligns six contact labels to the bottom programming pads. The W and V assemblies use the same drawing for this contact row."
+    },
+    {
+      "boardId": "wireless-tag-wt271",
+      "category": "Communications",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Communications"
+      ],
+      "source": "https://shop.wireless-tag.com/products/cat1-global-4g-lte-communication-expansion-board-wt271-base-on-le271-module-compatible-with-esp32-s3-esp32-p4-esp32-s31",
+      "note": "Locates AT UART, USB power, USB device, antenna, Nano SIM and expansion connectors. The illustration does not give individual contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx1d54ne06s-u-2424",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-C3/board.html",
+      "note": "Locates DEBUG, extension GPIO, LCD and USB connectors. Use the manufacturer tables for the signal list. Individual edge contacts are not labeled in the drawing."
+    },
+    {
+      "boardId": "wireless-tag-zx1d54ne05s-2424",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://doc.panel-tag.com/ESP32-C3/board.html",
+      "note": "The drawing locates the debug, expansion and LCD connectors. Individual contact order is shown separately in the manufacturer tables."
+    },
+    {
+      "boardId": "wireless-tag-wt32s3-28s-plus",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-48.html",
+      "note": "Locates RS485, external IO, debug and display connectors. The socket callouts do not indicate individual power or GPIO contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx2d80cec22cof-aio",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-41.html",
+      "note": "Rear view locates the debug, RS485 and external IO connectors. Individual pin order is in the following interface tables."
+    },
+    {
+      "boardId": "wireless-tag-zx2d80cec22cof",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-42.html",
+      "note": "Locates the touch controller, flex connector and RF antenna. The illustration omits individual contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7d00cm30s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-23.html",
+      "note": "Locates the serial, CAN and debug interfaces on the carrier. The numbered contact definitions are in the following tables."
+    },
+    {
+      "boardId": "wireless-tag-zx7d00cm40s",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.smartpanle.com/product-item-25.html",
+      "note": "Locates the serial, CAN and debug interfaces on the carrier. The numbered contact definitions are in the following tables."
+    },
+    {
+      "boardId": "wireless-tag-ido-smlcd72-v1-2ec",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://en.wireless-tag.com/product-item-35.html",
+      "note": "The keyed J12 debug connector has four contacts, with pin 1 marked at the left in figure 11. Table 11 identifies PM_TX, PM_RX, ground and NC. The separate six-contact extension on page 16 has inconsistent contact order and is held."
+    },
+    {
+      "boardId": "wireless-tag-zx7981ep-router",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-51.html",
+      "note": "The rear enclosure illustration identifies external ports and controls. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7981ep-development-board",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-53.html",
+      "note": "The bare board view locates the Ethernet jacks, slot, controls and power jack. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zxbe6500",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-62.html",
+      "note": "The angled board drawing labels the M.2 USB LTE sockets, antenna groups, WAN, LAN, RS485, USB 3.2, console, SIM and DC input. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zxbe9300",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-63.html",
+      "note": "The manufacturer labels interfaces and radio connectors on the board photograph. This reference belongs to the ZXBE9300 specification. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7621-4g-5g-cpe",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-83.html",
+      "note": "Page 4 marks the sockets on the PCB inside the finished router. Page 5 shows the reverse. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7621-4g-5g-router-motherboard",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-85.html",
+      "note": "Page 4 identifies connector positions on the standalone motherboard. Page 5 identifies the reverse-side component. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7621-cat12-cpe",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-86.html",
+      "note": "Section 2.2 locates the ports and assemblies on the motherboard. Page 5 shows the reverse. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7987bp-5g-cpe-motherboard",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-95.html",
+      "note": "The annotated top view identifies the debug header, M.2 socket, Ethernet, two SIM connectors and DC input. The rear-side diagram follows on page 5. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "wireless-tag-zx7987bp-5g-cpe-router",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.smartpanle.com/product-item-96.html",
+      "note": "The manual for the assembled router includes the board and reverse-side layout on pages 4–5. These views are also reproduced in the separate motherboard manual. The illustration does not establish individual header contact order."
     }
   ],
   "watchlist": [

@@ -412,6 +412,16 @@ Waveshare · Source review pending
 
 Not established; source attribution retained
 
+## WTP4MINI-PWR
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4mini-pwr)
+
+[Accessory and host mating-header layouts, Figure 4](https://img03.71360.com/w3/77q677/20250825/13e6c52f21934869fd6785942c8e48f3.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer artwork. The model documentation provides no verified commercial redistribution grant for this original. Link to the manufacturer.
+
 ## XIAO PowerBread
 
 Seeed Studio · Source review pending

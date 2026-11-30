@@ -20,8 +20,17 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **specifications / board**: [Manufacturer board features](https://wiki.wireless-tag.com/docs/en/WT9932P4C61-TINY/board_features.html) · online
 - **datasheet / component**: [ESP32-P4 component datasheet](https://documentation.espressif.com/esp32-p4_datasheet_en.html) · online
 - **datasheet / component**: [ESP32-C61 component datasheet](https://documentation.espressif.com/esp32-c61_datasheet_en.html) · online
+- **connector-reference / connector**: [User guide V1.1, front and rear connector reference](https://res.8ms.xyz/wiki_assets/WT9932P4C61-TINY/WT9932P4C61-TINY_UserGuide_V1.1.pdf#page=9) · online
 
-Official resource-page history was updated 2026-11-02 for open-hardware links. Pinout V1.1 dates to the 2026-09-22 resource revision; this is a missing existing board, not a verified November launch. Original diagram visually identifies physical edge-header positions. FPC connector internals and independent electrical/all-connector completeness are not approved. Source discrepancy to verify: the left-header diagram labels one position IO35 while the pictured PCB silkscreen appears to read 32. The original is unchanged; resolve against the matching schematic and hardware revision before wiring that position. No inferred pin-function table has been added.
+Updated English user guide 1.1 with front/rear component callouts, connector and pin tables. The dedicated physical header artwork already exists in this guide. This revision updates front and rear board views, functional block and dimension drawings.
+
+Publisher documentation. The source disclaims an express or implied IP license. Link to the manufacturer’s original.
+
+SHA-256 of manufacturer original: `8f74af3ea446ce47f6db7866dbfbe246d0cfbad8b50a1a689a50d179294ed34e`
+
+- **hardware-guide / board**: [Manufacturer hardware manual](https://res.8ms.xyz/wiki_assets/WT9932P4C61-TINY/WT9932P4C61-TINY_UserGuide_V1.1.pdf) · online
+
+Official resource-page history was updated 2026-11-02 for open-hardware links. Pinout V1.1 dates to the 2026-09-22 resource revision; this is a missing existing board, not a verified November launch. Original diagram visually identifies physical edge-header positions. FPC connector internals and independent electrical/all-connector completeness are not approved. Source discrepancy to verify: the left-header diagram labels one position IO35 while the pictured PCB silkscreen appears to read 32. The original is unchanged; resolve against the matching schematic and hardware revision before wiring that position. No inferred pin-function table has been added. Updated English user guide 1.1 with front/rear component callouts, connector and pin tables. The dedicated physical header artwork already exists in this guide. This revision updates front and rear board views, functional block and dimension drawings.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

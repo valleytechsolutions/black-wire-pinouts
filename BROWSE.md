@@ -637,6 +637,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [High Boy REV 2.2 MVP](boards/high-code/esp32-s3/high-boy-rev-2.2-mvp--26ebe16c/README.md) | ESP32-S3 | 1 | 0 |
 | [High Boy V2_03](boards/high-code/esp32-p4-esp32-c5/high-boy-v2-03--8bc2e0b4/README.md) | ESP32-P4 / ESP32-C5 | 1 | 0 |
 
+## Industio
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [IDO-EVB5301-V1](boards/industio/allwinner-t153/ido-evb5301-v1--6b3d1178/README.md) | Allwinner T153 | 0 | 0 |
+
 ## Inland
 
 | Board / device | Processor / family | References | Pinout images |
@@ -2098,6 +2104,39 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Tang Nano 4K](boards/sipeed/gw1nsr-lv4c/tang-nano-4k--262b1d21/README.md) | GW1NSR-LV4C | 1 | 1 |
 | [Tang Nano 9K](boards/sipeed/gowin-gw1nr-lv9qn88pc6-i5/tang-nano-9k--ee4fe993/README.md) | Gowin GW1NR-LV9QN88PC6/I5 | 3 | 1 |
 
+## Smart Panlee
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [ZX154-S2MI1](boards/smart-panlee/esp32-s2-solo-u/zx154-s2mi1--885c6df1/README.md) | ESP32-S2-SOLO-U | 0 | 0 |
+| [ZX1D54NE05S-2424](boards/smart-panlee/esp32-s2-solo-u/zx1d54ne05s-2424--2b81a325/README.md) | ESP32-S2-SOLO-U | 0 | 0 |
+| [ZX1D54NE06S-U-2424](boards/smart-panlee/esp32-c3/zx1d54ne06s-u-2424--1e825fab/README.md) | ESP32-C3 | 0 | 0 |
+| [ZX2D00NE06S-U-2432](boards/smart-panlee/esp32-c3/zx2d00ne06s-u-2432--33a783b9/README.md) | ESP32-C3 | 0 | 0 |
+| [ZX2D10GE01R-V4848](boards/smart-panlee/esp32-s3/zx2d10ge01r-v4848--772f57a6/README.md) | ESP32-S3 | 0 | 0 |
+| [ZX2D40NE06S-US-3224](boards/smart-panlee/esp32-c3/zx2d40ne06s-us-3224--f7c4e749/README.md) | ESP32-C3 | 0 | 0 |
+| [ZX2D80CEC22COF](boards/smart-panlee/esp32-s3r8/zx2d80cec22cof--52b4495b/README.md) | ESP32-S3R8 | 0 | 0 |
+| [ZX2D80CEC22COF-AIO](boards/smart-panlee/esp32-s3/zx2d80cec22cof-aio--5085c919/README.md) | ESP32-S3 | 0 | 0 |
+| [ZX2D80NE06S-S-3224](boards/smart-panlee/esp32-c3/zx2d80ne06s-s-3224--c3bd37b7/README.md) | ESP32-C3 | 0 | 0 |
+| [ZX3D50NEC22EYE_V10_UA](boards/smart-panlee/esp32-s3-r8/zx3d50nec22eye-v10-ua--704c41b9/README.md) | ESP32-S3-R8 | 0 | 0 |
+| [ZX3D95CE01S-AR-4848](boards/smart-panlee/esp32-s3/zx3d95ce01s-ar-4848--5b36ae2c/README.md) | ESP32-S3 | 0 | 0 |
+| [ZX3D95CE01S-UR-4848](boards/smart-panlee/esp32-s3/zx3d95ce01s-ur-4848--f7f929d0/README.md) | ESP32-S3 | 0 | 0 |
+| [ZX3D95CE30S](boards/smart-panlee/esp32-s31/zx3d95ce30s--4ff3e061/README.md) | ESP32-S31 | 0 | 0 |
+| [ZX3D95CE31S](boards/smart-panlee/esp32-s31/zx3d95ce31s--cbe6b21f/README.md) | ESP32-S31 | 0 | 0 |
+| [ZX3D95CM20S](boards/smart-panlee/model-3c/zx3d95cm20s--4afdd8ad/README.md) | Model 3C | 0 | 0 |
+| [ZX4D30NE01S-UR-4827](boards/smart-panlee/esp32-s3/zx4d30ne01s-ur-4827--3d08aeaa/README.md) | ESP32-S3 | 0 | 0 |
+| [ZX7621 4G/5G CPE](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-cpe--f8d823df/README.md) | MediaTek MT7621A | 0 | 0 |
+| [ZX7621 4G/5G router motherboard](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-router-motherboard--36a72659/README.md) | MediaTek MT7621A | 0 | 0 |
+| [ZX7621 CAT12 CPE](boards/smart-panlee/mediatek-mt7621a/zx7621-cat12-cpe--5b3ade90/README.md) | MediaTek MT7621A | 0 | 0 |
+| [ZX7981EP development board](boards/smart-panlee/mediatek-mt7981ba/zx7981ep-development-board--38967861/README.md) | MediaTek MT7981BA | 0 | 0 |
+| [ZX7981EP router](boards/smart-panlee/mediatek-mt7981ba/zx7981ep-router--84d29be4/README.md) | MediaTek MT7981BA | 0 | 0 |
+| [ZX7987BP 5G CPE motherboard](boards/smart-panlee/mediatek-mt7987bv/zx7987bp-5g-cpe-motherboard--b991fadd/README.md) | MediaTek MT7987BV | 0 | 0 |
+| [ZX7987BP 5G CPE router](boards/smart-panlee/mediatek-mt7987bv/zx7987bp-5g-cpe-router--7e0420af/README.md) | MediaTek MT7987BV | 0 | 0 |
+| [ZX7D00CM21S-EVO](boards/smart-panlee/model-3a-zx1h04e-r8/zx7d00cm21s-evo--5cda4df9/README.md) | Model 3A / ZX1H04E-R8 | 0 | 0 |
+| [ZX7D00CM30S](boards/smart-panlee/model-3/zx7d00cm30s--5a8a3ff5/README.md) | Model 3 | 0 | 0 |
+| [ZX7D00CM40S](boards/smart-panlee/model-4/zx7d00cm40s--afb2567c/README.md) | Model 4 | 0 | 0 |
+| [ZXBE6500](boards/smart-panlee/qualcomm-ipq5322/zxbe6500--76dd811c/README.md) | Qualcomm IPQ5322 | 0 | 0 |
+| [ZXBE9300](boards/smart-panlee/qualcomm-ipq5322/zxbe9300--4ceb1d86/README.md) | Qualcomm IPQ5322 | 0 | 0 |
+
 ## Solder Party
 
 | Board / device | Processor / family | References | Pinout images |
@@ -2619,17 +2658,48 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [ESP32 Agent Dev Kit](boards/wireless-tag/esp32-s3-wroom-1/esp32-agent-dev-kit--a4d87a51/README.md) | ESP32-S3-WROOM-1 | 0 | 0 |
+| [IDO-EVB3022-V2A](boards/wireless-tag/rockchip-px30/ido-evb3022-v2a--7942ff20/README.md) | Rockchip PX30 | 0 | 0 |
+| [IDO-EVB3562-V1](boards/wireless-tag/rockchip-rk3562/ido-evb3562-v1--4ef0f072/README.md) | Rockchip RK3562 | 0 | 0 |
+| [IDO-SMLCD72-V1-2EC](boards/wireless-tag/sigmastar-ssd201-ssd202/ido-smlcd72-v1-2ec--962668d5/README.md) | SigmaStar SSD201/SSD202 | 0 | 0 |
+| [Purple Pi OH3566](boards/wireless-tag/rockchip-rk3566/purple-pi-oh3566--1eebaec9/README.md) | Rockchip RK3566 | 0 | 0 |
+| [WT271](boards/wireless-tag/fibocom-le271/wt271--4a24c8b0/README.md) | Fibocom LE271 | 0 | 0 |
+| [WT32-ETH01](boards/wireless-tag/esp32-wt32-s1/wt32-eth01--7f7336ab/README.md) | ESP32 (WT32-S1) | 0 | 0 |
+| [WT32-ETH01 PRO](boards/wireless-tag/esp32-s3/wt32-eth01-pro--7633fdd6/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32-SC01](boards/wireless-tag/esp32-wrover-b/wt32-sc01--148c3c80/README.md) | ESP32-WROVER-B | 0 | 0 |
+| [WT32-SC01 PLUS](boards/wireless-tag/esp32-s3/wt32-sc01-plus--72858a68/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32C61-28S](boards/wireless-tag/esp32-c61/wt32c61-28s--17995f0a/README.md) | ESP32-C61 | 0 | 0 |
+| [WT32P4-43S](boards/wireless-tag/esp32-p4/wt32p4-43s--a86a06a1/README.md) | ESP32-P4 | 0 | 0 |
+| [WT32P4C5-43S](boards/wireless-tag/esp32-p4-esp32-c5/wt32p4c5-43s--d5a35753/README.md) | ESP32-P4 / ESP32-C5 | 0 | 0 |
+| [WT32S3-07S](boards/wireless-tag/esp32-s3/wt32s3-07s--2c432464/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32S3-21S](boards/wireless-tag/esp32-s3/wt32s3-21s--eb8f244c/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32S3-28S PLUS](boards/wireless-tag/esp32-s3/wt32s3-28s-plus--8681ec78/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32S3-28S PRO](boards/wireless-tag/esp32-s3/wt32s3-28s-pro--6e90688f/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32S3-43H](boards/wireless-tag/esp32-s3/wt32s3-43h--af7363dd/README.md) | ESP32-S3 | 0 | 0 |
+| [WT32S3-86S](boards/wireless-tag/esp32-s3/wt32s3-86s--444e94a2/README.md) | ESP32-S3 | 0 | 0 |
+| [WT9932C2 (SN2 development board)](boards/wireless-tag/esp32-c2/wt9932c2-sn2-development-board--80a1a9e2/README.md) | ESP32-C2 | 0 | 0 |
 | [WT9932C2-TINY](boards/wireless-tag/esp32-c2/wt9932c2-tiny--8b71b886/README.md) | ESP32-C2 | 1 | 1 |
+| [WT9932C3 (SN2 development board)](boards/wireless-tag/esp32-c3/wt9932c3-sn2-development-board--451a44e6/README.md) | ESP32-C3 | 0 | 0 |
 | [WT9932C3-TINY](boards/wireless-tag/esp32-c3/wt9932c3-tiny--3fc7435a/README.md) | ESP32-C3 | 1 | 1 |
 | [WT9932C5-TINY](boards/wireless-tag/esp32-c5/wt9932c5-tiny--da770dcc/README.md) | ESP32-C5 | 1 | 1 |
+| [WT9932C6 Development Board](boards/wireless-tag/esp32-c6/wt9932c6-development-board--c4a7d5ee/README.md) | ESP32-C6 | 0 | 0 |
 | [WT9932C61-TINY](boards/wireless-tag/esp32-c61/wt9932c61-tiny--8837ea97/README.md) | ESP32-C61 | 1 | 1 |
 | [WT9932P4-MINI-A1](boards/wireless-tag/esp32-p4/wt9932p4-mini-a1--16e319af/README.md) | ESP32-P4 | 2 | 0 |
 | [WT9932P4-TINY](boards/wireless-tag/esp32-p4/wt9932p4-tiny--fb2b637b/README.md) | ESP32-P4 | 3 | 1 |
 | [WT9932P4C61-TINY](boards/wireless-tag/esp32-p4-esp32-c61/wt9932p4c61-tiny--ca130423/README.md) | ESP32-P4 + ESP32-C61 | 3 | 1 |
+| [WT9932P4X-TINY](boards/wireless-tag/esp32-p4-v3-x/wt9932p4x-tiny--43b1c315/README.md) | ESP32-P4 v3.x | 0 | 0 |
 | [WT9932S3-NANO](boards/wireless-tag/esp32-s3r8/wt9932s3-nano--e2432069/README.md) | ESP32-S3R8 | 0 | 0 |
 | [WT9932S31-TINY](boards/wireless-tag/esp32-s31/wt9932s31-tiny--122e497d/README.md) | ESP32-S31 | 3 | 1 |
+| [WT99C202-AI-S2](boards/wireless-tag/esp32-c2-and-ci1302/wt99c202-ai-s2--229f4bac/README.md) | ESP32-C2 and CI1302 | 0 | 0 |
+| [WT99C262-SG1](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg1--c1141f29/README.md) | ESP32-C2 / SX1262 | 0 | 0 |
+| [WT99C262-SG2](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg2--150c7674/README.md) | ESP32-C2 / SX1262 | 0 | 0 |
+| [WT99C262-SG3](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg3--7342625d/README.md) | ESP32-C2 / SX1262 | 0 | 0 |
+| [WT99C302-AI-S2](boards/wireless-tag/esp32-c3-and-ci1302/wt99c302-ai-s2--c8ea2a12/README.md) | ESP32-C3 and CI1302 | 0 | 0 |
 | [WT99P461-S1](boards/wireless-tag/esp32-p4-esp32-c61/wt99p461-s1--91d48fdd/README.md) | ESP32-P4 / ESP32-C61 | 2 | 0 |
+| [WT99P4C5-S1](boards/wireless-tag/esp32-p4-and-esp32-c5/wt99p4c5-s1--18b8b741/README.md) | ESP32-P4 and ESP32-C5 | 0 | 0 |
 | [WTDKP4C5-S1](boards/wireless-tag/esp32-p4-esp32-c5/wtdkp4c5-s1--b73f4f21/README.md) | ESP32-P4 / ESP32-C5 | 2 | 0 |
+| [ZX3D50CEAIS](boards/wireless-tag/esp32-s3/zx3d50ceais--006d8eb0/README.md) | ESP32-S3 | 0 | 0 |
+| [ZXAIEC43A](boards/wireless-tag/esp32-c3/zxaiec43a--cf5fc309/README.md) | ESP32-C3 | 0 | 0 |
 
 ## WisdPi
 

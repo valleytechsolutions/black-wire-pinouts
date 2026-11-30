@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**626 intake records**. 321 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**675 intake records**. 370 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -69,6 +69,37 @@ Search by product/controller code first; filter by interface, function, technolo
 | ST25R3916B Mini NFC Module with Ultra-Slim External Antenna | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/st25r3916b-mini-nfc-module/) |
 | ST25R3916B NFC Module | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/st25r3916b-nfc-module/) |
 | PN532 NFC RFID module V3 | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/elechouse/images/product/PN532_module_V3/PN532_%20Manual_V3.pdf) |
+| WT8266-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjbOAbdauABD6w6QtyZo705.pdf) |
+| WT8266-S3 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjaGAPtgOAA9trKCKyts076.pdf) |
+| WT8266-S2 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjZWAS-YzAAnj5BEom_s474.pdf) |
+| WT8266-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20231109/96096d35bf826623a1cf489127b9319f.pdf) |
+| WT8266-S6 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/69/FF/rBwBEmSBjdCAGmSwABAVWWkEh60615.pdf) |
+| WT32-S3-WROVER-I | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/6A/06/rBwBEmSBkD6AeY9mABYpfSkeXyY694.pdf) |
+| WT32-S3-WROVER | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/6A/07/rBwBEmSBkHSANwMIABQvk0PWVdw575.pdf) |
+| WT32C3-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260422/4c487a2925fa804e53be9e24b7edb195.pdf) |
+| WT32C3-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260924/a737592ddbbab1e04627621a00434502.pdf) |
+| WT32C3-S6 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260616/d459fbc4b1a98ad9a7610dd5da414e0f.pdf) |
+| WT32C3-01N | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/6A/06/rBwBEmSBkB6AMKMNAAzwYrlrXk0368.pdf) |
+| WTLRC262-SG series | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20230926/7a3519aa5d40f6c5233e438b43080836.pdf) |
+| WT0132C5-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250908/fe7cd565ecde7539fbe4f3d2dde65c1b.pdf) |
+| WT0132C5-S6 / S6U | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20251013/973d1d61bcd2340a6557b6caeafe81d6.pdf) |
+| WT018684-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20261109/1aeb6a5e683c77964fa659676d51d9ae.pdf) |
+| WT0132S3-AI-1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250917/28966dd6f25f0bb072304081b2619888.pdf) |
+| WT013261-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250911/6b835e1a8800024877b38238aa5b3b36.pdf) |
+| WT0132S31-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20261022/0913d1fe99d08e4e73ed069ba3901492.pdf) |
+| WT0132C6-S5 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20241218/eb6a472d877e49881faec3129d714c82.pdf) |
+| WT01C202-AI-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250414/87184f932482c360fe00781886993208.pdf) |
+| WT018684-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250912/0ffe767825984fa528ae431db9f2612f.pdf) |
+| WT32-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://fccid.io/2AFOS-WT32-S1/User-Manual/User-Manual-3839662.pdf) |
+| WT51822-S4AT | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://fccid.io/2AFOSWT51822/User-Manual/User-Manual-2743721.pdf) |
+| WT01C302-AI-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260706/a4ffd6d710fb3662f8cfbbdbe63ed3b7.pdf) |
+
+## Compute modules
+
+| Product or family | Manufacturer | Record status | Source |
+|---|---|---|---|
+| ZXM3R8CT | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20240307/4b0eaafdf1b78514e0e8a0b1c5a6711e.pdf) |
+| ZXM4R64CT-V1 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20240307/5604e20a29c3f357600ac4f2ad968030.pdf) |
 
 ## Displays
 
@@ -191,6 +222,20 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inland IIC SPI 1.3" 128x64 OLED V2.0 Graphic Display Module for Arduino UNO R3 | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/643965/inland-iic-spi-13-128x64-oled-v20-graphic-display-module-for-arduino-uno-r3) |
 | Inland 2.13 Inch E-Ink LCD Display Screen | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/632694/inland-213-inch-e-ink-lcd-display-screen) |
 | Modulino LED Matrix | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-matrix/) |
+| WTP4C5MP07S | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250929/9cc75013e0ffa4cd305119a363cb940d.pdf) |
+| ZX1D30N2424SE09L | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX1D30N2424SE09L.pdf) |
+| ZX1D60N4040RG16Q | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX1D604040RG16Q.pdf) |
+| ZX2D00N2432IB016 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX2D00N2432IB016.pdf) |
+| ZX2D10G4848RG001 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX2D10G4848RG001.pdf) |
+| ZX2D80N3224I-4107 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX2D80N3224I-4107.pdf) |
+| ZX3D50C3248RD024 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX3D50C3248RD024.pdf) |
+| ZX3D92C3232IFN01 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX3D92C3232IFN01.pdf) |
+| ZX3D95C4848RE05P | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX3D95C4848RE05P.pdf) |
+| ZX4D30R4827RB009 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX4D30R4827RB009.pdf) |
+| ZX4D58N3296QG825 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX4D58N3296QG825.pdf) |
+| ZX5D00N8048RE18L | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX5D00N8048RE18L.pdf) |
+| ZX5D00C8048RC001-cRD | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX5D00C8048RC001-cRD.pdf) |
+| ZX3D95C4848R006A | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.8ms.xyz/wiki_assets/ZX3D95CE31S/25130010010%20TCM-ZX3D95C4848R006A_V0_2026-9-9.pdf) |
 
 ## FPGA
 
@@ -316,6 +361,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Extender | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-extender/) |
 | MCP2222 Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/147/662/original/adafruit_products_fab.png?1794835018) |
 | Logic Analyzer V2 | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.LogicAnalyzerV2/5b9925353b93d21321ed6f5d4c4e98f4d2afecdf/Images/2.png) |
+| WTP4MINI-POE | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/a00ec6b9ab70498c3010ef4d04142e8b.pdf) |
 
 ## Other modules
 
@@ -485,6 +531,13 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inland Smart Home Kit w/ PLUS Board | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/632699/inland-smart-home-kit-w-plus-board) |
 | Inland Uno Breadboard Kit | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/486799/inland-uno-breadboard-kit) |
 | WT01P461-S1 core module | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260408/08a2260ff4c4227e03ce6ef5bd303e97.pdf?dl=1&dlf=WT01P461-S1_datasheet_V1.0.pdf) |
+| WT0132P4-A1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250728/c8ecd8631c7db50fab3f3c04a1f7064d.pdf) |
+| WT01P4C5-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260127/9a1f9a9cd53575eaf50a76b38847ef97.pdf) |
+| IDO-SOM3022 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20240620/9f3662f1a54aa277bfd4e5d277b1673a.pdf) |
+| IDO-SOM2D01 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/file/read/www2/M00/55/BF/rBwBEmRtyT6ACO22AAcJq_BMUIo229.pdf) |
+| IDO-SOM3506-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20251024/fec08bdb3104561c5a1d8ba14c7efbd7.pdf) |
+| IDO-SOM5301-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20251208/c82b503dfc995a7b34774b814c7e6c35.pdf) |
+| IDO-SOM2708-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20260427/67cfd9ec3aeedce0e2512a4217f55d93.pdf) |
 
 ## Outputs & drivers
 
@@ -580,6 +633,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inland DC-DC Voltage Step Down Module | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/618895/inland-dc-dc-voltage-step-down-module) |
 | Inland Breadboard 5V/3V Power Supply Module | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/618900/inland-breadboard-5v-3v-power-supply-module) |
 | 5V Power DC Buck Wire | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/5v-power-dc-buck-wire/) |
+| WTP4MINI-PWR | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/13e6c52f21934869fd6785942c8e48f3.pdf) |
 
 ## RFID & NFC
 

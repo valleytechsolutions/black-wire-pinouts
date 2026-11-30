@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Wireless-Tag source review / 2026.11.5
+
+Added 109 board and module listings and updated the reference guides on 2 existing listings. This review identifies 78 distinct original files with physical pinout diagrams and 28 with supporting connector or pin-function diagrams. The 106 files appear in 111 model-reference associations. Several manufacturer guides cover more than one documented variant. The references added here open at the original publisher or in a manufacturer regulatory filing. The existing WT01P461-S1 listing also links datasheet V1.1. Its physical pin layout matches V1.0. [Models and original references](docs/EXPANSION-2026.11.5.md) · [Source coverage and holds](docs/WIRELESS-TAG-COVERAGE.md).
+
 ## November 29 board and module pinouts / 2026.11.4
 
 Collection 2026.11.4 adds 21 listings. The 24 physical diagrams include the requested eight drawings for seven boards and modules, plus 16 found in the maker search. 3 originals ship with the collection and 21 open at the publisher. [Models, original drawings and revision notes](docs/EXPANSION-2026.11.4.md).

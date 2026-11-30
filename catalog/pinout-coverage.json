@@ -1,6 +1,6 @@
 {
   "checked": "2026-11-29",
-  "listingCount": 3431,
+  "listingCount": 3540,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
@@ -9,15 +9,16 @@
       "reference-only": 997,
       "missing": 621,
       "functions-only": 38,
-      "linked-pinout": 35,
-      "linked-reference": 2
+      "linked-pinout": 73,
+      "linked-reference": 24
     },
     "maker": {
       "pinout-source": 191,
       "reference-only": 362,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 11
+      "linked-pinout": 55,
+      "linked-reference": 5
     }
   },
   "records": [
@@ -49440,6 +49441,1168 @@
       ]
     },
     {
+      "id": "wireless-tag-wt32-eth01",
+      "name": "WT32-ETH01",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-eth01-pro",
+      "name": "WT32-ETH01 PRO",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-esp32-agent-dev-kit",
+      "name": "ESP32 Agent Dev Kit",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt9932c6-development-board",
+      "name": "WT9932C6 Development Board",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt9932c2-sn2",
+      "name": "WT9932C2 (SN2 development board)",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt9932c3-sn2",
+      "name": "WT9932C3 (SN2 development board)",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d50ceais",
+      "name": "ZX3D50CEAIS",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99p4c5-s1",
+      "name": "WT99P4C5-S1",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99c202-ai-s2",
+      "name": "WT99C202-AI-S2",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99c302-ai-s2",
+      "name": "WT99C302-AI-S2",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zxaiec43a",
+      "name": "ZXAIEC43A",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt9932p4x-tiny",
+      "name": "WT9932P4X-TINY",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-07s",
+      "name": "WT32S3-07S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-sc01",
+      "name": "WT32-SC01",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-86s",
+      "name": "WT32S3-86S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-43h",
+      "name": "WT32S3-43H",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32p4-43s",
+      "name": "WT32P4-43S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-28s-pro",
+      "name": "WT32S3-28S PRO",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99c262-sg1",
+      "name": "WT99C262-SG1",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99c262-sg2",
+      "name": "WT99C262-SG2",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt99c262-sg3",
+      "name": "WT99C262-SG3",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d00ne06s-u-2432",
+      "name": "ZX2D00NE06S-U-2432",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d40ne06s-us-3224",
+      "name": "ZX2D40NE06S-US-3224",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d80ne06s-s-3224",
+      "name": "ZX2D80NE06S-S-3224",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx154-s2mi1",
+      "name": "ZX154-S2MI1",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-sc01-plus",
+      "name": "WT32-SC01 PLUS",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95ce01s-ur-4848",
+      "name": "ZX3D95CE01S-UR-4848",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95ce01s-ar-4848",
+      "name": "ZX3D95CE01S-AR-4848",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx4d30ne01s-ur-4827",
+      "name": "ZX4D30NE01S-UR-4827",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32c61-28s",
+      "name": "WT32C61-28S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32p4c5-43s",
+      "name": "WT32P4C5-43S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95ce30s",
+      "name": "ZX3D95CE30S",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d50nec22eye-v10-ua",
+      "name": "ZX3D50NEC22EYE_V10_UA",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95cm20s",
+      "name": "ZX3D95CM20S",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00cm21s-evo",
+      "name": "ZX7D00CM21S-EVO",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d10ge01r-v4848",
+      "name": "ZX2D10GE01R-V4848",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95ce31s",
+      "name": "ZX3D95CE31S",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-21s",
+      "name": "WT32S3-21S",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt271",
+      "name": "WT271",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx1d54ne06s-u-2424",
+      "name": "ZX1D54NE06S-U-2424",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx1d54ne05s-2424",
+      "name": "ZX1D54NE05S-2424",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32s3-28s-plus",
+      "name": "WT32S3-28S PLUS",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d80cec22cof-aio",
+      "name": "ZX2D80CEC22COF-AIO",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d80cec22cof",
+      "name": "ZX2D80CEC22COF",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00cm30s",
+      "name": "ZX7D00CM30S",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00cm40s",
+      "name": "ZX7D00CM40S",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-ido-evb3022-v2a",
+      "name": "IDO-EVB3022-V2A",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-purple-pi-oh3566",
+      "name": "Purple Pi OH3566",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-ido-smlcd72-v1-2ec",
+      "name": "IDO-SMLCD72-V1-2EC",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-ido-evb3562-v1",
+      "name": "IDO-EVB3562-V1",
+      "brand": "Wireless-Tag",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7981ep-router",
+      "name": "ZX7981EP router",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7981ep-development-board",
+      "name": "ZX7981EP development board",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zxbe6500",
+      "name": "ZXBE6500",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zxbe9300",
+      "name": "ZXBE9300",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7621-4g-5g-cpe",
+      "name": "ZX7621 4G/5G CPE",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7621-4g-5g-router-motherboard",
+      "name": "ZX7621 4G/5G router motherboard",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7621-cat12-cpe",
+      "name": "ZX7621 CAT12 CPE",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7987bp-5g-cpe-motherboard",
+      "name": "ZX7987BP 5G CPE motherboard",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7987bp-5g-cpe-router",
+      "name": "ZX7987BP 5G CPE router",
+      "brand": "Smart Panlee",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-ido-evb5301-v1",
+      "name": "IDO-EVB5301-V1",
+      "brand": "Industio",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
       "id": "maker-adafruit-ca3cc11716cc",
       "name": "Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono",
       "brand": "Adafruit",
@@ -60512,6 +61675,942 @@
       "id": "weact-studio-windows-hello-fingerprint-module",
       "name": "Windows Hello Fingerprint Module",
       "brand": "WeAct Studio",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wtp4mini-poe",
+      "name": "WTP4MINI-POE",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wtp4mini-pwr",
+      "name": "WTP4MINI-PWR",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wtp4c5mp07s",
+      "name": "WTP4C5MP07S",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx1d30n2424se09l",
+      "name": "ZX1D30N2424SE09L",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx1d60n4040rg16q",
+      "name": "ZX1D60N4040RG16Q",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d00n2432ib016",
+      "name": "ZX2D00N2432IB016",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d10g4848rg001",
+      "name": "ZX2D10G4848RG001",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d80n3224i-4107",
+      "name": "ZX2D80N3224I-4107",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d50c3248rd024",
+      "name": "ZX3D50C3248RD024",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d92c3232ifn01",
+      "name": "ZX3D92C3232IFN01",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95c4848re05p",
+      "name": "ZX3D95C4848RE05P",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx4d30r4827rb009",
+      "name": "ZX4D30R4827RB009",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx4d58n3296qg825",
+      "name": "ZX4D58N3296QG825",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx5d00n8048re18l",
+      "name": "ZX5D00N8048RE18L",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx5d00c8048rc001-crd",
+      "name": "ZX5D00C8048RC001-cRD",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zxm3r8ct",
+      "name": "ZXM3R8CT",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zxm4r64ct-v1",
+      "name": "ZXM4R64CT-V1",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt8266-s5",
+      "name": "WT8266-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt8266-s3",
+      "name": "WT8266-S3",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt8266-s2",
+      "name": "WT8266-S2",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt8266-s1",
+      "name": "WT8266-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt8266-s6",
+      "name": "WT8266-S6",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-s3-wrover-i",
+      "name": "WT32-S3-WROVER-I",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-s3-wrover",
+      "name": "WT32-S3-WROVER",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32c3-s1",
+      "name": "WT32C3-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32c3-s5",
+      "name": "WT32C3-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32c3-s6",
+      "name": "WT32C3-S6",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32c3-01n",
+      "name": "WT32C3-01N",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wtlrc262-sg-series",
+      "name": "WTLRC262-SG series",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132p4-a1",
+      "name": "WT0132P4-A1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132c5-s5",
+      "name": "WT0132C5-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt01p4c5-s1",
+      "name": "WT01P4C5-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132c5-s6",
+      "name": "WT0132C5-S6 / S6U",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt018684-s5",
+      "name": "WT018684-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132s3-ai-1",
+      "name": "WT0132S3-AI-1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt013261-s5",
+      "name": "WT013261-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132s31-s1",
+      "name": "WT0132S31-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt0132c6-s5",
+      "name": "WT0132C6-S5",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt01c202-ai-s1",
+      "name": "WT01C202-AI-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt018684-s1",
+      "name": "WT018684-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt32-s1",
+      "name": "WT32-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt51822-s4at",
+      "name": "WT51822-S4AT",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-wt01c302-ai-s1",
+      "name": "WT01C302-AI-S1",
+      "brand": "Wireless-Tag",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "industio-ido-som3022",
+      "name": "IDO-SOM3022",
+      "brand": "Industio",
+      "kind": "maker",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "industio-ido-som2d01",
+      "name": "IDO-SOM2D01",
+      "brand": "Industio",
+      "kind": "maker",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "industio-ido-som3506-s1",
+      "name": "IDO-SOM3506-S1",
+      "brand": "Industio",
+      "kind": "maker",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "industio-ido-som5301-s1",
+      "name": "IDO-SOM5301-S1",
+      "brand": "Industio",
+      "kind": "maker",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "industio-ido-som2708-s1",
+      "name": "IDO-SOM2708-S1",
+      "brand": "Industio",
+      "kind": "maker",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx3d95c4848r006a",
+      "name": "ZX3D95C4848R006A",
+      "brand": "Smart Panlee",
       "kind": "maker",
       "status": "linked-pinout",
       "physicalCount": 0,

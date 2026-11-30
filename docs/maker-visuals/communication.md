@@ -567,3 +567,243 @@ Seeed Studio · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## WT013261-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt013261-s5)
+
+[WT013261-S5 module pin layout, PDF page 9](https://img03.71360.com/w3/77q677/20250911/6b835e1a8800024877b38238aa5b3b36.pdf#page=9) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT0132C5-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c5-s5)
+
+[WT0132C5-S5 module pin layout, PDF page 8](https://img03.71360.com/w3/77q677/20250908/fe7cd565ecde7539fbe4f3d2dde65c1b.pdf#page=8) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT0132C5-S6 / S6U
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c5-s6)
+
+[WT0132C5-S6 / S6U module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20251013/973d1d61bcd2340a6557b6caeafe81d6.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT0132C6-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132c6-s5)
+
+[WT0132C6-S5 module pin layout, PDF page 8](https://img03.71360.com/w3/77q677/20241218/eb6a472d877e49881faec3129d714c82.pdf#page=8) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT0132S3-AI-1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132s3-ai-1)
+
+[WT0132S3-AI-1 module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20250917/28966dd6f25f0bb072304081b2619888.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT0132S31-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt0132s31-s1)
+
+[WT0132S31-S1 module pin layout, PDF page 9](https://img03.71360.com/w3/77q677/20261022/0913d1fe99d08e4e73ed069ba3901492.pdf#page=9) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT018684-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt018684-s1)
+
+[WT018684-S1 module pin layout, PDF page 10](https://img03.71360.com/w3/77q677/20250912/0ffe767825984fa528ae431db9f2612f.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT018684-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt018684-s5)
+
+[WT018684-S5 module pin layout, PDF page 10](https://img03.71360.com/w3/77q677/20261109/1aeb6a5e683c77964fa659676d51d9ae.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT01C202-AI-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01c202-ai-s1)
+
+[WT01C202-AI-S1 module pin layout, PDF page 10](https://img03.71360.com/w3/77q677/20250414/87184f932482c360fe00781886993208.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original. Its public PDF carries a confidential watermark.
+
+## WT01C302-AI-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01c302-ai-s1)
+
+[WT01C302-AI-S1 rear pad diagram, PDF page 10](https://img03.71360.com/w3/77q677/20260706/a4ffd6d710fb3662f8cfbbdbe63ed3b7.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public artwork redistribution rights are unconfirmed. Link the manufacturer original.
+
+## WT32-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s1)
+
+[WT32-S1 physical module map, PDF page 7](https://fccid.io/2AFOS-WT32-S1/User-Manual/User-Manual-3839662.pdf#page=7) · manufacturer-hosted
+
+The mirror hosts Wireless-Tag’s manufacturer-authored FCC exhibit. Permission for republication is unconfirmed. Link to the original filed document.
+
+## WT32-S3-WROVER
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s3-wrover)
+
+[WT32-S3-WROVER module pin layout, PDF page 9](https://img03.71360.com/file/read/www2/M00/6A/07/rBwBEmSBkHSANwMIABQvk0PWVdw575.pdf#page=9) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT32-S3-WROVER-I
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32-s3-wrover-i)
+
+[WT32-S3-WROVER-I module pin layout, PDF page 9](https://img03.71360.com/file/read/www2/M00/6A/06/rBwBEmSBkD6AeY9mABYpfSkeXyY694.pdf#page=9) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT32C3-01N
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-01n)
+
+[WT32C3-01N module pin layout, PDF page 8](https://img03.71360.com/file/read/www2/M00/6A/06/rBwBEmSBkB6AMKMNAAzwYrlrXk0368.pdf#page=8) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT32C3-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s1)
+
+[WT32C3-S1 module pin layout, PDF page 8](https://img03.71360.com/w3/77q677/20260422/4c487a2925fa804e53be9e24b7edb195.pdf#page=8) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT32C3-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s5)
+
+[WT32C3-S5 module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20260924/a737592ddbbab1e04627621a00434502.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT32C3-S6
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt32c3-s6)
+
+[WT32C3-S6 module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20260616/d459fbc4b1a98ad9a7610dd5da414e0f.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT51822-S4AT
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt51822-s4at)
+
+[WT51822-S4AT physical module map, PDF page 2](https://fccid.io/2AFOSWT51822/User-Manual/User-Manual-2743721.pdf#page=2) · manufacturer-hosted
+
+The mirror hosts Wireless-Tag’s manufacturer-authored FCC exhibit. Permission for republication is unconfirmed. Link to the original filed document.
+
+## WT8266-S1
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s1)
+
+[WT8266-S1 module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20231109/96096d35bf826623a1cf489127b9319f.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT8266-S2
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s2)
+
+[WT8266-S2 module pin layout, PDF page 8](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjZWAS-YzAAnj5BEom_s474.pdf#page=8) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT8266-S3
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s3)
+
+[WT8266-S3 module pin layout, PDF page 6](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjaGAPtgOAA9trKCKyts076.pdf#page=6) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT8266-S5
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s5)
+
+[WT8266-S5 module pin layout, PDF page 6](https://img03.71360.com/file/read/www2/M00/69/FE/rBwBEmSBjbOAbdauABD6w6QtyZo705.pdf#page=6) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WT8266-S6
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt8266-s6)
+
+[WT8266-S6 module pin layout, PDF page 6](https://img03.71360.com/file/read/www2/M00/69/FF/rBwBEmSBjdCAGmSwABAVWWkEh60615.pdf#page=6) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.
+
+## WTLRC262-SG series
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtlrc262-sg-series)
+
+[WTLRC262-SG series module pin layout, PDF page 7](https://img03.71360.com/w3/77q677/20230926/7a3519aa5d40f6c5233e438b43080836.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer datasheet. Public redistribution of this drawing is unconfirmed. Link to the manufacturer’s original.

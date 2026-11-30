@@ -796,6 +796,16 @@ Seeed Studio · Source review pending
 
 Not established; source attribution retained
 
+## WTP4MINI-POE
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4mini-poe)
+
+[Accessory and host mating-header layouts, Figure 4](https://img03.71360.com/w3/77q677/20250825/a00ec6b9ab70498c3010ef4d04142e8b.pdf#page=7) · manufacturer-hosted
+
+Wireless-Tag manufacturer artwork. The model documentation provides no verified commercial redistribution grant for this original. Link to the manufacturer.
+
 ## XBee Shield
 
 Seeed Studio · Source review pending

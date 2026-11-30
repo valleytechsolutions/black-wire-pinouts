@@ -19,8 +19,17 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Manufacturer board schematic V1.3](https://res.8ms.xyz/wiki_assets/WT9932P4-TINY/WT9932P4-TINY_SCH_V1.3.pdf) · [saved document](../../../../library/media/c0fc473044a14e75941855199b4a112ffb872125a100bb92b802f10024e41e5b.pdf)
 - **specifications / board**: [Manufacturer board features](https://wiki.wireless-tag.com/docs/en/WT9932P4-TINY/board_features.html) · online
 - **datasheet / component**: [ESP32-P4 component datasheet](https://documentation.espressif.com/esp32-p4_datasheet_en.html) · online
+- **connector-reference / connector**: [User guide V2.1, front and rear connector reference](https://res.8ms.xyz/wiki_assets/WT9932P4-TINY/WT9932P4-TINY_UserGuide_V2.1.pdf#page=10) · online
 
-Official resource-page history was updated 2026-11-02 for open-hardware links. English guide V2.0 dates to the 2026-10-20 resource revision; initial documentation was 2025-09-10. This is an older omission, not a verified November launch. Original diagram visually identifies physical edge-header positions. FPC connector internals and independent electrical/all-connector completeness are not approved.
+Updated English user guide 2.1 with front/rear component callouts, connector and pin tables. The dedicated physical header artwork already exists in this guide. Page 7 compares the X-marked and unmarked versions.
+
+Publisher documentation. The source disclaims an express or implied IP license. Link to the manufacturer’s original.
+
+SHA-256 of manufacturer original: `ffd26048a1c5bdd5fdec6e17bbc8ce6a7d78b494c2fbce4c36f67f947052022e`
+
+- **hardware-guide / board**: [Manufacturer hardware manual](https://res.8ms.xyz/wiki_assets/WT9932P4-TINY/WT9932P4-TINY_UserGuide_V2.1.pdf) · online
+
+Official resource-page history was updated 2026-11-02 for open-hardware links. English guide V2.0 dates to the 2026-10-20 resource revision; initial documentation was 2025-09-10. This is an older omission, not a verified November launch. Original diagram visually identifies physical edge-header positions. FPC connector internals and independent electrical/all-connector completeness are not approved. Updated English user guide 2.1 with front/rear component callouts, connector and pin tables. The dedicated physical header artwork already exists in this guide. Page 7 compares the X-marked and unmarked versions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
