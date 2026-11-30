@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**617 intake records**. 312 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**626 intake records**. 321 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -314,6 +314,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Flipper Add-On CAN bus | Electronic Cats | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://electroniccats.com/store/flipper-addon-canbus/) |
 | Modulino Hub | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-hub/) |
 | Modulino Extender | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-extender/) |
+| MCP2222 Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/147/662/original/adafruit_products_fab.png?1794835018) |
+| Logic Analyzer V2 | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.LogicAnalyzerV2/5b9925353b93d21321ed6f5d4c4e98f4d2afecdf/Images/2.png) |
 
 ## Other modules
 
@@ -482,6 +484,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inland Pi Kit Deluxe Parts Pack | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/603754/inland-pi-kit-deluxe-parts-pack) |
 | Inland Smart Home Kit w/ PLUS Board | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/632699/inland-smart-home-kit-w-plus-board) |
 | Inland Uno Breadboard Kit | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/486799/inland-uno-breadboard-kit) |
+| WT01P461-S1 core module | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260408/08a2260ff4c4227e03ce6ef5bd303e97.pdf?dl=1&dlf=WT01P461-S1_datasheet_V1.0.pdf) |
 
 ## Outputs & drivers
 
@@ -535,6 +538,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Buzzer | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-buzzer/) |
 | Modulino Pixels | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-pixels/) |
 | Unit 4EncoderMotor Driver (U233) | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1280/EncoderMotor_Driver_pinmap.jpg) |
+| Unit EncoderMotor Driver | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1300/U232_Unit_EncoderMotor_Driver_main_pictures_07.jpg) |
 
 ## Power & charging
 
@@ -681,3 +685,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Distance | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-distance/) |
 | Modulino Thermo | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-thermo/) |
 | Gravity SFA40 Formaldehyde Sensor (SEN0661) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/a921060d6644e44720b563c66b46ad46.png) |
+| Chain ENV | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1303/U234_Chain_ENV_main_pictures_01.jpg) |
+| VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/147/754/original/adafruit_products_fab.png?1795116174) |
+| Chain IMU | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1298/U235_Chain_IMU_Product_Image_08.jpg) |
+| Chain DLight | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1299/U236_Chain_DLight_Product_Image_08.jpg) |
+| Windows Hello Fingerprint Module | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.WindowsHello/6da33f9952fcb8162a8a5adaed24efbdbd730fdd/Hardware/%E5%B0%BA%E5%AF%B8%26PIN.png) |

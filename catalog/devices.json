@@ -4275,6 +4275,54 @@
       ],
       "source": "https://wiki.dfrobot.com/dfr1283/docs/24760",
       "note": "Physical order of the 40-pin GPIO expansion interface only. The companion pin table identifies the GPIO numbers and input-only pins. Exact launch date unknown. Manufacturer has published the controller and its GPIO expansion diagram."
+    },
+    {
+      "boardId": "m5stack-chain-captain-c160",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://docs.m5stack.com/en/chain/Chain_Captain",
+      "note": "Straight-on view of the actual keyed female header and its one-to-one contact labels, left to right from GND/5VOUT through G13–G8, G43/G44, G0, EN, 3V3, BAT and 5VIN. Scope is the 15-way Ext.Port. Manufacturer table agrees."
+    },
+    {
+      "boardId": "m5stack-corematrix-c158",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://docs.m5stack.com/en/core/CoreMatrix",
+      "note": "Straight-on rear label places G1/G0/5V/G beside the red PORT.A connector and gives USB and battery contact order. The two-column M-Bus chart shows power, UART, SPI and I2C. Use the manufacturer M5-Bus table for connector contact numbers. It lists some different alternate functions for the same GPIOs."
+    },
+    {
+      "boardId": "waveshare-esp32-s3-rs485-2ch",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.waveshare.com/esp32-s3-rs485-2ch.htm",
+      "note": "Board-side two-column 20-pin header map, oriented by the board photo. Shows rails, UART, USB D+/D− and GPIOs. A separate table gives the GPIOs used by each RS485 channel. End views and an upright enclosure map locate the power pair, two RS485 channel pairs marked B−/A+, and the SH1.0 contact legend. The SMA belongs to the external antenna option."
+    },
+    {
+      "boardId": "waveshare-esp32-c6-relay-1ch-u",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-11-29",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://www.waveshare.com/esp32-c6-relay-1ch-u.htm",
+      "note": "The upright enclosure and terminal ends show supply VCC/GND, relay NO/COM, RS485 B−/A+ and the adjacent four-pin SH1.0 socket legend. Use the manufacturer specifications for load ratings."
     }
   ],
   "watchlist": [

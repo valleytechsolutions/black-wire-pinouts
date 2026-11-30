@@ -75,3 +75,5 @@ Original Black Wire contributions are openly licensed within the scope in [LICEN
 ## Original wiring guides
 
 The [wiring desk](WIRING.md) contains original diagrams and explanatory text by Kal / Valleytech Solutions, licensed CC BY 4.0. [Per-diagram sources, hashes and review status](catalog/wiring-attributions.json) are recorded separately from manufacturer pinout credits.
+
+The November 29 maker update credits each drawing to its publisher and records its physical scope, revision, original URL, rights source and file hash. [Per-drawing credits and reuse terms](catalog/vendor-intake-2026.11.4.json).

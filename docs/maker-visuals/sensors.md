@@ -328,6 +328,36 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit manufacturer illustration with Black Wire connector callouts, adapted under CC BY-SA 3.0. Attribution and share-alike terms apply to this sheet.
 
+## Chain DLight
+
+M5Stack · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=m5stack-chain-dlight-u236)
+
+[Chain Bus UART 1 and UART 2 physical connector pinout](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1299/U236_Chain_DLight_Product_Image_08.jpg) · manufacturer-hosted
+
+M5Stack manufacturer product-gallery artwork. The publication terms do not explicitly grant redistribution of this original. Link the manufacturer-hosted file.
+
+## Chain ENV
+
+M5Stack · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=m5stack-chain-env-u234)
+
+[Chain bus IN and OUT physical port pinouts](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1303/U234_Chain_ENV_main_pictures_01.jpg) · manufacturer-hosted
+
+M5Stack manufacturer artwork. The publication terms and product documentation do not explicitly grant public redistribution of these product-gallery originals. Link the original.
+
+## Chain IMU
+
+M5Stack · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=m5stack-chain-imu-u235)
+
+[Chain Bus UART 1 and UART 2 physical connector pinout](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1298/U235_Chain_IMU_Product_Image_08.jpg) · manufacturer-hosted
+
+M5Stack manufacturer product-gallery artwork. The publication terms do not explicitly grant redistribution of this original. Link the manufacturer-hosted file.
+
 ## DHT11 and DHT22 breakout variants
 
 Generic / manufacturer unconfirmed · Identification needed
@@ -1077,6 +1107,26 @@ M5Stack · Source review pending
 **source reference** · Unreviewed source
 
 Source rights not yet established
+
+## VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-vl53l5cx-6503)
+
+[VL53L5CX fabrication drawing and six-position breakout header](https://cdn-learn.adafruit.com/assets/assets/000/147/754/original/adafruit_products_fab.png?1795116174) · manufacturer-hosted
+
+Artwork specifically licensed CC BY-NC-SA 3.0. Source link for the public store guide.
+
+## Windows Hello Fingerprint Module
+
+WeAct Studio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=weact-studio-windows-hello-fingerprint-module)
+
+[V1.2 fingerprint sensor USB connector map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.WindowsHello/6da33f9952fcb8162a8a5adaed24efbdbd730fdd/Hardware/%E5%B0%BA%E5%AF%B8%26PIN.png) · manufacturer-hosted
+
+WeAct Studio manufacturer artwork. The hardware artwork in this repository has no express redistribution grant. Link the original.
 
 ## Xadow - Basic Sensors
 

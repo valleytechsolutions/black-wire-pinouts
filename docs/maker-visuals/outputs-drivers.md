@@ -546,6 +546,20 @@ M5Stack · Source review pending
 
 Source rights not yet established
 
+## Unit EncoderMotor Driver
+
+M5Stack · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=m5stack-unit-encodermotor-driver-u232)
+
+[Power and motor/encoder contact order, front view](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1300/U232_Unit_EncoderMotor_Driver_main_pictures_07.jpg) · manufacturer-hosted
+
+M5Stack manufacturer artwork. The publication terms and product documentation do not explicitly grant public redistribution of these product-gallery originals. Link the original.
+
+[Rear connector labels and PORT.A I2C](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1300/U232_Unit_EncoderMotor_Driver_main_pictures_08.jpg) · manufacturer-hosted
+
+M5Stack manufacturer artwork. The publication terms and product documentation do not explicitly grant public redistribution of these product-gallery originals. Link the original.
+
 ## Unit Relay
 
 M5Stack · Source review pending

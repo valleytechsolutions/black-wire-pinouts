@@ -964,6 +964,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Chain Blank](boards/m5stack/source-collection/chain-blank--cf70fbde/README.md) | Source collection | 2 | 0 |
 | [Chain Bridge](boards/m5stack/source-collection/chain-bridge--4120c793/README.md) | Source collection | 3 | 0 |
 | [Chain Buzzer](boards/m5stack/source-collection/chain-buzzer--140ef1bf/README.md) | Source collection | 3 | 0 |
+| [Chain Captain](boards/m5stack/esp32-s3r8/chain-captain--82429e82/README.md) | ESP32-S3R8 | 0 | 0 |
 | [Chain DualKey](boards/m5stack/source-collection/chain-dualkey--1b422833/README.md) | Source collection | 3 | 0 |
 | [Chain Encoder](boards/m5stack/source-collection/chain-encoder--f2b0a69a/README.md) | Source collection | 1 | 0 |
 | [Chain Joystick](boards/m5stack/source-collection/chain-joystick--fe3a54d5/README.md) | Source collection | 3 | 0 |
@@ -989,6 +990,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Source collection | 3 | 0 |
 | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Source collection | 1 | 0 |
 | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Source collection | 1 | 0 |
+| [CoreMatrix](boards/m5stack/esp32-c61hr8/corematrix--c2a82694/README.md) | ESP32-C61HR8 | 0 | 0 |
 | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Other SBC | 4 | 0 |
 | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 5 | 0 |
 | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 3 | 0 |
@@ -2329,6 +2331,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-C6-LCD-1.9](boards/waveshare/esp32-c6/esp32-c6-lcd-1.9--34731d6c/README.md) | ESP32-C6 | 1 | 1 |
 | [ESP32-C6-LCD-2.73](boards/waveshare/esp32-c6/esp32-c6-lcd-2-73--0fba665c/README.md) | ESP32-C6 | 1 | 0 |
 | [ESP32-C6-Pico](boards/waveshare/esp32-c6/esp32-c6-pico--9e0ccc1b/README.md) | ESP32-C6 | 2 | 2 |
+| [ESP32-C6-Relay-1CH-U](boards/waveshare/esp32-c6-wroom-1u-n16/esp32-c6-relay-1ch-u--e736b438/README.md) | ESP32-C6-WROOM-1U-N16 | 0 | 0 |
 | [ESP32-C6-Touch-AMOLED-1.32](boards/waveshare/esp32-c6/esp32-c6-touch-amoled-1.32--902063ab/README.md) | ESP32-C6 | 2 | 1 |
 | [ESP32-C6-Touch-AMOLED-1.64](boards/waveshare/esp32-c6/esp32-c6-touch-amoled-1.64--9c2673da/README.md) | ESP32-C6 | 1 | 1 |
 | [ESP32-C6-Touch-AMOLED-1.8](boards/waveshare/esp32-c6/esp32-c6-touch-amoled-1.8--7ea50386/README.md) | ESP32-C6 | 2 | 2 |
@@ -2416,6 +2419,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S3-Relay-6CH](boards/waveshare/esp32-s3/esp32-s3-relay-6ch--8c91e5b3/README.md) | ESP32-S3 | 3 | 2 |
 | [ESP32-S3-RGB-Matrix](boards/waveshare/esp32-s3/esp32-s3-rgb-matrix--5e60f951/README.md) | ESP32-S3 | 2 | 0 |
 | [ESP32-S3-RLCD-4.2](boards/waveshare/esp32-s3/esp32-s3-rlcd-4.2--12f882f1/README.md) | ESP32-S3 | 2 | 1 |
+| [ESP32-S3-RS485-2CH](boards/waveshare/esp32-s3r8/esp32-s3-rs485-2ch--a536becf/README.md) | ESP32-S3R8 | 0 | 0 |
 | [ESP32-S3-RS485-CAN](boards/waveshare/esp32-s3/esp32-s3-rs485-can--b644fce3/README.md) | ESP32-S3 | 2 | 2 |
 | [ESP32-S3-RS485-WLED](boards/waveshare/esp32-s3/esp32-s3-rs485-wled--f1890b69/README.md) | ESP32-S3 | 1 | 0 |
 | [ESP32-S3-SIM7670G-4G](boards/waveshare/esp32-s3/esp32-s3-sim7670g-4g--366e08f2/README.md) | ESP32-S3 | 1 | 1 |
@@ -2547,6 +2551,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [AT32F405 48Pin Core Board](boards/weact-studio/other/at32f405-48pin-core-board--a5d92b04/README.md) | Other | 1 | 0 |
 | [ATMEGA328P Core Board](boards/weact-studio/other/atmega328p-core-board--e3492d83/README.md) | Other | 3 | 1 |
 | [CAN485DevBoardV1 ESP32](boards/weact-studio/esp32-original/can485devboardv1-esp32--7392cccc/README.md) | ESP32 original | 2 | 0 |
+| [CANFD DevBoard V1 ESP32-C5](boards/weact-studio/esp32-c5-wroom-1/canfd-devboard-v1-esp32-c5--576e5c9d/README.md) | ESP32-C5-WROOM-1 | 0 | 0 |
 | [CH32V003 Core Board](boards/weact-studio/other/ch32v003-core-board--0103cd42/README.md) | Other | 1 | 0 |
 | [CH32V00x Core Board](boards/weact-studio/other/ch32v00x-core-board--44be486d/README.md) | Other | 1 | 0 |
 | [CH32X035 Core Board](boards/weact-studio/other/ch32x035-core-board--d07e0cc0/README.md) | Other | 1 | 0 |
@@ -2572,6 +2577,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [STM32G0xxC0xx Core Board](boards/weact-studio/other/stm32g0xxc0xx-core-board--02a6d458/README.md) | Other | 1 | 0 |
 | [STM32G4 100Pin Core Board](boards/weact-studio/other/stm32g4-100pin-core-board--39c2080d/README.md) | Other | 1 | 0 |
 | [STM32G431 Core Board](boards/weact-studio/other/stm32g431-core-board--7b4fe716/README.md) | Other | 4 | 0 |
+| [STM32G473 Core Board](boards/weact-studio/stm32g473ceu6/stm32g473-core-board--852b7834/README.md) | STM32G473CEU6 | 0 | 0 |
+| [STM32G473 Core Board Long](boards/weact-studio/stm32g473ceu6/stm32g473-core-board-long--596bb7e5/README.md) | STM32G473CEU6 | 0 | 0 |
 | [STM32G474 Core Board](boards/weact-studio/other/stm32g474-core-board--acec21cd/README.md) | Other | 4 | 0 |
 | [STM32H5 100Pin Core Board](boards/weact-studio/other/stm32h5-100pin-core-board--c424521c/README.md) | Other | 1 | 0 |
 | [STM32H5 64Pin Core Board](boards/weact-studio/other/stm32h5-64pin-core-board--e678af2b/README.md) | Other | 2 | 0 |
@@ -2612,10 +2619,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [WT9932C2-TINY](boards/wireless-tag/esp32-c2/wt9932c2-tiny--8b71b886/README.md) | ESP32-C2 | 1 | 1 |
+| [WT9932C3-TINY](boards/wireless-tag/esp32-c3/wt9932c3-tiny--3fc7435a/README.md) | ESP32-C3 | 1 | 1 |
 | [WT9932C5-TINY](boards/wireless-tag/esp32-c5/wt9932c5-tiny--da770dcc/README.md) | ESP32-C5 | 1 | 1 |
+| [WT9932C61-TINY](boards/wireless-tag/esp32-c61/wt9932c61-tiny--8837ea97/README.md) | ESP32-C61 | 1 | 1 |
 | [WT9932P4-MINI-A1](boards/wireless-tag/esp32-p4/wt9932p4-mini-a1--16e319af/README.md) | ESP32-P4 | 2 | 0 |
 | [WT9932P4-TINY](boards/wireless-tag/esp32-p4/wt9932p4-tiny--fb2b637b/README.md) | ESP32-P4 | 3 | 1 |
 | [WT9932P4C61-TINY](boards/wireless-tag/esp32-p4-esp32-c61/wt9932p4c61-tiny--ca130423/README.md) | ESP32-P4 + ESP32-C61 | 3 | 1 |
+| [WT9932S3-NANO](boards/wireless-tag/esp32-s3r8/wt9932s3-nano--e2432069/README.md) | ESP32-S3R8 | 0 | 0 |
 | [WT9932S31-TINY](boards/wireless-tag/esp32-s31/wt9932s31-tiny--122e497d/README.md) | ESP32-S31 | 3 | 1 |
 | [WT99P461-S1](boards/wireless-tag/esp32-p4-esp32-c61/wt99p461-s1--91d48fdd/README.md) | ESP32-P4 / ESP32-C61 | 2 | 0 |
 | [WTDKP4C5-S1](boards/wireless-tag/esp32-p4-esp32-c5/wtdkp4c5-s1--b73f4f21/README.md) | ESP32-P4 / ESP32-C5 | 2 | 0 |
@@ -2631,6 +2642,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [PicoPlanet](boards/bleeptrack/samd21/picoplanet--6bb8b9a6/README.md) | SAMD21 | 0 | 0 |
+
+## makerdiary
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [nRF54L15 Connect Kit](boards/makerdiary/nrf54l15-nrf52820-interface-mcu/nrf54l15-connect-kit--50a98ed6/README.md) | nRF54L15 / nRF52820 interface MCU | 0 | 0 |
 
 ## micro-bit Educational Foundation
 

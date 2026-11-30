@@ -1908,6 +1908,16 @@ Seeed Studio · Source review pending
 
 Not established; source attribution retained
 
+## WT01P461-S1 core module
+
+Wireless-Tag · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wt01p461-s1)
+
+[88-pad core-module pin layout and numbered signal key, PDF pp.10–14](https://img03.71360.com/w3/77q677/20260408/08a2260ff4c4227e03ce6ef5bd303e97.pdf?dl=1&dlf=WT01P461-S1_datasheet_V1.0.pdf#page=10) · manufacturer-hosted
+
+Wireless-Tag datasheet p.2 disclaims an express or implied IP license. Link manufacturer original.
+
 ## XIAO Debug Mate
 
 Seeed Studio · Source review pending

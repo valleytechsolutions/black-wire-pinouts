@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**355 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**359 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -140,6 +140,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atomic Voice Base](boards/m5stack/source-collection/atomic-voice-base--3383a8ef/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [Bala](boards/m5stack/gpio-device/bala--cd67d443/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Chain Captain](boards/m5stack/esp32-s3r8/chain-captain--82429e82/README.md) | ESP32-S3R8 | 0 | 0 |
 | M5Stack | [Core Metal](boards/m5stack/source-collection/core-metal--6ccc39c0/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Core2](boards/m5stack/esp32-original/core2--0a447d1b/README.md) | ESP32 original | 0 | 4 |
 | M5Stack | [Core2 ESP32 IoT](boards/m5stack/esp32-original/core2-esp32-iot--1bca0fea/README.md) | ESP32 original | 0 | 2 |
@@ -182,6 +183,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | SparkFun | [IoT Brushless Motor Driver](boards/sparkfun/esp32/iot-brushless-motor-driver--e49b720f/README.md) | ESP32 | 2 | 2 |
 | TechOverflow | [CANipulator V1](boards/techoverflow/esp32-c6/canipulator-v1--178de7d7/README.md) | ESP32-C6 | 2 | 3 |
 | TechOverflow | [CANipulator V2](boards/techoverflow/esp32-c5/canipulator-v2--e8bd2745/README.md) | ESP32-C5 | 2 | 3 |
+| Waveshare | [ESP32-C6-Relay-1CH-U](boards/waveshare/esp32-c6-wroom-1u-n16/esp32-c6-relay-1ch-u--e736b438/README.md) | ESP32-C6-WROOM-1U-N16 | 0 | 0 |
+| Waveshare | [ESP32-S3-RS485-2CH](boards/waveshare/esp32-s3r8/esp32-s3-rs485-2ch--a536becf/README.md) | ESP32-S3R8 | 0 | 0 |
 
 ## Displays & HMI
 
@@ -238,6 +241,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | LILYGO | [T5-4.7-S3 E-Paper Pro Lite](boards/lilygo/esp32-s3/t5-4.7-s3-e-paper-pro-lite--4975952e/README.md) | ESP32-S3 | 1 | 1 |
 | M5Stack | [Atom Display](boards/m5stack/source-collection/atom-display--50021de6/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [Atomic Display Base](boards/m5stack/source-collection/atomic-display-base--20fcd7cc/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [CoreMatrix](boards/m5stack/esp32-c61hr8/corematrix--c2a82694/README.md) | ESP32-C61HR8 | 0 | 0 |
 | M5Stack | [M5Stack Tab5 IoT Development Kit](boards/m5stack/esp32-p4/m5stack-tab5-iot-development-kit--afd4122f/README.md) | ESP32-P4 | 1 | 2 |
 | Pimoroni | [Interstate 75 W (RP2350)](boards/pimoroni/rp2350a-rm2/interstate-75-w-rp2350--faf1a2fb/README.md) | RP2350A / RM2 | 0 | 0 |
 | QDtech | [E32R28T ESP32-32E 2.8-inch resistive display](boards/qdtech/esp32-wroom-32e/e32r28t-esp32-32e-2-8-inch-resistive-display--3576badc/README.md) | ESP32-WROOM-32E | 0 | 4 |

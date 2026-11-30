@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## November 29 board and module pinouts / 2026.11.4
+
+Collection 2026.11.4 adds 21 listings. The 24 physical diagrams include the requested eight drawings for seven boards and modules, plus 16 found in the maker search. 3 originals ship with the collection and 21 open at the publisher. [Models, original drawings and revision notes](docs/EXPANSION-2026.11.4.md).
+
 ## November 26 Tindie board and carrier pinouts / 2026.11.3
 
 This snapshot adds 17 board and carrier listings and fills physical pinout gaps on five existing boards. Four of the 24 new diagrams open offline. The other 20 open on seller or manufacturer sites. [Models, source drawings and revision notes](docs/EXPANSION-2026.11.3.md).

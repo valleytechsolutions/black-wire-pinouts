@@ -532,6 +532,26 @@ Joy-IT · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Logic Analyzer V2
+
+WeAct Studio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=weact-studio-logic-analyzer-v2)
+
+[Logic Analyzer V2 two-row probe header and channel map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.LogicAnalyzerV2/5b9925353b93d21321ed6f5d4c4e98f4d2afecdf/Images/2.png) · manufacturer-hosted
+
+WeAct Studio manufacturer artwork. The hardware artwork in this repository has no express redistribution grant. Link the original.
+
+## MCP2222 Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-mcp2222-breakout-6559)
+
+[Rev A fabrication print, both external header rows](https://cdn-learn.adafruit.com/assets/assets/000/147/662/original/adafruit_products_fab.png?1794835018) · manufacturer-hosted
+
+Liz Clark. Individual learning-system asset is CC BY-NC-SA 3.0. Link to the publisher in the commercial/store guide. The separate PCB design license CC BY-SA 3.0 applies to the design repository.
+
 ## MCP4725 12-Bit DAC Tutorial
 
 Adafruit · Manufacturer documentation recorded
