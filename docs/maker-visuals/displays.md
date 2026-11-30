@@ -1396,6 +1396,16 @@ Smart Panlee · Manufacturer documentation recorded
 
 Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
 
+## ZX1D54N2424SE001
+
+Smart Panlee · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d54n2424se001)
+
+[Panel outline with numbered flex-tail contacts, Fig. 1](https://doc.panel-tag.com/_static/LCD/ZX1D54N2424SE001.pdf#page=5) · manufacturer-hosted
+
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+
 ## ZX1D60N4040RG16Q
 
 Smart Panlee · Manufacturer documentation recorded
@@ -1423,6 +1433,16 @@ Smart Panlee · Manufacturer documentation recorded
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d10g4848rg001)
 
 [Mechanical drawing and numbered contact key](https://doc.panel-tag.com/_static/LCD/ZX2D10G4848RG001.pdf#page=5) · manufacturer-hosted
+
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+
+## ZX2D40N2432IB144
+
+Smart Panlee · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d40n2432ib144)
+
+[Panel outline with numbered flex-tail contacts, Fig. 1](https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf#page=5) · manufacturer-hosted
 
 Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
 
@@ -1513,5 +1533,35 @@ Smart Panlee · Manufacturer documentation recorded
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx5d00n8048re18l)
 
 [Mechanical drawing and numbered contact key](https://doc.panel-tag.com/_static/LCD/ZX5D00N8048RE18L.pdf#page=5) · manufacturer-hosted
+
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+
+## ZX7D00G1060RH001-A
+
+Smart Panlee · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00g1060rh001-a)
+
+[Panel outline with numbered flex-tail contacts, Fig. 1](https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf#page=5) · manufacturer-hosted
+
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+
+## ZX7D00G1060RH024-A
+
+Smart Panlee · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00g1060rh024-a)
+
+[Panel outline with numbered flex-tail contacts, Fig. 1](https://doc.panel-tag.cn/_static/LCD/ZX7D00G1060RH024.pdf#page=5) · manufacturer-hosted
+
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+
+## ZX7D00N1060R
+
+Smart Panlee · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00n1060r)
+
+[Panel outline with numbered flex-tail contacts, Fig. 1](https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf#page=5) · manufacturer-hosted
 
 Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.

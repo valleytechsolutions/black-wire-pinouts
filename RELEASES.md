@@ -6,7 +6,7 @@ These are two independent release streams. A **collection release** contains ima
 
 ## Wireless-Tag source review / 2026.11.5
 
-Added 109 board and module listings and updated the reference guides on 2 existing listings. This review identifies 78 distinct original files with physical pinout diagrams and 28 with supporting connector or pin-function diagrams. The 106 files appear in 111 model-reference associations. Several manufacturer guides cover more than one documented variant. The references added here open at the original publisher or in a manufacturer regulatory filing. The existing WT01P461-S1 listing also links datasheet V1.1. Its physical pin layout matches V1.0. [Models and original references](docs/EXPANSION-2026.11.5.md) · [Source coverage and holds](docs/WIRELESS-TAG-COVERAGE.md).
+Added 114 board and module listings and updated the reference guides on 2 existing listings. This review identifies 83 distinct original files with physical pinout diagrams and 28 with supporting connector or pin-function diagrams. The 111 files appear in 116 model-reference associations. Several manufacturer guides cover more than one documented variant. The RH024-A and RH001-A seven-inch panel datasheets also reproduce the same connector figure. The references added here open at the original publisher or in a manufacturer regulatory filing. The existing WT01P461-S1 listing also links datasheet V1.1. Its physical pin layout matches V1.0. [Models and original references](docs/EXPANSION-2026.11.5.md) · [Source coverage and holds](docs/WIRELESS-TAG-COVERAGE.md).
 
 ## November 29 board and module pinouts / 2026.11.4
 

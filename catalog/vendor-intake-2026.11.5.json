@@ -1805,6 +1805,86 @@
         "https://img03.71360.com/w3/4e1e0o/20261123/66236220adfb63837aef559ede835087.pdf",
         "https://res.8ms.xyz/wiki_assets/ZX3D95CE31S/25130010010%20TCM-ZX3D95C4848R006A_V0_2026-9-9.pdf"
       ]
+    },
+    {
+      "id": "wireless-tag-zx1d54n2424se001",
+      "name": "ZX1D54N2424SE001",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer documentation available. Date of first commercial sale unconfirmed.",
+      "revision": "Drawing dated June 9, 2022. The pitch dimensions and the figure agree on 12 contacts. Page 6 contains a conflicting English “30pin” note.",
+      "scope": "The front and back panel and flex views pair the numbered 12-position key with a 0.5 mm pitch and 5.50 mm span. Check the 12-contact tail before use.",
+      "source": "https://doc.panel-tag.com/LCD/1D54.html",
+      "sources": [
+        "https://doc.panel-tag.com/LCD/1D54.html",
+        "https://doc.panel-tag.com/_static/LCD/ZX1D54N2424SE001.pdf"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00g1060rh024-a",
+      "name": "ZX7D00G1060RH024-A",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer documentation available. Date of first commercial sale unconfirmed.",
+      "revision": "Manufacturer datasheet cover identifies ZX7D00G1060RH024-A. Its page 5 drawing also appears in the RH001-A datasheet.",
+      "scope": "The front and rear module drawings key the flex-tail ends to the numbered 50-contact diagram. The signal table starts on PDF page 6.",
+      "source": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sources": [
+        "https://doc.panel-tag.cn/LCD/7D00.html",
+        "https://doc.panel-tag.cn/_static/LCD/ZX7D00G1060RH024.pdf"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00g1060rh001-a",
+      "name": "ZX7D00G1060RH001-A",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer documentation available. Date of first commercial sale unconfirmed.",
+      "revision": "Cover identifies ZX7D00G1060RH001-A. The publisher download filename uses N in place of G. The page 5 artwork and numbered table are shared with RH024-A.",
+      "scope": "The front and rear module drawings key the flex-tail ends to the numbered 50-contact diagram. Use the cover model to identify the panel. The signal table starts on PDF page 6.",
+      "source": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sources": [
+        "https://doc.panel-tag.cn/LCD/7D00.html",
+        "https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx7d00n1060r",
+      "name": "ZX7D00N1060R",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer documentation available. Date of first commercial sale unconfirmed.",
+      "revision": "Manufacturer datasheet and drawing title block identify ZX7D00N1060R.",
+      "scope": "The front and rear module drawing and 50-position signal key show the flexible connector, including power, RGB data and control signals.",
+      "source": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sources": [
+        "https://doc.panel-tag.cn/LCD/7D00.html",
+        "https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf"
+      ]
+    },
+    {
+      "id": "wireless-tag-zx2d40n2432ib144",
+      "name": "ZX2D40N2432IB144",
+      "brand": "Smart Panlee",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer documentation available. Date of first commercial sale unconfirmed.",
+      "revision": "The drawing title block, material 25070010014, and the filename identify ZX2D40N2432IB144. The cover adds a 4 after N. The driver in the drawing differs from the specification table.",
+      "scope": "The physical module and flex drawing gives the numbered 30-position interface and a six-contact touch key. The main contact sequence is also tabulated on page 6. Verify the assembly marking and connector before use.",
+      "source": "https://doc.panel-tag.com/LCD/2D40.html",
+      "sources": [
+        "https://doc.panel-tag.com/LCD/2D40.html",
+        "https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf"
+      ]
     }
   ],
   "assets": [],
@@ -3466,6 +3546,81 @@
       "scope": "The front and rear assembly drawing marks the numbered connector ends. The LCD and capacitive touch tables give each signal in mating order. This drawing covers the standalone panel.",
       "pdfPage": 1,
       "originalUrl": "https://res.8ms.xyz/wiki_assets/ZX3D95CE31S/25130010010%20TCM-ZX3D95C4848R006A_V0_2026-9-9.pdf",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wireless-tag-zx1d54n2424se001",
+      "label": "Panel outline with numbered flex-tail contacts, Fig. 1",
+      "source": "https://doc.panel-tag.com/_static/LCD/ZX1D54N2424SE001.pdf#page=5",
+      "sourcePage": "https://doc.panel-tag.com/LCD/1D54.html",
+      "sha256": "95883917006b4ecbf8b8b7b3b8250bcb49604f5b53b9500c501c9ffb890c4761",
+      "rights": "Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.",
+      "rightsSource": "https://doc.panel-tag.com/LCD/1D54.html",
+      "revision": "Drawing dated June 9, 2022. The pitch dimensions and the figure agree on 12 contacts. Page 6 contains a conflicting English “30pin” note.",
+      "review": "Manufacturer drawing, exact model identity and the stated physical scope visually reviewed November 29, 2026. Independent electrical testing pending.",
+      "scope": "The front and back panel and flex views pair the numbered 12-position key with a 0.5 mm pitch and 5.50 mm span. Check the 12-contact tail before use.",
+      "pdfPage": 5,
+      "originalUrl": "https://doc.panel-tag.com/_static/LCD/ZX1D54N2424SE001.pdf",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wireless-tag-zx7d00g1060rh024-a",
+      "label": "Panel outline with numbered flex-tail contacts, Fig. 1",
+      "source": "https://doc.panel-tag.cn/_static/LCD/ZX7D00G1060RH024.pdf#page=5",
+      "sourcePage": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sha256": "83ce62978c6061ff13197b3df7d4d78b597200f2bb1358e74cfc9ed42c57d3b8",
+      "rights": "Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.",
+      "rightsSource": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "revision": "Manufacturer datasheet cover identifies ZX7D00G1060RH024-A. Its page 5 drawing also appears in the RH001-A datasheet.",
+      "review": "Manufacturer drawing, exact model identity and the stated physical scope visually reviewed November 29, 2026. Independent electrical testing pending.",
+      "scope": "The front and rear module drawings key the flex-tail ends to the numbered 50-contact diagram. The signal table starts on PDF page 6.",
+      "pdfPage": 5,
+      "originalUrl": "https://doc.panel-tag.cn/_static/LCD/ZX7D00G1060RH024.pdf",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wireless-tag-zx7d00g1060rh001-a",
+      "label": "Panel outline with numbered flex-tail contacts, Fig. 1",
+      "source": "https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf#page=5",
+      "sourcePage": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sha256": "319b4fb6d7c8ab501738759df5ce730b81db1572cc634a823cd3a1bc527d0710",
+      "rights": "Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.",
+      "rightsSource": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "revision": "Cover identifies ZX7D00G1060RH001-A. The publisher download filename uses N in place of G. The page 5 artwork and numbered table are shared with RH024-A.",
+      "review": "Manufacturer drawing, exact model identity and the stated physical scope visually reviewed November 29, 2026. Independent electrical testing pending.",
+      "scope": "The front and rear module drawings key the flex-tail ends to the numbered 50-contact diagram. Use the cover model to identify the panel. The signal table starts on PDF page 6.",
+      "pdfPage": 5,
+      "originalUrl": "https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wireless-tag-zx7d00n1060r",
+      "label": "Panel outline with numbered flex-tail contacts, Fig. 1",
+      "source": "https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf#page=5",
+      "sourcePage": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "sha256": "6b79ab8d72111a7a0a6fd6f89e44a33438a1ec7a55ee9a958d3cf91993beffcf",
+      "rights": "Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.",
+      "rightsSource": "https://doc.panel-tag.cn/LCD/7D00.html",
+      "revision": "Manufacturer datasheet and drawing title block identify ZX7D00N1060R.",
+      "review": "Manufacturer drawing, exact model identity and the stated physical scope visually reviewed November 29, 2026. Independent electrical testing pending.",
+      "scope": "The front and rear module drawing and 50-position signal key show the flexible connector, including power, RGB data and control signals.",
+      "pdfPage": 5,
+      "originalUrl": "https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wireless-tag-zx2d40n2432ib144",
+      "label": "Panel outline with numbered flex-tail contacts, Fig. 1",
+      "source": "https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf#page=5",
+      "sourcePage": "https://doc.panel-tag.com/LCD/2D40.html",
+      "sha256": "9bf0fa44a4360728be70e6b08d994522eaf62b996138ef5ccc9a00bc9a75a0b4",
+      "rights": "Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.",
+      "rightsSource": "https://doc.panel-tag.com/LCD/2D40.html",
+      "revision": "The drawing title block, material 25070010014, and the filename identify ZX2D40N2432IB144. The cover adds a 4 after N. The driver in the drawing differs from the specification table.",
+      "review": "Manufacturer drawing, exact model identity and the stated physical scope visually reviewed November 29, 2026. Independent electrical testing pending.",
+      "scope": "The physical module and flex drawing gives the numbered 30-position interface and a six-contact touch key. The main contact sequence is also tabulated on page 6. Verify the assembly marking and connector before use.",
+      "pdfPage": 5,
+      "originalUrl": "https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf",
       "physicalPinout": true
     }
   ]

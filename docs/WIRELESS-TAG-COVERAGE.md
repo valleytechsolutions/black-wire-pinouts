@@ -86,6 +86,7 @@ The page-level register records which catalog entries could be associated with e
 - [WTP4MINI-PWR](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-wtp4mini-pwr) · Wireless-Tag
 - [ZX154-S2MI1](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx154-s2mi1) · Smart Panlee
 - [ZX1D30N2424SE09L](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d30n2424se09l) · Smart Panlee
+- [ZX1D54N2424SE001](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d54n2424se001) · Smart Panlee
 - [ZX1D54NE05S-2424](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx1d54ne05s-2424) · Smart Panlee
 - [ZX1D54NE06S-U-2424](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx1d54ne06s-u-2424) · Smart Panlee
 - [ZX1D60N4040RG16Q](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx1d60n4040rg16q) · Smart Panlee
@@ -93,6 +94,7 @@ The page-level register records which catalog entries could be associated with e
 - [ZX2D00NE06S-U-2432](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d00ne06s-u-2432) · Smart Panlee
 - [ZX2D10G4848RG001](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d10g4848rg001) · Smart Panlee
 - [ZX2D10GE01R-V4848](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d10ge01r-v4848) · Smart Panlee
+- [ZX2D40N2432IB144](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx2d40n2432ib144) · Smart Panlee
 - [ZX2D40NE06S-US-3224](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d40ne06s-us-3224) · Smart Panlee
 - [ZX2D80CEC22COF](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d80cec22cof) · Smart Panlee
 - [ZX2D80CEC22COF-AIO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx2d80cec22cof-aio) · Smart Panlee
@@ -124,6 +126,9 @@ The page-level register records which catalog entries could be associated with e
 - [ZX7D00CM21S-EVO](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm21s-evo) · Smart Panlee
 - [ZX7D00CM30S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm30s) · Smart Panlee
 - [ZX7D00CM40S](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zx7d00cm40s) · Smart Panlee
+- [ZX7D00G1060RH001-A](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00g1060rh001-a) · Smart Panlee
+- [ZX7D00G1060RH024-A](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00g1060rh024-a) · Smart Panlee
+- [ZX7D00N1060R](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wireless-tag-zx7d00n1060r) · Smart Panlee
 - [ZXAIEC43A](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxaiec43a) · Wireless-Tag
 - [ZXBE6500](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxbe6500) · Smart Panlee
 - [ZXBE9300](https://valleytech-black-wire-guide.pages.dev/?board=wireless-tag-zxbe9300) · Smart Panlee

@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**675 intake records**. 370 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**680 intake records**. 375 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -236,6 +236,11 @@ Search by product/controller code first; filter by interface, function, technolo
 | ZX5D00N8048RE18L | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX5D00N8048RE18L.pdf) |
 | ZX5D00C8048RC001-cRD | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX5D00C8048RC001-cRD.pdf) |
 | ZX3D95C4848R006A | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.8ms.xyz/wiki_assets/ZX3D95CE31S/25130010010%20TCM-ZX3D95C4848R006A_V0_2026-9-9.pdf) |
+| ZX1D54N2424SE001 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX1D54N2424SE001.pdf) |
+| ZX7D00G1060RH024-A | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX7D00G1060RH024.pdf) |
+| ZX7D00G1060RH001-A | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf) |
+| ZX7D00N1060R | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf) |
+| ZX2D40N2432IB144 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf) |
 
 ## FPGA
 
