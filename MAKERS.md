@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**683 intake records**. 378 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**684 intake records**. 379 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -373,6 +373,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | MCP2222 Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/147/662/original/adafruit_products_fab.png?1794835018) |
 | Logic Analyzer V2 | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.LogicAnalyzerV2/5b9925353b93d21321ed6f5d4c4e98f4d2afecdf/Images/2.png) |
 | WTP4MINI-POE | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/a00ec6b9ab70498c3010ef4d04142e8b.pdf) |
+| Display 8 HD 15-to-40-pin FPC adapter | Radxa | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/radxa-docs/docs/5469dd71ac45e6f2f1a6662e6f1bf6058596a801/static/img/accessories/display/ac012-pin-definition.webp) |
 
 ## Other modules
 

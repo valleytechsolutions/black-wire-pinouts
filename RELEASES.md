@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Recovered manufacturer pinouts / 2026.12.2
+
+43 new listings and 58 updated listings have references from 31 maker brands. The update includes 99 distinct physical pinout drawings. There are 15 original files available through the offline library. Additional references open at the manufacturer or its documentation host. [Browse the diagrams and revisions](docs/EXPANSION-2026.12.2.md).
+
 ## December 3 board and module references / 2026.12.1
 
 The December 3 scan added 17 listings and updated one existing listing. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers. [Original diagrams and model revisions](docs/EXPANSION-2026.12.1.md).

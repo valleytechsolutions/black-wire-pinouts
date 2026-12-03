@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**407 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**408 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -58,6 +58,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Arduino | [Stella](boards/arduino/gpio-device/stella--9c840d79/README.md) | Not recorded | 2 | 3 |
 | DFRobot | [EDGE101 4G CAT1 Programmable Controller (DFR1283)](boards/dfrobot/esp32/edge101-4g-cat1-programmable-controller-dfr1283--31dc88e9/README.md) | ESP32 | 0 | 0 |
 | DFRobot | [UNIHIKER K10 / DFR0992-EN](boards/dfrobot/esp32-s3/unihiker-k10-dfr0992-en--807626db/README.md) | ESP32-S3 | 0 | 2 |
+| Dangerous Prototypes | [Bus Pirate v3](boards/dangerous-prototypes/pic24f/bus-pirate-v3--d1e813b0/README.md) | PIC24F | 1 | 1 |
 | Elechouse | [ELECHOUSE Network RFID Reader V0.1H](boards/elechouse/esp32-s3-st25r3916b/elechouse-network-rfid-reader-v0-1h--f8e6e7a8/README.md) | ESP32-S3 / ST25R3916B | 0 | 6 |
 | Elechouse | [ELECHOUSE Proxmark3 V2 DEV kits](boards/elechouse/at91sam7s512-xilinx-spartan-ii/elechouse-proxmark3-v2-dev-kits--8ca96d07/README.md) | AT91SAM7S512 / Xilinx Spartan-II | 0 | 3 |
 | Hat Labs | [HALMET marine engine and tank interface](boards/hat-labs/esp32/halmet-marine-engine-and-tank-interface--a7d073f8/README.md) | ESP32 | 0 | 3 |

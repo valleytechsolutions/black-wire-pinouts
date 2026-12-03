@@ -196,6 +196,16 @@ Seeed Studio · Source review pending
 
 Manufacturer source artwork. Reproduction rights not established; excluded from the printed book.
 
+## Display 8 HD 15-to-40-pin FPC adapter
+
+Radxa · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=radxa-display-8-hd-15-to-40-pin-fpc)
+
+[Display 8 HD adapter auxiliary contact pinout](https://raw.githubusercontent.com/radxa-docs/docs/5469dd71ac45e6f2f1a6662e6f1bf6058596a801/static/img/accessories/display/ac012-pin-definition.webp) · manufacturer-hosted
+
+Publisher-hosted reference. Redistribution permission for this artwork has not been established.
+
 ## DS1307 RTC for Raspberry Pi
 
 Seeed Studio · Source review pending

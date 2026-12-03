@@ -81,3 +81,5 @@ The November 29 maker update credits each drawing to its publisher and records i
 Wireless-Tag, Industio and Smart Panlee retain rights to their original board documentation. Regulatory exhibits credit the applicant named in the filing. [Individual source and rights records](catalog/vendor-intake-2026.11.5.json).
 
 December reference credits and artwork licenses are listed with each original. Generated previews resize the source drawing. [Original artwork, attribution and terms](catalog/vendor-intake-2026.12.1.json).
+
+[Recovered manufacturer pinouts](catalog/vendor-intake-2026.12.2.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.

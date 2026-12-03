@@ -10,12 +10,13 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://pip.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w)
 
+- **datasheet / board**: [Pico 2 W official board datasheet (release 3)](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico 2 W. The original datasheet contains mechanical dimensions, schematics and board-level specifications.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -72,5 +73,23 @@ Original image from the manufacturer documentation repository; exact commit reco
 Image revision: Not identified
 
 SHA-256: `5c9137245aa974c4ac3d0294b6e3ff697205bc874392a0ed739fc2ef99500c0c`
+
+## Raspberry Pi Pico 2 W datasheet with board pinout
+
+**pinout image** · Original visually reviewed against the matching manufacturer documentation on 2026-12-03. No independent electrical test. · PDF
+
+[![Raspberry Pi Pico 2 W reference preview](../../../../library/thumbs/f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa-p5.webp)](../../../../library/media/f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa.pdf)
+
+[Open original reference](../../../../library/media/f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa.pdf)
+
+**Credit and rights:** Raspberry Pi Ltd. CC BY-ND 4.0. Complete original PDF unchanged; license in the document colophon. https://creativecommons.org/licenses/by-nd/4.0/. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf) · [Source 2](https://pip.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w) · [Source 3](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf#page=2)
+
+PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico 2 W. The original datasheet contains mechanical dimensions, schematics and board-level specifications.
+
+Image revision: Pico 2 W; board datasheet release 3
+
+SHA-256: `f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

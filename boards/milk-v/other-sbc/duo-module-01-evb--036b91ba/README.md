@@ -1,6 +1,6 @@
 # Duo Module 01 EVB
 
-**Milk-V** · Other SBC
+**Milk-V** · SG2000
 
 Revision: Not identified
 
@@ -12,10 +12,20 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://milkv.io/docs/duo/getting-started/duo-module-01)
 
+- **connector-reference / connector**: [Duo Module 01 EVB UART console header](https://milkv.io/docs/duo/dm01/dm01-evb-uart.webp) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Annotated photograph identifies the three debug UART contacts on the evaluation carrier. The connection table on the manufacturer page gives ground, TX and RX as pins 6, 8 and 10.
+
+Publisher-hosted reference. Redistribution permission for this artwork has not been established.
+
+SHA-256 of manufacturer original: `4db03edfceba6dc4a1cb3876bce3df767d3f415fcd99ec9d0b3b16a56b5367b3`
+
+- **hardware-guide / board**: [Duo Module 01 and evaluation carrier guide](https://milkv.io/docs/duo/getting-started/duo-module-01) · online
+- **schematic / board**: [Duo Module 01 evaluation carrier V1.1 schematic](https://github.com/milkv-duo/duo-files/blob/main/duo-module-01/evaluation-board/duomodule%2001%20evaluation%20board%20v1.1%20Schematic.pdf) · online
+
+Annotated photograph identifies the three debug UART contacts on the evaluation carrier. The connection table on the manufacturer page gives ground, TX and RX as pins 6, 8 and 10.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

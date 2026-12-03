@@ -24,6 +24,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [iCEBreaker v1.0b](boards/1bitsquared/ice40up5k/icebreaker-v1-0b--2bc40f2a/README.md) | iCE40UP5K | 1 | 1 |
 
+## 2231puppy
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [E-Fidget (ATtiny841)](boards/2231puppy/attiny841/e-fidget-attiny841--c0e560e4/README.md) | ATtiny841 | 0 | 0 |
+
 ## 463n7.io
 
 | Board / device | Processor / family | References | Pinout images |
@@ -144,6 +150,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Trinkey QT2040](boards/adafruit/rp2040/trinkey-qt2040--a1d914fb/README.md) | RP2040 | 2 | 1 |
 | [TRRS Trinkey](boards/adafruit/samd21/trrs-trinkey--a7dbd2d2/README.md) | SAMD21 | 2 | 1 |
 
+## Ai-Thinker
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Ai Thinker ESP32-CAM](boards/ai-thinker/esp32-original/ai-thinker-esp32-cam--2c36559b/README.md) | ESP32 original | 0 | 0 |
+
 ## Antmicro
 
 | Board / device | Processor / family | References | Pinout images |
@@ -222,12 +234,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [BPI-Bit](boards/banana-pi/esp32/bpi-bit--441110c0/README.md) | ESP32 | 0 | 0 |
 | [BPI-Bit-S2](boards/banana-pi/esp32-s2/bpi-bit-s2--2682ffd0/README.md) | ESP32-S2 | 1 | 1 |
+| [BPI-Centi-S3](boards/banana-pi/esp32/bpi-centi-s3--21ccf542/README.md) | ESP32 | 0 | 0 |
 | [BPI-CM5 Pro](boards/banana-pi/other-sbc/bpi-cm5-pro--254ac723/README.md) | Other SBC | 2 | 2 |
 | [BPI-F4](boards/banana-pi/other-sbc/bpi-f4--e4478057/README.md) | Other SBC | 1 | 1 |
+| [BPI-Leaf-S3](boards/banana-pi/esp32-s3/bpi-leaf-s3--5c821d98/README.md) | ESP32-S3 | 0 | 0 |
 | [BPI-M1](boards/banana-pi/other-sbc/bpi-m1--048a6312/README.md) | Other SBC | 2 | 2 |
 | [BPI-M1 Plus](boards/banana-pi/other-sbc/bpi-m1-plus--ba28388f/README.md) | Other SBC | 1 | 1 |
 | [BPI-M4 Berry](boards/banana-pi/other-sbc/bpi-m4-berry--4dce36ad/README.md) | Other SBC | 1 | 1 |
+| [BPI-Pico-2040](boards/banana-pi/rp2040/bpi-pico-2040--134a004e/README.md) | RP2040 | 0 | 0 |
+| [BPI-PicoW-S3](boards/banana-pi/esp32-s3/bpi-picow-s3--e1853ba2/README.md) | ESP32-S3 | 0 | 0 |
 | [BPI-R1](boards/banana-pi/other-sbc/bpi-r1--bb309d40/README.md) | Other SBC | 1 | 1 |
 | [BPI-R2](boards/banana-pi/other-sbc/bpi-r2--64095ef9/README.md) | Other SBC | 1 | 1 |
 | [BPI-W2](boards/banana-pi/other-sbc/bpi-w2--98b7fb5e/README.md) | Other SBC | 1 | 0 |
@@ -267,6 +284,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [EDU PICO 2 for Pico 2 W](boards/cytron-technologies/rp2350/edu-pico-2-for-pico-2-w--b2c676f9/README.md) | RP2350 | 0 | 0 |
+| [EDU PICO for Pico W](boards/cytron-technologies/rp2040/edu-pico-for-pico-w--0d33f14e/README.md) | RP2040 | 0 | 0 |
+| [Maker Nano RP2040](boards/cytron-technologies/rp2040/maker-nano-rp2040--cd77a565/README.md) | RP2040 | 0 | 0 |
 | [Maker UNO RP2040](boards/cytron-technologies/rp2040/maker-uno-rp2040--566199cf/README.md) | RP2040 | 1 | 1 |
 | [Motion 2350 Pro](boards/cytron-technologies/rp2350/motion-2350-pro--0ebe1106/README.md) | RP2350 | 1 | 1 |
 
@@ -329,6 +349,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [ESP32 DEVKIT V1](boards/doit/esp32-original/esp32-devkit-v1--784ef5de/README.md) | ESP32 original | 1 | 1 |
 
+## Dangerous Prototypes
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Bus Pirate v3](boards/dangerous-prototypes/pic24f/bus-pirate-v3--d1e813b0/README.md) | PIC24F | 1 | 1 |
+
 ## DatanoiseTV
 
 | Board / device | Processor / family | References | Pinout images |
@@ -381,6 +407,13 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [PICO W5 RP2040 Dev Board](boards/elecrow/rp2040/pico-w5-rp2040-dev-board--b8726de8/README.md) | RP2040 | 1 | 1 |
 | [RP2350 Pico W5](boards/elecrow/rp2350/rp2350-pico-w5--71c7a0b2/README.md) | RP2350 | 1 | 1 |
 
+## Electronic Cats
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Bast BLE V1.3](boards/electronic-cats/nrf52840/bast-ble-v1-3--63ee3720/README.md) | nRF52840 | 0 | 0 |
+| [Bast Pro Mini M0](boards/electronic-cats/atsamd21e18a/bast-pro-mini-m0--afe20e63/README.md) | ATSAMD21E18A | 1 | 1 |
+
 ## Embeetle
 
 | Board / device | Processor / family | References | Pinout images |
@@ -431,12 +464,24 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP8684-DEVKITM-1](boards/espressif/esp32-c2/esp8684-devkitm-1--3628517b/README.md) | ESP32-C2 | 2 | 2 |
 | [ESP8684-DEVKITM-1 v1.1](boards/espressif/esp32-c2/esp8684-devkitm-1-v1.1--d145323a/README.md) | ESP32-C2 | 1 | 1 |
 
+## Fablab Barcelona
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Barduino](boards/fablab-barcelona/esp32-s3/barduino--1106dfac/README.md) | ESP32-S3 | 0 | 0 |
+
 ## Flipper Devices
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [Flipper One](boards/flipper-devices/rk3576-rp2350b/flipper-one--dddec202/README.md) | RK3576 / RP2350B | 0 | 0 |
 | [Flipper Zero](boards/flipper-devices/stm32wb55/flipper-zero--7542802b/README.md) | STM32WB55 | 1 | 1 |
+
+## Flipper Zero
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Flipper Zero WiFi Dev](boards/flipper-zero/esp32-s2/flipper-zero-wifi-dev--e9ff231a/README.md) | ESP32-S2 | 0 | 0 |
 
 ## Franzininho
 
@@ -824,6 +869,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [T7-S3](boards/lilygo/esp32-s3/t7-s3--48b22235/README.md) | ESP32-S3 | 2 | 2 |
 | [T8-C3](boards/lilygo/esp32-c3/t8-c3--e53f7352/README.md) | ESP32-C3 | 1 | 1 |
 | [T8-S3](boards/lilygo/esp32-s3/t8-s3--d9ae5953/README.md) | ESP32-S3 | 1 | 1 |
+| [TTGO T8 V1.1](boards/lilygo/esp32/ttgo-t8-v1-1--24e7cc02/README.md) | ESP32 | 0 | 0 |
+| [TTGO T8 V1.3](boards/lilygo/esp32/ttgo-t8-v1-3--e61189d4/README.md) | ESP32 | 0 | 0 |
+| [TTGO T8 V1.7 ESP32](boards/lilygo/esp32-original/ttgo-t8-v1-7-esp32--654ba902/README.md) | ESP32 original | 0 | 0 |
 
 ## LOLIN
 
@@ -847,11 +895,18 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Sigma 2](boards/lattepanda/intel-core-ultra-x7-358h-rp2350/sigma-2--73f9092d/README.md) | Intel Core Ultra X7 358H / RP2350 | 10 | 0 |
 | [V1](boards/lattepanda/other-sbc/v1--6822da65/README.md) | Other SBC | 1 | 1 |
 
+## Longan Labs
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Wio-E5 CAN FD Development Kit](boards/longan-labs/stm32wle5jc/wio-e5-can-fd-development-kit--c4fd1f28/README.md) | STM32WLE5JC | 0 | 0 |
+
 ## Luatos
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [Luatos Core ESP32C3](boards/luatos/esp32-c3/luatos-core-esp32c3--0aa33093/README.md) | ESP32-C3 | 1 | 1 |
+| [Luatos ESP32-C3 Core Board – CH343 USB UART](boards/luatos/esp32-c3/luatos-esp32-c3-core-board-ch343-usb-uart--11b2081d/README.md) | ESP32-C3 | 0 | 0 |
 
 ## Luckfox
 
@@ -1360,11 +1415,24 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [Maple Elite-Pi](boards/maple/rp2040/maple-elite-pi--fd4a0a10/README.md) | RP2040 | 1 | 1 |
 
+## Micro Center
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [TS3095 ESP32 Core Board – USB-C](boards/micro-center/esp-wroom-32/ts3095-esp32-core-board-usb-c--30db1af6/README.md) | ESP-WROOM-32 | 0 | 0 |
+
+## MicroDev
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [MicroDev microS2](boards/microdev/esp32-s2/microdev-micros2--ed3898d3/README.md) | ESP32-S2 | 0 | 0 |
+
 ## Microchip
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [AVR-IoT WG / AC164160](boards/microchip/atmega4808/avr-iot-wg-ac164160--a1abfec2/README.md) | ATmega4808 | 2 | 1 |
+| [AVR128DB48 Curiosity Nano](boards/microchip/avr128db48/avr128db48-curiosity-nano--8c35b7c9/README.md) | AVR128DB48 | 0 | 0 |
 
 ## Milk-V
 
@@ -1372,7 +1440,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [Duo](boards/milk-v/other-sbc/duo--101bf7de/README.md) | Other SBC | 5 | 5 |
 | [Duo 256M](boards/milk-v/other-sbc/duo-256m--3ff754ae/README.md) | Other SBC | 1 | 1 |
-| [Duo Module 01 EVB](boards/milk-v/other-sbc/duo-module-01-evb--036b91ba/README.md) | Other SBC | 1 | 0 |
+| [Duo Module 01 EVB](boards/milk-v/other-sbc/duo-module-01-evb--036b91ba/README.md) | SG2000 | 1 | 0 |
 | [Duo S](boards/milk-v/other-sbc/duo-s--5d0cea1a/README.md) | Other SBC | 2 | 1 |
 | [Duo S v1.1](boards/milk-v/other-sbc/duo-s-v1.1--866a612d/README.md) | Other SBC | 1 | 0 |
 | [Mars](boards/milk-v/jh7110/mars--3a4bcdc5/README.md) | JH7110 | 1 | 1 |
@@ -1412,6 +1480,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Arduino Uno R4 WIFI](boards/nologo/other/arduino-uno-r4-wifi--87368c7d/README.md) | Other | 1 | 1 |
 | [Arduino UnoPro2M](boards/nologo/other/arduino-unopro2m--add735ed/README.md) | Other | 1 | 0 |
 | [Arduino UnoPro4M](boards/nologo/other/arduino-unopro4m--67d40a08/README.md) | Other | 1 | 0 |
+| [ESP32 Do](boards/nologo/esp32/esp32-do--56fad91a/README.md) | ESP32 | 0 | 0 |
 | [ESP32-C3 SuperMini](boards/nologo/esp32-c3/esp32-c3-supermini--a8cb18ab/README.md) | ESP32-C3 | 1 | 0 |
 | [ESP32-S2 Pico](boards/nologo/esp32-s2/esp32-s2-pico--5a29b874/README.md) | ESP32-S2 | 1 | 1 |
 | [ESP32-S3 1.14-inch TFT](boards/nologo/esp32-s31/esp32-s3-1.14-inch-tft--644beb3b/README.md) | ESP32-S3 | 2 | 1 |
@@ -1436,8 +1505,13 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [AM3352-SOM](boards/olimex/am3352/am3352-som--11d78063/README.md) | AM3352 | 3 | 2 |
+| [ESP32-C3-DevKit-Lipo](boards/olimex/esp32-c3/esp32-c3-devkit-lipo--8791b1f1/README.md) | ESP32-C3 | 1 | 1 |
 | [ESP32-C5-DevKit-Lipo](boards/olimex/esp32-c5/esp32-c5-devkit-lipo--bc46626a/README.md) | ESP32-C5 | 3 | 1 |
 | [ESP32-C5-EVB](boards/olimex/esp32-c5/esp32-c5-evb--e7c38036/README.md) | ESP32-C5 | 3 | 1 |
+| [ESP32-C6-DevKit-Lipo](boards/olimex/esp32-c6/esp32-c6-devkit-lipo--690f7665/README.md) | ESP32-C6 | 1 | 1 |
+| [ESP32-H2-DevKit-Lipo](boards/olimex/esp32-h2/esp32-h2-devkit-lipo--04a36bd6/README.md) | ESP32-H2 | 1 | 1 |
+| [ESP32-S2-DevKit-Lipo](boards/olimex/esp32-s2/esp32-s2-devkit-lipo--233778c0/README.md) | ESP32-S2 | 0 | 0 |
+| [ESP32-S3-DevKit-Lipo](boards/olimex/esp32-s3/esp32-s3-devkit-lipo--cb6f55ef/README.md) | ESP32-S3 | 1 | 1 |
 | [MOD-ESP32-C5](boards/olimex/esp32-c5/mod-esp32-c5--1a8539fe/README.md) | ESP32-C5 | 2 | 1 |
 | [RK3188-SOM-EVB](boards/olimex/expansion/rk3188-som-evb--0c4ed23b/README.md) | Expansion | 1 | 1 |
 | [RP2350-PICO2-BB48](boards/olimex/rp2350b/rp2350-pico2-bb48--41a77d92/README.md) | RP2350B | 1 | 1 |
@@ -1456,14 +1530,40 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [Orange Pi 3](boards/orange-pi/allwinner-h6/orange-pi-3--500afbc3/README.md) | Allwinner H6 | 0 | 0 |
+| [Orange Pi 3 LTS](boards/orange-pi/allwinner-h6/orange-pi-3-lts--2c06b5da/README.md) | Allwinner H6 | 0 | 0 |
+| [Orange Pi 3B V1.1.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v1-1-1--f4575070/README.md) | Rockchip RK3566 | 0 | 0 |
+| [Orange Pi 3B V2.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v2-1--b6dc0200/README.md) | Rockchip RK3566 | 0 | 0 |
+| [Orange Pi 4](boards/orange-pi/rockchip-rk3399/orange-pi-4--e57a7065/README.md) | Rockchip RK3399 | 0 | 0 |
+| [Orange Pi 4 Pro](boards/orange-pi/allwinner-a733/orange-pi-4-pro--98c1a2c1/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi 4A](boards/orange-pi/other-sbc/orange-pi-4a--14dec36f/README.md) | Other SBC | 4 | 3 |
+| [Orange Pi 4B](boards/orange-pi/rockchip-rk3399/orange-pi-4b--e7cd7735/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 5](boards/orange-pi/other-sbc/orange-pi-5--fe75cfa8/README.md) | Other SBC | 4 | 3 |
+| [Orange Pi 5 Max](boards/orange-pi/rockchip-rk3588/orange-pi-5-max--f5bf2960/README.md) | Rockchip RK3588 | 0 | 0 |
 | [Orange Pi 5 Plus](boards/orange-pi/other-sbc/orange-pi-5-plus--50e9862b/README.md) | Other SBC | 6 | 5 |
+| [Orange Pi 5 Pro](boards/orange-pi/rockchip-rk3588s/orange-pi-5-pro--13e3e4d1/README.md) | Rockchip RK3588S | 0 | 0 |
 | [Orange Pi 5 Ultra](boards/orange-pi/other-sbc/orange-pi-5-ultra--07a5ffa3/README.md) | Other SBC | 4 | 3 |
+| [Orange Pi 5B](boards/orange-pi/rockchip-rk3588s/orange-pi-5b--6a5e26c8/README.md) | Rockchip RK3588S | 0 | 0 |
 | [Orange Pi CM4 with expansion board](boards/orange-pi/other-sbc/orange-pi-cm4-with-expansion-board--48670832/README.md) | Other SBC | 4 | 3 |
+| [Orange Pi CM5 Base Board](boards/orange-pi/rockchip-rk3588s-on-the-cm5/orange-pi-cm5-base-board--19faf2b9/README.md) | Rockchip RK3588S on the CM5 | 0 | 0 |
+| [Orange Pi Lite 2](boards/orange-pi/allwinner-h6/orange-pi-lite-2--05356ee7/README.md) | Allwinner H6 | 0 | 0 |
+| [Orange Pi One](boards/orange-pi/allwinner-h3/orange-pi-one--f08c3450/README.md) | Allwinner H3 | 0 | 0 |
+| [Orange Pi One Plus](boards/orange-pi/allwinner-h6/orange-pi-one-plus--a5f582b7/README.md) | Allwinner H6 | 0 | 0 |
+| [Orange Pi PC](boards/orange-pi/allwinner-h3/orange-pi-pc--81e7724e/README.md) | Allwinner H3 | 0 | 0 |
+| [Orange Pi PC Plus](boards/orange-pi/allwinner-h3/orange-pi-pc-plus--e046f05e/README.md) | Allwinner H3 | 0 | 0 |
+| [Orange Pi Plus 2E](boards/orange-pi/allwinner-h3/orange-pi-plus-2e--45495c53/README.md) | Allwinner H3 | 0 | 0 |
+| [Orange Pi Prime](boards/orange-pi/allwinner-h5/orange-pi-prime--34a8acbb/README.md) | Allwinner H5 | 0 | 0 |
+| [Orange Pi R1 Plus LTS](boards/orange-pi/rockchip-rk3328/orange-pi-r1-plus-lts--00a477a3/README.md) | Rockchip RK3328 | 0 | 0 |
+| [Orange Pi R2S](boards/orange-pi/ky-x1-risc-v/orange-pi-r2s--dfa5f988/README.md) | Ky X1 (RISC-V) | 0 | 0 |
 | [Orange Pi RV2](boards/orange-pi/other-sbc/orange-pi-rv2--a4b092b8/README.md) | Other SBC | 4 | 3 |
+| [Orange Pi Win](boards/orange-pi/allwinner-a64/orange-pi-win--30f53fb9/README.md) | Allwinner A64 | 0 | 0 |
+| [Orange Pi Win Plus](boards/orange-pi/allwinner-a64/orange-pi-win-plus--10ca6abb/README.md) | Allwinner A64 | 0 | 0 |
+| [Orange Pi Zero](boards/orange-pi/allwinner-h2/orange-pi-zero--8eea9f8b/README.md) | Allwinner H2+ | 0 | 0 |
+| [Orange Pi Zero 2](boards/orange-pi/allwinner-h616/orange-pi-zero-2--322ce2e4/README.md) | Allwinner H616 | 0 | 0 |
 | [Orange Pi Zero 2W](boards/orange-pi/other-sbc/orange-pi-zero-2w--c6c88a8c/README.md) | Other SBC | 3 | 1 |
 | [Orange Pi Zero 3](boards/orange-pi/other-sbc/orange-pi-zero-3--d51c2b51/README.md) | Other SBC | 3 | 1 |
+| [Orange Pi Zero 3W](boards/orange-pi/allwinner-a733/orange-pi-zero-3w--cae1f195/README.md) | Allwinner A733 | 0 | 0 |
+| [Orange Pi Zero 4](boards/orange-pi/allwinner-a733/orange-pi-zero-4--bef93d1a/README.md) | Allwinner A733 | 0 | 0 |
 
 ## PJRC
 
@@ -1514,6 +1614,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Tiny 2040](boards/pimoroni/rp2040/tiny-2040--fd7f2dcd/README.md) | RP2040 | 1 | 1 |
 | [Tiny 2350](boards/pimoroni/rp2350/tiny-2350--9dac0e09/README.md) | RP2350 | 3 | 2 |
 | [Tiny FX](boards/pimoroni/rp2040/tiny-fx--e304160f/README.md) | RP2040 | 3 | 2 |
+
+## Pololu
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [A-Star 32U4 Micro](boards/pololu/atmega32u4/a-star-32u4-micro--7a69f36b/README.md) | ATmega32U4 | 0 | 0 |
+| [A-Star 32U4 Mini](boards/pololu/atmega32u4/a-star-32u4-mini--487dcd66/README.md) | ATmega32U4 | 0 | 0 |
+| [A-Star 32U4 Prime](boards/pololu/atmega32u4/a-star-32u4-prime--d5a63415/README.md) | ATmega32U4 | 0 | 0 |
 
 ## QDtech
 
@@ -1586,7 +1694,11 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Dragon Q8B](boards/radxa/other-sbc/dragon-q8b--ab41844b/README.md) | Other SBC | 1 | 0 |
 | [E24C](boards/radxa/other-sbc/e24c--dfaa6ec4/README.md) | Other SBC | 1 | 0 |
 | [Orion O6](boards/radxa/other-sbc/orion-o6--3546eab4/README.md) | Other SBC | 3 | 1 |
+| [Radxa X2L](boards/radxa/intel-celeron-j4125-rp2040/radxa-x2l--f62fd098/README.md) | Intel Celeron J4125 / RP2040 | 0 | 0 |
+| [Radxa X4](boards/radxa/intel-n100-rp2040/radxa-x4--50fd7a23/README.md) | Intel N100 / RP2040 | 0 | 0 |
 | [ROCK 4D](boards/radxa/other-sbc/rock-4d--c747ecd7/README.md) | Other SBC | 1 | 0 |
+| [ROCK 5B](boards/radxa/rockchip-rk3588/rock-5b--f51cf390/README.md) | Rockchip RK3588 | 0 | 0 |
+| [ROCK 5B+](boards/radxa/rockchip-rk3588/rock-5b--8bd044ca/README.md) | Rockchip RK3588 | 0 | 0 |
 | [TACO carrier](boards/radxa/other-sbc/taco-carrier--8b1860e6/README.md) | Other SBC | 1 | 1 |
 | [X5](boards/radxa/intel-n150-rp2350a/x5--2109d2f9/README.md) | Intel N150 + RP2350A | 1 | 0 |
 
@@ -1601,8 +1713,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Model B revisions and 40-pin header comparison](boards/raspberry-pi/raspberry-pi-sbc/model-b-revisions-and-40-pin-header-comparison--5de289de/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi 4 Model B](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-4-model-b--2342eb10/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi Pico](boards/raspberry-pi/rp2040/raspberry-pi-pico--711245b2/README.md) | RP2040 | 6 | 4 |
-| [Raspberry Pi Pico 2](boards/raspberry-pi/rp2350/raspberry-pi-pico-2--ddbf973e/README.md) | RP2350 | 2 | 2 |
-| [Raspberry Pi Pico 2 W](boards/raspberry-pi/rp2350/raspberry-pi-pico-2-w--b350130d/README.md) | RP2350 | 3 | 3 |
+| [Raspberry Pi Pico 2](boards/raspberry-pi/rp2350/raspberry-pi-pico-2--ddbf973e/README.md) | RP2350 | 3 | 3 |
+| [Raspberry Pi Pico 2 W](boards/raspberry-pi/rp2350/raspberry-pi-pico-2-w--b350130d/README.md) | RP2350 | 4 | 4 |
 | [Raspberry Pi Pico H](boards/raspberry-pi/rp2040/raspberry-pi-pico-h--0bb33551/README.md) | RP2040 | 1 | 1 |
 | [Raspberry Pi Pico W](boards/raspberry-pi/rp2040/raspberry-pi-pico-w--81c54c66/README.md) | RP2040 | 4 | 3 |
 | [Raspberry Pi Zero 2 W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-2-w--1d6cce41/README.md) | Raspberry Pi SBC | 1 | 1 |
@@ -1611,6 +1723,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [EK-RA6M5 v1](boards/renesas/renesas-ra6m5/ek-ra6m5-v1--0754f511/README.md) | Renesas RA6M5 | 0 | 0 |
 | [EK-RA8P1 v1](boards/renesas/ra8p1/ek-ra8p1-v1--3fcdf426/README.md) | RA8P1 | 7 | 1 |
 
 ## RockBase IoT / NMTech
@@ -1619,6 +1732,30 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [NM-CYD-C5](boards/rockbase-iot-nmtech/esp32-c5/nm-cyd-c5--45822b76/README.md) | ESP32-C5 | 4 | 1 |
 | [NM-RF-HAT](boards/rockbase-iot-nmtech/host-controlled-rf-accessory/nm-rf-hat--2c0a9aa7/README.md) | Host-controlled RF accessory | 6 | 1 |
+
+## STMicroelectronics
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [NUCLEO-F030R8](boards/stmicroelectronics/stm32f030r8/nucleo-f030r8--04742117/README.md) | STM32F030R8 | 0 | 0 |
+| [NUCLEO-F070RB](boards/stmicroelectronics/stm32f070rb/nucleo-f070rb--3a56c792/README.md) | STM32F070RB | 0 | 0 |
+| [NUCLEO-F072RB](boards/stmicroelectronics/stm32f072rb/nucleo-f072rb--17e73f09/README.md) | STM32F072RB | 0 | 0 |
+| [NUCLEO-F091RC](boards/stmicroelectronics/stm32f091rc/nucleo-f091rc--51e4f03d/README.md) | STM32F091RC | 0 | 0 |
+| [NUCLEO-F103RB](boards/stmicroelectronics/stm32f103rb/nucleo-f103rb--ca793a9e/README.md) | STM32F103RB | 0 | 0 |
+| [NUCLEO-F302R8](boards/stmicroelectronics/stm32f302r8/nucleo-f302r8--3dcc7a28/README.md) | STM32F302R8 | 0 | 0 |
+| [NUCLEO-F303RE](boards/stmicroelectronics/stm32f303re/nucleo-f303re--3ecb8aa3/README.md) | STM32F303RE | 0 | 0 |
+| [NUCLEO-F334R8](boards/stmicroelectronics/stm32f334r8/nucleo-f334r8--d5268aa8/README.md) | STM32F334R8 | 0 | 0 |
+| [NUCLEO-F401RE](boards/stmicroelectronics/stm32f401re/nucleo-f401re--29ecb48b/README.md) | STM32F401RE | 0 | 0 |
+| [NUCLEO-F410RB](boards/stmicroelectronics/stm32f410rb/nucleo-f410rb--abefa10f/README.md) | STM32F410RB | 0 | 0 |
+| [NUCLEO-F411RE](boards/stmicroelectronics/stm32f411re/nucleo-f411re--8fd295be/README.md) | STM32F411RE | 0 | 0 |
+| [NUCLEO-F446RE](boards/stmicroelectronics/stm32f446re/nucleo-f446re--1582f84e/README.md) | STM32F446RE | 0 | 0 |
+| [NUCLEO-G070RB](boards/stmicroelectronics/stm32g070rb/nucleo-g070rb--70a24239/README.md) | STM32G070RB | 0 | 0 |
+| [NUCLEO-L010RB](boards/stmicroelectronics/stm32l010rb/nucleo-l010rb--16208d17/README.md) | STM32L010RB | 0 | 0 |
+| [NUCLEO-L053R8](boards/stmicroelectronics/stm32l053r8/nucleo-l053r8--0bd02b14/README.md) | STM32L053R8 | 0 | 0 |
+| [NUCLEO-L073RZ](boards/stmicroelectronics/stm32l073rz/nucleo-l073rz--949c51c7/README.md) | STM32L073RZ | 0 | 0 |
+| [NUCLEO-L152RE](boards/stmicroelectronics/stm32l152re/nucleo-l152re--e4329c1c/README.md) | STM32L152RE | 0 | 0 |
+| [NUCLEO-L452RE](boards/stmicroelectronics/stm32l452re/nucleo-l452re--f39b3a4c/README.md) | STM32L452RE | 0 | 0 |
+| [NUCLEO-L476RG](boards/stmicroelectronics/stm32l476rg/nucleo-l476rg--4d900f8c/README.md) | STM32L476RG | 0 | 0 |
 
 ## Seeed Studio
 
@@ -1666,7 +1803,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BeagleBone Blue](boards/seeed-studio/source-collection/beaglebone-blue--91808540/README.md) | Source collection | 1 | 0 |
 | [BeagleBone Green](boards/seeed-studio/source-collection/beaglebone-green--df818fea/README.md) | Source collection | 9 | 0 |
 | [BeagleBone Green Eco](boards/seeed-studio/source-collection/beaglebone-green-eco--bb485c03/README.md) | Source collection | 10 | 0 |
-| [BeagleBone Green Gateway](boards/seeed-studio/source-collection/beaglebone-green-gateway--5d5aa1eb/README.md) | Source collection | 2 | 0 |
+| [BeagleBone Green Gateway](boards/seeed-studio/source-collection/beaglebone-green-gateway--5d5aa1eb/README.md) | AM3358 | 8 | 6 |
 | [BeagleBone Green HDMI Cape](boards/seeed-studio/source-collection/beaglebone-green-hdmi-cape--3a445da6/README.md) | Source collection | 1 | 0 |
 | [BeagleBone Green Wireless](boards/seeed-studio/other-sbc/beaglebone-green-wireless--6def8876/README.md) | Other SBC | 14 | 1 |
 | [Bees Shield](boards/seeed-studio/source-collection/bees-shield--86d5d245/README.md) | Source collection | 1 | 0 |
@@ -1826,7 +1963,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [reComputer J1020 V2](boards/seeed-studio/source-collection/recomputer-j1020-v2--a11cd5e0/README.md) | Source collection | 3 | 0 |
 | [reComputer J2011](boards/seeed-studio/source-collection/recomputer-j2011--6a4b7433/README.md) | Source collection | 3 | 0 |
 | [reComputer J3010](boards/seeed-studio/source-collection/recomputer-j3010--97843970/README.md) | Source collection | 3 | 0 |
-| [reComputer J4012](boards/seeed-studio/source-collection/recomputer-j4012--7a5e3636/README.md) | Source collection | 1 | 0 |
+| [reComputer J4012](boards/seeed-studio/source-collection/recomputer-j4012--7a5e3636/README.md) | NVIDIA Jetson Orin NX | 1 | 0 |
 | [reComputer Jetson Series](boards/seeed-studio/source-collection/recomputer-jetson-series--64dbc160/README.md) | Source collection | 3 | 0 |
 | [reComputer Mini J3010](boards/seeed-studio/source-collection/recomputer-mini-j3010--d90fead8/README.md) | Source collection | 9 | 0 |
 | [reComputer Mini J3011](boards/seeed-studio/source-collection/recomputer-mini-j3011--cf5ac28c/README.md) | Source collection | 2 | 0 |
@@ -2102,6 +2239,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [EFM32 Zero Gecko Starter Kit / EFM32ZG-STK3200](boards/silicon-labs/efm32zg222f32/efm32-zero-gecko-starter-kit-efm32zg-stk3200--310620c3/README.md) | EFM32ZG222F32 | 5 | 1 |
+| [EFR32xG28 Explorer Kit (xG28-EK2705A)](boards/silicon-labs/efr32zg28/efr32xg28-explorer-kit-xg28-ek2705a--15d1bdc8/README.md) | EFR32ZG28 | 0 | 0 |
 
 ## Sipeed
 
@@ -2116,6 +2254,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [ETH01 EVO](boards/smart-panlee/esp32-c3-wt32c3-s5-module/eth01-evo--419fa0b1/README.md) | ESP32-C3 (WT32C3-S5 module) | 0 | 0 |
 | [ZX154-S2MI1](boards/smart-panlee/esp32-s2-solo-u/zx154-s2mi1--885c6df1/README.md) | ESP32-S2-SOLO-U | 0 | 0 |
 | [ZX1D54NE05S-2424](boards/smart-panlee/esp32-s2-solo-u/zx1d54ne05s-2424--2b81a325/README.md) | ESP32-S2-SOLO-U | 0 | 0 |
 | [ZX1D54NE06S-U-2424](boards/smart-panlee/esp32-c3/zx1d54ne06s-u-2424--1e825fab/README.md) | ESP32-C3 | 0 | 0 |
@@ -2179,6 +2318,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Arduino Pro Mini 328 - 5V 16MHz](boards/sparkfun/atmega328p/arduino-pro-mini-328---5v-16mhz--8dd35936/README.md) | ATmega328P | 2 | 1 |
 | [Artemis Development Kit](boards/sparkfun/apollo3/artemis-development-kit--d0ebc4a8/README.md) | Apollo3 | 2 | 1 |
 | [Artemis Module – Engineering Version (WRL-15376)](boards/sparkfun/ambiq-apollo3-blue/artemis-module-engineering-version-wrl-15376--2718c642/README.md) | Ambiq Apollo3 Blue | 1 | 1 |
+| [Artemis Thing Plus (WRL-15574)](boards/sparkfun/ambiq-apollo3-blue/artemis-thing-plus-wrl-15574--e3df720e/README.md) | Ambiq Apollo3 Blue | 1 | 1 |
 | [AzureWave Thing Plus AW-CU488](boards/sparkfun/rtl8721dm/azurewave-thing-plus-aw-cu488--ce8c7dd1/README.md) | RTL8721DM | 2 | 1 |
 | [BlackBoard Artemis](boards/sparkfun/apollo3/blackboard-artemis--3a3b8a7a/README.md) | Apollo3 | 2 | 1 |
 | [BlueSMiRF v2](boards/sparkfun/esp32/bluesmirf-v2--9287d8aa/README.md) | ESP32 | 4 | 4 |
@@ -2246,6 +2386,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [CycloMod](boards/steiert-solutions/rp2350-cyclone-10-lp/cyclomod--c01e7a99/README.md) | RP2350 / Cyclone 10 LP | 2 | 0 |
 
+## StudioLab
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Pico Expander (Pico 2 W carrier)](boards/studiolab/raspberry-pi-pico-2-w-host-rp2350/pico-expander-pico-2-w-carrier--dc856a14/README.md) | Raspberry Pi Pico 2 W host (RP2350) | 0 | 0 |
+
 ## Sunton
 
 | Board / device | Processor / family | References | Pinout images |
@@ -2291,6 +2437,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LP-CC2651P3 LaunchPad](boards/texas-instruments/cc2651p3/lp-cc2651p3-launchpad--8f96e563/README.md) | CC2651P3 | 2 | 1 |
 | [LP-CC2651R3SIPA LaunchPad](boards/texas-instruments/cc2651r3sipa/lp-cc2651r3sipa-launchpad--e96ee860/README.md) | CC2651R3SIPA | 2 | 1 |
 | [LP-EM-CC2341R10 LaunchPad](boards/texas-instruments/cc2341r10/lp-em-cc2341r10-launchpad--a8711681/README.md) | CC2341R10 | 0 | 0 |
+| [MSPM0G3507 LaunchPad (LP-MSPM0G3507)](boards/texas-instruments/mspm0g3507/mspm0g3507-launchpad-lp-mspm0g3507--24075abb/README.md) | MSPM0G3507 | 0 | 0 |
+
+## Turkish Technology Team Foundation
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Deneyap Kart](boards/turkish-technology-team-foundation/esp32-original/deneyap-kart--1c08d07b/README.md) | ESP32 original | 0 | 0 |
+| [Deneyap Kart 1A](boards/turkish-technology-team-foundation/esp32-original/deneyap-kart-1a--563b546b/README.md) | ESP32 original | 0 | 0 |
+| [Deneyap Kart 1A v2](boards/turkish-technology-team-foundation/esp32-s3/deneyap-kart-1a-v2--5b915fbe/README.md) | ESP32-S3 | 0 | 0 |
+| [Deneyap Kart G](boards/turkish-technology-team-foundation/esp32-c3/deneyap-kart-g--3e1983c4/README.md) | ESP32-C3 | 0 | 0 |
+| [Deneyap Kart v2](boards/turkish-technology-team-foundation/esp32-s3/deneyap-kart-v2--9946da8b/README.md) | ESP32-S3 | 0 | 0 |
+| [Deneyap Mini](boards/turkish-technology-team-foundation/esp32-s2/deneyap-mini--3279d2f0/README.md) | ESP32-S2 | 0 | 0 |
+| [Deneyap Mini v2](boards/turkish-technology-team-foundation/esp32-s2/deneyap-mini-v2--a6ea0b67/README.md) | ESP32-S2 | 0 | 0 |
 
 ## Unattributed chip reference
 
@@ -2332,6 +2491,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [W232N serial-to-Ethernet module](boards/wiznet/w55rp20/w232n-serial-to-ethernet-module--e5e593e2/README.md) | W55RP20 | 0 | 0 |
 | [W5100S-EVB-Pico](boards/wiznet/rp2040/w5100s-evb-pico--6fb9600a/README.md) | RP2040 | 2 | 2 |
 | [W5100S-EVB-Pico2](boards/wiznet/rp2350/w5100s-evb-pico2--a7d9e549/README.md) | RP2350 | 1 | 1 |
 | [W5500-EVB-Pico](boards/wiznet/rp2040/w5500-evb-pico--3d5e6b50/README.md) | RP2040 | 1 | 1 |

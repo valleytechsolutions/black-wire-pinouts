@@ -91,7 +91,7 @@ adafruit-esp32-metro-esp32-s3,Metro ESP32-S3,Adafruit,board,pinout-source,1,,0,0
 adafruit-esp32-qt-py-esp32-c3,QT Py ESP32-C3,Adafruit,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 adafruit-esp32-qt-py-esp32-s3,QT Py ESP32-S3,Adafruit,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 adafruit-esp32-qualia-esp32-s3-for-ttl-rgb-666-displays,Qualia ESP32-S3 for TTL RGB-666 Displays,Adafruit,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-ai-thinker-esp32-ai-thinker-esp32-cam,Ai Thinker ESP32-CAM,Ai-Thinker,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+ai-thinker-esp32-ai-thinker-esp32-cam,Ai Thinker ESP32-CAM,Ai-Thinker,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 ai-thinker-esp32-esp-c3-32s,ESP-C3-32S,Ai-Thinker,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 ai-thinker-esp32-esp-c3-32s-2m,ESP-C3-32S (2M),Ai-Thinker,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 ai-thinker-esp32-nodemcu-esp-12k,NodeMCU ESP-12K,Ai-Thinker,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -99,11 +99,11 @@ arduino-esp32-nano-esp32,Nano ESP32,Arduino,board,pinout-source,8,,0,0,0,False,I
 arduino-esp32-nano-esp32-with-inverted-status-led,Nano ESP32 with inverted Status LED,Arduino,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 atmegazero-esp32-esp32-s2,ATMegaZero ESP32-S2,ATMegaZero,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 autosport-labs-esp32-esp32-can-x2,Autosport Labs ESP32-CAN-X2,Autosport Labs,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-esp32-bpi-bit,BPI-Bit,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-esp32-bpi-bit,BPI-Bit,Banana Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-esp32-bpi-bit-s2,BPI-Bit-S2,Banana Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-esp32-bpi-centi-s3,BPI-Centi-S3,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-esp32-bpi-leaf-s3,BPI-Leaf-S3,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-esp32-bpi-picow-s3,BPI-PicoW-S3,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-esp32-bpi-centi-s3,BPI-Centi-S3,Banana Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-esp32-bpi-leaf-s3,BPI-Leaf-S3,Banana Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-esp32-bpi-picow-s3,BPI-PicoW-S3,Banana Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 brainboardz-inc-esp32-brainboardz-neuron,BrainBoardz Neuron,BrainBoardz Inc.,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 cezerio-esp32-dev-esp32c6,cezerio dev ESP32C6,cezerio,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 cezerio-esp32-mini-dev-esp32c6,cezerio mini dev ESP32C6,cezerio,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -209,8 +209,8 @@ espressif-esp32-esp8684-devkitm-1,ESP8684-DEVKITM-1,Espressif,board,pinout-sourc
 espressif-esp32-esp8684-devkitm-1-v1-1,ESP8684-DEVKITM-1 v1.1,Espressif,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 espressif-esp32-saola-1-w-wroom,Saola 1 w/WROOM,Espressif,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 espressif-esp32-saola-1-w-wrover,Saola 1 w/WROVER,Espressif,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-fablab-barcelona-esp32-barduino,Barduino,Fablab Barcelona,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-flipper-zero-esp32-wifi-dev,Flipper Zero WiFi Dev,Flipper Zero,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+fablab-barcelona-esp32-barduino,Barduino,Fablab Barcelona,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+flipper-zero-esp32-wifi-dev,Flipper Zero WiFi Dev,Flipper Zero,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 franzininho-esp32-wifi-wroom,Franzininho WiFi Wroom,Franzininho,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 franzininho-esp32-wifi-wrover,Franzininho WiFi Wrover,Franzininho,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 freenove-esp32-esp32-wroom-board,ESP32 WROOM Board,Freenove,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -369,12 +369,12 @@ lilygo-esp32-ttgo-t-oi-plus,TTGO T-OI Plus,LILYGO,board,missing,0,,0,0,0,False,P
 lilygo-esp32-ttgo-t8-esp32-s2,TTGO T8 ESP32-S2,LILYGO,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 lilygo-esp32-ttgo-t8-esp32-s2-st7789,TTGO T8 ESP32-S2 ST7789,LILYGO,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 lilygo-esp32-ttgo-t8-esp32-s2-wroom,TTGO T8 ESP32-S2-WROOM,LILYGO,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-lilygo-esp32-ttgo-t8-v1-7-esp32,TTGO T8 V1.7 ESP32,LILYGO,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+lilygo-esp32-ttgo-t8-v1-7-esp32,TTGO T8 V1.7 ESP32,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 lolin-esp32-d1-mini,D1 MINI,LOLIN,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 lolin-esp32-d1-mini-lite,D1 MINI LITE,LOLIN,board,functions-only,0,,0,1,16,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 lolin-esp32-d1-mini-pro,D1 MINI PRO,LOLIN,board,functions-only,0,,0,1,16,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 luatos-esp32-core-esp32c3,Luatos Core ESP32C3,Luatos,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-luatos-esp32-esp32-c3-core-board-ch343-usb-uart,Luatos ESP32-C3 Core Board – CH343 USB UART,Luatos,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+luatos-esp32-esp32-c3-core-board-ch343-usb-uart,Luatos ESP32-C3 Core Board – CH343 USB UART,Luatos,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-atom-echo-smart-speaker,ATOM Echo Smart Speaker,M5Stack,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-atom-lite-esp32-iot,ATOM Lite ESP32 IoT,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-atom-matrix-esp32,ATOM Matrix ESP32,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -421,7 +421,7 @@ maker-go-esp32-esp32c6-supermini,Maker Go ESP32C6 Supermini,Maker Go,board,pinou
 makerfabs-esp32-matouch-esp32-s3-parallel-tft-with-touch-7,MaTouch ESP32-S3 Parallel TFT with Touch 7“,Makerfabs,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 makerm0-esp32-magiclick-s3,MagiClick S3,MakerM0,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 microdev-esp32-microc3,MicroDev microC3,MicroDev,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-microdev-esp32-micros2,MicroDev microS2,MicroDev,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+microdev-esp32-micros2,MicroDev microS2,MicroDev,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 mixly-esp32-mixgo-ce-serial,MixGo CE Serial,Mixly,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 mixly-esp32-mixgo-ce-udisk,MixGo CE UDisk,Mixly,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 morpheans-esp32-morphesp-240,MorphESP 240,Morpheans,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -431,7 +431,7 @@ nhb-systems-esp32-jl401-s3-4mb-flash-2mb-psram,NHB Systems JL401-S3 4MB Flash 2M
 nodemcu-esp32-devkit-0-9,NodeMCU DevKit 0.9,NodeMCU,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 nodemcu-esp32-devkit-1-0,NodeMCU DevKit 1.0,NodeMCU,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 nodemcu-esp32-esp32-c2,NodeMCU ESP32-C2,NodeMCU,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-nologo-esp32-esp32-do,ESP32 Do,Nologo,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+nologo-esp32-esp32-do,ESP32 Do,Nologo,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 nologo-esp32-esp32-c3-1-28tft,ESP32-C3 1.28TFT,Nologo,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 nologo-esp32-esp32-c3-supermini,ESP32-C3 SuperMini,Nologo,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 nologo-esp32-esp32-c6-hxb,ESP32-C6 HXB,Nologo,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -500,12 +500,12 @@ sunton-esp32-esp32-8048s070,Sunton ESP32-8048S070,Sunton,board,missing,0,,0,0,0,
 targett-esp32-esp32-s2-module-clip-wroom,Targett ESP32-S2 Module Clip (WROOM),Targett,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 targett-esp32-esp32-s2-module-clip-wrover,Targett ESP32-S2 Module Clip (WROVER),Targett,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 thingpulse-esp32-pendrive-s3,ThingPulse Pendrive S3,ThingPulse,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-kart,Deneyap Kart,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-kart-1a,Deneyap Kart 1A,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-kart-1a-v2,Deneyap Kart 1A v2,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-kart-g,Deneyap Kart G,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-mini,Deneyap Mini,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-turkish-technology-team-foundation-esp32-deneyap-mini-v2,Deneyap Mini v2,Turkish Technology Team Foundation,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-kart,Deneyap Kart,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-kart-1a,Deneyap Kart 1A,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-kart-1a-v2,Deneyap Kart 1A v2,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-kart-g,Deneyap Kart G,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-mini,Deneyap Mini,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-mini-v2,Deneyap Mini v2,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 unexpected-maker-esp32-edges3d,EdgeS3D,Unexpected Maker,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 unexpected-maker-esp32-feathers3,FeatherS3,Unexpected Maker,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 unexpected-maker-esp32-feathers3-ufl,FeatherS3 uFL,Unexpected Maker,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -832,7 +832,7 @@ waveshare-expansion-ups-power-module-c,UPS Power Module (C),Waveshare,board,pino
 arduino-gpio-device-alvik,Alvik,Arduino,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 arduino-gpio-device-nesso-n1,Nesso N1,Arduino,board,pinout-source,12,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 arduino-gpio-device-stella,Stella,Arduino,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-dangerous-prototypes-gpio-device-bus-pirate-v3,Bus Pirate v3,Dangerous Prototypes,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+dangerous-prototypes-gpio-device-bus-pirate-v3,Bus Pirate v3,Dangerous Prototypes,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 flipper-devices-gpio-device-flipper-zero,Flipper Zero,Flipper Devices,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 high-code-gpio-device-high-boy-production-version,High Boy V2_03,High Code,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 high-code-gpio-device-high-boy-rev-2-2-mvp,High Boy REV 2.2 MVP,High Code,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1154,31 +1154,31 @@ sipeed-other-maix-bit-aiot-developer-kit,Maix Bit AIoT Developer Kit,Sipeed,boar
 sipeed-other-maix-go-aiot-developer-kit,Maix Go AIoT Developer Kit,Sipeed,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 sparkfun-other-arduino-pro-mini-328-3-3v-8mhz,Arduino Pro Mini 328 - 3.3V 8MHz,SparkFun,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 sparkfun-other-arduino-pro-mini-328-5v-16mhz,Arduino Pro Mini 328 - 5V 16MHz,SparkFun,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f030r8,NUCLEO-F030R8,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f030r8,NUCLEO-F030R8,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f031k6,NUCLEO-F031K6,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f042k6,NUCLEO-F042K6,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f070rb,NUCLEO-F070RB,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f072rb,NUCLEO-F072RB,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f091rc,NUCLEO-F091RC,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f103rb,NUCLEO-F103RB,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f070rb,NUCLEO-F070RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f072rb,NUCLEO-F072RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f091rc,NUCLEO-F091RC,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f103rb,NUCLEO-F103RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f207zg,NUCLEO-F207ZG,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f302r8,NUCLEO-F302R8,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f302r8,NUCLEO-F302R8,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f303k8,NUCLEO-F303K8,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f303re,NUCLEO-F303RE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f303re,NUCLEO-F303RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f303ze,NUCLEO-F303ZE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f334r8,NUCLEO-F334R8,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f401re,NUCLEO-F401RE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f410rb,NUCLEO-F410RB,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f411re,NUCLEO-F411RE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f334r8,NUCLEO-F334R8,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f401re,NUCLEO-F401RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f410rb,NUCLEO-F410RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f411re,NUCLEO-F411RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f429zi,NUCLEO-F429ZI,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-f446re,NUCLEO-F446RE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-f446re,NUCLEO-F446RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f446ze,NUCLEO-F446ZE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f746zg,NUCLEO-F746ZG,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-nucleo-f767zi,NUCLEO-F767ZI,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-l053r8,NUCLEO-L053R8,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-l073rz,NUCLEO-L073RZ,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-l152re,NUCLEO-L152RE,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-stmicroelectronics-other-nucleo-l476rg,NUCLEO-L476RG,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-l053r8,NUCLEO-L053R8,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-l073rz,NUCLEO-L073RZ,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-l152re,NUCLEO-L152RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-other-nucleo-l476rg,NUCLEO-L476RG,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-stm32f072b-disco,STM32F072B-DISCO,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-stm32f0discovery,STM32F0DISCOVERY,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 stmicroelectronics-other-stm32f3discovery,STM32F3DISCOVERY,STMicroelectronics,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1391,18 +1391,18 @@ m5stack-other-sbc-coremp135,CoreMP135,M5Stack,board,reference-only,0,,0,0,0,Fals
 m5stack-other-sbc-llm630-compute-kit,LLM630 Compute Kit,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 milk-v-other-sbc-duo,Duo,Milk-V,board,pinout-source,5,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 milk-v-other-sbc-duo-256m,Duo 256M,Milk-V,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-milk-v-other-sbc-duo-module-01-evb,Duo Module 01 EVB,Milk-V,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-other-sbc-duo-module-01-evb,Duo Module 01 EVB,Milk-V,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 milk-v-other-sbc-duo-s,Duo S,Milk-V,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 milk-v-other-sbc-duo-s-v1-1,Duo S v1.1,Milk-V,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-2g-iot,Orange Pi 2G-IoT,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-3,Orange Pi 3,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-3-lts,Orange Pi 3 LTS,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-3,Orange Pi 3,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-3-lts,Orange Pi 3 LTS,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-3g-iot-a,Orange Pi 3G- IoT -A,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-3g-iot-b,Orange Pi 3G- IoT -B,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-4,Orange Pi 4,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-4,Orange Pi 4,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-4-lts,Orange Pi 4 LTS,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-4a,Orange Pi 4A,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-4b,Orange Pi 4B,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-4b,Orange Pi 4B,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-4g-iot,Orange Pi 4G- IoT,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-5,Orange Pi 5,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-5-plus,Orange Pi 5 Plus,Orange Pi,board,pinout-source,5,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -1412,23 +1412,23 @@ orange-pi-other-sbc-cm4,Orange Pi CM4,Orange Pi,board,missing,0,,0,0,0,False,Phy
 orange-pi-other-sbc-cm4-with-expansion-board,Orange Pi CM4 with expansion board,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-i96,Orange Pi i96,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-lite,Orange Pi Lite,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-lite-2,Orange Pi Lite 2,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-one,Orange Pi One,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-one-plus,Orange Pi One Plus,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-pc,Orange Pi PC,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-lite-2,Orange Pi Lite 2,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-one,Orange Pi One,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-one-plus,Orange Pi One Plus,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-pc,Orange Pi PC,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-pc-2,Orange Pi PC 2,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-pc-plus,Orange Pi PC Plus,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-plus-2e,Orange Pi Plus 2E,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-prime,Orange Pi Prime,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-pc-plus,Orange Pi PC Plus,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-plus-2e,Orange Pi Plus 2E,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-prime,Orange Pi Prime,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-r1,Orange Pi R1,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-r1-plus,Orange Pi R1 Plus,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-r1-plus-lts,Orange Pi R1 Plus LTS,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-r1-plus-lts,Orange Pi R1 Plus LTS,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-r1-plus-lts-with-metal-case,Orange Pi R1 Plus LTS（With Metal Case）,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-rk3399,Orange Pi RK3399,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-rv2,Orange Pi RV2,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-win-plus,Orange Pi Win Plus,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-zero,Orange Pi Zero,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-zero-2,Orange Pi Zero 2,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-win-plus,Orange Pi Win Plus,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-zero,Orange Pi Zero,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-zero-2,Orange Pi Zero 2,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-zero-2w,Orange Pi Zero 2W,Orange Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-zero-3,Orange Pi Zero 3,Orange Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-zero-lts,Orange Pi Zero LTS,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1482,13 +1482,13 @@ adafruit-rp2040-metro-rp2040,Metro RP2040,Adafruit,board,pinout-source,1,,0,0,0,
 adafruit-rp2040-qt-py-rp2040,QT Py RP2040,Adafruit,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 adafruit-rp2040-trinkey-qt2040,Trinkey QT2040,Adafruit,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 arduino-rp2040-nano-rp2040-connect,Nano RP2040 Connect,Arduino,board,pinout-source,6,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-rp2040-bpi-pico-2040,BPI-Pico-2040,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-rp2040-bpi-pico-2040,BPI-Pico-2040,Banana Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 benjamin-shockley-rp2040-figpi,FigPi,Benjamin Shockley,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 boardsource-rp2040-blok,Blok,Boardsource,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 brad-n-lane-studio-rp2040-explorer-badge-rp2040,Bradán Lane STUDIO Explorer Badge RP2040,Bradán Lane STUDIO,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 breadstick-innovations-rp2040-raspberry-breadstick,Raspberry Breadstick,Breadstick Innovations,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-cytron-technologies-rp2040-edu-pico-for-pico-w,EDU PICO for Pico W,Cytron Technologies,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-cytron-technologies-rp2040-maker-nano-rp2040,Maker Nano RP2040,Cytron Technologies,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+cytron-technologies-rp2040-edu-pico-for-pico-w,EDU PICO for Pico W,Cytron Technologies,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+cytron-technologies-rp2040-maker-nano-rp2040,Maker Nano RP2040,Cytron Technologies,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 cytron-technologies-rp2040-maker-pi-rp2040,Maker Pi RP2040,Cytron Technologies,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 cytron-technologies-rp2040-maker-uno-rp2040,Maker UNO RP2040,Cytron Technologies,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 datanoisetv-rp2040-picoadk-audio-development-kit,PicoADK - Audio Development Kit,DatanoiseTV,board,pinout-source,1,1,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -1614,7 +1614,7 @@ adafruit-rp2350-feather-rp2350,Feather RP2350,Adafruit,board,pinout-source,1,,0,
 adafruit-rp2350-feather-rp2350-adalogger,Feather RP2350 Adalogger,Adafruit,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 adafruit-rp2350-fruit-jam-mini-rp2350-computer,Fruit Jam - Mini RP2350 Computer,Adafruit,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 adafruit-rp2350-metro-rp2350,Metro RP2350,Adafruit,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-cytron-technologies-rp2350-edu-pico-2-for-pico-2-w,EDU PICO 2 for Pico 2 W,Cytron Technologies,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+cytron-technologies-rp2350-edu-pico-2-for-pico-2-w,EDU PICO 2 for Pico 2 W,Cytron Technologies,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 cytron-technologies-rp2350-iriv-io-controller-rp2350,IRIV IO Controller (RP2350),Cytron Technologies,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 cytron-technologies-rp2350-motion-2350-pro,Motion 2350 Pro,Cytron Technologies,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 datanoise-rp2350-picoadk-v2-audio-development-kit,PicoADK v2 - Audio Development Kit,Datanoise,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1636,8 +1636,8 @@ pimoroni-rp2350-explorer-rp2350,Pimoroni Explorer (RP2350),Pimoroni,board,missin
 pimoroni-rp2350-plasma-2350,Plasma 2350,Pimoroni,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 pimoroni-rp2350-plasma-2350-w,Plasma 2350 W,Pimoroni,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 pimoroni-rp2350-tiny-2350,Tiny 2350,Pimoroni,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-raspberry-pi-rp2350-pico-2,Raspberry Pi Pico 2,Raspberry Pi,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-raspberry-pi-rp2350-pico-2-w,Raspberry Pi Pico 2 W,Raspberry Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-rp2350-pico-2,Raspberry Pi Pico 2,Raspberry Pi,board,pinout-source,3,1,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-rp2350-pico-2-w,Raspberry Pi Pico 2 W,Raspberry Pi,board,pinout-source,4,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 seeed-studio-rp2350-xiao-rp2350,XIAO RP2350,Seeed Studio,board,pinout-source,3,,0,1,14,False,Independent all-connector completeness review; Revision match and electrical limits
 solder-party-rp2350-rp2350-stamp,RP2350 STAMP,Solder Party,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 solder-party-rp2350-rp2350-stamp-xl,RP2350 STAMP XL,Solder Party,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -2137,7 +2137,7 @@ source-board-c4aab704827e8fa8e6,XBee Shield V2.0,Seeed Studio,board,reference-on
 source-board-b98860e81260dea498,BeagleBone Blue,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-be7cc52b09843da466,BeagleBone Green,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-1b9fbe6e6c74c97b22,BeagleBone Green Eco,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-92925ce4377c66f0c9,BeagleBone Green Gateway,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-92925ce4377c66f0c9,BeagleBone Green Gateway,Seeed Studio,board,pinout-source,6,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-d39ab40c96b76009aa,BeagleBone Green HDMI Cape,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-75e0efa418d0aa3d8a,Motor Bridge Cape V1.0,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-3fda0d79435e5e6385,reTerminal D1001,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -2259,7 +2259,7 @@ source-board-475453a94502db1013,reComputer J1020 V1,Seeed Studio,board,reference
 source-board-1aac133918fc097d3f,reComputer J1020 V2,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-158f8749acec6e9ad7,reComputer J2011,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-234003088cbdf81859,reComputer J3010,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-1a27b9220305d01d61,reComputer J4012,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-1a27b9220305d01d61,reComputer J4012,Seeed Studio,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 source-board-8d737c6cb5d66d4f70,reComputer Jetson Series,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-e9d9af7d1114221e3e,reComputer Mini J3010,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-5fbb170630fc19a33d,reComputer Mini J3011,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -2878,6 +2878,48 @@ seeed-studio-xiao-robot-board-v1-0,XIAO Robot Board V1.0,Seeed Studio,board,refe
 lilygo-t-eth-elite-lora-shield,T-ETH Elite LoRa Shield,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 lilygo-t-eth-elite-lte-shield,T-ETH Elite LTE Shield,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 lilygo-t-eth-elite-gateway-shield,T-ETH Elite Gateway Shield,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+2231puppy-e-fidget-attiny841,E-Fidget (ATtiny841),2231puppy,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+electronic-cats-bast-pro-mini-m0,Bast Pro Mini M0,Electronic Cats,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+electronic-cats-bast-ble,Bast BLE V1.3,Electronic Cats,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+pololu-a-star-32u4-micro,A-Star 32U4 Micro,Pololu,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+pololu-a-star-32u4-mini,A-Star 32U4 Mini,Pololu,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+pololu-a-star-32u4-prime,A-Star 32U4 Prime,Pololu,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+microchip-avr128db48-curiosity-nano,AVR128DB48 Curiosity Nano,Microchip,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+renesas-ek-ra6m5-v1,EK-RA6M5 v1,Renesas,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+lilygo-ttgo-t8-v1-1,TTGO T8 V1.1,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+lilygo-ttgo-t8-v1-3,TTGO T8 V1.3,LILYGO,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+radxa-x4,Radxa X4,Radxa,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+radxa-x2l,Radxa X2L,Radxa,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+radxa-rock-5b,ROCK 5B,Radxa,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+radxa-rock-5b-plus,ROCK 5B+,Radxa,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+micro-center-ts3095-usb-c,TS3095 ESP32 Core Board – USB-C,Micro Center,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-nucleo-l010rb,NUCLEO-L010RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-nucleo-l452re,NUCLEO-L452RE,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+stmicroelectronics-nucleo-g070rb,NUCLEO-G070RB,STMicroelectronics,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+turkish-technology-team-foundation-esp32-deneyap-kart-v2,Deneyap Kart v2,Turkish Technology Team Foundation,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+studiolab-pico-expander-carrier,Pico Expander (Pico 2 W carrier),StudioLab,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+silicon-labs-xg28-ek2705a,EFR32xG28 Explorer Kit (xG28-EK2705A),Silicon Labs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+texas-instruments-lp-mspm0g3507,MSPM0G3507 LaunchPad (LP-MSPM0G3507),Texas Instruments,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+sparkfun-artemis-thing-plus-wrl-15574,Artemis Thing Plus (WRL-15574),SparkFun,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+wiznet-w232n,W232N serial-to-Ethernet module,WIZnet,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+longan-labs-wio-e5-can-fd-dev-kit,Wio-E5 CAN FD Development Kit,Longan Labs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+smart-panlee-eth01-evo,ETH01 EVO,Smart Panlee,board,linked-pinout,0,2,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-3b-v1-1-1,Orange Pi 3B V1.1.1,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-3b-v2-1,Orange Pi 3B V2.1,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-4-pro,Orange Pi 4 Pro,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-5-max,Orange Pi 5 Max,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-5-pro,Orange Pi 5 Pro,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-5b,Orange Pi 5B,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-cm5-base-board,Orange Pi CM5 Base Board,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-r2s,Orange Pi R2S,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-win,Orange Pi Win,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-zero-3w,Orange Pi Zero 3W,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-zero-4,Orange Pi Zero 4,Orange Pi,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+olimex-esp32-c3-devkit-lipo,ESP32-C3-DevKit-Lipo,Olimex,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+olimex-esp32-c6-devkit-lipo,ESP32-C6-DevKit-Lipo,Olimex,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+olimex-esp32-h2-devkit-lipo,ESP32-H2-DevKit-Lipo,Olimex,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+olimex-esp32-s3-devkit-lipo,ESP32-S3-DevKit-Lipo,Olimex,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+olimex-esp32-s2-devkit-lipo,ESP32-S2-DevKit-Lipo,Olimex,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,pinout-source,1,,0,1,9,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -3561,3 +3603,4 @@ wireless-tag-zx2d40n2432ib144,ZX2D40N2432IB144,Smart Panlee,maker,linked-pinout,
 dfrobot-sen0394,Gravity: SGP40 Air Quality Sensor / SEN0394,DFRobot,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 dfrobot-sen0460,Gravity: PM2.5 Air Quality Sensor / SEN0460,DFRobot,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 rakwireless-rak13003-wisblock-io-expansion-module,RAK13003 WisBlock IO Expansion Module,RAKwireless,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+radxa-display-8-hd-15-to-40-pin-fpc,Display 8 HD 15-to-40-pin FPC adapter,Radxa,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
