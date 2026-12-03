@@ -392,6 +392,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [ESP-Mosaico](boards/espressif/esp32-s31/esp-mosaico--dce037ad/README.md) | ESP32-S31 | 5 | 0 |
+| [ESP-VoCat V1.0](boards/espressif/esp32-s3/esp-vocat-v1-0--e933bb56/README.md) | ESP32-S3 | 1 | 1 |
+| [ESP-VoCat V1.2](boards/espressif/esp32-s3/esp-vocat-v1-2--6a0c25a2/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP32-C3-DEVKIT-RUST-2](boards/espressif/esp32-c3/esp32-c3-devkit-rust-2--800cb564/README.md) | ESP32-C3 | 1 | 1 |
 | [ESP32-C3-DEVKITC-02](boards/espressif/esp32-c3/esp32-c3-devkitc-02--56affe2c/README.md) | ESP32-C3 | 2 | 2 |
 | [ESP32-C3-DEVKITM-1](boards/espressif/esp32-c3/esp32-c3-devkitm-1--92dbd893/README.md) | ESP32-C3 | 1 | 1 |
@@ -753,6 +755,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [T-Encoder](boards/lilygo/esp32-s3/t-encoder--3263de60/README.md) | ESP32-S3 | 1 | 1 |
 | [T-Encoder Pro](boards/lilygo/esp32-s3/t-encoder-pro--6599ab00/README.md) | ESP32-S3 | 1 | 1 |
 | [T-ETH Elite](boards/lilygo/esp32-s3/t-eth-elite--67a6e49c/README.md) | ESP32-S3 | 1 | 1 |
+| [T-ETH Elite Gateway Shield](boards/lilygo/t-eth-elite-host-esp32-s3/t-eth-elite-gateway-shield--db9f42fd/README.md) | T-ETH Elite host (ESP32-S3) | 0 | 0 |
+| [T-ETH Elite LoRa Shield](boards/lilygo/t-eth-elite-host-esp32-s3/t-eth-elite-lora-shield--ae689d5d/README.md) | T-ETH Elite host (ESP32-S3) | 0 | 0 |
+| [T-ETH Elite LTE Shield](boards/lilygo/t-eth-elite-host-esp32-s3/t-eth-elite-lte-shield--6280bfa7/README.md) | T-ETH Elite host (ESP32-S3) | 0 | 0 |
 | [T-ETH Lite](boards/lilygo/esp32-original/t-eth-lite--a5f2b084/README.md) | ESP32 original | 1 | 1 |
 | [T-ETH Lite S3](boards/lilygo/esp32-s3/t-eth-lite-s3--bfa85d98/README.md) | ESP32-S3 | 1 | 1 |
 | [T-Glass](boards/lilygo/esp32/t-glass--9ccc558e/README.md) | ESP32-S3 | 2 | 1 |
@@ -1502,6 +1507,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Pico Plus 2](boards/pimoroni/rp2350/pico-plus-2--21586880/README.md) | RP2350 | 3 | 2 |
 | [Pico Plus 2 W](boards/pimoroni/rp2350/pico-plus-2-w--c57a91ff/README.md) | RP2350 | 3 | 2 |
 | [Pimoroni Pico LiPo (16MB)](boards/pimoroni/rp2040/pimoroni-pico-lipo-16mb--f5393eed/README.md) | RP2040 | 1 | 1 |
+| [Pimoroni Pico LiPo 2](boards/pimoroni/rp2350/pimoroni-pico-lipo-2--47c83a8c/README.md) | RP2350 | 0 | 0 |
+| [Pimoroni Pico LiPo 2 XL W](boards/pimoroni/rp2350/pimoroni-pico-lipo-2-xl-w--d5dc232d/README.md) | RP2350 | 0 | 0 |
 | [Plasma 2350](boards/pimoroni/rp2350/plasma-2350--e8f2acff/README.md) | RP2350 | 3 | 2 |
 | [Plasma 2350 W](boards/pimoroni/rp2350/plasma-2350-w--69bda6ad/README.md) | RP2350 | 1 | 1 |
 | [Tiny 2040](boards/pimoroni/rp2040/tiny-2040--fd7f2dcd/README.md) | RP2040 | 1 | 1 |
@@ -1593,7 +1600,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Compute Module Zero](boards/raspberry-pi/rp3a0/compute-module-zero--a2e59830/README.md) | RP3A0 | 1 | 0 |
 | [Model B revisions and 40-pin header comparison](boards/raspberry-pi/raspberry-pi-sbc/model-b-revisions-and-40-pin-header-comparison--5de289de/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi 4 Model B](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-4-model-b--2342eb10/README.md) | Raspberry Pi SBC | 1 | 1 |
-| [Raspberry Pi Pico](boards/raspberry-pi/rp2040/raspberry-pi-pico--711245b2/README.md) | RP2040 | 5 | 4 |
+| [Raspberry Pi Pico](boards/raspberry-pi/rp2040/raspberry-pi-pico--711245b2/README.md) | RP2040 | 6 | 4 |
 | [Raspberry Pi Pico 2](boards/raspberry-pi/rp2350/raspberry-pi-pico-2--ddbf973e/README.md) | RP2350 | 2 | 2 |
 | [Raspberry Pi Pico 2 W](boards/raspberry-pi/rp2350/raspberry-pi-pico-2-w--b350130d/README.md) | RP2350 | 3 | 3 |
 | [Raspberry Pi Pico H](boards/raspberry-pi/rp2040/raspberry-pi-pico-h--0bb33551/README.md) | RP2040 | 1 | 1 |
@@ -2073,6 +2080,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [XIAO nRF54LM20A Sense](boards/seeed-studio/other/xiao-nrf54lm20a-sense--8aac37fc/README.md) | Other | 4 | 2 |
 | [XIAO PowerBread](boards/seeed-studio/expansion/xiao-powerbread--b0b00876/README.md) | Expansion | 3 | 0 |
 | [XIAO RA4M1](boards/seeed-studio/other/xiao-ra4m1--ad6cf22e/README.md) | Other | 3 | 2 |
+| [XIAO Robot Board V1.0](boards/seeed-studio/esp32-s3/xiao-robot-board-v1-0--38d52fa0/README.md) | ESP32-S3 | 1 | 0 |
 | [XIAO RP2040](boards/seeed-studio/rp2040/xiao-rp2040--66dfff81/README.md) | RP2040 | 5 | 3 |
 | [XIAO RP2040 Plus](boards/seeed-studio/rp2040/xiao-rp2040-plus--5fea6e23/README.md) | RP2040 | 3 | 2 |
 | [XIAO RP2350](boards/seeed-studio/rp2350/xiao-rp2350--7e9b2aee/README.md) | RP2350 | 5 | 3 |
@@ -2170,6 +2178,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Arduino Pro Mini 328 - 3.3V 8MHz](boards/sparkfun/atmega328p/arduino-pro-mini-328---3.3v-8mhz--3be8c439/README.md) | ATmega328P | 2 | 1 |
 | [Arduino Pro Mini 328 - 5V 16MHz](boards/sparkfun/atmega328p/arduino-pro-mini-328---5v-16mhz--8dd35936/README.md) | ATmega328P | 2 | 1 |
 | [Artemis Development Kit](boards/sparkfun/apollo3/artemis-development-kit--d0ebc4a8/README.md) | Apollo3 | 2 | 1 |
+| [Artemis Module – Engineering Version (WRL-15376)](boards/sparkfun/ambiq-apollo3-blue/artemis-module-engineering-version-wrl-15376--2718c642/README.md) | Ambiq Apollo3 Blue | 1 | 1 |
 | [AzureWave Thing Plus AW-CU488](boards/sparkfun/rtl8721dm/azurewave-thing-plus-aw-cu488--ce8c7dd1/README.md) | RTL8721DM | 2 | 1 |
 | [BlackBoard Artemis](boards/sparkfun/apollo3/blackboard-artemis--3a3b8a7a/README.md) | Apollo3 | 2 | 1 |
 | [BlueSMiRF v2](boards/sparkfun/esp32/bluesmirf-v2--9287d8aa/README.md) | ESP32 | 4 | 4 |
@@ -2185,6 +2194,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [IoT Brushless Motor Driver](boards/sparkfun/esp32/iot-brushless-motor-driver--e49b720f/README.md) | ESP32 | 2 | 2 |
 | [IoT RedBoard RP2350](boards/sparkfun/rp2350/iot-redboard-rp2350--90a94562/README.md) | RP2350 | 1 | 0 |
 | [MicroMod ESP32 Processor](boards/sparkfun/esp32/micromod-esp32-processor--fbc4d6a8/README.md) | ESP32 | 2 | 1 |
+| [MicroMod nRF52840 Processor](boards/sparkfun/nrf52840/micromod-nrf52840-processor--982a872c/README.md) | nRF52840 | 1 | 1 |
 | [MicroMod RP2040 Processor](boards/sparkfun/rp2040/micromod-rp2040-processor--f0972b44/README.md) | RP2040 | 2 | 1 |
 | [MicroMod SAMD51 Processor](boards/sparkfun/samd51/micromod-samd51-processor--b3e726e9/README.md) | SAMD51 | 2 | 1 |
 | [MicroMod STM32 Processor](boards/sparkfun/stm32f405/micromod-stm32-processor--322bcc95/README.md) | STM32F405 | 2 | 1 |
@@ -2460,6 +2470,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S3-RLCD-4.2](boards/waveshare/esp32-s3/esp32-s3-rlcd-4.2--12f882f1/README.md) | ESP32-S3 | 2 | 1 |
 | [ESP32-S3-RS485-2CH](boards/waveshare/esp32-s3r8/esp32-s3-rs485-2ch--a536becf/README.md) | ESP32-S3R8 | 0 | 0 |
 | [ESP32-S3-RS485-CAN](boards/waveshare/esp32-s3/esp32-s3-rs485-can--b644fce3/README.md) | ESP32-S3 | 2 | 2 |
+| [ESP32-S3-RS485-RS232](boards/waveshare/esp32-s3/esp32-s3-rs485-rs232--b83e18e5/README.md) | ESP32-S3 | 0 | 0 |
 | [ESP32-S3-RS485-WLED](boards/waveshare/esp32-s3/esp32-s3-rs485-wled--f1890b69/README.md) | ESP32-S3 | 1 | 0 |
 | [ESP32-S3-SIM7670G-4G](boards/waveshare/esp32-s3/esp32-s3-sim7670g-4g--366e08f2/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP32-S3-Tiny](boards/waveshare/esp32-s3/esp32-s3-tiny--15af01ea/README.md) | ESP32-S3 | 5 | 3 |
@@ -2591,6 +2602,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ATMEGA328P Core Board](boards/weact-studio/other/atmega328p-core-board--e3492d83/README.md) | Other | 3 | 1 |
 | [CAN485DevBoardV1 ESP32](boards/weact-studio/esp32-original/can485devboardv1-esp32--7392cccc/README.md) | ESP32 original | 2 | 0 |
 | [CANFD DevBoard V1 ESP32-C5](boards/weact-studio/esp32-c5-wroom-1/canfd-devboard-v1-esp32-c5--576e5c9d/README.md) | ESP32-C5-WROOM-1 | 0 | 0 |
+| [CH32L103Cx Development Board (CH32L103C8T6)](boards/weact-studio/wch-ch32l103c8t6/ch32l103cx-development-board-ch32l103c8t6--7d2c5045/README.md) | WCH CH32L103C8T6 | 0 | 0 |
 | [CH32V003 Core Board](boards/weact-studio/other/ch32v003-core-board--0103cd42/README.md) | Other | 1 | 0 |
 | [CH32V00x Core Board](boards/weact-studio/other/ch32v00x-core-board--44be486d/README.md) | Other | 1 | 0 |
 | [CH32X035 Core Board](boards/weact-studio/other/ch32x035-core-board--d07e0cc0/README.md) | Other | 1 | 0 |
@@ -2643,10 +2655,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LOLIN C3 Mini v2.1](boards/wemos/esp32-c3/lolin-c3-mini-v2.1--4be7165e/README.md) | ESP32-C3 | 1 | 1 |
 | [LOLIN C3 Pico](boards/wemos/esp32-c3/lolin-c3-pico--e490c3a1/README.md) | ESP32-C3 | 1 | 1 |
 | [LOLIN D32](boards/wemos/esp32-original/lolin-d32--b7814ce2/README.md) | ESP32 original | 1 | 1 |
+| [LOLIN D32 Pro](boards/wemos/esp32/lolin-d32-pro--a4fb46e1/README.md) | ESP32 | 0 | 0 |
 | [LOLIN S3](boards/wemos/esp32-s3/lolin-s3--2e1f7235/README.md) | ESP32-S3 | 1 | 1 |
 | [LOLIN S3 Pro](boards/wemos/esp32-s3/lolin-s3-pro--8660f5ac/README.md) | ESP32-S3 | 1 | 1 |
 | [LOLIN32](boards/wemos/esp32-original/lolin32--23f54a4d/README.md) | ESP32 original | 1 | 1 |
 | [LOLIN32 Lite](boards/wemos/esp32-original/lolin32-lite--9fd3bc4e/README.md) | ESP32 original | 1 | 1 |
+| [W600-PICO](boards/wemos/w600/w600-pico--0699c172/README.md) | W600 | 0 | 0 |
 
 ## WiPhone
 

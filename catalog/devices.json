@@ -4875,6 +4875,30 @@
       ],
       "source": "https://www.smartpanle.com/product-item-96.html",
       "note": "The manual for the assembled router includes the board and reverse-side layout on pages 4–5. These views are also reproduced in the separate motherboard manual. The illustration does not establish individual header contact order."
+    },
+    {
+      "boardId": "espressif-esp-vocat-v1-0",
+      "category": "Cameras & audio",
+      "phase": "documented",
+      "checked": "2026-12-03",
+      "tags": [
+        "GPIO",
+        "Cameras & audio"
+      ],
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html",
+      "note": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO5 (U1RXD), IO6 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-2-N32R16V. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed."
+    },
+    {
+      "boardId": "espressif-esp-vocat-v1-2",
+      "category": "Cameras & audio",
+      "phase": "documented",
+      "checked": "2026-12-03",
+      "tags": [
+        "GPIO",
+        "Cameras & audio"
+      ],
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html",
+      "note": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO4 (U1RXD), IO5 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-1-N16R16VA. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed."
     }
   ],
   "watchlist": [

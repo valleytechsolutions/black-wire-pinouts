@@ -1560,7 +1560,7 @@ quadbit-rp2040-upico,uPico,Quadbit,board,0,0,0,0,0,missing,Board datasheet not y
 radomir-dopieralski-rp2040-game-22,µGame 22,Radomir Dopieralski,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
 rakwireless-rp2040-rak11300-module,RAK11300-Module,RAKwireless,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.rakwireless.com/product-categories/wisduo/rak11300-module/datasheet/
 rakwireless-rp2040-rak11310,RAK11310,RAKwireless,board,1,0,0,0,3,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak11310/datasheet/
-raspberry-pi-rp2040-pico,Raspberry Pi Pico,Raspberry Pi,board,0,0,0,0,4,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
+raspberry-pi-rp2040-pico,Raspberry Pi Pico,Raspberry Pi,board,1,0,0,0,5,checked-model-page,,https://pip.raspberrypi.com/categories/610-raspberry-pi-pico
 raspberry-pi-rp2040-pico-h,Raspberry Pi Pico H,Raspberry Pi,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 raspberry-pi-rp2040-pico-w,Raspberry Pi Pico W,Raspberry Pi,board,0,0,0,0,3,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 rf-guru-rp2040-pico,µPico,RF.Guru,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
@@ -2864,6 +2864,20 @@ wireless-tag-zx7621-cat12-cpe,ZX7621 CAT12 CPE,Smart Panlee,board,0,1,0,0,1,chec
 wireless-tag-zx7987bp-5g-cpe-motherboard,ZX7987BP 5G CPE motherboard,Smart Panlee,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.smartpanle.com/product-item-95.html
 wireless-tag-zx7987bp-5g-cpe-router,ZX7987BP 5G CPE router,Smart Panlee,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.smartpanle.com/product-item-96.html
 wireless-tag-ido-evb5301-v1,IDO-EVB5301-V1,Industio,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.smartpanle.com/product-item-87.html
+espressif-esp-vocat-v1-0,ESP-VoCat V1.0,Espressif,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html
+espressif-esp-vocat-v1-2,ESP-VoCat V1.2,Espressif,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html
+pimoroni-pico-lipo-2,Pimoroni Pico LiPo 2,Pimoroni,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://shop.pimoroni.com/products/pimoroni-pico-lipo-2
+pimoroni-pico-lipo-2-xl-w,Pimoroni Pico LiPo 2 XL W,Pimoroni,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://shop.pimoroni.com/products/pimoroni-pico-lipo-2-xl-w
+waveshare-esp32-s3-rs485-rs232,ESP32-S3-RS485-RS232,Waveshare,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-RS485-RS232
+wemos-d32-pro-v2-0-0,LOLIN D32 Pro,Wemos,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/d32/d32_pro.html
+wemos-w600-pico-v1-0-0,W600-PICO,Wemos,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/w600/w600_pico.html
+sparkfun-micromod-nrf52840-processor,MicroMod nRF52840 Processor,SparkFun,board,1,1,1,0,1,checked-model-page,,https://www.sparkfun.com/sparkfun-micromod-nrf52840-processor.html
+sparkfun-artemis-module-wrl-15376,Artemis Module – Engineering Version (WRL-15376),SparkFun,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html
+weact-studio-ch32l103c8t6-v1-1,CH32L103Cx Development Board (CH32L103C8T6),WeAct Studio,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.CH32L103Cx
+seeed-studio-xiao-robot-board-v1-0,XIAO Robot Board V1.0,Seeed Studio,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.seeedstudio.com/XIAO-Robot-Board-p-7055.html
+lilygo-t-eth-elite-lora-shield,T-ETH Elite LoRa Shield,LILYGO,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-eth-series/t-eth-lora-shield/
+lilygo-t-eth-elite-lte-shield,T-ETH Elite LTE Shield,LILYGO,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-eth-series/t-eth-lte/
+lilygo-t-eth-elite-gateway-shield,T-ETH Elite Gateway Shield,LILYGO,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-eth-series/t-eth-gateway/
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pinouts
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
@@ -3544,3 +3558,6 @@ wireless-tag-zx7d00g1060rh024-a,ZX7D00G1060RH024-A,Smart Panlee,maker,1,0,0,0,1,
 wireless-tag-zx7d00g1060rh001-a,ZX7D00G1060RH001-A,Smart Panlee,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://doc.panel-tag.cn/LCD/7D00.html
 wireless-tag-zx7d00n1060r,ZX7D00N1060R,Smart Panlee,maker,1,0,0,0,1,checked-model-page,,https://doc.panel-tag.cn/LCD/7D00.html
 wireless-tag-zx2d40n2432ib144,ZX2D40N2432IB144,Smart Panlee,maker,1,0,0,0,1,checked-model-page,,https://doc.panel-tag.com/LCD/2D40.html
+dfrobot-sen0394,Gravity: SGP40 Air Quality Sensor / SEN0394,DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0394/
+dfrobot-sen0460,Gravity: PM2.5 Air Quality Sensor / SEN0460,DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0460/
+rakwireless-rak13003-wisblock-io-expansion-module,RAK13003 WisBlock IO Expansion Module,RAKwireless,maker,1,1,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak13003/

@@ -28665,6 +28665,19 @@
     "original_collection_paths": "Pinouts and Reference Sheets/01 RP2040/Raspberry Pi/Raspberry Pi Pico/Reference Sheets/Raspberry Pi Pico - Physical board pinout - MFG-073.pdf"
   },
   {
+    "asset_id": "maker-update-bc6c12c43cba947c61e7",
+    "board": "Raspberry Pi Pico",
+    "manufacturer": "Raspberry Pi",
+    "processor": "RP2040",
+    "reference_type": "datasheet",
+    "review": "Manufacturer PDF with 31 pages. Page 2 identifies document version and license. Figure 2 on PDF page 5 shows the Rev3 board. See section 2 and Appendix B for board-level mechanical and electrical references.",
+    "file": "media/bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb.pdf",
+    "sha256": "bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb",
+    "source_urls": "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf | https://pip.raspberrypi.com/categories/610-raspberry-pi-pico | https://creativecommons.org/licenses/by-nd/4.0/",
+    "rights_status": "© 2022–2026 Raspberry Pi Ltd. Creative Commons Attribution-NoDerivatives 4.0 International, as stated on PDF page 2. Redistribute this entire original PDF unchanged.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "WS-447",
     "board": "Raspberry Pi Pico H",
     "manufacturer": "Raspberry Pi",
@@ -59407,6 +59420,71 @@
     "sha256": "f76ce3c8844687484d0d5baaa73ae39e782539fa80d72f92338fc7e8c2d01567",
     "source_urls": "https://raw.githubusercontent.com/wireless-tag-com/WT9932Cx-TINY/2f68486807b030f193155c4ef884ba486aad9424/other/WT9932C61-TINY/WT9932C61-TINY_%E5%BC%95%E8%84%9A%E5%AE%9A%E4%B9%89_V1.1.png | https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/board_features.html | https://github.com/wireless-tag-com/WT9932Cx-TINY/blob/2f68486807b030f193155c4ef884ba486aad9424/LICENSE",
     "rights_status": "Manufacturer artwork. The original PNG is byte-identical to the copy in the manufacturer’s Apache-2.0 hardware/documentation repository. Retain rights, attribution and an Apache-2.0 license copy with redistribution.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "maker-update-c75fbffb365a77652082",
+    "board": "ESP-VoCat V1.0",
+    "manufacturer": "Espressif",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+    "file": "media/c75fbffb365a77652082b2eabc13ff2ac81dd2d30e23d094e2a8c48043ede810.png",
+    "sha256": "c75fbffb365a77652082b2eabc13ff2ac81dd2d30e23d094e2a8c48043ede810",
+    "source_urls": "https://raw.githubusercontent.com/espressif/esp-dev-kits/7f8b1c1334db243f284bcae0b4d46762dfbc4095/docs/_static/esp-vocat/esp-vocat-magnetic-connector-annotated-photo_v1.0.png | https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html | https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+    "rights_status": "Espressif Systems, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "maker-update-6fb7a2e90e15b7e0d8d3",
+    "board": "ESP-VoCat V1.2",
+    "manufacturer": "Espressif",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+    "file": "media/6fb7a2e90e15b7e0d8d391ba170313bd6431ae9be95744aa081db9a6304be1af.png",
+    "sha256": "6fb7a2e90e15b7e0d8d391ba170313bd6431ae9be95744aa081db9a6304be1af",
+    "source_urls": "https://raw.githubusercontent.com/espressif/esp-dev-kits/7f8b1c1334db243f284bcae0b4d46762dfbc4095/docs/_static/esp-vocat/esp-vocat-magnetic-connector-annotated-photo_v1.2.png | https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html | https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+    "rights_status": "Espressif Systems, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "maker-update-0151fc74250b7cf73f17",
+    "board": "MicroMod nRF52840 Processor",
+    "manufacturer": "SparkFun",
+    "processor": "nRF52840",
+    "reference_type": "pinout image",
+    "review": "Page 1 inspected. Opposite sides of the numbered, keyed MicroMod edge connector, signal legend and PCB orientation are visible.",
+    "file": "media/0151fc74250b7cf73f171b7fb72c5e31e6569ba50c77c797e3c384c92ec8aa8a.pdf",
+    "sha256": "0151fc74250b7cf73f171b7fb72c5e31e6569ba50c77c797e3c384c92ec8aa8a",
+    "source_urls": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/MicroMod/MicroMod%20nRF52840%20v1.0%20Graphical%20Datasheet.pdf | https://www.sparkfun.com/sparkfun-micromod-nrf52840-processor.html",
+    "rights_status": "SparkFun Electronics. The original sheet bears CC BY-SA on page 1, lower right. License version is not printed. Original PDF preserved unchanged; retain attribution, source and ShareAlike notice.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "maker-update-1093d031fdd03d7a48ad",
+    "board": "Artemis Module – Engineering Version (WRL-15376)",
+    "manufacturer": "SparkFun",
+    "processor": "Ambiq Apollo3 Blue",
+    "reference_type": "pinout image",
+    "review": "Page 1 inspected. The PCB/module land pattern and original top image are visible, with leader lines to pad functions on three edges. The sheet lists some alternate functions it does not cover.",
+    "file": "media/1093d031fdd03d7a48ad8d0a9320c8303290e2b5c0ea999c819ec7d1864ccf12.pdf",
+    "sha256": "1093d031fdd03d7a48ad8d0a9320c8303290e2b5c0ea999c819ec7d1864ccf12",
+    "source_urls": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/Artemis/Artemis%20Module/ArtemisModulev2.pdf | https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html",
+    "rights_status": "SparkFun Electronics. The original sheet bears CC BY-SA on page 1, lower right. License version is not printed. Original PDF preserved unchanged; retain attribution, source and ShareAlike notice.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "maker-update-ab3a5e2deaec6ed6e834",
+    "board": "XIAO Robot Board V1.0",
+    "manufacturer": "Seeed Studio",
+    "processor": "ESP32-S3",
+    "reference_type": "board labels",
+    "review": "Visually reviewed original maker image and matched V1.0 silkscreen, connector orientation and labeled positions to manufacturer hardware overview. No independent electrical verification.",
+    "file": "media/ab3a5e2deaec6ed6e8347ffbc170293bd2b3c400f7a842772e5acd61690a7e1a.png",
+    "sha256": "ab3a5e2deaec6ed6e8347ffbc170293bd2b3c400f7a842772e5acd61690a7e1a",
+    "source_urls": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/XIAO_Robot_Board_Overview_all_annotated_261126.png | https://www.seeedstudio.com/XIAO-Robot-Board-p-7055.html | https://wiki.seeedstudio.com/License/#documents-and-images",
+    "rights_status": "Seeed Studio, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
     "original_collection_paths": ""
   }
 ]

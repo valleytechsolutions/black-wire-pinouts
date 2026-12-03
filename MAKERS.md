@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**680 intake records**. 375 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**683 intake records**. 378 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -250,6 +250,12 @@ Search by product/controller code first; filter by interface, function, technolo
 | Tang Nano 20K | Sipeed | collection-reference / Manufacturer source references collected | [Documentation](https://wiki.sipeed.com/hardware/en/tang/tang-nano-20k/nano-20k.html) |
 | iCEBreaker v1.0b | 1BitSquared | collection-reference / Manufacturer source references collected | [Documentation](https://docs.icebreaker-fpga.org/hardware/icebreaker/) |
 | QuickLogic Thing Plus EOS S3 | SparkFun | collection-reference / Manufacturer source references collected | [Documentation](https://www.sparkfun.com/products/17273) |
+
+## I/O expanders
+
+| Product or family | Manufacturer | Record status | Source |
+|---|---|---|---|
+| RAK13003 WisBlock IO Expansion Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13003/datasheet/rak13003_pinout.svg) |
 
 ## Input controls
 
@@ -749,3 +755,5 @@ Search by product/controller code first; filter by interface, function, technolo
 | Chain IMU | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1298/U235_Chain_IMU_Product_Image_08.jpg) |
 | Chain DLight | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1299/U236_Chain_DLight_Product_Image_08.jpg) |
 | Windows Hello Fingerprint Module | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.WindowsHello/6da33f9952fcb8162a8a5adaed24efbdbd730fdd/Hardware/%E5%B0%BA%E5%AF%B8%26PIN.png) |
+| Gravity: SGP40 Air Quality Sensor / SEN0394 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) |
+| Gravity: PM2.5 Air Quality Sensor / SEN0460 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0b2bc444969bdecd6c255bd741338495_0x0.png.webp) |

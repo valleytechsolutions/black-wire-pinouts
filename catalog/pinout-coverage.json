@@ -1,15 +1,15 @@
 {
-  "checked": "2026-11-29",
-  "listingCount": 3545,
+  "checked": "2026-12-03",
+  "listingCount": 3562,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1112,
-      "reference-only": 997,
+      "pinout-source": 1116,
+      "reference-only": 998,
       "missing": 621,
       "functions-only": 38,
-      "linked-pinout": 73,
+      "linked-pinout": 82,
       "linked-reference": 24
     },
     "maker": {
@@ -17,7 +17,7 @@
       "reference-only": 362,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 60,
+      "linked-pinout": 63,
       "linked-reference": 5
     }
   },
@@ -50603,6 +50603,263 @@
       ]
     },
     {
+      "id": "espressif-esp-vocat-v1-0",
+      "name": "ESP-VoCat V1.0",
+      "brand": "Espressif",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "espressif-esp-vocat-v1-2",
+      "name": "ESP-VoCat V1.2",
+      "brand": "Espressif",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pimoroni-pico-lipo-2",
+      "name": "Pimoroni Pico LiPo 2",
+      "brand": "Pimoroni",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pimoroni-pico-lipo-2-xl-w",
+      "name": "Pimoroni Pico LiPo 2 XL W",
+      "brand": "Pimoroni",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-esp32-s3-rs485-rs232",
+      "name": "ESP32-S3-RS485-RS232",
+      "brand": "Waveshare",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wemos-d32-pro-v2-0-0",
+      "name": "LOLIN D32 Pro",
+      "brand": "Wemos",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wemos-w600-pico-v1-0-0",
+      "name": "W600-PICO",
+      "brand": "Wemos",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "sparkfun-micromod-nrf52840-processor",
+      "name": "MicroMod nRF52840 Processor",
+      "brand": "SparkFun",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "sparkfun-artemis-module-wrl-15376",
+      "name": "Artemis Module – Engineering Version (WRL-15376)",
+      "brand": "SparkFun",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "weact-studio-ch32l103c8t6-v1-1",
+      "name": "CH32L103Cx Development Board (CH32L103C8T6)",
+      "brand": "WeAct Studio",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "seeed-studio-xiao-robot-board-v1-0",
+      "name": "XIAO Robot Board V1.0",
+      "brand": "Seeed Studio",
+      "kind": "board",
+      "status": "reference-only",
+      "physicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-lora-shield",
+      "name": "T-ETH Elite LoRa Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-lte-shield",
+      "name": "T-ETH Elite LTE Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-gateway-shield",
+      "name": "T-ETH Elite Gateway Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
       "id": "maker-adafruit-ca3cc11716cc",
       "name": "Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono",
       "brand": "Adafruit",
@@ -62706,6 +62963,63 @@
       "id": "wireless-tag-zx2d40n2432ib144",
       "name": "ZX2D40N2432IB144",
       "brand": "Smart Panlee",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0394",
+      "name": "Gravity: SGP40 Air Quality Sensor / SEN0394",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0460",
+      "name": "Gravity: PM2.5 Air Quality Sensor / SEN0460",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13003-wisblock-io-expansion-module",
+      "name": "RAK13003 WisBlock IO Expansion Module",
+      "brand": "RAKwireless",
       "kind": "maker",
       "status": "linked-pinout",
       "physicalCount": 0,

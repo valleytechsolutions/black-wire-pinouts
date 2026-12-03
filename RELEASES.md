@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## December 3 board and module references / 2026.12.1
+
+The December 3 scan added 17 listings and updated 1 existing listings. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers. [Original diagrams and model revisions](docs/EXPANSION-2026.12.1.md).
+
 ## Wireless-Tag source review / 2026.11.5
 
 Added 114 board and module listings and updated the reference guides on 2 existing listings. This review identifies 83 distinct original files with physical pinout diagrams and 28 with supporting connector or pin-function diagrams. The 111 files appear in 116 model-reference associations. Several manufacturer guides cover more than one documented variant. The RH024-A and RH001-A seven-inch panel datasheets also reproduce the same connector figure. The references added here open at the original publisher or in a manufacturer regulatory filing. The existing WT01P461-S1 listing also links datasheet V1.1. Its physical pin layout matches V1.0. [Models and original references](docs/EXPANSION-2026.11.5.md) · [Source coverage and holds](docs/WIRELESS-TAG-COVERAGE.md).

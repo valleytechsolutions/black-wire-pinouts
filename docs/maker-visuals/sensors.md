@@ -436,6 +436,26 @@ DFRobot · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Gravity: PM2.5 Air Quality Sensor / SEN0460
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0460)
+
+[SEN0460 four-pin Gravity I2C connector](https://dfimg.dfrobot.com/nobody/wiki/0b2bc444969bdecd6c255bd741338495_0x0.png.webp) · manufacturer-hosted
+
+DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.
+
+## Gravity: SGP40 Air Quality Sensor / SEN0394
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0394)
+
+[SEN0394 four-pin Gravity I2C connector](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.
+
 ## Gravity: Waterproof Capacitive Soil Moisture Sensor / SEN0308
 
 DFRobot · Manufacturer documentation recorded

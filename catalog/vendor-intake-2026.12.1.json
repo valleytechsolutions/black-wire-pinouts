@@ -1,0 +1,565 @@
+{
+  "snapshot": "2026.12.1",
+  "checked": "2026-12-03",
+  "records": [
+    {
+      "id": "espressif-esp-vocat-v1-0",
+      "name": "ESP-VoCat V1.0",
+      "brand": "Espressif",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Previously documented hardware, found during December review; exact launch date not verified.",
+      "revision": "Mainboard V1.0",
+      "scope": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO5 (U1RXD), IO6 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-2-N32R16V. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed.",
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html",
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html",
+        "https://dl.espressif.com/AE/esp-dev-kits/ESP-VoCat_SCH_V1_0.pdf",
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/index.html",
+        "https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    {
+      "id": "espressif-esp-vocat-v1-2",
+      "name": "ESP-VoCat V1.2",
+      "brand": "Espressif",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Previously documented hardware, found during December review; exact launch date not verified.",
+      "revision": "Mainboard V1.2",
+      "scope": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO4 (U1RXD), IO5 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-1-N16R16VA. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed.",
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html",
+      "sources": [
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html",
+        "https://dl.espressif.com/AE/esp-dev-kits/ESP-VoCat_SCH_V1_2.pdf",
+        "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/index.html",
+        "https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    {
+      "id": "pimoroni-pico-lipo-2",
+      "name": "Pimoroni Pico LiPo 2",
+      "brand": "Pimoroni",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Previously documented hardware, found during December review; exact launch date not verified.",
+      "revision": "PIM775; PCB revision not stated in pinout sheet",
+      "scope": "USB-C at top. Both rows of 20 header positions are mapped, including power, GPIO, analog and serial functions. Board diagram includes onboard signals and auxiliary connectors. RP2350B, 16 MB flash, 8 MB PSRAM. 40-position board, SKU PIM775. Manufacturer specifications, printable pinout and board schematic are linked. The Raspberry Pi datasheet describes the processor.",
+      "source": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2",
+      "sources": [
+        "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2",
+        "https://cdn.shopify.com/s/files/1/0174/1800/files/ppico_lipo_2_pinout_diagram.pdf?v=1747917399",
+        "https://cdn.shopify.com/s/files/1/0174/1800/files/Pimoroni_Pico_LiPo_2_Schematic.pdf?v=1747917477",
+        "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf"
+      ]
+    },
+    {
+      "id": "pimoroni-pico-lipo-2-xl-w",
+      "name": "Pimoroni Pico LiPo 2 XL W",
+      "brand": "Pimoroni",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Previously documented hardware, found during December review; exact launch date not verified.",
+      "revision": "PIM776; PCB revision not stated in pinout sheet",
+      "scope": "USB-C at top. Both rows of 30 header positions are mapped, including power, GPIO, analog and serial functions. Board diagram includes onboard signals and auxiliary connectors. RP2350B, 16 MB flash, 8 MB PSRAM. Wireless XL design. Board artwork marks GP47 and GP43 shared with onboard circuitry. Manufacturer specifications, printable pinout and board schematic are linked. The Raspberry Pi datasheet describes the processor.",
+      "source": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2-xl-w",
+      "sources": [
+        "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2-xl-w",
+        "https://cdn.shopify.com/s/files/1/0174/1800/files/ppico_lipo_2_xl_w_pinout_diagram.pdf?v=1747918617",
+        "https://cdn.shopify.com/s/files/1/0174/1800/files/Pimoroni_Pico_LiPo_2_XL_W_Schematic.pdf?v=1747918059",
+        "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf"
+      ]
+    },
+    {
+      "id": "waveshare-esp32-s3-rs485-rs232",
+      "name": "ESP32-S3-RS485-RS232",
+      "brand": "Waveshare",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Existing manufacturer documentation available by 2026-12-03; release date unconfirmed.",
+      "revision": "Manufacturer shared guide covers 36369 (onboard antenna) and 36370 (-U, external antenna). PCB revision unspecified.",
+      "scope": "The onboard 2-by-10 expansion header is shown from the component side. The top pair is 3V3 and 5V; the next pair is GND and GND. The side table identifies the separate SH1.0, RS232 and RS485 signals. The manufacturer illustrates the two antenna variants in a single guide. Use its separate connector notes for industrial bus terminals and the SH1.0 port.",
+      "source": "https://docs.waveshare.com/ESP32-S3-RS485-RS232",
+      "sources": [
+        "https://docs.waveshare.com/ESP32-S3-RS485-RS232",
+        "https://docs.waveshare.com/ESP32-S3-RS485-RS232/Resources-And-Documents",
+        "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RS485-RS232/main/hardware/schematic/ESP32-S3-RS485-RS232.pdf",
+        "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0394",
+      "name": "Gravity: SGP40 Air Quality Sensor / SEN0394",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Existing manufacturer documentation available by 2026-12-03; release date unconfirmed.",
+      "revision": "V1.0 marked on reverse diagram",
+      "scope": "The component-side view on the left numbers all four Gravity contacts. With connector at bottom, left-to-right 4/3/2/1 maps to D (SDA), C (SCL), minus (GND) and plus (VCC). The manufacturer wiki provides model-specific specifications and a pin table. Board datasheet unconfirmed.",
+      "source": "https://wiki.dfrobot.com/sen0394/",
+      "sources": [
+        "https://wiki.dfrobot.com/sen0394/",
+        "https://dfimg.dfrobot.com/wiki/19385/SEN0394_sgp40-air-quality-sensor_schematics_V1.0.pdf",
+        "https://dfimg.dfrobot.com/wiki/19385/SEN0394_sgp40-air-quality-sensor_datasheet_V1.0.pdf"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0460",
+      "name": "Gravity: PM2.5 Air Quality Sensor / SEN0460",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Existing manufacturer documentation available by 2026-12-03; release date unconfirmed.",
+      "revision": "SKU SEN0460; PCB revision unspecified",
+      "scope": "The manufacturer numbers the four host contacts on the left edge. From top to bottom in the drawing these are D (SDA), C (SCL), minus (GND) and plus (VCC). The fan/sensor harness on the other side is outside the scope of this map. The manufacturer wiki provides model-specific specifications and a pin table. Board datasheet unconfirmed.",
+      "source": "https://wiki.dfrobot.com/sen0460/",
+      "sources": [
+        "https://wiki.dfrobot.com/sen0460/"
+      ]
+    },
+    {
+      "id": "wemos-d32-pro-v2-0-0",
+      "name": "LOLIN D32 Pro",
+      "brand": "Wemos",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Previously documented hardware, newly identified catalog omission.",
+      "revision": "V2.0.0",
+      "scope": "The manufacturer page gives different PSRAM values in Features and Technical specs. Confirm memory fitment against the unit.",
+      "source": "https://www.wemos.cc/en/latest/d32/d32_pro.html",
+      "sources": [
+        "https://www.wemos.cc/en/latest/d32/d32_pro.html",
+        "https://www.wemos.cc/en/latest/_static/files/sch_d32_pro_v2.0.0.pdf",
+        "https://www.wemos.cc/en/latest/_static/files/dim_d32_pro_v2.0.0.pdf"
+      ]
+    },
+    {
+      "id": "wemos-w600-pico-v1-0-0",
+      "name": "W600-PICO",
+      "brand": "Wemos",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Previously documented hardware, newly identified catalog omission.",
+      "revision": "V1.0.0",
+      "scope": "WinnerMicro W600 Wi-Fi board. The physical header uses PA/PB GPIO names.",
+      "source": "https://www.wemos.cc/en/latest/w600/w600_pico.html",
+      "sources": [
+        "https://www.wemos.cc/en/latest/w600/w600_pico.html",
+        "https://www.wemos.cc/en/latest/_static/files/sch_w600_pico_v1.0.0.pdf",
+        "https://www.wemos.cc/en/latest/_static/files/dim_w600_pico_v1.0.0.pdf"
+      ]
+    },
+    {
+      "id": "sparkfun-micromod-nrf52840-processor",
+      "name": "MicroMod nRF52840 Processor",
+      "brand": "SparkFun",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Previously documented hardware, newly identified catalog omission.",
+      "revision": "MicroMod Hardware Pinout v1.0",
+      "scope": "Product page lists WRL-16984. The graphical sheet labels the same 16984 PCB DEV-16984. Use its top and bottom views for the two sides of the MicroMod connector.",
+      "source": "https://www.sparkfun.com/sparkfun-micromod-nrf52840-processor.html",
+      "sources": [
+        "https://www.sparkfun.com/sparkfun-micromod-nrf52840-processor.html",
+        "https://learn.sparkfun.com/tutorials/micromod-nrf52840-processor-hookup-guide/all",
+        "https://cdn.sparkfun.com/assets/f/0/9/9/e/MicroMod_Processor_Board-nRF52840.pdf"
+      ]
+    },
+    {
+      "id": "sparkfun-artemis-module-wrl-15376",
+      "name": "Artemis Module – Engineering Version (WRL-15376)",
+      "brand": "SparkFun",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Previously documented hardware, newly identified catalog omission.",
+      "revision": "Engineering Version WRL-15376. Pinout artwork file v2; PCB revision unspecified.",
+      "scope": "Scope is the engineering-version module identified on the sheet. The later WRL-15484 module has a separate product identity.",
+      "source": "https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html",
+      "sources": [
+        "https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html",
+        "https://cdn.sparkfun.com/assets/9/a/7/1/c/ArtemisModule_Pinout.pdf"
+      ]
+    },
+    {
+      "id": "weact-studio-ch32l103c8t6-v1-1",
+      "name": "CH32L103Cx Development Board (CH32L103C8T6)",
+      "brand": "WeAct Studio",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Manufacturer repository updated December 2, 2026. Launch date unverified.",
+      "revision": "V1.1",
+      "scope": "The dimensioned physical layout identifies GPIO and power at the edge pads and four-pin debug connector. It is a physical layout, with the alternate peripheral functions documented separately.",
+      "source": "https://github.com/WeActStudio/WeActStudio.CH32L103Cx",
+      "sources": [
+        "https://github.com/WeActStudio/WeActStudio.CH32L103Cx",
+        "https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32L103Cx/fd689308536e287f318170e128ba61c6aa8f5f78/Hardware/SCH_CH32L103C8T6_V11.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-rp2040-pico",
+      "name": "Raspberry Pi Pico",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 1,
+      "launch": "New datasheet build November 19, 2026. Existing board.",
+      "revision": "Not identified",
+      "scope": "Official board datasheet release 22 saved as a complete, unchanged PDF. Figure 2 shows Pico Rev3. The existing pinout images, source notes and PCB revision metadata are preserved.",
+      "source": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+      "sources": [
+        "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+        "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-xiao-robot-board-v1-0",
+      "name": "XIAO Robot Board V1.0",
+      "brand": "Seeed Studio",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 1,
+      "launch": "2026-12-01",
+      "revision": "V1.0",
+      "scope": "The XIAO Robot Kit contains this controller. The diagram identifies the external interfaces and their connector contacts on the V1.0 board. The hardware guide maps D-number silkscreen aliases to ESP32-S3 GPIOs. Dedicated board datasheet not identified. Board specification table and V1.0 schematic available.",
+      "source": "https://www.seeedstudio.com/XIAO-Robot-Board-p-7055.html",
+      "sources": [
+        "https://www.seeedstudio.com/XIAO-Robot-Board-p-7055.html",
+        "https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/",
+        "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_SCH_261111.pdf",
+        "https://www.seeedstudio.com/blog/2026/12/01/introducing-xiao-robot-kit-build-your-own-robot-with-esp32-s3/"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-lora-shield",
+      "name": "T-ETH Elite LoRa Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Older documentation gap. Launch date not verified.",
+      "revision": "V1.0 listed in manufacturer wiki",
+      "scope": "Expansion shield for the T-ETH Elite host. Match the populated radio module to its schematic. Match the diagram to the connector pin-one marking before wiring. Board-level schematic and manufacturer specifications are available. Dedicated board datasheet not identified.",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lora-shield/",
+      "sources": [
+        "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lora-shield/",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/blob/master/schematic/T-ETH-ELite-LoRa-Shield.pdf",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-lte-shield",
+      "name": "T-ETH Elite LTE Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Older documentation gap. Launch date not verified.",
+      "revision": "V1.0 listed in manufacturer wiki",
+      "scope": "Expansion shield for the T-ETH Elite host. Verify carrier power selection against the installed modem and manufacturer schematic. Match the diagram to the connector pin-one marking before wiring. Board-level schematic and manufacturer specifications are available. Dedicated board datasheet not identified.",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lte/",
+      "sources": [
+        "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lte/",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/blob/master/schematic/T-ETH-ELite-LTE-Shield.pdf",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series"
+      ]
+    },
+    {
+      "id": "lilygo-t-eth-elite-gateway-shield",
+      "name": "T-ETH Elite Gateway Shield",
+      "brand": "LILYGO",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Older documentation gap. Launch date not verified.",
+      "revision": "V1.0 listed in manufacturer wiki",
+      "scope": "Expansion shield for the T-ETH Elite host. The pictured module reads T-SX1302. The wiki also lists other radios. Confirm the installed radio instead of transferring this reference to the separate LoRa end-node shield. Match the diagram to the connector pin-one marking before wiring. Board-level schematic and manufacturer specifications are available. Dedicated board datasheet not identified.",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-gateway/",
+      "sources": [
+        "https://wiki.lilygo.cc/products/t-eth-series/t-eth-gateway/",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/blob/master/schematic/T-ETH-ELite-Gateway-Shield.pdf",
+        "https://github.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13003-wisblock-io-expansion-module",
+      "name": "RAK13003 WisBlock IO Expansion Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Existing hardware newly identified for the guide. Launch date unverified.",
+      "revision": "PCB revision unspecified",
+      "scope": "16-bit I/O expansion based on the Microchip MCP23017. Use the module-level datasheet for the expansion outputs and circuitry. The manufacturer image locates and numbers the WisConnector on the physical module.",
+      "source": "https://docs.rakwireless.com/product-categories/wisblock/rak13003/",
+      "sources": [
+        "https://docs.rakwireless.com/product-categories/wisblock/rak13003/",
+        "https://docs.rakwireless.com/product-categories/wisblock/rak13003/datasheet/",
+        "https://docs.rakwireless.com/product-categories/wisblock/rak13003/quickstart/"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "recordId": "espressif-esp-vocat-v1-0",
+      "label": "Magnetic connector pinout V1.0",
+      "source": "https://raw.githubusercontent.com/espressif/esp-dev-kits/7f8b1c1334db243f284bcae0b4d46762dfbc4095/docs/_static/esp-vocat/esp-vocat-magnetic-connector-annotated-photo_v1.0.png",
+      "sourcePage": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.0.html",
+      "sha256": "c75fbffb365a77652082b2eabc13ff2ac81dd2d30e23d094e2a8c48043ede810",
+      "rights": "Espressif Systems, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsSource": "https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+      "revision": "Mainboard V1.0",
+      "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+      "scope": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO5 (U1RXD), IO6 (U1TXD), GND. Covers this external connector only.",
+      "file": "media/c75fbffb365a77652082b2eabc13ff2ac81dd2d30e23d094e2a8c48043ede810.png",
+      "type": "pinout image",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "espressif-esp-vocat-v1-2",
+      "label": "Magnetic connector pinout V1.2",
+      "source": "https://raw.githubusercontent.com/espressif/esp-dev-kits/7f8b1c1334db243f284bcae0b4d46762dfbc4095/docs/_static/esp-vocat/esp-vocat-magnetic-connector-annotated-photo_v1.2.png",
+      "sourcePage": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html",
+      "sha256": "6fb7a2e90e15b7e0d8d391ba170313bd6431ae9be95744aa081db9a6304be1af",
+      "rights": "Espressif Systems, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsSource": "https://github.com/espressif/esp-dev-kits/blob/7f8b1c1334db243f284bcae0b4d46762dfbc4095/README.md",
+      "revision": "Mainboard V1.2",
+      "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+      "scope": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO4 (U1RXD), IO5 (U1TXD), GND. Covers this external connector only.",
+      "file": "media/6fb7a2e90e15b7e0d8d391ba170313bd6431ae9be95744aa081db9a6304be1af.png",
+      "type": "pinout image",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "sparkfun-micromod-nrf52840-processor",
+      "label": "MicroMod nRF52840 graphical pinout",
+      "source": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/MicroMod/MicroMod%20nRF52840%20v1.0%20Graphical%20Datasheet.pdf",
+      "sourcePage": "https://www.sparkfun.com/sparkfun-micromod-nrf52840-processor.html",
+      "sha256": "0151fc74250b7cf73f171b7fb72c5e31e6569ba50c77c797e3c384c92ec8aa8a",
+      "rights": "SparkFun Electronics. The original sheet bears CC BY-SA on page 1, lower right. License version is not printed. Original PDF preserved unchanged; retain attribution, source and ShareAlike notice.",
+      "rightsSource": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/MicroMod/MicroMod%20nRF52840%20v1.0%20Graphical%20Datasheet.pdf",
+      "revision": "MicroMod Hardware Pinout v1.0",
+      "review": "Page 1 inspected. Opposite sides of the numbered, keyed MicroMod edge connector, signal legend and PCB orientation are visible.",
+      "scope": "Physical connector pinout and board graphical datasheet (PDF page 1)",
+      "file": "media/0151fc74250b7cf73f171b7fb72c5e31e6569ba50c77c797e3c384c92ec8aa8a.pdf",
+      "type": "pinout image",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "sparkfun-artemis-module-wrl-15376",
+      "label": "Artemis WRL-15376 module pad pinout",
+      "source": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/Artemis/Artemis%20Module/ArtemisModulev2.pdf",
+      "sourcePage": "https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html",
+      "sha256": "1093d031fdd03d7a48ad8d0a9320c8303290e2b5c0ea999c819ec7d1864ccf12",
+      "rights": "SparkFun Electronics. The original sheet bears CC BY-SA on page 1, lower right. License version is not printed. Original PDF preserved unchanged; retain attribution, source and ShareAlike notice.",
+      "rightsSource": "https://raw.githubusercontent.com/sparkfun/Graphical_Datasheets/736369896be44fae46b1e04bd370dd88ef73a227/Datasheets/Artemis/Artemis%20Module/ArtemisModulev2.pdf",
+      "revision": "Engineering Version WRL-15376. Pinout artwork file v2; PCB revision unspecified.",
+      "review": "Page 1 inspected. The PCB/module land pattern and original top image are visible, with leader lines to pad functions on three edges. The sheet lists some alternate functions it does not cover.",
+      "scope": "Physical module pinout / graphical reference (PDF page 1)",
+      "file": "media/1093d031fdd03d7a48ad8d0a9320c8303290e2b5c0ea999c819ec7d1864ccf12.pdf",
+      "type": "pinout image",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "raspberry-pi-rp2040-pico",
+      "label": "Raspberry Pi Pico board datasheet (release 22)",
+      "source": "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/610-raspberry-pi-pico",
+      "sha256": "bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb",
+      "rights": "© 2022–2026 Raspberry Pi Ltd. Creative Commons Attribution-NoDerivatives 4.0 International, as stated on PDF page 2. Redistribute this entire original PDF unchanged.",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Datasheet release 22, build d9d02bdfeecd, November 19, 2026",
+      "review": "Manufacturer PDF with 31 pages. Page 2 identifies document version and license. Figure 2 on PDF page 5 shows the Rev3 board. See section 2 and Appendix B for board-level mechanical and electrical references.",
+      "scope": "Complete board datasheet for the original RP2040 Raspberry Pi Pico. Figure 2 specifically depicts the Pico Rev3 board. Do not transfer to wireless or Pico 2 variants.",
+      "file": "media/bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb.pdf",
+      "type": "datasheet",
+      "physicalPinout": false
+    },
+    {
+      "recordId": "seeed-studio-xiao-robot-board-v1-0",
+      "label": "XIAO Robot Board V1.0 annotated connector layout",
+      "source": "https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Image/XIAO_Robot_Board_Overview_all_annotated_261126.png",
+      "sourcePage": "https://www.seeedstudio.com/XIAO-Robot-Board-p-7055.html",
+      "sha256": "ab3a5e2deaec6ed6e8347ffbc170293bd2b3c400f7a842772e5acd61690a7e1a",
+      "rights": "Seeed Studio, CC BY-SA 4.0. Original image unchanged. https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsSource": "https://wiki.seeedstudio.com/License/#documents-and-images",
+      "revision": "V1.0",
+      "review": "Visually reviewed original maker image and matched V1.0 silkscreen, connector orientation and labeled positions to manufacturer hardware overview. No independent electrical verification.",
+      "scope": "Component-side physical connector map, including Grove UART, RGB and I2C, servo, encoder and motor ports with per-contact PCB markings. USB and ancillary controls are labeled by purpose.",
+      "file": "media/ab3a5e2deaec6ed6e8347ffbc170293bd2b3c400f7a842772e5acd61690a7e1a.png",
+      "type": "board labels",
+      "physicalPinout": false
+    }
+  ],
+  "onlineReferences": [
+    {
+      "recordId": "pimoroni-pico-lipo-2",
+      "label": "Pins and Dims — PIM775",
+      "source": "https://cdn.shopify.com/s/files/1/0174/1800/files/ppico_lipo_2_pinout_diagram.png?v=1747917368",
+      "sourcePage": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2",
+      "sha256": "0a7bc1bd60b7b2e3e500740378935537d729e6c665cc3134cd13f9ba42437732",
+      "rights": "Pimoroni artwork. No asset-specific redistribution license identified; use publisher-hosted link.",
+      "rightsSource": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2",
+      "revision": "PIM775; PCB revision not stated in pinout sheet",
+      "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+      "scope": "USB-C at top. Both rows of 20 header positions are mapped, including power, GPIO, analog and serial functions. Board diagram includes onboard signals and auxiliary connectors.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "pimoroni-pico-lipo-2-xl-w",
+      "label": "Pins and Dims — PIM776",
+      "source": "https://cdn.shopify.com/s/files/1/0174/1800/files/ppico_lipo_2_xl_w_pinout_diagram.png?v=1747918618",
+      "sourcePage": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2-xl-w",
+      "sha256": "0fdc3525cd0c3888a464310b43bbeed7a14f68cc7a43789e0eebe7a44466e542",
+      "rights": "Pimoroni artwork. No asset-specific redistribution license identified; use publisher-hosted link.",
+      "rightsSource": "https://shop.pimoroni.com/products/pimoroni-pico-lipo-2-xl-w",
+      "revision": "PIM776; PCB revision not stated in pinout sheet",
+      "review": "Physical contacts and labels visually reviewed on 2026-12-03. No electrical testing.",
+      "scope": "USB-C at top. Both rows of 30 header positions are mapped, including power, GPIO, analog and serial functions. Board diagram includes onboard signals and auxiliary connectors.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "waveshare-esp32-s3-rs485-rs232",
+      "label": "20-pin expansion header",
+      "source": "https://docs.waveshare.com/assets/images/ESP32-S3-RS485-RS232-details-15-e4a595b317d2ad2b5beb6beef8ebcffb.webp",
+      "sourcePage": "https://docs.waveshare.com/ESP32-S3-RS485-RS232",
+      "sha256": "8910888f5aafec8da8ea2121a0756a90cf1eddda00a9da246881bd0ff2f5aa51",
+      "rights": "Waveshare artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.",
+      "rightsSource": "https://docs.waveshare.com/ESP32-S3-RS485-RS232",
+      "revision": "Manufacturer shared guide covers 36369 (onboard antenna) and 36370 (-U, external antenna). PCB revision unspecified.",
+      "review": "Visual orientation and manufacturer pin names checked on 2026-12-03. Independent electrical verification pending.",
+      "scope": "The onboard 2-by-10 expansion header is shown from the component side. The top pair is 3V3 and 5V; the next pair is GND and GND. The side table identifies the separate SH1.0, RS232 and RS485 signals.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "dfrobot-sen0394",
+      "label": "SEN0394 four-pin Gravity I2C connector",
+      "source": "https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp",
+      "sourcePage": "https://wiki.dfrobot.com/sen0394/",
+      "sha256": "dc5330a40bd5eeb5b08ea2e8394fdb2f13a9c823f598dd71209689fba7398d4e",
+      "rights": "DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.",
+      "rightsSource": "https://wiki.dfrobot.com/sen0394/",
+      "revision": "V1.0 marked on reverse diagram",
+      "review": "Visual orientation and manufacturer pin names checked on 2026-12-03. Independent electrical verification pending.",
+      "scope": "The component-side view on the left numbers all four Gravity contacts. With connector at bottom, left-to-right 4/3/2/1 maps to D (SDA), C (SCL), minus (GND) and plus (VCC).",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "dfrobot-sen0460",
+      "label": "SEN0460 four-pin Gravity I2C connector",
+      "source": "https://dfimg.dfrobot.com/nobody/wiki/0b2bc444969bdecd6c255bd741338495_0x0.png.webp",
+      "sourcePage": "https://wiki.dfrobot.com/sen0460/",
+      "sha256": "a65140b68e974d2c122999a85b97bedacff72c9c7a0191489fa6e31d19f9633d",
+      "rights": "DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.",
+      "rightsSource": "https://wiki.dfrobot.com/sen0460/",
+      "revision": "SKU SEN0460; PCB revision unspecified",
+      "review": "Visual orientation and manufacturer pin names checked on 2026-12-03. Independent electrical verification pending.",
+      "scope": "The manufacturer numbers the four host contacts on the left edge. From top to bottom in the drawing these are D (SDA), C (SCL), minus (GND) and plus (VCC). The fan/sensor harness on the other side is outside the scope of this map.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wemos-d32-pro-v2-0-0",
+      "label": "LOLIN D32 Pro physical header pinout",
+      "source": "https://raw.githubusercontent.com/wemos/docs/746363aa782bc51cc91eea300820f33d974253aa/docs/en/_static/boards/d32_pro_v2.0.0_3_16x9.jpg",
+      "sourcePage": "https://www.wemos.cc/en/latest/d32/d32_pro.html",
+      "sha256": "36e1f7cd8e77e7f6a798781bf93d2d07b99263235ebc4980bf7aabd2de0a55aa",
+      "rights": "Manufacturer artwork, offline redistribution permission unresolved. Link to the original.",
+      "rightsSource": "https://github.com/wemos/docs",
+      "revision": "V2.0.0",
+      "review": "Board outline, USB orientation and both physical header rows visually checked.",
+      "scope": "Physical GPIO header pinout",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "wemos-w600-pico-v1-0-0",
+      "label": "W600-PICO physical header pinout",
+      "source": "https://raw.githubusercontent.com/wemos/docs/746363aa782bc51cc91eea300820f33d974253aa/docs/en/_static/boards/w600_pico_v1.0.0_3_16x9.jpg",
+      "sourcePage": "https://www.wemos.cc/en/latest/w600/w600_pico.html",
+      "sha256": "768d2eae23f5ce57cf1083ee3d0ce65ac054a648468a28e829845ca6e2713efd",
+      "rights": "Manufacturer artwork, offline redistribution permission unresolved. Link to the original.",
+      "rightsSource": "https://github.com/wemos/docs",
+      "revision": "V1.0.0",
+      "review": "Board outline, USB orientation and both physical header rows visually checked.",
+      "scope": "Physical GPIO header pinout",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "weact-studio-ch32l103c8t6-v1-1",
+      "label": "CH32L103Cx dimensioned board and pad labels",
+      "source": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32L103Cx/fd689308536e287f318170e128ba61c6aa8f5f78/Hardware/%E5%B0%BA%E5%AF%B8%E5%9B%BE.pdf",
+      "sourcePage": "https://github.com/WeActStudio/WeActStudio.CH32L103Cx",
+      "sha256": "a38fb9a5dfd8b3198111f40a570afd24142b3dfa101cd622395a26b8fcafbcc2",
+      "rights": "Manufacturer artwork, offline redistribution permission unresolved. Link to the original.",
+      "rightsSource": "https://github.com/WeActStudio/WeActStudio.CH32L103Cx",
+      "revision": "V1.1",
+      "review": "Inspected page 1. USB connectors, both edge rows and the four-position debug connector are visible with signal names and dimensions.",
+      "scope": "Dimensioned physical PCB drawing with GPIO pad labels, page 1",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "lilygo-t-eth-elite-lora-shield",
+      "label": "LoRa Shield 40-pin header map",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lora-shield/index/image/t-eth-lora-shield-3.jpg",
+      "sourcePage": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lora-shield/",
+      "sha256": "18d0640471a77075db3fc346178720c2286980683bdb2ac9eab842a02662092b",
+      "rights": "LILYGO manufacturer artwork. No redistribution grant found in the documentation or hardware repositories. Link to the manufacturer-hosted original.",
+      "rightsSource": "https://github.com/Xinyuan-LilyGO/documentation",
+      "revision": "Manufacturer wiki lists V1.0. Diagram does not separately identify its revision.",
+      "review": "Visually checked the original diagram, model silkscreen, and physical 40-pin header with pin-one marker. Independent electrical verification pending.",
+      "scope": "Both sides of the actual expansion board, 40-position connector table, radio SPI and GPS assignments, the four-contact I2C header, and the button ADC.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "lilygo-t-eth-elite-lte-shield",
+      "label": "LTE Shield 40-pin header map",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lte/index/image/t-eth-lte-3.jpg",
+      "sourcePage": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lte/",
+      "sha256": "eb635cc82509b6dfadc69544cf44d60234514af9b264b356932a8d60fa60c0ec",
+      "rights": "LILYGO manufacturer artwork. No redistribution grant found in the documentation or hardware repositories. Link to the manufacturer-hosted original.",
+      "rightsSource": "https://github.com/Xinyuan-LilyGO/documentation",
+      "revision": "Manufacturer wiki lists V1.0. Diagram does not separately identify its revision.",
+      "review": "Visually checked the original diagram, model silkscreen, and physical 40-pin header with pin-one marker. Independent electrical verification pending.",
+      "scope": "Both sides of the actual expansion board, 40-position connector table, modem UART and control signals, expansion connector, switch settings, microphone and speaker ports.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "lilygo-t-eth-elite-gateway-shield",
+      "label": "Gateway Shield 40-pin header map",
+      "source": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-gateway/index/image/t-eth-gateway-3.jpg",
+      "sourcePage": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-gateway/",
+      "sha256": "eb2c8ef2ee6874c080e1380e5c78cbe9a0eef611b12396ef40c67d4ec89212c9",
+      "rights": "LILYGO manufacturer artwork. No redistribution grant found in the documentation or hardware repositories. Link to the manufacturer-hosted original.",
+      "rightsSource": "https://github.com/Xinyuan-LilyGO/documentation",
+      "revision": "Manufacturer wiki lists V1.0. Diagram does not separately identify its revision.",
+      "review": "Visually checked the original diagram, model silkscreen, and physical 40-pin header with pin-one marker. Independent electrical verification pending.",
+      "scope": "Both sides of the actual expansion board, 40-position connector table, gateway radio SPI and GPS assignments, expansion connector, and two auxiliary connectors.",
+      "physicalPinout": true
+    },
+    {
+      "recordId": "rakwireless-rak13003-wisblock-io-expansion-module",
+      "label": "RAK13003 40-pin WisConnector pinout",
+      "source": "https://images.docs.rakwireless.com/wisblock/rak13003/datasheet/rak13003_pinout.svg",
+      "sourcePage": "https://docs.rakwireless.com/product-categories/wisblock/rak13003/",
+      "sha256": "42ba49914f3c602102cf0d0302b0529669d1a5815d225fada1daf8bfe7944ee6",
+      "rights": "RAKwireless manufacturer artwork. Offline redistribution permission has not been established. Link to the original manufacturer image.",
+      "rightsSource": "https://docs.rakwireless.com/product-categories/wisblock/rak13003/datasheet/",
+      "revision": "PCB revision unspecified",
+      "review": "Visually inspected the original SVG, board silhouette, orientation markers 1/2 and 39/40, numbered rows, ground, switched/unswitched supply and signal callouts. Independent electrical verification pending.",
+      "scope": "Module underside and its numbered 40-position WisConnector host mating interface. The expansion-port breakout pads are outside this diagram’s pin labeling.",
+      "physicalPinout": true
+    }
+  ]
+}

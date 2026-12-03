@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**405 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**407 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -10,6 +10,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 
 | Manufacturer | Device | Processor | Pinout images | References |
 |---|---|---|---:|---:|
+| Espressif | [ESP-VoCat V1.0](boards/espressif/esp32-s3/esp-vocat-v1-0--e933bb56/README.md) | ESP32-S3 | 1 | 1 |
+| Espressif | [ESP-VoCat V1.2](boards/espressif/esp32-s3/esp-vocat-v1-2--6a0c25a2/README.md) | ESP32-S3 | 1 | 1 |
 | Espressif | [ESP32-P4X-EYE](boards/espressif/esp32-p4/esp32-p4x-eye--7ab5d580/README.md) | ESP32-P4 | 0 | 4 |
 | Inland | [Inland ESP32-CAM WiFi Bluetooth Camera Modules - Pair](boards/inland/esp32/inland-esp32-cam-wifi-bluetooth-camera-modules-pair--4e93d847/README.md) | ESP32 | 0 | 1 |
 | LILYGO | [T-Camera Plus S3](boards/lilygo/esp32-s3/t-camera-plus-s3--1c483964/README.md) | ESP32-S3 | 1 | 1 |

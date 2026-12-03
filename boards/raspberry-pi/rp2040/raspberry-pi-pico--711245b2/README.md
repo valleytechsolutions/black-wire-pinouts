@@ -10,12 +10,13 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://pip.raspberrypi.com/categories/610-raspberry-pi-pico)
 
+- **datasheet / board**: [Raspberry Pi Pico board datasheet (release 22)](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Official board datasheet release 22 saved as a complete, unchanged PDF. Figure 2 shows Pico Rev3. The existing pinout images, source notes and PCB revision metadata are preserved.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -106,5 +107,23 @@ Discovered from CircuitPython board metadata and the linked product/documentatio
 Image revision: Not identified
 
 SHA-256: `a2722b88bd6ed36ee6225890fd35c220648530312eb516ba44cba1112f839a28`
+
+## Raspberry Pi Pico board datasheet (release 22)
+
+**datasheet** · Manufacturer PDF with 31 pages. Page 2 identifies document version and license. Figure 2 on PDF page 5 shows the Rev3 board. See section 2 and Appendix B for board-level mechanical and electrical references. · PDF
+
+[![Raspberry Pi Pico reference preview](../../../../library/thumbs/bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb.webp)](../../../../library/media/bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb.pdf)
+
+[Open original reference](../../../../library/media/bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb.pdf)
+
+**Credit and rights:** © 2022–2026 Raspberry Pi Ltd. Creative Commons Attribution-NoDerivatives 4.0 International, as stated on PDF page 2. Redistribute this entire original PDF unchanged.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · [Source 2](https://pip.raspberrypi.com/categories/610-raspberry-pi-pico) · [Source 3](https://creativecommons.org/licenses/by-nd/4.0/)
+
+Complete board datasheet for the original RP2040 Raspberry Pi Pico. Figure 2 specifically depicts the Pico Rev3 board. Do not transfer to wireless or Pico 2 variants.
+
+Image revision: Datasheet release 22, build d9d02bdfeecd, November 19, 2026
+
+SHA-256: `bc6c12c43cba947c61e76331fc6c0a9f979545ff50699b8934adcbc39d4410eb`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.
