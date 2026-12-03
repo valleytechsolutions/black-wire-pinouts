@@ -7,6 +7,7 @@ Images are source references, with their own credits and review status. Photos d
 - [Compute modules](docs/maker-visuals/compute-modules.md)
 - [Displays](docs/maker-visuals/displays.md)
 - [FPGA](docs/maker-visuals/fpga.md)
+- [I/O expanders](docs/maker-visuals/i-o-expanders.md)
 - [Input controls](docs/maker-visuals/input-controls.md)
 - [Interface & expansion](docs/maker-visuals/interface-expansion.md)
 - [Other modules](docs/maker-visuals/other-modules.md)

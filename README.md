@@ -20,7 +20,7 @@ The companion app provides a single Windows installer, Linux packages and in-app
 
 ## December 3 board and module references / 2026.12.1
 
-The December 3 scan added 17 listings and updated 1 existing listings. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers. [Original diagrams and model revisions](docs/EXPANSION-2026.12.1.md).
+The December 3 scan added 17 listings and updated one existing listing. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers. [Original diagrams and model revisions](docs/EXPANSION-2026.12.1.md).
 
 ## Wireless-Tag source review / 2026.11.5
 

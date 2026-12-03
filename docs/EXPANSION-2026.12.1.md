@@ -2,7 +2,7 @@
 
 First Edition / 2026 · Collection 2026.12.1
 
-The December 3 scan added 17 listings and updated 1 existing listings. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers.
+The December 3 scan added 17 listings and updated one existing listing. The entries include 16 distinct physical pinout drawings. 6 references are available offline and 12 open at their publishers.
 
 The discovery pass attempted 279 source URLs across 174 catalog brand labels. 55 requests failed. The targeted model reviews below checked original diagrams against manufacturer documentation. Older designs are included when the guide lacked their drawings.
 
