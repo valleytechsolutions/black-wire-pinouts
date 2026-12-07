@@ -476,6 +476,16 @@ Generic / manufacturer unconfirmed · Identification needed
 
 Matching image still needed.
 
+## HUSKYLENS 2 K230 AI Vision Sensor
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0638-huskylens-2)
+
+[HUSKYLENS 2 Gravity UART/I²C connector map](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/11c1e37e1dcbfce1ecf3cae925f1086a_0x0.png.webp) · manufacturer-hosted
+
+DFRobot retains its documentation artwork. Redistribution and print rights have not been established. Linked at source.
+
 ## Inland CCS811 Carbon Dioxide/Air Quality Sensor
 
 Inland · Manufacturer documentation recorded

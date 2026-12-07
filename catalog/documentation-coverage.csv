@@ -184,7 +184,7 @@ espressif-esp32-esp32-s2-devkitm-1,ESP32-S2-DEVKITM-1,Espressif,board,0,0,0,0,1,
 espressif-esp32-esp32-s2-saola-1,ESP32-S2-SAOLA-1,Espressif,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 espressif-esp32-esp32-s2-saola-1mi,ESP32-S2-Saola-1MI,Espressif,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 espressif-esp32-esp32-s3-box,ESP32-S3 Box,Espressif,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
-espressif-esp32-esp32-s3-box-3,ESP32-S3 Box 3,Espressif,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
+espressif-esp32-esp32-s3-box-3,ESP32-S3 Box 3,Espressif,board,0,1,2,0,2,checked-model-page,Board datasheet not yet recorded,https://github.com/espressif/esp-box/blob/aae1b7a6d193d968cf53e42f291a60c4ca1c622c/docs/hardware_overview/esp32_s3_box_3/hardware_overview_for_box_3.md
 espressif-esp32-esp32-s3-box-lite,ESP32-S3 Box Lite,Espressif,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
 espressif-esp32-esp32-s3-lcd-evaluation-kit,ESP32-S3 LCD Evaluation Kit,Espressif,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.espressif.com/projects/espressif-esp-dev-kits/en/latest/esp32s3/esp32-s3-lcd-ev-board/user_guide.html
 espressif-esp32-esp32-s3-lcd-evaluation-kit-v1-5,ESP32-S3 LCD Evaluation Kit v1.5,Espressif,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-lcd-ev-board/user_guide.html
@@ -715,11 +715,11 @@ wemos-esp32-lolin-c3-mini-v1-0,LOLIN C3 Mini v1.0,Wemos,board,0,0,0,0,1,missing,
 wemos-esp32-lolin-c3-mini-v2-1,LOLIN C3 Mini v2.1,Wemos,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 wemos-esp32-lolin-c3-pico,LOLIN C3 Pico,Wemos,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/c3/c3_pico.html
 wemos-esp32-lolin-d32,LOLIN D32,Wemos,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
-wemos-esp32-lolin-s2-mini,LOLIN S2 Mini,Wemos,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.wemos.cc/en/latest/s2/s2_mini.html
-wemos-esp32-lolin-s2-pico,LOLIN S2 Pico,Wemos,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.wemos.cc/en/latest/s2/s2_pico.html
+wemos-esp32-lolin-s2-mini,LOLIN S2 Mini,Wemos,board,0,1,1,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s2/s2_mini.html
+wemos-esp32-lolin-s2-pico,LOLIN S2 Pico,Wemos,board,0,1,1,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s2/s2_pico.html
 wemos-esp32-lolin-s3,LOLIN S3,Wemos,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s3/s3.html
-wemos-esp32-lolin-s3-mini,LOLIN S3 MINI,Wemos,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.wemos.cc/en/latest/s3/s3_mini.html
-wemos-esp32-lolin-s3-mini-pro,LOLIN S3 MINI PRO,Wemos,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.wemos.cc/en/latest/s3/s3_mini_pro.html
+wemos-esp32-lolin-s3-mini,LOLIN S3 MINI,Wemos,board,0,1,1,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s3/s3_mini.html
+wemos-esp32-lolin-s3-mini-pro,LOLIN S3 MINI PRO,Wemos,board,0,1,1,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s3/s3_mini_pro.html
 wemos-esp32-lolin-s3-pro,LOLIN S3 Pro,Wemos,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/s3/s3.html
 wemos-esp32-lolin32,LOLIN32,Wemos,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 wemos-esp32-lolin32-lite,LOLIN32 Lite,Wemos,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
@@ -1350,7 +1350,7 @@ banana-pi-other-sbc-bpi-m5,BPI-M5,Banana Pi,board,0,0,0,0,0,recorded-not-recheck
 banana-pi-other-sbc-bpi-m6,BPI-M6,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M6/BananaPi_BPI-M6
 banana-pi-other-sbc-bpi-m64,BPI-M64,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M64/BananaPi_BPI-M64
 banana-pi-other-sbc-bpi-m7,BPI-M7,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M7/BananaPi_BPI-M7
-banana-pi-other-sbc-bpi-m7s,BPI-M7S,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M7S/BananaPi_BPI-M7S
+banana-pi-other-sbc-bpi-m7s,BPI-M7S,Banana Pi,board,0,2,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.banana-pi.org/en/BPI-M7S/BananaPi_BPI-M7S
 banana-pi-other-sbc-bpi-m8,BPI-M8,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M8/BananaPi_BPI-M8
 banana-pi-other-sbc-bpi-p2-pro,BPI-P2 Pro,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-P2_Pro/BananaPi_BPI-P2_Pro
 banana-pi-other-sbc-bpi-p2-zero,BPI-P2 Zero,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-P2_Zero/BananaPi_BPI-P2_Zero
@@ -1400,7 +1400,7 @@ orange-pi-other-sbc-3-lts,Orange Pi 3 LTS,Orange Pi,board,0,1,0,0,1,checked-mode
 orange-pi-other-sbc-3g-iot-a,Orange Pi 3G- IoT -A,Orange Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A
 orange-pi-other-sbc-3g-iot-b,Orange Pi 3G- IoT -B,Orange Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-B
 orange-pi-other-sbc-4,Orange Pi 4,Orange Pi,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi4.conf
-orange-pi-other-sbc-4-lts,Orange Pi 4 LTS,Orange Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4_LTS
+orange-pi-other-sbc-4-lts,Orange Pi 4 LTS,Orange Pi,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4_LTS
 orange-pi-other-sbc-4a,Orange Pi 4A,Orange Pi,board,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4A
 orange-pi-other-sbc-4b,Orange Pi 4B,Orange Pi,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4B
 orange-pi-other-sbc-4g-iot,Orange Pi 4G- IoT,Orange Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT
@@ -2379,12 +2379,12 @@ source-board-1efb48e63932be5801,Relay Add On Module for XIAO,Seeed Studio,board,
 source-board-97304de8e4eba3d420,Round Display for XIAO,Seeed Studio,board,0,0,0,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/get_start_round_display/
 source-board-9e4525fbacabe917ab,Sound Event Detection Module,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/sound_event_detection_module/
 source-board-e8913abb586f21436f,TRMNL 7.5inch (OG) DIY Kit,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/trmnl_7inch5_diy_kit_main_page/
-source-board-3a832a8f02c1f6a4cd,XIAO 0.96inch IPS Display (ESP32S3),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/
-source-board-52ca232e284ac4b5e6,XIAO 0.96inch IPS Display (nRF52840),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_0.96_inch_display_nrf52840/
-source-board-e7082eb182f614652b,XIAO 1.14inch IPS Display (ESP32S3),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/
-source-board-bd5e884db0b986f040,XIAO 1.14inch IPS Display (nRF52840),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.14_inch_display_nrf52840/
-source-board-a7c495d474ce74ef6d,XIAO 1.47inch IPS Touch Display (ESP32S3),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3/
-source-board-1120ad25cf95f165f8,XIAO 1.47inch IPS Touch Display (nRF52840),Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_nrf52840/
+source-board-3a832a8f02c1f6a4cd,XIAO 0.96inch IPS Display (ESP32S3),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3
+source-board-52ca232e284ac4b5e6,XIAO 0.96inch IPS Display (nRF52840),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_0.96_inch_display_nrf52840
+source-board-e7082eb182f614652b,XIAO 1.14inch IPS Display (ESP32S3),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3
+source-board-bd5e884db0b986f040,XIAO 1.14inch IPS Display (nRF52840),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.14_inch_display_nrf52840
+source-board-a7c495d474ce74ef6d,XIAO 1.47inch IPS Touch Display (ESP32S3),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3
+source-board-1120ad25cf95f165f8,XIAO 1.47inch IPS Touch Display (nRF52840),Seeed Studio,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_nrf52840/
 source-board-41d8dcc7a655426e80,XIAO 2-Channel Wi-Fi AC Energy Meter,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/2_channel_wifi_ac_energy_meter/
 source-board-002270abd5db43ec4e,XIAO 7.5inch ePaper Panel,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/
 source-board-5c82ea74255eb28bc7,XIAO Bus Servo Adapter,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/xiao_bus_servo_adapter/
@@ -2920,6 +2920,22 @@ olimex-esp32-c6-devkit-lipo,ESP32-C6-DevKit-Lipo,Olimex,board,0,1,1,0,1,checked-
 olimex-esp32-h2-devkit-lipo,ESP32-H2-DevKit-Lipo,Olimex,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.olimex.com/Products/IoT/ESP32-H2/ESP32-H2-DevKit-Lipo/open-source-hardware
 olimex-esp32-s3-devkit-lipo,ESP32-S3-DevKit-Lipo,Olimex,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.olimex.com/Products/IoT/ESP32-S3/ESP32-S3-DevKit-Lipo/open-source-hardware
 olimex-esp32-s2-devkit-lipo,ESP32-S2-DevKit-Lipo,Olimex,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.olimex.com/Products/IoT/ESP32-S2/ESP32-S2-DevKit-Lipo/open-source-hardware
+m5stack-corep4x-c157,CoreP4X,M5Stack,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreP4X
+waveshare-esp32-s3-lr1121-epaper-2-13,ESP32-S3-LR1121-ePaper-2.13,Waveshare,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://github.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.13
+weact-studio-esp32-s31-a-v1-0,ESP32-S31-A Core Board,WeAct Studio,board,1,0,1,0,1,checked-model-page,,https://github.com/WeActStudio/WeActStudio.ESP32S31-A/tree/0431c3e4568dec4fb3b4eac16848ffae2c2f4842
+nicemcu-c3f-v1-0,NiceMCU-C3F V1.0,NiceMCU,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://sparkleiot.com/en/products/nicemcu-c3f
+orange-pi-6-plus,Orange Pi 6 Plus,Orange Pi,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-6-Plus.html
+radxa-sirider-s1,SiRider S1,Radxa,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.radxa.com/en/sirider/s1/getting-started/introduction
+khadas-vim1,VIM1,Khadas,board,1,1,1,0,1,checked-model-page,,https://docs.khadas.com/products/sbc/vim1/hardware/start
+khadas-vim1s,VIM1S,Khadas,board,1,1,1,0,1,checked-model-page,,https://docs.khadas.com/products/sbc/vim1s/hardware/start
+khadas-vim4,VIM4,Khadas,board,1,1,1,0,1,checked-model-page,,https://docs.khadas.com/products/sbc/vim4/hardware/start
+libre-computer-all-h3-cc,Tritium (ALL-H3-CC),Libre Computer,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/all-h3-cc/
+libre-computer-aml-s805x-ac,La Frite (AML-S805X-AC),Libre Computer,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/aml-s805x-ac/
+libre-computer-aml-s905x-cc,Le Potato (AML-S905X-CC),Libre Computer,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/aml-s905x-cc/
+libre-computer-aml-s905d-pc,Tartiflette (AML-S905D-PC),Libre Computer,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/aml-s905d-pc/
+libre-computer-aml-a311d-cc,Alta (AML-A311D-CC),Libre Computer,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/aml-a311d-cc/
+libre-computer-roc-rk3328-cc,Renegade (ROC-RK3328-CC),Libre Computer,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/roc-rk3328-cc/
+libre-computer-roc-rk3399-pc,Renegade Elite (ROC-RK3399-PC),Libre Computer,board,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://libre.computer/products/roc-rk3399-pc/
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pinouts
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
@@ -3604,3 +3620,8 @@ dfrobot-sen0394,Gravity: SGP40 Air Quality Sensor / SEN0394,DFRobot,maker,0,1,1,
 dfrobot-sen0460,Gravity: PM2.5 Air Quality Sensor / SEN0460,DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0460/
 rakwireless-rak13003-wisblock-io-expansion-module,RAK13003 WisBlock IO Expansion Module,RAKwireless,maker,1,1,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak13003/
 radxa-display-8-hd-15-to-40-pin-fpc,Display 8 HD 15-to-40-pin FPC adapter,Radxa,maker,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.radxa.com/en/accessories/display/lcd-8-hd/lcd-8-hd-usage
+dfrobot-sen0638-huskylens-2,HUSKYLENS 2 K230 AI Vision Sensor,DFRobot,maker,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0638/
+adafruit-fruit-jam-touch-deck-rev-a,Fruit Jam Touch Deck Rev A,Adafruit,maker,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.adafruit.com/product/6562
+elecrow-lr2012-v1,LR2012 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-lr2012-lora-module-150-960mhz-sub-ghz-full-band-lora-module.html
+elecrow-lr2021-v1,LR2021 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-lr2021-lora-module-150-960mhz-sub-ghz-full-band-lora-module.html
+elecrow-nrflr2021-v1,nRFLR2021 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-nrflr2021-wireless-module-with-nrf52840-lr2021-multi-band-multi-protocol.html

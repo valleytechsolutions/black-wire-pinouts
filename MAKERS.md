@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**684 intake records**. 379 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**689 intake records**. 384 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -93,6 +93,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | WT32-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://fccid.io/2AFOS-WT32-S1/User-Manual/User-Manual-3839662.pdf) |
 | WT51822-S4AT | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://fccid.io/2AFOSWT51822/User-Manual/User-Manual-2743721.pdf) |
 | WT01C302-AI-S1 | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20260706/a4ffd6d710fb3662f8cfbbdbe63ed3b7.pdf) |
+| LR2012 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16312D/Pin_definition_of_LR2012_Lora_module_1.jpg) |
+| LR2021 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16121D/Pin_Definition_of_LR2021_Lora_Module.png) |
+| nRFLR2021 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/wiki/assets/images/Elecrow_nRFLR2021_Wireless_Module-with_nRF52840_LR2021/nRFLR2021_Pin_Definition.webp) |
 
 ## Compute modules
 
@@ -241,6 +244,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | ZX7D00G1060RH001-A | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.com/_static/LCD/ZX7D00N1060RH001.pdf) |
 | ZX7D00N1060R | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf) |
 | ZX2D40N2432IB144 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf) |
+| Fruit Jam Touch Deck Rev A | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://circuit.adafruit-playground.com/b/fruit-jam-touchdeck-rev-a.png) |
 
 ## FPGA
 
@@ -758,3 +762,4 @@ Search by product/controller code first; filter by interface, function, technolo
 | Windows Hello Fingerprint Module | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.WindowsHello/6da33f9952fcb8162a8a5adaed24efbdbd730fdd/Hardware/%E5%B0%BA%E5%AF%B8%26PIN.png) |
 | Gravity: SGP40 Air Quality Sensor / SEN0394 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) |
 | Gravity: PM2.5 Air Quality Sensor / SEN0460 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0b2bc444969bdecd6c255bd741338495_0x0.png.webp) |
+| HUSKYLENS 2 K230 AI Vision Sensor | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/11c1e37e1dcbfce1ecf3cae925f1086a_0x0.png.webp) |

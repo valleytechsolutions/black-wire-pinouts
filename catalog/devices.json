@@ -4899,6 +4899,18 @@
       ],
       "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html",
       "note": "Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO4 (U1RXD), IO5 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-1-N16R16VA. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed."
+    },
+    {
+      "boardId": "waveshare-esp32-s3-lr1121-epaper-2-13",
+      "category": "Radios & GNSS",
+      "phase": "documented",
+      "checked": "2026-12-07",
+      "tags": [
+        "GPIO",
+        "Radios & GNSS"
+      ],
+      "source": "https://github.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.13",
+      "note": "The PCB silkscreen overlay on page 2 places USB at the left edge and P2 above P1. Both header rows carry individual contact labels. P2 distinguishes the LR1121 DIO7/DIO8 signals from GPIO47, EN, I²C and UART. P1 includes VBUS, VBAT, GPIO and ground. The schematic on page 1 shows the corresponding connector nets."
     }
   ],
   "watchlist": [

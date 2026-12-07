@@ -172,6 +172,26 @@ Seeed Studio · Source review pending
 
 Manufacturer source artwork. Reproduction rights not established; excluded from the printed book.
 
+## LR2012 LoRa Module V1.0
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-lr2012-v1)
+
+[LR2012 V1.0 module pad map](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16312D/Pin_definition_of_LR2012_Lora_module_1.jpg) · manufacturer-hosted
+
+Elecrow manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
+
+## LR2021 LoRa Module V1.0
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-lr2021-v1)
+
+[LR2021 V1.0 module pad map](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16121D/Pin_Definition_of_LR2021_Lora_Module.png) · manufacturer-hosted
+
+Elecrow manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
+
 ## Module GPS v2.0
 
 M5Stack · Source review pending
@@ -231,6 +251,16 @@ M5Stack · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## nRFLR2021 LoRa Module V1.0
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-nrflr2021-v1)
+
+[nRFLR2021 V1.0 module pad map](https://www.elecrow.com/wiki/assets/images/Elecrow_nRFLR2021_Wireless_Module-with_nRF52840_LR2021/nRFLR2021_Pin_Definition.webp) · manufacturer-hosted
+
+Elecrow manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
 
 ## PN5180 NFC MODULE
 

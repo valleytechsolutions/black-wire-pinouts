@@ -83,3 +83,5 @@ Wireless-Tag, Industio and Smart Panlee retain rights to their original board do
 December reference credits and artwork licenses are listed with each original. Generated previews resize the source drawing. [Original artwork, attribution and terms](catalog/vendor-intake-2026.12.1.json).
 
 [Recovered manufacturer pinouts](catalog/vendor-intake-2026.12.2.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.
+
+[December 7 board pinouts](catalog/vendor-intake-2026.12.3.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.

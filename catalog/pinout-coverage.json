@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-03",
-  "listingCount": 3605,
+  "checked": "2026-12-07",
+  "listingCount": 3626,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1124,
-      "reference-only": 995,
-      "missing": 568,
-      "linked-pinout": 165,
+      "pinout-source": 1130,
+      "reference-only": 989,
+      "missing": 561,
+      "linked-pinout": 187,
       "functions-only": 38,
-      "linked-reference": 31
+      "linked-reference": 32
     },
     "maker": {
       "pinout-source": 191,
       "reference-only": 362,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 64,
+      "linked-pinout": 69,
       "linked-reference": 5
     }
   },
@@ -3291,15 +3291,16 @@
       "name": "ESP32-S3 Box 3",
       "brand": "Espressif",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 2,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12549,15 +12550,16 @@
       "name": "LOLIN S2 Mini",
       "brand": "Wemos",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12567,15 +12569,16 @@
       "name": "LOLIN S2 Pico",
       "brand": "Wemos",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12602,15 +12605,16 @@
       "name": "LOLIN S3 MINI",
       "brand": "Wemos",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12620,15 +12624,16 @@
       "name": "LOLIN S3 MINI PRO",
       "brand": "Wemos",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 2,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23677,15 +23682,16 @@
       "name": "BPI-M7S",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -24569,15 +24575,16 @@
       "name": "Orange Pi 4 LTS",
       "brand": "Orange Pi",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42036,15 +42043,14 @@
       "name": "XIAO 0.96inch IPS Display (ESP32S3)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42054,15 +42060,14 @@
       "name": "XIAO 0.96inch IPS Display (nRF52840)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42072,15 +42077,14 @@
       "name": "XIAO 1.14inch IPS Display (ESP32S3)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42090,15 +42094,14 @@
       "name": "XIAO 1.14inch IPS Display (nRF52840)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42108,15 +42111,14 @@
       "name": "XIAO 1.47inch IPS Touch Display (ESP32S3)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -42126,15 +42128,14 @@
       "name": "XIAO 1.47inch IPS Touch Display (nRF52840)",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -51690,6 +51691,311 @@
       "id": "olimex-esp32-s2-devkit-lipo",
       "name": "ESP32-S2-DevKit-Lipo",
       "brand": "Olimex",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "m5stack-corep4x-c157",
+      "name": "CoreP4X",
+      "brand": "M5Stack",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-esp32-s3-lr1121-epaper-2-13",
+      "name": "ESP32-S3-LR1121-ePaper-2.13",
+      "brand": "Waveshare",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "weact-studio-esp32-s31-a-v1-0",
+      "name": "ESP32-S31-A Core Board",
+      "brand": "WeAct Studio",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "nicemcu-c3f-v1-0",
+      "name": "NiceMCU-C3F V1.0",
+      "brand": "NiceMCU",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "orange-pi-6-plus",
+      "name": "Orange Pi 6 Plus",
+      "brand": "Orange Pi",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-sirider-s1",
+      "name": "SiRider S1",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "khadas-vim1",
+      "name": "VIM1",
+      "brand": "Khadas",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "khadas-vim1s",
+      "name": "VIM1S",
+      "brand": "Khadas",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "khadas-vim4",
+      "name": "VIM4",
+      "brand": "Khadas",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-all-h3-cc",
+      "name": "Tritium (ALL-H3-CC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-aml-s805x-ac",
+      "name": "La Frite (AML-S805X-AC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-aml-s905x-cc",
+      "name": "Le Potato (AML-S905X-CC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-aml-s905d-pc",
+      "name": "Tartiflette (AML-S905D-PC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-aml-a311d-cc",
+      "name": "Alta (AML-A311D-CC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-roc-rk3328-cc",
+      "name": "Renegade (ROC-RK3328-CC)",
+      "brand": "Libre Computer",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "libre-computer-roc-rk3399-pc",
+      "name": "Renegade Elite (ROC-RK3399-PC)",
+      "brand": "Libre Computer",
       "kind": "board",
       "status": "linked-pinout",
       "physicalCount": 0,
@@ -63885,6 +64191,101 @@
       "id": "radxa-display-8-hd-15-to-40-pin-fpc",
       "name": "Display 8 HD 15-to-40-pin FPC adapter",
       "brand": "Radxa",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0638-huskylens-2",
+      "name": "HUSKYLENS 2 K230 AI Vision Sensor",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-fruit-jam-touch-deck-rev-a",
+      "name": "Fruit Jam Touch Deck Rev A",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "elecrow-lr2012-v1",
+      "name": "LR2012 LoRa Module V1.0",
+      "brand": "Elecrow",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "elecrow-lr2021-v1",
+      "name": "LR2021 LoRa Module V1.0",
+      "brand": "Elecrow",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "elecrow-nrflr2021-v1",
+      "name": "nRFLR2021 LoRa Module V1.0",
+      "brand": "Elecrow",
       "kind": "maker",
       "status": "linked-pinout",
       "physicalCount": 0,

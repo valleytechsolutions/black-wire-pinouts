@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**408 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**409 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -433,6 +433,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Seeed Studio | [Wio Tracker L1 E-Ink](boards/seeed-studio/source-collection/wio-tracker-l1-e-ink--dff655ad/README.md) | nRF52840 | 0 | 1 |
 | Seeed Studio | [Wio Tracker L1 Pro](boards/seeed-studio/source-collection/wio-tracker-l1-pro--050d11a4/README.md) | nRF52840 | 0 | 2 |
 | Seeed Studio | [Wio Tracker L2](boards/seeed-studio/source-collection/wio-tracker-l2--b40d6620/README.md) | Not recorded | 0 | 3 |
+| Waveshare | [ESP32-S3-LR1121-ePaper-2.13](boards/waveshare/esp32-s3/esp32-s3-lr1121-epaper-2-13--0dd410ff/README.md) | ESP32-S3 | 0 | 0 |
 
 ## Wearables
 

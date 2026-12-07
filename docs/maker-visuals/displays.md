@@ -1012,6 +1012,16 @@ DFRobot · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Fruit Jam Touch Deck Rev A
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-fruit-jam-touch-deck-rev-a)
+
+[Rev A 32-pin Fruit Jam expansion header](https://circuit.adafruit-playground.com/b/fruit-jam-touchdeck-rev-a.png) · manufacturer-hosted
+
+Adafruit manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
+
 ## GC9A01 round TFT modules
 
 Generic / manufacturer unconfirmed · Identification needed

@@ -2,15 +2,15 @@
 
 Bounded public GET requests. HTTP availability does not verify document identity, all pages, revisions or electrical correctness. Deferred endpoints were not requested after repeated host errors. Access restrictions are not proof of a broken link.
 
-4099 distinct endpoints are associated with 3050 of 3605 listings. Missing original-site documentation remains an explicit gap.
+4204 distinct endpoints are associated with 3072 of 3626 listings. Missing original-site documentation remains an explicit gap.
 
 | Result | Endpoints |
 |---|---:|
-| access-limited | 120 |
+| access-limited | 122 |
 | connection-error | 29 |
 | deferred-host-errors | 103 |
 | not-found | 14 |
-| reachable | 3819 |
+| reachable | 3922 |
 | server-error | 5 |
 | unexpected-content | 9 |
 

@@ -243,6 +243,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-M1](boards/banana-pi/other-sbc/bpi-m1--048a6312/README.md) | Other SBC | 2 | 2 |
 | [BPI-M1 Plus](boards/banana-pi/other-sbc/bpi-m1-plus--ba28388f/README.md) | Other SBC | 1 | 1 |
 | [BPI-M4 Berry](boards/banana-pi/other-sbc/bpi-m4-berry--4dce36ad/README.md) | Other SBC | 1 | 1 |
+| [BPI-M7S](boards/banana-pi/rockchip-rk3588s/bpi-m7s--a7ea0b29/README.md) | Rockchip RK3588S | 0 | 0 |
 | [BPI-Pico-2040](boards/banana-pi/rp2040/bpi-pico-2040--134a004e/README.md) | RP2040 | 0 | 0 |
 | [BPI-PicoW-S3](boards/banana-pi/esp32-s3/bpi-picow-s3--e1853ba2/README.md) | ESP32-S3 | 0 | 0 |
 | [BPI-R1](boards/banana-pi/other-sbc/bpi-r1--bb309d40/README.md) | Other SBC | 1 | 1 |
@@ -455,6 +456,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S2-DEVKITM-1](boards/espressif/esp32-s2/esp32-s2-devkitm-1--42f7580f/README.md) | ESP32-S2 | 1 | 1 |
 | [ESP32-S2-SAOLA-1](boards/espressif/esp32-s2/esp32-s2-saola-1--e1e64e75/README.md) | ESP32-S2 | 1 | 1 |
 | [ESP32-S2-Saola-1MI](boards/espressif/esp32-s2/esp32-s2-saola-1mi--48151ae4/README.md) | ESP32-S2 | 1 | 1 |
+| [ESP32-S3 Box 3](boards/espressif/esp32-s3/esp32-s3-box-3--ae932ff8/README.md) | ESP32-S3 | 0 | 0 |
 | [ESP32-S3-DEVKITC-1](boards/espressif/esp32-s3/esp32-s3-devkitc-1--f9f281b3/README.md) | ESP32-S3 | 3 | 3 |
 | [ESP32-S3-DEVKITC-1 v1.1](boards/espressif/esp32-s3/esp32-s3-devkitc-1-v1.1--0192e025/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP32-S3-DEVKITM-1](boards/espressif/esp32-s3/esp32-s3-devkitm-1--063c9071/README.md) | ESP32-S3 | 1 | 1 |
@@ -724,6 +726,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Challenger RP2040 WiFi/BLE](boards/invector-labs/rp2040/challenger-rp2040-wifi-ble--11504adb/README.md) | RP2040 | 1 | 1 |
 | [Challenger+ RP2350 BConnect](boards/invector-labs/rp2350/challenger+-rp2350-bconnect--e195bab7/README.md) | RP2350 | 1 | 1 |
 
+## Khadas
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [VIM1](boards/khadas/amlogic-s905x/vim1--58d34856/README.md) | Amlogic S905X | 0 | 0 |
+| [VIM1S](boards/khadas/amlogic-s905y4/vim1s--561465a2/README.md) | Amlogic S905Y4 | 0 | 0 |
+| [VIM4](boards/khadas/amlogic-a311d2/vim4--e3b8818e/README.md) | Amlogic A311D2 | 0 | 0 |
+
 ## LILYGO
 
 | Board / device | Processor / family | References | Pinout images |
@@ -895,6 +905,18 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Sigma 2](boards/lattepanda/intel-core-ultra-x7-358h-rp2350/sigma-2--73f9092d/README.md) | Intel Core Ultra X7 358H / RP2350 | 10 | 0 |
 | [V1](boards/lattepanda/other-sbc/v1--6822da65/README.md) | Other SBC | 1 | 1 |
 
+## Libre Computer
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Alta (AML-A311D-CC)](boards/libre-computer/amlogic-a311d/alta-aml-a311d-cc--fc74b56c/README.md) | Amlogic A311D | 0 | 0 |
+| [La Frite (AML-S805X-AC)](boards/libre-computer/amlogic-s805x/la-frite-aml-s805x-ac--6ac2ade1/README.md) | Amlogic S805X | 0 | 0 |
+| [Le Potato (AML-S905X-CC)](boards/libre-computer/amlogic-s905x/le-potato-aml-s905x-cc--9baceb6d/README.md) | Amlogic S905X | 0 | 0 |
+| [Renegade (ROC-RK3328-CC)](boards/libre-computer/rockchip-rk3328/renegade-roc-rk3328-cc--061352cd/README.md) | Rockchip RK3328 | 0 | 0 |
+| [Renegade Elite (ROC-RK3399-PC)](boards/libre-computer/rockchip-rk3399/renegade-elite-roc-rk3399-pc--99ebb7a9/README.md) | Rockchip RK3399 | 0 | 0 |
+| [Tartiflette (AML-S905D-PC)](boards/libre-computer/amlogic-s905d/tartiflette-aml-s905d-pc--723509b3/README.md) | Amlogic S905D | 0 | 0 |
+| [Tritium (ALL-H3-CC)](boards/libre-computer/allwinner-h3-h5/tritium-all-h3-cc--3cd9ad19/README.md) | Allwinner H3 / H5 | 0 | 0 |
+
 ## Longan Labs
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1058,6 +1080,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Source collection | 1 | 0 |
 | [CoreMatrix](boards/m5stack/esp32-c61hr8/corematrix--c2a82694/README.md) | ESP32-C61HR8 | 0 | 0 |
 | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Other SBC | 4 | 0 |
+| [CoreP4X](boards/m5stack/esp32-p4nrw32x/corep4x--c0fb5f49/README.md) | ESP32-P4NRW32X | 0 | 0 |
 | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 5 | 0 |
 | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 3 | 0 |
 | [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Source collection | 1 | 0 |
@@ -1465,6 +1488,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Jetson TX2 Developer Kit](boards/nvidia/other-sbc/jetson-tx2-developer-kit--9f0d8e05/README.md) | Other SBC | 4 | 0 |
 | [Jetson Xavier NX Developer Kit](boards/nvidia/other-sbc/jetson-xavier-nx-developer-kit--796f9a40/README.md) | Other SBC | 2 | 0 |
 
+## NiceMCU
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [NiceMCU-C3F V1.0](boards/nicemcu/esp32-c3/nicemcu-c3f-v1-0--134aed49/README.md) | ESP32-C3 | 0 | 0 |
+
 ## NodeMCU
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1535,6 +1564,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi 3B V1.1.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v1-1-1--f4575070/README.md) | Rockchip RK3566 | 0 | 0 |
 | [Orange Pi 3B V2.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v2-1--b6dc0200/README.md) | Rockchip RK3566 | 0 | 0 |
 | [Orange Pi 4](boards/orange-pi/rockchip-rk3399/orange-pi-4--e57a7065/README.md) | Rockchip RK3399 | 0 | 0 |
+| [Orange Pi 4 LTS](boards/orange-pi/rockchip-rk3399/orange-pi-4-lts--9c57d3d4/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 4 Pro](boards/orange-pi/allwinner-a733/orange-pi-4-pro--98c1a2c1/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi 4A](boards/orange-pi/other-sbc/orange-pi-4a--14dec36f/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 4B](boards/orange-pi/rockchip-rk3399/orange-pi-4b--e7cd7735/README.md) | Rockchip RK3399 | 0 | 0 |
@@ -1544,6 +1574,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi 5 Pro](boards/orange-pi/rockchip-rk3588s/orange-pi-5-pro--13e3e4d1/README.md) | Rockchip RK3588S | 0 | 0 |
 | [Orange Pi 5 Ultra](boards/orange-pi/other-sbc/orange-pi-5-ultra--07a5ffa3/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 5B](boards/orange-pi/rockchip-rk3588s/orange-pi-5b--6a5e26c8/README.md) | Rockchip RK3588S | 0 | 0 |
+| [Orange Pi 6 Plus](boards/orange-pi/cix-cd8180-cd8160/orange-pi-6-plus--dbd089f9/README.md) | CIX CD8180/CD8160 | 0 | 0 |
 | [Orange Pi CM4 with expansion board](boards/orange-pi/other-sbc/orange-pi-cm4-with-expansion-board--48670832/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi CM5 Base Board](boards/orange-pi/rockchip-rk3588s-on-the-cm5/orange-pi-cm5-base-board--19faf2b9/README.md) | Rockchip RK3588S on the CM5 | 0 | 0 |
 | [Orange Pi Lite 2](boards/orange-pi/allwinner-h6/orange-pi-lite-2--05356ee7/README.md) | Allwinner H6 | 0 | 0 |
@@ -1699,6 +1730,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ROCK 4D](boards/radxa/other-sbc/rock-4d--c747ecd7/README.md) | Other SBC | 1 | 0 |
 | [ROCK 5B](boards/radxa/rockchip-rk3588/rock-5b--f51cf390/README.md) | Rockchip RK3588 | 0 | 0 |
 | [ROCK 5B+](boards/radxa/rockchip-rk3588/rock-5b--8bd044ca/README.md) | Rockchip RK3588 | 0 | 0 |
+| [SiRider S1](boards/radxa/siengine-se1000-i/sirider-s1--4514a766/README.md) | SiEngine SE1000-I | 0 | 0 |
 | [TACO carrier](boards/radxa/other-sbc/taco-carrier--8b1860e6/README.md) | Other SBC | 1 | 1 |
 | [X5](boards/radxa/intel-n150-rp2350a/x5--2109d2f9/README.md) | Intel N150 + RP2350A | 1 | 0 |
 
@@ -2174,12 +2206,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Xadow Wearable Kit for Edison](boards/seeed-studio/source-collection/xadow-wearable-kit-for-edison--8596e77e/README.md) | Source collection | 1 | 0 |
 | [XBee Shield](boards/seeed-studio/expansion/xbee-shield--a82d1655/README.md) | Expansion | 2 | 0 |
 | [XBee Shield V2.0](boards/seeed-studio/source-collection/xbee-shield-v2.0--b105d5fc/README.md) | Source collection | 1 | 0 |
-| [XIAO 0.96inch IPS Display (ESP32S3)](boards/seeed-studio/esp32/xiao-0.96inch-ips-display-esp32s3--147ea5b2/README.md) | ESP32 | 1 | 0 |
-| [XIAO 0.96inch IPS Display (nRF52840)](boards/seeed-studio/source-collection/xiao-0.96inch-ips-display-nrf52840--2411b21e/README.md) | Source collection | 1 | 0 |
-| [XIAO 1.14inch IPS Display (ESP32S3)](boards/seeed-studio/esp32/xiao-1.14inch-ips-display-esp32s3--70c5f526/README.md) | ESP32 | 1 | 0 |
-| [XIAO 1.14inch IPS Display (nRF52840)](boards/seeed-studio/source-collection/xiao-1.14inch-ips-display-nrf52840--3c6389e6/README.md) | Source collection | 1 | 0 |
-| [XIAO 1.47inch IPS Touch Display (ESP32S3)](boards/seeed-studio/esp32/xiao-1.47inch-ips-touch-display-esp32s3--09d47ad2/README.md) | ESP32 | 1 | 0 |
-| [XIAO 1.47inch IPS Touch Display (nRF52840)](boards/seeed-studio/source-collection/xiao-1.47inch-ips-touch-display-nrf52840--2cc6326d/README.md) | Source collection | 1 | 0 |
+| [XIAO 0.96inch IPS Display (ESP32S3)](boards/seeed-studio/esp32/xiao-0.96inch-ips-display-esp32s3--147ea5b2/README.md) | ESP32-S3 | 1 | 1 |
+| [XIAO 0.96inch IPS Display (nRF52840)](boards/seeed-studio/source-collection/xiao-0.96inch-ips-display-nrf52840--2411b21e/README.md) | nRF52840 | 1 | 1 |
+| [XIAO 1.14inch IPS Display (ESP32S3)](boards/seeed-studio/esp32/xiao-1.14inch-ips-display-esp32s3--70c5f526/README.md) | ESP32-S3 | 1 | 1 |
+| [XIAO 1.14inch IPS Display (nRF52840)](boards/seeed-studio/source-collection/xiao-1.14inch-ips-display-nrf52840--3c6389e6/README.md) | nRF52840 | 1 | 1 |
+| [XIAO 1.47inch IPS Touch Display (ESP32S3)](boards/seeed-studio/esp32/xiao-1.47inch-ips-touch-display-esp32s3--09d47ad2/README.md) | ESP32-S3 | 1 | 1 |
+| [XIAO 1.47inch IPS Touch Display (nRF52840)](boards/seeed-studio/source-collection/xiao-1.47inch-ips-touch-display-nrf52840--2cc6326d/README.md) | nRF52840 | 1 | 1 |
 | [XIAO 2-Channel Wi-Fi AC Energy Meter](boards/seeed-studio/source-collection/xiao-2-channel-wi-fi-ac-energy-meter--29cfbd5e/README.md) | Source collection | 1 | 0 |
 | [XIAO 7.5inch ePaper Panel](boards/seeed-studio/source-collection/xiao-7.5inch-epaper-panel--2a1cc872/README.md) | Source collection | 2 | 0 |
 | [XIAO Bus Servo Adapter](boards/seeed-studio/source-collection/xiao-bus-servo-adapter--e8e3cdb1/README.md) | Source collection | 1 | 0 |
@@ -2616,6 +2648,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S3-LCD-2.8C](boards/waveshare/esp32-s3/esp32-s3-lcd-2.8c--533d97cc/README.md) | ESP32-S3 | 2 | 1 |
 | [ESP32-S3-LCD-3.16](boards/waveshare/esp32-s3/esp32-s3-lcd-3-16--f87f0cbc/README.md) | ESP32-S3 | 4 | 0 |
 | [ESP32-S3-LCD-Driver-Board](boards/waveshare/esp32-s3/esp32-s3-lcd-driver-board--54dca759/README.md) | ESP32-S3 | 3 | 2 |
+| [ESP32-S3-LR1121-ePaper-2.13](boards/waveshare/esp32-s3/esp32-s3-lr1121-epaper-2-13--0dd410ff/README.md) | ESP32-S3 | 0 | 0 |
 | [ESP32-S3-LR1121-ePaper-2.9](boards/waveshare/esp32-s3/esp32-s3-lr1121-epaper-2-9--7ec6cf38/README.md) | ESP32-S3 | 2 | 1 |
 | [ESP32-S3-LR1121-OLED-1.54](boards/waveshare/esp32-s3/esp32-s3-lr1121-oled-1-54--f8aec5f5/README.md) | ESP32-S3 | 2 | 1 |
 | [ESP32-S3-LR1121-XF](boards/waveshare/esp32-s3/esp32-s3-lr1121-xf--8f36f633/README.md) | ESP32-S3 | 3 | 1 |
@@ -2769,6 +2802,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CH552 Core Board](boards/weact-studio/other/ch552-core-board--cc7addb9/README.md) | Other | 1 | 0 |
 | [ESP32 Core Board](boards/weact-studio/esp32-original/esp32-core-board--c87f47a3/README.md) | ESP32 original | 1 | 0 |
 | [ESP32-C5-A](boards/weact-studio/esp32-c5/esp32-c5-a--188f1371/README.md) | ESP32-C5 | 1 | 1 |
+| [ESP32-S31-A Core Board](boards/weact-studio/esp32-s31/esp32-s31-a-core-board--40f5764b/README.md) | ESP32-S31 | 0 | 0 |
 | [ESP32C3 Core Board](boards/weact-studio/esp32-c3/esp32c3-core-board--0afab7f9/README.md) | ESP32-C3 | 2 | 1 |
 | [ESP32S3-A](boards/weact-studio/esp32-s3/esp32s3-a--7ede9b91/README.md) | ESP32-S3 | 1 | 1 |
 | [MiniSTM32F4x1 (v2.0+)](boards/weact-studio/other/ministm32f4x1-v2.0+--a2dffb6b/README.md) | Other | 4 | 2 |
@@ -2816,7 +2850,11 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LOLIN C3 Pico](boards/wemos/esp32-c3/lolin-c3-pico--e490c3a1/README.md) | ESP32-C3 | 1 | 1 |
 | [LOLIN D32](boards/wemos/esp32-original/lolin-d32--b7814ce2/README.md) | ESP32 original | 1 | 1 |
 | [LOLIN D32 Pro](boards/wemos/esp32/lolin-d32-pro--a4fb46e1/README.md) | ESP32 | 0 | 0 |
+| [LOLIN S2 Mini](boards/wemos/esp32-s2/lolin-s2-mini--f0c20d08/README.md) | ESP32-S2 | 0 | 0 |
+| [LOLIN S2 Pico](boards/wemos/esp32-s2/lolin-s2-pico--60399723/README.md) | ESP32-S2 | 0 | 0 |
 | [LOLIN S3](boards/wemos/esp32-s3/lolin-s3--2e1f7235/README.md) | ESP32-S3 | 1 | 1 |
+| [LOLIN S3 MINI](boards/wemos/esp32-s3/lolin-s3-mini--aafc1bc3/README.md) | ESP32-S3 | 0 | 0 |
+| [LOLIN S3 MINI PRO](boards/wemos/esp32-s3/lolin-s3-mini-pro--262aebf6/README.md) | ESP32-S3 | 0 | 0 |
 | [LOLIN S3 Pro](boards/wemos/esp32-s3/lolin-s3-pro--8660f5ac/README.md) | ESP32-S3 | 1 | 1 |
 | [LOLIN32](boards/wemos/esp32-original/lolin32--23f54a4d/README.md) | ESP32 original | 1 | 1 |
 | [LOLIN32 Lite](boards/wemos/esp32-original/lolin32-lite--9fd3bc4e/README.md) | ESP32 original | 1 | 1 |

@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## December 7 board pinouts / 2026.12.3
+
+21 new listings and 13 updated listings have references from 15 maker brands. The update includes 35 distinct physical pinout drawings. 30 references open at the original publisher or a documentation host. Six Seeed Studio drawings already in the offline library now identify the exposed pads on their matching XIAO display assemblies. [Browse the diagrams and revisions](docs/EXPANSION-2026.12.3.md).
+
 ## Recovered manufacturer pinouts / 2026.12.2
 
 43 new listings and 58 updated listings have references from 31 maker brands. The update includes 99 distinct physical pinout drawings. There are 15 original files available through the offline library. Additional references open at the manufacturer or its documentation host. [Browse the diagrams and revisions](docs/EXPANSION-2026.12.2.md).
