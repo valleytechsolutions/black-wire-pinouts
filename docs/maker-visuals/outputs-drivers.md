@@ -96,6 +96,26 @@ Generic / manufacturer unconfirmed · Identification needed
 
 Matching image still needed.
 
+## Gravity: GP8501 2-Channel PWM to 0-2.5V/VCC DAC Module (DFR1037)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1037)
+
+[DFR1037 Two-channel DAC PWM inputs](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/9b4ae24da8752d914bb6e9804270e0f3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: GP8600 1-Channel I2C & PWM to 0-5V / 0-10V / 4-20mA DAC Module (DFR1229)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1229)
+
+[DFR1229 DAC input connectors and output terminals](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/13c2a56a1e12236c661df6bd0034d47c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Grove to Servo
 
 M5Stack · Source review pending
@@ -463,6 +483,16 @@ Arduino · Manufacturer documentation recorded
 **pinout image** · Manufacturer artwork and model identity reviewed November 25, 2026. Independent electrical verification pending.
 
 Arduino Documentation, CC BY-SA 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Original diagram by Arduino, reproduced unchanged. Documentation licence: https://github.com/arduino/docs-content/blob/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/LICENSE.md
+
+## SPMOD Servo
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-servo)
+
+[SPMOD Servo servo channel map](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_servo/sp_servo_pin.png) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
 
 ## Unit 2Relay
 

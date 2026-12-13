@@ -1,0 +1,35 @@
+# Longan Pi 3H
+
+**Sipeed** · Allwinner H618
+
+Revision: Longan Pi 3H as illustrated by Sipeed. PCB revision unspecified.
+
+Coverage: Manufacturer diagram available online. The board photo has USB at top and the 40-pin header at left. Pin 1 is at the lower right of the connector. The chart shows alternate functions, including PWM, I²C, SPI, UART and I²S.
+
+[Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=sipeed-longan-pi-3h)
+
+## Datasheets and original documentation
+
+Board datasheet: **not yet recorded**. Visual reference: **available**.
+
+[Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/1_intro.md)
+
+- **connector-reference / connector**: [Longan Pi 3H 40-pin expansion header](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/longan/h618/lpi3h/assets/peripheral/io_map.jpeg) · online
+
+The board photo has USB at top and the 40-pin header at left. Pin 1 is at the lower right of the connector. The chart shows alternate functions, including PWM, I²C, SPI, UART and I²S.
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+SHA-256 of manufacturer original: `2b6440381b9335c46edeccf8ebf7f1368e0c865b7795f2890c5d360e6764ccf9`
+
+- **hardware-guide / board**: [Longan Pi 3H connector reference and pin functions](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/6_peripheral.md) · online
+
+The board photo has USB at top and the 40-pin header at left. Pin 1 is at the lower right of the connector. The chart shows alternate functions, including PWM, I²C, SPI, UART and I²S.
+
+[Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/1_intro.md)
+
+Pin assignments have not been independently electrically verified. Check board revision before wiring.

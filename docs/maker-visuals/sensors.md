@@ -4,6 +4,16 @@
 
 Manufacturer originals remain unchanged. Connector-model sheets add separately labeled callouts under the recorded source license. Check exact PCB/revision, source notes and rights before reuse. Photos and partial connector diagrams are not complete-device approvals.
 
+## 4m Laser Range Sensor (SEN0491)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0491)
+
+[SEN0491 UART sensor cable assignments](https://dfimg.dfrobot.com/nobody/wiki/10029c32831d64ef2aecc8f4cc22fd8b_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Adafruit AHT20 Temperature & Humidity Sensor
 
 Adafruit · Manufacturer documentation recorded
@@ -328,6 +338,26 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit manufacturer illustration with Black Wire connector callouts, adapted under CC BY-SA 3.0. Attribution and share-alike terms apply to this sheet.
 
+## AI Binocular Face, Palm Vein & QR Code Recognition Sensor (SEN0677)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0677)
+
+[SEN0677 Camera module connector numbering](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/4b06d08375a0b88f4e3991cd81d244e1_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## C1001 mmWave Human Detection Sensor(11 Meters) (SEN0623)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0623)
+
+[SEN0623 C1001 serial and status pads](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/4dca8a50b5a8a87f953c4d4a5ff854c6_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Chain DLight
 
 M5Stack · Manufacturer documentation recorded
@@ -378,6 +408,76 @@ Adafruit · Manufacturer source references collected
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
 
+## Fermion: AHT20 Temperature and Humidity Sensor (SEN0527)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0527)
+
+[SEN0527 Fermion temperature and humidity header](https://dfimg.dfrobot.com/nobody/wiki/b9285ae0ca3393d36d6d9320cfc597ff_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: BME688 AI Environmental Sensor (SEN0629)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0629)
+
+[SEN0629 I²C and SPI connector rows](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/7fe17d852401c3e021417ebebf518b1b_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: BMI323 6 DOF IMU Sensor (SEN0693)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0693)
+
+[SEN0693 Fermion IMU header and address pads](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/741726f5085b2013eab20634c1490fba_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: BMI323 BMM350 9 DOF IMU Sensor (SEN0695)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0695)
+
+[SEN0695 Fermion IMU header and address pads](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/8354248227b884cbb5baf199f975edf6_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: BMI323 BMM350 BMP581 10 DOF IMU Sensor (SEN0697)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0697)
+
+[SEN0697 Fermion IMU header and address pads](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/31d57498ddf1a089209cb687c51b5d39_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: ENS160 Smart Air Quality Sensor (SEN0515)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0515)
+
+[SEN0515 Air quality module parallel headers](https://dfimg.dfrobot.com/nobody/wiki/4c2e4277edadd04b0d01686d89e244fa_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: ICP-10111 Pressure Sensor (SEN0516)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0516)
+
+[SEN0516 Barometer breakout header](https://dfimg.dfrobot.com/nobody/wiki/790f5808dda142e3a30697e16bf0ffd9_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Gravity SFA40 Formaldehyde Sensor (SEN0661)
 
 DFRobot · Manufacturer documentation recorded
@@ -387,6 +487,56 @@ DFRobot · Manufacturer documentation recorded
 [Physical four-pin Gravity I2C sensor pinout](https://img.dfrobot.com.cn/wikicn/62b2fb5caa613609f271523c/a921060d6644e44720b563c66b46ad46.png) · manufacturer-hosted
 
 DFRobot manufacturer artwork. Redistribution license not identified; link to the original.
+
+## Gravity: 10 DOF IMU Sensor (SEN0696)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0696)
+
+[SEN0696 Gravity bus connector and switch positions](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/4757d1365bd298b5f02d6806bc5c7a24_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: 240–370 nm Ultraviolet Index Sensor (SEN0636)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0636)
+
+[SEN0636 UV sensor connector and mode selector](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/a813f6fd21ac4744496edc0ecdc6e7f4_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: 6 DOF IMU Sensor (SEN0692)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0692)
+
+[SEN0692 Gravity bus connector and switch positions](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/4584363951dbec9469ea7dc567049c69_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: 9 DOF IMU Sensor (SEN0694)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0694)
+
+[SEN0694 Gravity bus connector and switch positions](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/fdda0b6ac9e86fbedfa4c8bd4692f884_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: AHT20 Temperature and Humidity Sensor (SEN0528)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0528)
+
+[SEN0528 Gravity temperature and humidity connector](https://dfimg.dfrobot.com/nobody/wiki/d15b67dad57b09d38f8c38f2385353ca_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Gravity: Analog Capacitive Corrosion Resistant Soil Moisture Sensor for Arduino / Raspberry Pi / SEN0193
 
@@ -412,6 +562,106 @@ DFRobot · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Gravity: AO2 Oxygen Concentration Sensor (SEN0496)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0496)
+
+[SEN0496 Oxygen sensor interface board](https://dfimg.dfrobot.com/nobody/wiki/b659bcd3f1e4cf69774117644aae06a9_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: AS7341 Visible Light Sensor (SEN0364)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0364)
+
+[SEN0364 Spectral sensor underside pinout](https://dfimg.dfrobot.com/nobody/wiki/b9f37e2a66147bba1d6842574bc37981_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BME280 Environmental Sensor (SEN0236)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0236)
+
+[SEN0236 Environmental sensor Gravity connector](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/Name_SEN0236_Layout.png) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BME680 Environmental Sensor (SEN0248)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0248)
+
+[SEN0248 Environmental sensor Gravity connector](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/SEN0248BME680_Environmental_Sensor_0.png) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BMM150 Triple Axis Magnetometer Sensor (SEN0529)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0529)
+
+[SEN0529 Magnetometer headers and address table](https://dfimg.dfrobot.com/nobody/wiki/5916bdae8632013eb8d7a56e346aab83_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BMM350 3-axis Geomagnetic Sensor (SEN0619)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0619)
+
+[SEN0619 I²C header and interrupt pad](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/f86370109a9004aec1eb588ea40b26ba_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BMP581 Barometric Pressure Sensor (SEN0665)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0665)
+
+[SEN0665 Gravity header and interrupt pin](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/0cbdedf75e335cca582b3ef3a667dfa8_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: BMP585 High-Precision Barometric Pressure Sensor (SEN0664)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0664)
+
+[SEN0664 Gravity header and interrupt pin](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/b9c79a47a13151d3199424de61bb3375_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: Color Temperature Illuminance Sensor (SEN0611)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0611)
+
+[SEN0611 Light sensor connector and mode selector](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/6f1dae46d0d57603cedbdd7adaa4894f_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: DHT20 Temperature & Humidity Sensor (SEN0497)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0497)
+
+[SEN0497 Humidity module Gravity connector](https://dfimg.dfrobot.com/nobody/wiki/73694035631036647cd8872b1d083f6c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Gravity: Electrochemical Oxygen / O2 Sensor (0-25%Vol) / SEN0322
 
 DFRobot · Manufacturer documentation recorded
@@ -423,6 +673,46 @@ DFRobot · Manufacturer documentation recorded
 **identification photo** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## Gravity: ENS160 Air Quality Sensor (SEN0514)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0514)
+
+[SEN0514 Gravity connector and I²C address switch](https://dfimg.dfrobot.com/nobody/wiki/bae652ef367f0077e4243efb6253b14c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: GR10-30 Gesture Recognition Sensor (SEN0561)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0561)
+
+[SEN0561 Gesture directions and connector map](https://dfimg.dfrobot.com/nobody/wiki/7bd9eae454a32d04b32159c6eda1d368_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: I2C BMP280 Barometer Sensor (SEN0226)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0226)
+
+[SEN0226 Gravity I²C connector](https://dfimg.dfrobot.com/99f64da1591d41a88712e46e2feb7a6b/wikien/fd8daa80a6949b313cd1baaed1dee8f9_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: Infrared Light Photo Interrupter Module (DFR1129)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1129)
+
+[DFR1129 Photo interrupter output and supply](https://dfimg.dfrobot.com/5d09937f437c63049d98b469/wiki/9bcbe001b94d6750b803e2a2d23878bd_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Gravity: Laser PM2.5 Air Quality Sensor / SEN0177
 
@@ -436,6 +726,26 @@ DFRobot · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Gravity: Linear / Analog Hall Effect Sensor (DFR1132)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1132)
+
+[DFR1132 Hall sensor analog output and supply](https://dfimg.dfrobot.com/5d09937f437c63049d98b469/wiki/5b5f43204189d9ac1046a36ca175710a_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: LTR390 UV Light Sensor (SEN0540)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0540)
+
+[SEN0540 UV sensor Gravity pinout](https://dfimg.dfrobot.com/nobody/wiki/fd693361b387fd4ad8631816b0a68531_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Gravity: PM2.5 Air Quality Sensor / SEN0460
 
 DFRobot · Manufacturer documentation recorded
@@ -446,6 +756,36 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.
 
+## Gravity: Ring 2D QR Code Scanner Module (SEN0486)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0486)
+
+[SEN0486 QR scanner Gravity connector](https://dfimg.dfrobot.com/nobody/wiki/d1b54366f6be60d353a6313f5e5932ed_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: RP2040 8x8 Matrix LiDAR Ranging Sensor (SEN0628)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0628)
+
+[SEN0628 Matrix LiDAR connector and selector map](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/59ef6ad902fe440282e35bfdefbaf963_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: SCD41 Infrared Carbon Dioxide / CO2 Sensor (SEN0536)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0536)
+
+[SEN0536 CO₂ module front and back](https://dfimg.dfrobot.com/nobody/wiki/f5f4e30df14d8ffebe79ca1668451fa5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Gravity: SGP40 Air Quality Sensor / SEN0394
 
 DFRobot · Manufacturer documentation recorded
@@ -455,6 +795,26 @@ DFRobot · Manufacturer documentation recorded
 [SEN0394 four-pin Gravity I2C connector](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) · manufacturer-hosted
 
 DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.
+
+## Gravity: Tipping Bucket Rainfall Sensor (SEN0575)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0575)
+
+[SEN0575 Rain gauge interface board](https://dfimg.dfrobot.com/nobody/wiki/b56739891a6e2bf4238cfc13494c208c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: VEML7700 Ambient Light Sensor (SEN0228)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0228)
+
+[SEN0228 Gravity I²C connector](https://dfimg.dfrobot.com/85eee3c8969440c59ddb9aa8b2f51a2f/wikien/4c22d7d10dd527270fe34771d5e572b3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Gravity: Waterproof Capacitive Soil Moisture Sensor / SEN0308
 
@@ -485,6 +845,16 @@ DFRobot · Manufacturer documentation recorded
 [HUSKYLENS 2 Gravity UART/I²C connector map](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/11c1e37e1dcbfce1ecf3cae925f1086a_0x0.png.webp) · manufacturer-hosted
 
 DFRobot retains its documentation artwork. Redistribution and print rights have not been established. Linked at source.
+
+## I2C Digital Temperature & Humidity Sensor (SEN0546)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0546)
+
+[SEN0546 Four-wire temperature and humidity probe](https://dfimg.dfrobot.com/nobody/wiki/83f1a068a3f9e142fad7e93c5229d248_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Inland CCS811 Carbon Dioxide/Air Quality Sensor
 
@@ -593,6 +963,16 @@ Inland · Manufacturer documentation recorded
 **product photograph** · Reviewed source
 
 Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+
+## Intelligent Non-contact Liquid Level Sensor (SEN0716)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0716)
+
+[SEN0716 Liquid level sensor lead colors and calibration](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/9b8b29e956cd3805c820ef7cce1604b6_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## KY-001 Temperature sensor (DS18B20)
 
@@ -870,6 +1250,16 @@ Joy-IT · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## LD2410 24GHz Human Presence Sensing Module (SEN0557)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0557)
+
+[SEN0557 LD2410 five-pin header](https://dfimg.dfrobot.com/nobody/wiki/95a16f5987ecf6407849be0494e7b15d_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Load Cell Amplifier HX711 Breakout Hookup Guide
 
 SparkFun · Manufacturer documentation recorded
@@ -881,6 +1271,26 @@ SparkFun · Manufacturer documentation recorded
 **source reference** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## MaixSense-A010
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-maixsense-a010)
+
+[MaixSense-A010 UART connector face](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/maixsense/maixsense-a010/assets/ms_pin.jpg) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## Miniature Non-contact Liquid Level Sensor (SEN0715)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0715)
+
+[SEN0715 Liquid level sensor lead colors](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/cf591938c34ce24b4f4d443124bf3ecd_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## MinIMU-9 v5 Gyro, Accelerometer, and Compass (LSM6DS33 and LIS3MDL Carrier)
 
@@ -986,6 +1396,16 @@ Adafruit · Manufacturer source references collected
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
 
+## RS485 Laser Ranging Sensor (SEN0492)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0492)
+
+[SEN0492 RS485 sensor cable assignments](https://dfimg.dfrobot.com/nobody/wiki/9f4756d60160b4279c743c0da754dafc_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## SenseCAP A1101 (LoRaWAN Vision AI Sensor)
 
 Seeed Studio · Source review pending
@@ -1029,6 +1449,56 @@ SparkFun · Manufacturer documentation recorded
 **board labels** · Source identity and visual scope reviewed on 2026-11-03; independent electrical and all-connector review pending
 
 Manufacturer hardware licensed CC BY-SA 4.0 in https://raw.githubusercontent.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/6611efda1503b00c725cc4604da99904b3754592/LICENSE.md ; keep SparkFun attribution and license link, indicate changes. Preserve original bytes. Third-party Bosch datasheet is separately copyrighted.
+
+## SPMOD ToF
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-tof)
+
+[SPMOD ToF eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_tof/back.png) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## SPMOD Weather
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-weather)
+
+[SPMOD Weather eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_weather/back.png) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## TF-UW500 Underwater Single-Point LiDAR (SEN0755)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0755)
+
+[SEN0755 TF-UW500 connector numbering](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/0c4b0259a8d776bfba522a6395a96baf_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## UART Capacitive Fingerprint Sensor (SEN0542)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0542)
+
+[SEN0542 Fingerprint reader connector numbering](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/268b901c7463e748710866139161bbf5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Ultrasonic Liquid Level Monitoring Sensor (SEN0754)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0754)
+
+[SEN0754 Four-position liquid level sensor plug](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/7c3c80debdfa0250bd8a4181fcedf5ce_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Unit BMM350
 
@@ -1147,6 +1617,16 @@ Adafruit · Manufacturer documentation recorded
 [VL53L5CX fabrication drawing and six-position breakout header](https://cdn-learn.adafruit.com/assets/assets/000/147/754/original/adafruit_products_fab.png?1795116174) · manufacturer-hosted
 
 Artwork specifically licensed CC BY-NC-SA 3.0. Source link for the public store guide.
+
+## VLS-H5 Underwater 360° Single-Line Scanning LiDAR (SEN0756)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0756)
+
+[SEN0756 VLS-H5 keyed circular connector](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/b800ee9f4f02a32942fc233f7eb381b1_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Windows Hello Fingerprint Module
 

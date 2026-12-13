@@ -254,6 +254,26 @@ Electronic Cats · Manufacturer documentation recorded
 
 Electronic Cats hardware project CERN-OHL v1.2; LICENSE_HARDWARE.md retained in library/licenses/electroniccats-flipper-addons. Original wiki artwork attribution retained; separate artwork license scope not established.
 
+## Gravity 2-Channel 15Bit 0-10V ADC Module (DFR1184)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1184)
+
+[DFR1184 ADC bus and analog input terminals](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/ec61205683f524a68e9380cc960bb319_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity to Qwiic Adapter (DFR1271)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1271)
+
+[DFR1271 Gravity to Qwiic breakout rows](https://dfimg.dfrobot.com/63158dbfaa9508d63a425e17/wikien/56c12a50f1a97eb2f67755d38eef6eb7_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Gravity: I2C to Dual UART Module / DFR0627
 
 DFRobot · Manufacturer documentation recorded
@@ -265,6 +285,16 @@ DFRobot · Manufacturer documentation recorded
 **identification photo** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## Gravity: LTC4316 I2C Address Shifter Module (DFR1193)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1193)
+
+[DFR1193 I²C address shifter sensor and host pads](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/67e9fda95b3e696610121acd72cb9098_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Grove - Base Shield for IOIO-OTG
 
@@ -618,6 +648,16 @@ Seeed Studio · Source review pending
 
 Source rights not yet established
 
+## Multi Function Expansion Board for UNIHIKER K10 and micro:bit (DFR1216)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1216)
+
+[DFR1216 UNIHIKER K10 expansion headers and terminals](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/6ac038f99f4ba034addae77508640ea8_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## PCF8574 LCD backpack variants
 
 Generic / manufacturer unconfirmed · Identification needed
@@ -625,6 +665,16 @@ Generic / manufacturer unconfirmed · Identification needed
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-generic-pcf8574-lcd-backpack-variants)
 
 Matching image still needed.
+
+## Robotics & Power IO Extender for UNIHIKER K10 / micro:bit (DFR1231)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1231)
+
+[DFR1231 UNIHIKER K10 and micro:bit extender headers](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/512fd22894664c321b5f5f2e9b2f98f3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## RS-232 To TTL Converter (MAX3232IDR)
 
@@ -697,6 +747,16 @@ Seeed Studio · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## UNIHIKER M10 Dual DC Motor Driver Expansion Board (DFR1136)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1136)
+
+[DFR1136 UNIHIKER M10 motor driver and bus headers](https://dfimg.dfrobot.com/599a45d540a65c6bb27c3b2a/wiki/92e022e096fc261c9a1e65205a180333_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
 ## Unit ADC
 

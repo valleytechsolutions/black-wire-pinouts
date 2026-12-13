@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**689 intake records**. 384 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**802 intake records**. 497 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -17,6 +17,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono | Adafruit | manufacturer-family / Manufacturer documentation recorded | [Documentation](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pinouts) |
 | SimpleVR speaker-independent Voice Recognition Module | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/simplevr-speaker-independent-voice-recognition-module/) |
 | Speak Recognition, Voice Recognition Module V3 | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/speak-recognition-voice-recognition-module-v3/) |
+| Fermion: MEMS Microphone Module (SEN0487) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/17f5e7910259b385f85f94477068246d_0x0.png.webp) |
+| MP3 Voice Prompt Module (DFR1173) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/84b770dba31b9a084485360901753a2e_0x0.png.webp) |
+| RYA8000 2.4 GHz audio module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYA8000_EN.pdf) |
 
 ## Communication
 
@@ -96,6 +99,51 @@ Search by product/controller code first; filter by interface, function, technolo
 | LR2012 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16312D/Pin_definition_of_LR2012_Lora_module_1.jpg) |
 | LR2021 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16121D/Pin_Definition_of_LR2021_Lora_Module.png) |
 | nRFLR2021 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/wiki/assets/images/Elecrow_nRFLR2021_Wireless_Module-with_nRF52840_LR2021/nRFLR2021_Pin_Definition.webp) |
+| RainbowLink-V2 USB Protocol Converter Module (TEL0190) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/7c7a88fa72d54b0b890fae93423ddda5/wikien/3cfa8a65d48bfa8968e971334aae5099_0x0.png.webp) |
+| RainbowLink 4-Channel USB RS485/RS232/UART Protocol Converter (TEL0185) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/929ff68b8ebd09c8925e14bb55a27388_0x0.png.webp) |
+| Gravity: SIM7070G NBIoT Communication and GNSS Positioning Module (TEL0182) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/d0652394b4347606ca7697f88ff2c2d3_0x0.png.webp) |
+| Gravity: WiFi IoT Module For SCI (TEL0180) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5cabf4771804207b131ae8cb/wiki/f5bc2a2da20006f421707ac4a6dec368_0x0.png.webp) |
+| Gravity: Air780E 4G CAT1 Communication Module (TEL0179) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/bae13e68ce293971cb7f381c8db6fb1b_0x0.png.webp) |
+| Gravity: Air780EU 4G CAT1 Communication Module (TEL0177) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/9ce62faa707afd841f7226a0b077532e_0x0.png.webp) |
+| Gravity: CAT4 SIM7600G-H Global 4G Communication Module (TEL0162) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/44401a209452bf10cf1f20c2039a9f04_0x0.png.webp) |
+| Gravity: CAT1 SIM7600G Global 4G Communication Module (TEL0161) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/c2b88bbc6159e5ba05778aa8da3a4f69_0x0.png.webp) |
+| Gravity: CAT1 A7670G Global 4G IoT Communication Module (TEL0163) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/c40a44e36d117ddb985423376ac4b2c3_0x0.png.webp) |
+| Gravity: GNSS GPS BeiDou Receiver Module (TEL0157) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/d05415b0b549959fce1bea674549cb5a_0x0.png.webp) |
+| Gravity: IN100 BLE Sensor Data Broadcasting Module (TEL0149) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0c0ee9d9422d7abc4db1bb955ecb8339_0x0.png.webp) |
+| Gravity: Serial Data Logger Module (TEL0147) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/f91bba64ee9214f2a03cc38254fbf4ab_0x0.png.webp) |
+| SPMOD BT | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_bt/back.jpg) |
+| SPMOD LoRa | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_lora/back.png) |
+| RYB070I Bluetooth LE module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYB070I_EN.pdf) |
+| RYB080I Bluetooth LE module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYB080I_EN.pdf) |
+| RYB2340 Bluetooth LE module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYB2340.pdf) |
+| RYB5510 Bluetooth LE, Thread and Zigbee module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYB5510_EN.pdf) |
+| RYBG210 Bluetooth 5.1 module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYBG210_EN.pdf) |
+| RYBG211 Bluetooth 5.1 module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYBG211_DS.pdf) |
+| RYFP433 433.92 MHz receiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYFP433.pdf) |
+| RYLR330 LoRaWAN gateway mini PCIe card | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR330_EN.pdf) |
+| RYLR428 multiband LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR428_DS.pdf) |
+| RYLR42F multiband LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR42F_DS.pdf) |
+| RYLR498 UART LoRa antenna module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR498_EN.pdf) |
+| RYLR684 426/433/490 MHz LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR684.pdf) |
+| RYLR689 868/915 MHz LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR689.pdf) |
+| RYLR890 LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR890_EN.pdf) |
+| RYLR896 UART LoRa antenna module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR896_EN.pdf) |
+| RYLR924 multiband LoRa transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR924_DS.pdf) |
+| RYLR948 LoRa transceiver with Cortex-M4 | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR948_EN.pdf) |
+| RYLR993 LoRaWAN and LoRa module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR993_EN.pdf) |
+| RYLR999 LoRa and BLE transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYLR999_EN.pdf) |
+| RYS3520 UART GNSS module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS3520.pdf) |
+| RYS3521 UART GNSS module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS3521_DS.pdf) |
+| RYS352A GNSS antenna module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS352A_DS.pdf) |
+| RYS8830 GNSS module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS8830_DS.pdf) |
+| RYS8833 GNSS module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS8833_DS.pdf) |
+| RYS8839 GNSS module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS8839_EN.pdf) |
+| RYS8838 GNSS dead reckoning module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYS8838.pdf) |
+| RYUW122 UWB antenna transceiver | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYUW122_EN.pdf) |
+| RYWB116 Wi-Fi and Bluetooth module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWB116_EN.pdf) |
+| RYWB117 Wi-Fi and Bluetooth module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWB117.pdf) |
+| RYWDB51 dual-band Wi-Fi and Bluetooth module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWDB51_EN.pdf) |
+| RYWDB55 Wi-Fi 6 and BLE module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWDB55_DS.pdf) |
 
 ## Compute modules
 
@@ -245,6 +293,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | ZX7D00N1060R | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX7D00N1060R.pdf) |
 | ZX2D40N2432IB144 | Smart Panlee | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://doc.panel-tag.cn/_static/LCD/ZX2D40N2432IB144.pdf) |
 | Fruit Jam Touch Deck Rev A | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://circuit.adafruit-playground.com/b/fruit-jam-touchdeck-rev-a.png) |
+| SPMOD Eink 1.54 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_eink/sp_eink_back.jpg) |
+| SPMOD LCD 1.14 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_lcd1.14/back.jpg) |
 
 ## FPGA
 
@@ -378,6 +428,12 @@ Search by product/controller code first; filter by interface, function, technolo
 | Logic Analyzer V2 | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.LogicAnalyzerV2/5b9925353b93d21321ed6f5d4c4e98f4d2afecdf/Images/2.png) |
 | WTP4MINI-POE | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/a00ec6b9ab70498c3010ef4d04142e8b.pdf) |
 | Display 8 HD 15-to-40-pin FPC adapter | Radxa | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/radxa-docs/docs/5469dd71ac45e6f2f1a6662e6f1bf6058596a801/static/img/accessories/display/ac012-pin-definition.webp) |
+| Gravity to Qwiic Adapter (DFR1271) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/63158dbfaa9508d63a425e17/wikien/56c12a50f1a97eb2f67755d38eef6eb7_0x0.png.webp) |
+| Gravity: LTC4316 I2C Address Shifter Module (DFR1193) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/67e9fda95b3e696610121acd72cb9098_0x0.png.webp) |
+| Gravity 2-Channel 15Bit 0-10V ADC Module (DFR1184) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/ec61205683f524a68e9380cc960bb319_0x0.png.webp) |
+| Robotics & Power IO Extender for UNIHIKER K10 / micro:bit (DFR1231) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/512fd22894664c321b5f5f2e9b2f98f3_0x0.png.webp) |
+| Multi Function Expansion Board for UNIHIKER K10 and micro:bit (DFR1216) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/6ac038f99f4ba034addae77508640ea8_0x0.png.webp) |
+| UNIHIKER M10 Dual DC Motor Driver Expansion Board (DFR1136) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/599a45d540a65c6bb27c3b2a/wiki/92e022e096fc261c9a1e65205a180333_0x0.png.webp) |
 
 ## Other modules
 
@@ -608,6 +664,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Pixels | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-pixels/) |
 | Unit 4EncoderMotor Driver (U233) | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1280/EncoderMotor_Driver_pinmap.jpg) |
 | Unit EncoderMotor Driver | M5Stack | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1300/U232_Unit_EncoderMotor_Driver_main_pictures_07.jpg) |
+| Gravity: GP8600 1-Channel I2C & PWM to 0-5V / 0-10V / 4-20mA DAC Module (DFR1229) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/13c2a56a1e12236c661df6bd0034d47c_0x0.png.webp) |
+| Gravity: GP8501 2-Channel PWM to 0-2.5V/VCC DAC Module (DFR1037) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/9b4ae24da8752d914bb6e9804270e0f3_0x0.png.webp) |
+| SPMOD Servo | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_servo/sp_servo_pin.png) |
 
 ## Power & charging
 
@@ -650,12 +709,18 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inland Breadboard 5V/3V Power Supply Module | Inland | product-reference / Manufacturer documentation recorded | [Documentation](https://www.microcenter.com/product/618900/inland-breadboard-5v-3v-power-supply-module) |
 | 5V Power DC Buck Wire | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/5v-power-dc-buck-wire/) |
 | WTP4MINI-PWR | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/13e6c52f21934869fd6785942c8e48f3.pdf) |
+| RYP2850 programmable power module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYP2850_DS.pdf) |
 
 ## RFID & NFC
 
 | Product or family | Manufacturer | Record status | Source |
 |---|---|---|---|
 | ST25R3916B Mini V2 | Elechouse | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/st25r3916b-mini-v2-nfc-module/) |
+| SPMOD RFID | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_rfid/back.png) |
+| RYRR10S 13.56 MHz RFID and NFC antenna module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYRR10S_EN.pdf) |
+| RYRR30I 13.56 MHz RFID and NFC module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYRR30I_EN.pdf) |
+| RYRR39U four-port UHF RFID reader | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYRR39U_EN.pdf) |
+| RYRR50S 13.56 MHz RFID and NFC module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYRR50S_EN.pdf) |
 
 ## Sensors
 
@@ -763,3 +828,51 @@ Search by product/controller code first; filter by interface, function, technolo
 | Gravity: SGP40 Air Quality Sensor / SEN0394 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) |
 | Gravity: PM2.5 Air Quality Sensor / SEN0460 | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0b2bc444969bdecd6c255bd741338495_0x0.png.webp) |
 | HUSKYLENS 2 K230 AI Vision Sensor | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/11c1e37e1dcbfce1ecf3cae925f1086a_0x0.png.webp) |
+| Gravity: 6 DOF IMU Sensor (SEN0692) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/4584363951dbec9469ea7dc567049c69_0x0.png.webp) |
+| Fermion: BMI323 6 DOF IMU Sensor (SEN0693) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/741726f5085b2013eab20634c1490fba_0x0.png.webp) |
+| Gravity: 9 DOF IMU Sensor (SEN0694) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/fdda0b6ac9e86fbedfa4c8bd4692f884_0x0.png.webp) |
+| Fermion: BMI323 BMM350 9 DOF IMU Sensor (SEN0695) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/8354248227b884cbb5baf199f975edf6_0x0.png.webp) |
+| Gravity: 10 DOF IMU Sensor (SEN0696) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/4757d1365bd298b5f02d6806bc5c7a24_0x0.png.webp) |
+| Fermion: BMI323 BMM350 BMP581 10 DOF IMU Sensor (SEN0697) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/31d57498ddf1a089209cb687c51b5d39_0x0.png.webp) |
+| Gravity: BMP585 High-Precision Barometric Pressure Sensor (SEN0664) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/b9c79a47a13151d3199424de61bb3375_0x0.png.webp) |
+| Gravity: BMP581 Barometric Pressure Sensor (SEN0665) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/0cbdedf75e335cca582b3ef3a667dfa8_0x0.png.webp) |
+| Fermion: BME688 AI Environmental Sensor (SEN0629) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/7fe17d852401c3e021417ebebf518b1b_0x0.png.webp) |
+| Gravity: RP2040 8x8 Matrix LiDAR Ranging Sensor (SEN0628) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/59ef6ad902fe440282e35bfdefbaf963_0x0.png.webp) |
+| C1001 mmWave Human Detection Sensor(11 Meters) (SEN0623) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/4dca8a50b5a8a87f953c4d4a5ff854c6_0x0.png.webp) |
+| Gravity: BMM350 3-axis Geomagnetic Sensor (SEN0619) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62b2fb5caa613609f271523c/wiki/f86370109a9004aec1eb588ea40b26ba_0x0.png.webp) |
+| Gravity: Color Temperature Illuminance Sensor (SEN0611) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/6f1dae46d0d57603cedbdd7adaa4894f_0x0.png.webp) |
+| Gravity: 240–370 nm Ultraviolet Index Sensor (SEN0636) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/a813f6fd21ac4744496edc0ecdc6e7f4_0x0.png.webp) |
+| Gravity: Tipping Bucket Rainfall Sensor (SEN0575) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/b56739891a6e2bf4238cfc13494c208c_0x0.png.webp) |
+| Gravity: GR10-30 Gesture Recognition Sensor (SEN0561) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/7bd9eae454a32d04b32159c6eda1d368_0x0.png.webp) |
+| LD2410 24GHz Human Presence Sensing Module (SEN0557) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/95a16f5987ecf6407849be0494e7b15d_0x0.png.webp) |
+| I2C Digital Temperature & Humidity Sensor (SEN0546) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/83f1a068a3f9e142fad7e93c5229d248_0x0.png.webp) |
+| UART Capacitive Fingerprint Sensor (SEN0542) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/268b901c7463e748710866139161bbf5_0x0.png.webp) |
+| Gravity: LTR390 UV Light Sensor (SEN0540) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/fd693361b387fd4ad8631816b0a68531_0x0.png.webp) |
+| Gravity: SCD41 Infrared Carbon Dioxide / CO2 Sensor (SEN0536) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/f5f4e30df14d8ffebe79ca1668451fa5_0x0.png.webp) |
+| Gravity: BMM150 Triple Axis Magnetometer Sensor (SEN0529) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/5916bdae8632013eb8d7a56e346aab83_0x0.png.webp) |
+| Gravity: AHT20 Temperature and Humidity Sensor (SEN0528) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/d15b67dad57b09d38f8c38f2385353ca_0x0.png.webp) |
+| Fermion: AHT20 Temperature and Humidity Sensor (SEN0527) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/b9285ae0ca3393d36d6d9320cfc597ff_0x0.png.webp) |
+| Fermion: ICP-10111 Pressure Sensor (SEN0516) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/790f5808dda142e3a30697e16bf0ffd9_0x0.png.webp) |
+| Fermion: ENS160 Smart Air Quality Sensor (SEN0515) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/4c2e4277edadd04b0d01686d89e244fa_0x0.png.webp) |
+| Gravity: ENS160 Air Quality Sensor (SEN0514) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/bae652ef367f0077e4243efb6253b14c_0x0.png.webp) |
+| Gravity: DHT20 Temperature & Humidity Sensor (SEN0497) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/73694035631036647cd8872b1d083f6c_0x0.png.webp) |
+| Gravity: AO2 Oxygen Concentration Sensor (SEN0496) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/b659bcd3f1e4cf69774117644aae06a9_0x0.png.webp) |
+| RS485 Laser Ranging Sensor (SEN0492) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/9f4756d60160b4279c743c0da754dafc_0x0.png.webp) |
+| 4m Laser Range Sensor (SEN0491) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/10029c32831d64ef2aecc8f4cc22fd8b_0x0.png.webp) |
+| Gravity: Ring 2D QR Code Scanner Module (SEN0486) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/d1b54366f6be60d353a6313f5e5932ed_0x0.png.webp) |
+| Gravity: AS7341 Visible Light Sensor (SEN0364) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/b9f37e2a66147bba1d6842574bc37981_0x0.png.webp) |
+| Gravity: I2C BMP280 Barometer Sensor (SEN0226) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/99f64da1591d41a88712e46e2feb7a6b/wikien/fd8daa80a6949b313cd1baaed1dee8f9_0x0.png.webp) |
+| Gravity: VEML7700 Ambient Light Sensor (SEN0228) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/85eee3c8969440c59ddb9aa8b2f51a2f/wikien/4c22d7d10dd527270fe34771d5e572b3_0x0.png.webp) |
+| Gravity: BME280 Environmental Sensor (SEN0236) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/Name_SEN0236_Layout.png) |
+| Gravity: BME680 Environmental Sensor (SEN0248) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/SEN0248BME680_Environmental_Sensor_0.png) |
+| Miniature Non-contact Liquid Level Sensor (SEN0715) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/cf591938c34ce24b4f4d443124bf3ecd_0x0.png.webp) |
+| Intelligent Non-contact Liquid Level Sensor (SEN0716) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/9b8b29e956cd3805c820ef7cce1604b6_0x0.png.webp) |
+| Ultrasonic Liquid Level Monitoring Sensor (SEN0754) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/7c3c80debdfa0250bd8a4181fcedf5ce_0x0.png.webp) |
+| TF-UW500 Underwater Single-Point LiDAR (SEN0755) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/0c4b0259a8d776bfba522a6395a96baf_0x0.png.webp) |
+| VLS-H5 Underwater 360° Single-Line Scanning LiDAR (SEN0756) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/b800ee9f4f02a32942fc233f7eb381b1_0x0.png.webp) |
+| AI Binocular Face, Palm Vein & QR Code Recognition Sensor (SEN0677) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/4b06d08375a0b88f4e3991cd81d244e1_0x0.png.webp) |
+| Gravity: Linear / Analog Hall Effect Sensor (DFR1132) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d09937f437c63049d98b469/wiki/5b5f43204189d9ac1046a36ca175710a_0x0.png.webp) |
+| Gravity: Infrared Light Photo Interrupter Module (DFR1129) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5d09937f437c63049d98b469/wiki/9bcbe001b94d6750b803e2a2d23878bd_0x0.png.webp) |
+| MaixSense-A010 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/maixsense/maixsense-a010/assets/ms_pin.jpg) |
+| SPMOD Weather | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_weather/back.png) |
+| SPMOD ToF | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_tof/back.png) |

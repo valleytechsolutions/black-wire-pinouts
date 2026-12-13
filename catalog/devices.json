@@ -4911,6 +4911,78 @@
       ],
       "source": "https://github.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.13",
       "note": "The PCB silkscreen overlay on page 2 places USB at the left edge and P2 above P1. Both header rows carry individual contact labels. P2 distinguishes the LR1121 DIO7/DIO8 signals from GPIO47, EN, I²C and UART. P1 includes VBUS, VBAT, GPIO and ground. The schematic on page 1 shows the corresponding connector nets."
+    },
+    {
+      "boardId": "makerdiary-m2-dock",
+      "category": "Expansion & IO",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Expansion & IO"
+      ],
+      "source": "https://wiki.makerdiary.com/m2-dock/resources/",
+      "note": "The unpopulated carrier uses X-numbered signal names at the expansion headers, Grove sockets and M.2 Key E connector. Use the fitted module’s pin map to translate them to MCU GPIO."
+    },
+    {
+      "boardId": "makerdiary-pitaya-link",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://github.com/makerdiary/pitaya-link",
+      "note": "The probe is shown USB-C left and target connector right. The seven target connections include SWD, reset and UART. Two additional pad rows are labeled above and below."
+    },
+    {
+      "boardId": "waveshare-esp32-c5-relay-1ch-u",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://docs.waveshare.com/ESP32-C5-Relay-1CH-U",
+      "note": "The enclosure drawing locates the SH1.0 expansion port and labels GND, 3V3, GPIO1 and GPIO0. The separate GPIO table covers internal peripheral assignments."
+    },
+    {
+      "boardId": "waveshare-esp32-s3-touch-rlcd-4-2b",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://docs.waveshare.com/ESP32-S3-Touch-RLCD-4.2B",
+      "note": "Rotate the rear view 90° clockwise to match the 2 × 8 header inset. It labels USB, UART, I²C and ADC signals. GPIO17 also serves the touch interrupt. Check the Touch and B markings."
+    },
+    {
+      "boardId": "particle-muon",
+      "category": "Radio nodes & LoRa",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Radio nodes & LoRa"
+      ],
+      "source": "https://docs.particle.io/reference/datasheets/m-series/muon-datasheet/",
+      "note": "The two center columns number the top-side 2×20 header. Use the cyan Muon names with the gray schematic nets. The outer columns give Raspberry Pi equivalents. Some lines are shared with onboard peripherals."
+    },
+    {
+      "boardId": "particle-monitor-one",
+      "category": "Controllers & instruments",
+      "phase": "documented",
+      "checked": "2026-12-12",
+      "tags": [
+        "GPIO",
+        "Controllers & instruments"
+      ],
+      "source": "https://docs.particle.io/reference/datasheets/tracker/monitor-one-datasheet/",
+      "note": "Both internal card rows are labeled for power, serial buses, analog pins and CAN. The external M12 wiring depends on the installed card."
     }
   ],
   "watchlist": [

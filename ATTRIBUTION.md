@@ -85,3 +85,7 @@ December reference credits and artwork licenses are listed with each original. G
 [Recovered manufacturer pinouts](catalog/vendor-intake-2026.12.2.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.
 
 [December 7 board pinouts](catalog/vendor-intake-2026.12.3.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.
+
+[December 12 board pinouts](catalog/vendor-intake-2026.12.4.json) records credits, rights and the original source of each diagram. The drawing’s own terms govern its reuse.
+
+[Pitaya Go V1.0 pinout](https://raw.githubusercontent.com/makerdiary/pitaya-go/6f5545e8f1c88490e2c674ae7dfc4ee9b033b9cb/docs/hw/pitaya-go_pinout_v1_0.pdf#page=1) by makerdiary and [Particle diagrams © Particle](https://github.com/particle-iot/docs/blob/74693ba4eb056560915d8ff6e06761f5b1af32c7/README.md#license) are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The original files are unchanged. Rendered and resized previews carry the same license.

@@ -16,6 +16,36 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit manufacturer illustration with Black Wire connector callouts, adapted under CC BY-SA 3.0. Attribution and share-alike terms apply to this sheet.
 
+## Fermion: MEMS Microphone Module (SEN0487)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0487)
+
+[SEN0487 MEMS microphone solder pads](https://dfimg.dfrobot.com/nobody/wiki/17f5e7910259b385f85f94477068246d_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## MP3 Voice Prompt Module (DFR1173)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr1173)
+
+[DFR1173 MP3 module eight solder contacts](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/84b770dba31b9a084485360901753a2e_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## RYA8000 2.4 GHz audio module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rya8000)
+
+[RYA8000 pin diagram](https://reyax.com/upload/products_download/download_file/RYA8000_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
 ## SimpleVR speaker-independent Voice Recognition Module
 
 Elechouse · Manufacturer documentation recorded

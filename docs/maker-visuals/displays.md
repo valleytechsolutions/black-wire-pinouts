@@ -1314,6 +1314,26 @@ Generic / manufacturer unconfirmed · Identification needed
 
 Matching image still needed.
 
+## SPMOD Eink 1.54
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-eink)
+
+[SPMOD Eink 1.54 eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_eink/sp_eink_back.jpg) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## SPMOD LCD 1.14
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-lcd1-14)
+
+[SPMOD LCD 1.14 eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_lcd1.14/back.jpg) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
 ## SSD1306 OLED modules
 
 Generic / manufacturer unconfirmed · Identification needed

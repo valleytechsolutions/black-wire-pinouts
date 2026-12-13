@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**409 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**415 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -187,6 +187,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 0 | 6 |
 | M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 1 | 6 |
+| Particle | [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
 | Seeed Studio | [SenseCAP M2 Multi-Platform Gateway](boards/seeed-studio/source-collection/sensecap-m2-multi-platform-gateway--1dfbbd2c/README.md) | Not recorded | 0 | 2 |
 | Smart Panlee | [ZX7621 4G/5G CPE](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-cpe--f8d823df/README.md) | MediaTek MT7621A | 0 | 0 |
 | Smart Panlee | [ZX7621 4G/5G router motherboard](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-router-motherboard--36a72659/README.md) | MediaTek MT7621A | 0 | 0 |
@@ -201,10 +202,12 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | SparkFun | [IoT Brushless Motor Driver](boards/sparkfun/esp32/iot-brushless-motor-driver--e49b720f/README.md) | ESP32 | 2 | 2 |
 | TechOverflow | [CANipulator V1](boards/techoverflow/esp32-c6/canipulator-v1--178de7d7/README.md) | ESP32-C6 | 2 | 3 |
 | TechOverflow | [CANipulator V2](boards/techoverflow/esp32-c5/canipulator-v2--e8bd2745/README.md) | ESP32-C5 | 2 | 3 |
+| Waveshare | [ESP32-C5-Relay-1CH-U](boards/waveshare/esp32-c5/esp32-c5-relay-1ch-u--6c2a495b/README.md) | ESP32-C5 | 0 | 0 |
 | Waveshare | [ESP32-C6-Relay-1CH-U](boards/waveshare/esp32-c6-wroom-1u-n16/esp32-c6-relay-1ch-u--e736b438/README.md) | ESP32-C6-WROOM-1U-N16 | 0 | 0 |
 | Waveshare | [ESP32-S3-RS485-2CH](boards/waveshare/esp32-s3r8/esp32-s3-rs485-2ch--a536becf/README.md) | ESP32-S3R8 | 0 | 0 |
 | Wireless-Tag | [ESP32 Agent Dev Kit](boards/wireless-tag/esp32-s3-wroom-1/esp32-agent-dev-kit--a4d87a51/README.md) | ESP32-S3-WROOM-1 | 0 | 0 |
 | Wireless-Tag | [ZX3D50CEAIS](boards/wireless-tag/esp32-s3/zx3d50ceais--006d8eb0/README.md) | ESP32-S3 | 0 | 0 |
+| makerdiary | [Pitaya-Link](boards/makerdiary/lpc11u35fhi33/pitaya-link--bf68f253/README.md) | LPC11U35FHI33 | 0 | 0 |
 
 ## Displays & HMI
 
@@ -307,6 +310,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Sunton | [ESP32-2432S028R](boards/sunton/esp32/esp32-2432s028r--c76387e5/README.md) | ESP32 | 3 | 8 |
 | Sunton | [ESP32-2432S032C-I](boards/sunton/esp32/esp32-2432s032c-i--f56511ce/README.md) | ESP32 | 0 | 1 |
 | Sunton | [ESP32-3248S035R](boards/sunton/esp32/esp32-3248s035r--0706e456/README.md) | ESP32 | 1 | 2 |
+| Waveshare | [ESP32-S3-Touch-RLCD-4.2B](boards/waveshare/esp32-s3-wroom-1-n16r8/esp32-s3-touch-rlcd-4-2b--e8fc9734/README.md) | ESP32-S3-WROOM-1-N16R8 | 0 | 0 |
 | Waveshare | [ESP32-S31-Touch-LCD-4.3C](boards/waveshare/esp32-s31/esp32-s31-touch-lcd-4-3c--679d14fe/README.md) | ESP32-S31 | 0 | 0 |
 | Wireless-Tag | [IDO-SMLCD72-V1-2EC](boards/wireless-tag/sigmastar-ssd201-ssd202/ido-smlcd72-v1-2ec--962668d5/README.md) | SigmaStar SSD201/SSD202 | 0 | 0 |
 | Wireless-Tag | [WT32-SC01](boards/wireless-tag/esp32-wrover-b/wt32-sc01--148c3c80/README.md) | ESP32-WROVER-B | 0 | 0 |
@@ -326,6 +330,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Manufacturer | Device | Processor | Pinout images | References |
 |---|---|---|---:|---:|
 | RockBase IoT / NMTech | [NM-RF-HAT](boards/rockbase-iot-nmtech/host-controlled-rf-accessory/nm-rf-hat--2c0a9aa7/README.md) | Host-controlled RF accessory | 1 | 6 |
+| makerdiary | [M.2 Dock](boards/makerdiary/lpc11u35-daplink-interface/m-2-dock--380c6c54/README.md) | LPC11U35 DAPLink interface | 0 | 0 |
 
 ## Handhelds & pocket tools
 
@@ -358,6 +363,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Manufacturer | Device | Processor | Pinout images | References |
 |---|---|---|---:|---:|
 | LILYGO | [T-Beam 1W2](boards/lilygo/esp32-s3/t-beam-1w2--e41e5e35/README.md) | ESP32-S3 | 0 | 0 |
+| Particle | [Muon](boards/particle/realtek-rtl8722dm/muon--a01d09c3/README.md) | Realtek RTL8722DM | 1 | 1 |
 | Waveshare | [ESP32-S3-LR1121-OLED-1.54](boards/waveshare/esp32-s3/esp32-s3-lr1121-oled-1-54--f8aec5f5/README.md) | ESP32-S3 | 1 | 2 |
 | Wireless-Tag | [WT99C262-SG1](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg1--c1141f29/README.md) | ESP32-C2 / SX1262 | 0 | 0 |
 | Wireless-Tag | [WT99C262-SG2](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg2--150c7674/README.md) | ESP32-C2 / SX1262 | 0 | 0 |

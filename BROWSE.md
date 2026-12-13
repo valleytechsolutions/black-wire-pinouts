@@ -1596,6 +1596,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi Zero 3W](boards/orange-pi/allwinner-a733/orange-pi-zero-3w--cae1f195/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi Zero 4](boards/orange-pi/allwinner-a733/orange-pi-zero-4--bef93d1a/README.md) | Allwinner A733 | 0 | 0 |
 
+## OrangeCrab
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [OrangeCrab r0.2](boards/orangecrab/lattice-ecp5-25f/orangecrab-r0-2--07a59297/README.md) | Lattice ECP5-25F | 0 | 0 |
+
 ## PJRC
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1618,6 +1624,35 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [xC5](boards/pandabyte/esp32-c5/xc5--b15937d7/README.md) | ESP32-C5 | 1 | 1 |
+
+## Particle
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Argon](boards/particle/nordic-nrf52840/argon--2289cdcb/README.md) | Nordic nRF52840 | 1 | 1 |
+| [B-Series Evaluation Board](boards/particle/particle-b-series-som/b-series-evaluation-board--7c3671c1/README.md) | Particle B-Series SoM | 1 | 1 |
+| [B-SoM B404 / B402](boards/particle/nordic-nrf52840/b-som-b404-b402--aa95c289/README.md) | Nordic nRF52840 | 1 | 1 |
+| [B-SoM B404X](boards/particle/nordic-nrf52840/b-som-b404x--50462c19/README.md) | Nordic nRF52840 | 1 | 1 |
+| [B-SoM B504e](boards/particle/nordic-nrf52840/b-som-b504e--c4d608cb/README.md) | Nordic nRF52840 | 1 | 1 |
+| [B-SoM B524 / B523](boards/particle/nordic-nrf52840/b-som-b524-b523--42662472/README.md) | Nordic nRF52840 | 1 | 1 |
+| [Boron](boards/particle/nordic-nrf52840/boron--c0379bfb/README.md) | Nordic nRF52840 | 1 | 1 |
+| [Boron BRN404X](boards/particle/nordic-nrf52840/boron-brn404x--56db681d/README.md) | Nordic nRF52840 | 1 | 1 |
+| [E-Series cellular module](boards/particle/stm32f205rgt6/e-series-cellular-module--f395a3d1/README.md) | STM32F205RGT6 | 1 | 1 |
+| [E-Series Evaluation Board](boards/particle/stm32f205rgt6/e-series-evaluation-board--91c4e4d5/README.md) | STM32F205RGT6 | 1 | 1 |
+| [E404X cellular module](boards/particle/nordic-nrf52840/e404x-cellular-module--e8c4f975/README.md) | Nordic nRF52840 | 1 | 1 |
+| [Electron](boards/particle/stm32f205rgt6/electron--e8aeff64/README.md) | STM32F205RGT6 | 1 | 1 |
+| [M-HAT for Raspberry Pi](boards/particle/b504e-b524-on-carrier/m-hat-for-raspberry-pi--90de5049/README.md) | B504e / B524 on carrier | 2 | 2 |
+| [M-SoM M404 / M524](boards/particle/realtek-rtl8722dm/m-som-m404-m524--2755a426/README.md) | Realtek RTL8722DM | 1 | 1 |
+| [M-SoM M635e](boards/particle/realtek-rtl8722dm/m-som-m635e--221a5f26/README.md) | Realtek RTL8722DM | 1 | 1 |
+| [M.2 Breakout Board](boards/particle/particle-m-som-b-som/m-2-breakout-board--de3a9f47/README.md) | Particle M-SoM / B-SoM | 4 | 4 |
+| [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
+| [Muon](boards/particle/realtek-rtl8722dm/muon--a01d09c3/README.md) | Realtek RTL8722DM | 1 | 1 |
+| [P2 Wi-Fi module](boards/particle/realtek-rtl8721dm/p2-wi-fi-module--bcf48dff/README.md) | Realtek RTL8721DM | 1 | 1 |
+| [Photon](boards/particle/stm32f205rgy6/photon--74d5fd28/README.md) | STM32F205RGY6 | 1 | 1 |
+| [Photon 2](boards/particle/realtek-rtl8721dm/photon-2--e6181515/README.md) | Realtek RTL8721DM | 1 | 1 |
+| [Shield Shield](boards/particle/txb0108pwr/shield-shield--ce617cd8/README.md) | TXB0108PWR | 1 | 1 |
+| [Tachyon](boards/particle/qualcomm-qcm6490/tachyon--ac337542/README.md) | Qualcomm QCM6490 | 1 | 1 |
+| [Tracker SoM Evaluation Board](boards/particle/nordic-nrf52840/tracker-som-evaluation-board--29fcf2f3/README.md) | Nordic nRF52840 | 1 | 1 |
 
 ## Pcbcupid
 
@@ -1717,6 +1752,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [C200](boards/radxa/other-sbc/c200--875274af/README.md) | Other SBC | 2 | 2 |
+| [CM-A7 development kit](boards/radxa/allwinner-a733/cm-a7-development-kit--3059676e/README.md) | Allwinner A733 | 0 | 0 |
+| [CM4 IO Board](boards/radxa/rockchip-rk3576-rk3576j/cm4-io-board--5dfddca3/README.md) | Rockchip RK3576 / RK3576J | 0 | 0 |
 | [Cubie A5E](boards/radxa/other-sbc/cubie-a5e--4d3fc4f0/README.md) | Other SBC | 1 | 0 |
 | [Cubie A7A](boards/radxa/other-sbc/cubie-a7a--f293e759/README.md) | Other SBC | 1 | 0 |
 | [Cubie A7S](boards/radxa/allwinner-a733/cubie-a7s--725c978e/README.md) | Allwinner A733 | 1 | 0 |
@@ -2277,10 +2314,22 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [Lichee Nano](boards/sipeed/allwinner-f1c100s/lichee-nano--3b3c3816/README.md) | Allwinner F1C100s | 0 | 0 |
+| [Lichee Pi 4A](boards/sipeed/t-head-th1520/lichee-pi-4a--15958f9b/README.md) | T-Head TH1520 | 0 | 0 |
+| [LicheeRV Nano](boards/sipeed/sophgo-sg2002/licheerv-nano--9513ede4/README.md) | SOPHGO SG2002 | 0 | 0 |
+| [Longan Pi 3H](boards/sipeed/allwinner-h618/longan-pi-3h--35766aef/README.md) | Allwinner H618 | 0 | 0 |
+| [M0P Dock](boards/sipeed/bouffalo-lab-bl618/m0p-dock--730fd4ed/README.md) | Bouffalo Lab BL618 | 0 | 0 |
+| [M0S module](boards/sipeed/bouffalo-lab-bl616/m0s-module--030f4032/README.md) | Bouffalo Lab BL616 | 0 | 0 |
+| [M0sense](boards/sipeed/bouffalo-lab-bl702/m0sense--00c7cb5e/README.md) | Bouffalo Lab BL702 | 0 | 0 |
+| [M1s Dock](boards/sipeed/bouffalo-lab-bl808/m1s-dock--000c903c/README.md) | Bouffalo Lab BL808 | 0 | 0 |
+| [Maix M1 / M1W modules](boards/sipeed/kendryte-k210/maix-m1-m1w-modules--15d76f28/README.md) | Kendryte K210 | 0 | 0 |
+| [Maix-II Dock](boards/sipeed/allwinner-v831/maix-ii-dock--3f4eddcf/README.md) | Allwinner V831 | 0 | 0 |
 | [Tang Nano](boards/sipeed/gowin-gw1n-lv1qn48c6-i5/tang-nano--34d3d060/README.md) | Gowin GW1N-LV1QN48C6/I5 | 2 | 1 |
+| [Tang Nano 1K](boards/sipeed/gowin-gw1nz-lv1qn48c6-i5/tang-nano-1k--59b1e7b5/README.md) | Gowin GW1NZ-LV1QN48C6/I5 | 0 | 0 |
 | [Tang Nano 20K](boards/sipeed/gw2ar-lv18/tang-nano-20k--082b15f8/README.md) | GW2AR-LV18 | 1 | 1 |
 | [Tang Nano 4K](boards/sipeed/gw1nsr-lv4c/tang-nano-4k--262b1d21/README.md) | GW1NSR-LV4C | 1 | 1 |
 | [Tang Nano 9K](boards/sipeed/gowin-gw1nr-lv9qn88pc6-i5/tang-nano-9k--ee4fe993/README.md) | Gowin GW1NR-LV9QN88PC6/I5 | 3 | 1 |
+| [Tang Primer (EG4S20)](boards/sipeed/anlogic-eg4s20/tang-primer-eg4s20--cc143b20/README.md) | Anlogic EG4S20 | 0 | 0 |
 
 ## Smart Panlee
 
@@ -2555,6 +2604,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-C5-LCD-2.73](boards/waveshare/esp32-c5/esp32-c5-lcd-2-73--9ff94a97/README.md) | ESP32-C5 | 1 | 0 |
 | [ESP32-C5-MINI-KIT](boards/waveshare/esp32-c5/esp32-c5-mini-kit--a980d2b9/README.md) | ESP32-C5 | 4 | 2 |
 | [ESP32-C5-Pico](boards/waveshare/esp32-c5/esp32-c5-pico--277b134c/README.md) | ESP32-C5 | 4 | 2 |
+| [ESP32-C5-Relay-1CH-U](boards/waveshare/esp32-c5/esp32-c5-relay-1ch-u--6c2a495b/README.md) | ESP32-C5 | 0 | 0 |
 | [ESP32-C5-Touch-LCD-1.69](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-1.69--01a0d0c0/README.md) | ESP32-C5 | 2 | 2 |
 | [ESP32-C5-Touch-LCD-2.8](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-2.8--c2a0ab2b/README.md) | ESP32-C5 | 3 | 2 |
 | [ESP32-C5-Touch-LCD-3.5](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-3-5--ea6f9bfd/README.md) | ESP32-C5 | 7 | 0 |
@@ -2704,6 +2754,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S3-Touch-LCD-7](boards/waveshare/esp32-s3/esp32-s3-touch-lcd-7--4245d95c/README.md) | ESP32-S3 | 2 | 0 |
 | [ESP32-S3-Touch-LCD-7B](boards/waveshare/esp32-s3/esp32-s3-touch-lcd-7b--3e269e0f/README.md) | ESP32-S3 | 2 | 0 |
 | [ESP32-S3-Touch-LCD-7C-BOX](boards/waveshare/esp32-s3/esp32-s3-touch-lcd-7c-box--81b1716d/README.md) | ESP32-S3 | 4 | 0 |
+| [ESP32-S3-Touch-RLCD-4.2B](boards/waveshare/esp32-s3-wroom-1-n16r8/esp32-s3-touch-rlcd-4-2b--e8fc9734/README.md) | ESP32-S3-WROOM-1-N16R8 | 0 | 0 |
 | [ESP32-S3-Zero](boards/waveshare/esp32-s3/esp32-s3-zero--1ec2c1a4/README.md) | ESP32-S3 | 5 | 4 |
 | [ESP32-S31-Touch-LCD-4.3C](boards/waveshare/esp32-s31/esp32-s31-touch-lcd-4-3c--679d14fe/README.md) | ESP32-S31 | 0 | 0 |
 | [ESP32-S31-Zero](boards/waveshare/esp32-s31/esp32-s31-zero--a993ebd6/README.md) | ESP32-S31 | 2 | 1 |
@@ -2929,7 +2980,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [iMX RT1011 Nano Kit](boards/makerdiary/nxp-i-mx-rt1011/imx-rt1011-nano-kit--eb6c48ca/README.md) | NXP i.MX RT1011 | 0 | 0 |
+| [M.2 Dock](boards/makerdiary/lpc11u35-daplink-interface/m-2-dock--380c6c54/README.md) | LPC11U35 DAPLink interface | 0 | 0 |
+| [nRF52832-MDK V1](boards/makerdiary/nrf52832/nrf52832-mdk-v1--8be19a48/README.md) | nRF52832 | 0 | 0 |
+| [nRF52832-MDK V2](boards/makerdiary/nrf52832/nrf52832-mdk-v2--ffa8b9ce/README.md) | nRF52832 | 0 | 0 |
+| [nRF52840 Connect Kit](boards/makerdiary/nrf52840/nrf52840-connect-kit--40fb340d/README.md) | nRF52840 | 0 | 0 |
+| [nRF52840 M.2 Developer Kit](boards/makerdiary/nrf52840/nrf52840-m-2-developer-kit--526e6120/README.md) | nRF52840 | 0 | 0 |
+| [nRF52840 M.2 Module](boards/makerdiary/nrf52840/nrf52840-m-2-module--2575f5dd/README.md) | nRF52840 | 0 | 0 |
+| [nRF52840 MDK USB Dongle](boards/makerdiary/nrf52840/nrf52840-mdk-usb-dongle--7d8d964b/README.md) | nRF52840 | 0 | 0 |
+| [nRF52840-MDK](boards/makerdiary/nrf52840/nrf52840-mdk--fb715b78/README.md) | nRF52840 | 0 | 0 |
 | [nRF54L15 Connect Kit](boards/makerdiary/nrf54l15-nrf52820-interface-mcu/nrf54l15-connect-kit--50a98ed6/README.md) | nRF54L15 / nRF52820 interface MCU | 0 | 0 |
+| [nRF9151 Connect Kit](boards/makerdiary/nrf9151-nrf52820-interface-mcu/nrf9151-connect-kit--2949ba67/README.md) | nRF9151 / nRF52820 interface MCU | 0 | 0 |
+| [Pitaya Go](boards/makerdiary/nrf52840-atwinc1500b-wi-fi-controller/pitaya-go--2c98a9c3/README.md) | nRF52840 / ATWINC1500B Wi-Fi controller | 1 | 1 |
+| [Pitaya-Link](boards/makerdiary/lpc11u35fhi33/pitaya-link--bf68f253/README.md) | LPC11U35FHI33 | 0 | 0 |
 
 ## micro-bit Educational Foundation
 
@@ -2943,3 +3006,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [Bit-C PRO](boards/nullbits/rp2040/bit-c-pro--1e1d9e60/README.md) | RP2040 | 1 | 1 |
+
+## tinyVision.ai
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [pico-ice](boards/tinyvision-ai/rp2040-lattice-ice40up5k/pico-ice--d68ea552/README.md) | RP2040 / Lattice iCE40UP5K | 0 | 0 |
+
+## uPesy
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [ESP32 Wroom DevKit V1](boards/upesy/esp32/esp32-wroom-devkit-v1--63ddfb55/README.md) | ESP32 | 0 | 0 |
+| [ESP32 Wroom DevKit V2](boards/upesy/esp32/esp32-wroom-devkit-v2--7469dbe7/README.md) | ESP32 | 0 | 0 |
+| [ESP32 Wroom Low Power DevKit](boards/upesy/esp32/esp32-wroom-low-power-devkit--328c9cd5/README.md) | ESP32 | 0 | 0 |
+| [ESP32 Wrover DevKit](boards/upesy/esp32-wrover-b/esp32-wrover-devkit--38075cc1/README.md) | ESP32-WROVER-B | 0 | 0 |
+| [RP2040 DevKit](boards/upesy/rp2040/rp2040-devkit--f18ed388/README.md) | RP2040 | 0 | 0 |

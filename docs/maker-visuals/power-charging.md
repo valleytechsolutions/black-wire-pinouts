@@ -292,6 +292,16 @@ Pololu · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## RYP2850 programmable power module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryp2850)
+
+[RYP2850 pin diagram](https://reyax.com/upload/products_download/download_file/RYP2850_DS.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
 ## Solar Power Manager
 
 Waveshare · Manufacturer documentation recorded

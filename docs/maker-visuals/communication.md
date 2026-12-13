@@ -88,6 +88,106 @@ Seeed Studio · Source review pending
 
 Not established; source attribution retained
 
+## Gravity: Air780E 4G CAT1 Communication Module (TEL0179)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0179)
+
+[TEL0179 Air780E UART and external power](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/bae13e68ce293971cb7f381c8db6fb1b_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: Air780EU 4G CAT1 Communication Module (TEL0177)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0177)
+
+[TEL0177 Air780EU UART and external power](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/9ce62faa707afd841f7226a0b077532e_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: CAT1 A7670G Global 4G IoT Communication Module (TEL0163)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0163)
+
+[TEL0163 A7670G UART and audio connections](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/c40a44e36d117ddb985423376ac4b2c3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: CAT1 SIM7600G Global 4G Communication Module (TEL0161)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0161)
+
+[TEL0161 SIM7600G UART and audio connections](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/c2b88bbc6159e5ba05778aa8da3a4f69_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: CAT4 SIM7600G-H Global 4G Communication Module (TEL0162)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0162)
+
+[TEL0162 SIM7600G-H UART and audio connections](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/44401a209452bf10cf1f20c2039a9f04_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: GNSS GPS BeiDou Receiver Module (TEL0157)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0157)
+
+[TEL0157 GNSS receiver Gravity pinout](https://dfimg.dfrobot.com/nobody/wiki/d05415b0b549959fce1bea674549cb5a_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: IN100 BLE Sensor Data Broadcasting Module (TEL0149)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0149)
+
+[TEL0149 BLE sensor beacon input and debug pads](https://dfimg.dfrobot.com/nobody/wiki/0c0ee9d9422d7abc4db1bb955ecb8339_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: Serial Data Logger Module (TEL0147)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0147)
+
+[TEL0147 Data logger serial and save pins](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/f91bba64ee9214f2a03cc38254fbf4ab_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: SIM7070G NBIoT Communication and GNSS Positioning Module (TEL0182)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0182)
+
+[TEL0182 NB-IoT board UART pinout](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/d0652394b4347606ca7697f88ff2c2d3_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Gravity: WiFi IoT Module For SCI (TEL0180)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0180)
+
+[TEL0180 SCI interface and power connectors](https://dfimg.dfrobot.com/5cabf4771804207b131ae8cb/wiki/f5bc2a2da20006f421707ac4a6dec368_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
 ## Inland 8266 WIFI Module (2PCS)
 
 Inland · Manufacturer documentation recorded
@@ -418,6 +518,336 @@ Elechouse · Manufacturer documentation recorded
 
 Elechouse / original diagram and document contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
 
+## RainbowLink 4-Channel USB RS485/RS232/UART Protocol Converter (TEL0185)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0185)
+
+[TEL0185 RainbowLink terminal blocks and headers](https://dfimg.dfrobot.com/5d57611a3416442fa39bffca/wiki/929ff68b8ebd09c8925e14bb55a27388_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## RainbowLink-V2 USB Protocol Converter Module (TEL0190)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0190)
+
+[TEL0190 RainbowLink V2 terminal assignments](https://dfimg.dfrobot.com/7c7a88fa72d54b0b890fae93423ddda5/wikien/3cfa8a65d48bfa8968e971334aae5099_0x0.png.webp) · manufacturer-hosted
+
+DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## RYB070I Bluetooth LE module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryb070i)
+
+[RYB070I pin diagram](https://reyax.com/upload/products_download/download_file/RYB070I_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYB080I Bluetooth LE module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryb080i)
+
+[RYB080I pin diagram](https://reyax.com/upload/products_download/download_file/RYB080I_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYB2340 Bluetooth LE module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryb2340)
+
+[RYB2340 pin diagram](https://reyax.com/upload/products_download/download_file/RYB2340.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYB5510 Bluetooth LE, Thread and Zigbee module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryb5510)
+
+[RYB5510 pin diagram](https://reyax.com/upload/products_download/download_file/RYB5510_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYBG210 Bluetooth 5.1 module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rybg210)
+
+[RYBG210 pin diagram](https://reyax.com/upload/products_download/download_file/RYBG210_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYBG211 Bluetooth 5.1 module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rybg211)
+
+[RYBG211 pin diagram](https://reyax.com/upload/products_download/download_file/RYBG211_DS.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYFP433 433.92 MHz receiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryfp433)
+
+[RYFP433 pin diagram](https://reyax.com/upload/products_download/download_file/RYFP433.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR330 LoRaWAN gateway mini PCIe card
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr330)
+
+[RYLR330 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR330_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR428 multiband LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr428)
+
+[RYLR428 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR428_DS.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR42F multiband LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr42f)
+
+[RYLR42F pin diagram](https://reyax.com/upload/products_download/download_file/RYLR42F_DS.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR498 UART LoRa antenna module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr498)
+
+[RYLR498 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR498_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR684 426/433/490 MHz LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr684)
+
+[RYLR684 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR684.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR689 868/915 MHz LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr689)
+
+[RYLR689 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR689.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR890 LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr890)
+
+[RYLR890 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR890_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR896 UART LoRa antenna module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr896)
+
+[RYLR896 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR896_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR924 multiband LoRa transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr924)
+
+[RYLR924 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR924_DS.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR948 LoRa transceiver with Cortex-M4
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr948)
+
+[RYLR948 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR948_EN.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR993 LoRaWAN and LoRa module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr993)
+
+[RYLR993 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR993_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYLR999 LoRa and BLE transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rylr999)
+
+[RYLR999 pin diagram](https://reyax.com/upload/products_download/download_file/RYLR999_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS3520 UART GNSS module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys3520)
+
+[RYS3520 pin diagram](https://reyax.com/upload/products_download/download_file/RYS3520.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS3521 UART GNSS module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys3521)
+
+[RYS3521 pin diagram](https://reyax.com/upload/products_download/download_file/RYS3521_DS.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS352A GNSS antenna module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys352a)
+
+[RYS352A pin diagram](https://reyax.com/upload/products_download/download_file/RYS352A_DS.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS8830 GNSS module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys8830)
+
+[RYS8830 pin diagram](https://reyax.com/upload/products_download/download_file/RYS8830_DS.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS8833 GNSS module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys8833)
+
+[RYS8833 pin diagram](https://reyax.com/upload/products_download/download_file/RYS8833_DS.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS8838 GNSS dead reckoning module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys8838)
+
+[RYS8838 pin diagram](https://reyax.com/upload/products_download/download_file/RYS8838.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYS8839 GNSS module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rys8839)
+
+[RYS8839 pin diagram](https://reyax.com/upload/products_download/download_file/RYS8839_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYUW122 UWB antenna transceiver
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-ryuw122)
+
+[RYUW122 pin diagram](https://reyax.com/upload/products_download/download_file/RYUW122_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYWB116 Wi-Fi and Bluetooth module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rywb116)
+
+[RYWB116 pin diagram](https://reyax.com/upload/products_download/download_file/RYWB116_EN.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYWB117 Wi-Fi and Bluetooth module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rywb117)
+
+[RYWB117 pin diagram](https://reyax.com/upload/products_download/download_file/RYWB117.pdf#page=3) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYWDB51 dual-band Wi-Fi and Bluetooth module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rywdb51)
+
+[RYWDB51 pin diagram](https://reyax.com/upload/products_download/download_file/RYWDB51_EN.pdf#page=4) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
+## RYWDB55 Wi-Fi 6 and BLE module
+
+REYAX · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=reyax-rywdb55)
+
+[RYWDB55 pin diagram](https://reyax.com/upload/products_download/download_file/RYWDB55_DS.pdf#page=5) · manufacturer-hosted
+
+© REYAX Technology Co., Ltd. Source link only. Redistribution of manufacturer artwork has not been confirmed.
+
 ## Serial Port Bluetooth Module (Master-Slave)
 
 Seeed Studio · Source review pending
@@ -429,6 +859,26 @@ Seeed Studio · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## SPMOD BT
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-bt)
+
+[SPMOD BT eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_bt/back.jpg) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## SPMOD LoRa
+
+Sipeed · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=sipeed-spmod-lora)
+
+[SPMOD LoRa eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_lora/back.png) · manufacturer-hosted
+
+Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
 
 ## ST25R3916 NFC Reader Module
 
