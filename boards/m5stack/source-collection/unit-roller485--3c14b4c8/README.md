@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Roller485 Main Board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/776/sch_Unit-Roller485_V1.0.pdf) · [saved document](../../../../library/media/b4ba7cd1b8dd4696d2853b5ea6d1ea376f8a824b5dcdbca3463abb0f9672a59a.pdf)
 - **hardware-guide / board**: [Unit Roller485 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Roller485.pdf) · [saved document](../../../../library/media/f71ab0b1676321c16146200403b960dda6bd00f5fa97c44b5d74ceed8990bb7e.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit-Roller485) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Roller485 · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Roller485 reference preview](../../../../library/thumbs/49b6c0022e4c05793245c284b5c4a3cd9734bac98743ebb4231be97094bee129.webp)](../../../../library/media/49b6c0022e4c05793245c284b5c4a3cd9734bac98743ebb4231be97094bee129.svg)
+
+[Open original reference](../../../../library/media/49b6c0022e4c05793245c284b5c4a3cd9734bac98743ebb4231be97094bee129.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/49b6c0022e4c05793245c284b5c4a3cd9734bac98743ebb4231be97094bee129.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-Roller485) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U182 · PCB revision unspecified
+
+SHA-256: `49b6c0022e4c05793245c284b5c4a3cd9734bac98743ebb4231be97094bee129`
 
 ## Dimensions
 

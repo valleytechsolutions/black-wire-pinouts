@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## December 13 GPIO pinouts / 2026.12.5
+
+This update adds 45 listings and revises 91 across 11 brands. It includes 140 distinct physical pinout drawings and one supporting location diagram. The offline library gains 90 Black Wire connector maps and seven Adafruit drawings. Another 44 references open on their publishers’ sites. [Browse diagrams and revisions](docs/EXPANSION-2026.12.5.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md) · [Source recovery](docs/SOURCE-RECOVERY-2026.12.5.md)
+
 ## December 12 board pinouts / 2026.12.4
 
 This update adds 172 listings across 10 brands and revises the REYAX RYLR998 entry. It includes 168 distinct physical pinout drawings and nine supporting connector references. The offline library gains 24 original files. Another 154 references open on publisher and documentation sites. [Browse the diagrams and revisions](docs/EXPANSION-2026.12.4.md).

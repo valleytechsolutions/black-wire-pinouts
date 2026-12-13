@@ -352,6 +352,26 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## nRF24L01+ PA + LNA Wireless Module
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-nrf24l01-pa-lna)
+
+[nRF24L01+ PA/LNA eight-pin header key](https://elecrow.com/wiki/image/thumb/c/cc/NRF24L011.JPG/400px-NRF24L011.JPG) · manufacturer-hosted
+
+Elecrow manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
+
+## nRFLR2012 LoRa Module V1.0
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-nrflr2012-v1)
+
+[nRFLR2012 V1.0 underside pad map](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16412D/Pin_definition_of_nRFLR2012_LoRa_Module.jpg) · manufacturer-hosted
+
+Elecrow manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
+
 ## nRFLR2021 LoRa Module V1.0
 
 Elecrow · Manufacturer documentation recorded
@@ -976,17 +996,27 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D)
+
+Elecrow · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-thinknode-m6-lmm14606d)
+
+[ThinkNode M6 LoRa dual SP11 sensor connectors](https://elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports/M6-SP11.webp) · manufacturer-hosted
+
+Elecrow manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
+
 ## Unit CatM GNSS
 
 M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4d02ce62687c830d61)
 
-[![Unit CatM GNSS / source reference](../../library/thumbs/8d6b8ec0a3f24a1897cdd90f4ebf558ec5722f8067dd27ca7cdf10ae9882d265.webp)](../../library/media/8d6b8ec0a3f24a1897cdd90f4ebf558ec5722f8067dd27ca7cdf10ae9882d265.jpg)
+[![Unit CatM GNSS / pinout image](../../library/thumbs/464ad7a10f411b2556495da94b7abdbf11717c64c07ab385d8619b801d66cd46.webp)](../../library/media/464ad7a10f411b2556495da94b7abdbf11717c64c07ab385d8619b801d66cd46.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit GPS
 
@@ -994,11 +1024,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4469908e23dfc1079d)
 
-[![Unit GPS / source reference](../../library/thumbs/fdbc801b874ed401d6ce2f3b5d377a6b15dea13c99a685ec0bc787bb91136797.webp)](../../library/media/fdbc801b874ed401d6ce2f3b5d377a6b15dea13c99a685ec0bc787bb91136797.jpg)
+[![Unit GPS / pinout image](../../library/thumbs/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.webp)](../../library/media/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit LoRaE220-433
 
@@ -1006,11 +1036,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-cfb352c345e0ddda30)
 
-[![Unit LoRaE220-433 / source reference](../../library/thumbs/5e049c898baa3a1aa7c758a8128244518edee0ed8aab43e966e532a8747fee3d.webp)](../../library/media/5e049c898baa3a1aa7c758a8128244518edee0ed8aab43e966e532a8747fee3d.jpg)
+[![Unit LoRaE220-433 / pinout image](../../library/thumbs/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.webp)](../../library/media/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit UWB
 
@@ -1018,11 +1048,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-fd2e7091a16298609a)
 
-[![Unit UWB / source reference](../../library/thumbs/6235e927705e96fb499300eabe21b7f30aacb49d9d69529bf6c93a64f6c59fb1.webp)](../../library/media/6235e927705e96fb499300eabe21b7f30aacb49d9d69529bf6c93a64f6c59fb1.png)
+[![Unit UWB / pinout image](../../library/thumbs/7baf84ea59e20846e629b5da290b37ad7a31a4235e6238ba1449a071586dff73.webp)](../../library/media/7baf84ea59e20846e629b5da290b37ad7a31a4235e6238ba1449a071586dff73.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Wi-Fi HaLow Module for XIAO
 
@@ -1035,6 +1065,120 @@ Seeed Studio · Source review pending
 **board labeling image** · Reviewed source
 
 Not established; source attribution retained
+
+## WIZ107SR
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz107sr)
+
+[WIZ107SR connector pinout](https://docs.wiznet.io/assets/images/pin_map1-4a4b53e66266377c85a42a92447ad80e.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ108SR
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz108sr)
+
+[WIZ108SR connector pinout](https://docs.wiznet.io/assets/images/pinmap2-1024x294-2994ca00bbb05a8e45891a4d362b874f.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ120SR
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz120sr)
+
+[WIZ120SR connector pinout](https://docs.wiznet.io/assets/images/pinmap1-1f960db313817a0eba22bb3164ef2704.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ140SR
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz140sr)
+
+[WIZ140SR connector pinout](https://docs.wiznet.io/assets/images/140_pin-e5b4ce19f3977428a0043b316b088d46.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ145SR
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz145sr)
+
+[WIZ145SR connector pinout](https://docs.wiznet.io/assets/images/pin_map-478be5df91e80491e6fac6981544484a.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ550io
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz550io)
+
+[WIZ550io connector pinout](https://docs.wiznet.io/img/products/wiz550io/wiz550io_pinout_20140513_v4_mounthole_.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ550web
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz550web)
+
+[WIZ550web module header map](https://docs.wiznet.io/assets/images/wiz550web_rev1.1_20160721-57b4fc2c0b7cf876870f9e46a5cac320.png) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+[WIZ550web dimensioned pin layout](https://docs.wiznet.io/assets/images/wiz550web_rev1.1_dimension_20160720-077fc86a32121ce1bda0d14ffa2cad89.png) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ610io
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz610io)
+
+[WIZ610io connector pinout](https://docs.wiznet.io/img/products/wiz610io/pinmap.png) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ630io
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz630io)
+
+[WIZ630io connector pinout](https://docs.wiznet.io/img/products/wiz630io/WIZ630io_pin_out_2.png) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ820io
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz820io)
+
+[WIZ820io connector pinout](https://docs.wiznet.io/assets/images/pin_assign-1-9119124d21895053822d1e9cd8412e4f.jpg) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
+
+## WIZ850io
+
+WIZnet · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wiznet-wiz850io)
+
+[WIZ850io connector pinout](https://docs.wiznet.io/img/products/wiz850io/wiz850io_pinmap.png) · manufacturer-hosted
+
+WIZnet documentation. Link to the original only. Redistribution permission has not been established.
 
 ## WM1302 LoRaWAN Gateway Module
 

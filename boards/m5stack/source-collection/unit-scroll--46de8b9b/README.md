@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Scroll Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/773/U186_SCH_SCH_UNIT_Scroll_V1.0_2024_07_01_18_29_10.pdf) · [saved document](../../../../library/media/70551d28f89f9c9e9bb057c24cf11f61ba6baf6038d2df42c075f62057118cd0.pdf)
 - **hardware-guide / board**: [Unit Scroll — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Scroll.pdf) · [saved document](../../../../library/media/21e00ef95ce0ce3f4f8e692b6ccd342fbda5234fcdf8da78cb9475afb1a80b14.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/UNIT-Scroll) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Scroll · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Scroll reference preview](../../../../library/thumbs/5630f1683420b22792783bd56790f14d82468fae02e027341f0c2c07e34b7f28.webp)](../../../../library/media/5630f1683420b22792783bd56790f14d82468fae02e027341f0c2c07e34b7f28.svg)
+
+[Open original reference](../../../../library/media/5630f1683420b22792783bd56790f14d82468fae02e027341f0c2c07e34b7f28.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5630f1683420b22792783bd56790f14d82468fae02e027341f0c2c07e34b7f28.svg) · [Source 2](https://docs.m5stack.com/en/unit/UNIT-Scroll) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U186 · PCB revision unspecified
+
+SHA-256: `5630f1683420b22792783bd56790f14d82468fae02e027341f0c2c07e34b7f28`
 
 ## Dimensions
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 870" width="1240" height="870" font-family="Arial, Helvetica, sans-serif"><title>Cardputer · K132 · connector pinout</title>
+<rect x="0" y="0" width="1240" height="870" rx="0" fill="white"/>
+<rect x="0" y="0" width="1240" height="134" rx="0" fill="#122333"/>
+<rect x="0" y="0" width="12" height="134" rx="0" fill="#0db2a3"/>
+<text x="42" y="39" font-size="21" font-weight="700" text-anchor="start" fill="#88e6d9">BLACK WIRE    /    M5STACK     +     K132</text>
+<text x="40" y="101" font-size="49" font-weight="700" text-anchor="start" fill="white">Cardputer</text>
+<text x="1198" y="99" font-size="22" font-weight="600" text-anchor="end" fill="#d0e3ee">GPIO   /   CONNECTOR MAP</text>
+<text x="42" y="815" font-size="19" font-weight="600" text-anchor="start" fill="#42576b">Source    docs.m5stack.com/en/core/Cardputer   ·   PinMap</text>
+<text x="42" y="848" font-size="18" font-weight="500" text-anchor="start" fill="#42576b">Diagram © 2026 Kal / Valleytech Solutions    ·    CC BY 4.0    ·    Verify the connector and hardware revision before wiring.</text>
+<text x="42" y="177" font-size="25" font-weight="700" text-anchor="start" fill="#00665f">HY2.0-4P    /    PORT.CUSTOM</text>
+<text x="1198" y="177" font-size="21" font-weight="500" text-anchor="end" fill="#495c6d">Match the cable colors. Socket views can be mirrored.</text>
+<rect x="42" y="198" width="280" height="100" rx="10" fill="#eef3f7"/>
+<rect x="54" y="208" width="256" height="34" rx="5" fill="#1d2c3a"/>
+<text x="182" y="232" font-size="20" font-weight="700" text-anchor="middle" fill="white">BLACK</text>
+<text x="182" y="279" font-size="33" font-weight="700" text-anchor="middle" fill="#132a3f">GND</text>
+<rect x="334" y="198" width="280" height="100" rx="10" fill="#eef3f7"/>
+<rect x="346" y="208" width="256" height="34" rx="5" fill="#c43232"/>
+<text x="474" y="232" font-size="20" font-weight="700" text-anchor="middle" fill="white">RED</text>
+<text x="474" y="279" font-size="33" font-weight="700" text-anchor="middle" fill="#132a3f">5V</text>
+<rect x="626" y="198" width="280" height="100" rx="10" fill="#eef3f7"/>
+<rect x="638" y="208" width="256" height="34" rx="5" fill="#ffdb56"/>
+<text x="766" y="232" font-size="20" font-weight="700" text-anchor="middle" fill="#243044">YELLOW</text>
+<text x="766" y="279" font-size="33" font-weight="700" text-anchor="middle" fill="#132a3f">G2</text>
+<rect x="918" y="198" width="280" height="100" rx="10" fill="#eef3f7"/>
+<rect x="930" y="208" width="256" height="34" rx="5" fill="#ffffff"/>
+<text x="1058" y="232" font-size="20" font-weight="700" text-anchor="middle" fill="#243044">WHITE</text>
+<text x="1058" y="279" font-size="33" font-weight="700" text-anchor="middle" fill="#132a3f">G1</text>
+<text x="42" y="359" font-size="27" font-weight="700" text-anchor="start" fill="#00665f">Onboard signals    /    ESP32-S3</text>
+<text x="1198" y="359" font-size="22" font-weight="500" text-anchor="end" fill="#43556a">Shared with built-in hardware</text>
+<rect x="42" y="382" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="415" font-size="24" font-weight="600" text-anchor="start" fill="#155987">LCD</text>
+<text x="295" y="415" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G38 BL   ·   G33 RST   ·   G34 RS   ·   G35 DAT   ·   G36 SCK   ·   G37 CS</text>
+<rect x="42" y="437" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="470" font-size="24" font-weight="600" text-anchor="start" fill="#155987">microSD</text>
+<text x="295" y="470" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G12 CS   ·   G14 MOSI   ·   G40 CLK   ·   G39 MISO</text>
+<rect x="42" y="492" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="525" font-size="24" font-weight="600" text-anchor="start" fill="#155987">Microphone</text>
+<text x="295" y="525" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G46 DAT   ·   G43 CLK</text>
+<rect x="42" y="547" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="580" font-size="24" font-weight="600" text-anchor="start" fill="#155987">Speaker</text>
+<text x="295" y="580" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G41 BCLK   ·   G42 SDATA   ·   G43 LRCLK</text>
+<rect x="42" y="602" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="635" font-size="24" font-weight="600" text-anchor="start" fill="#155987">IR  /  Battery</text>
+<text x="295" y="635" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G44 IR TX   ·   G10 battery ADC</text>
+<rect x="42" y="657" width="1156" height="49" rx="6" fill="#edf3f7"/>
+<text x="63" y="690" font-size="24" font-weight="600" text-anchor="start" fill="#155987">Keyboard</text>
+<text x="295" y="690" font-size="23" font-weight="600" text-anchor="start" fill="#152437">G11 / G9 / G8    ·    G7 / G6 / G5 / G4 / G3 / G15 / G13</text>
+<rect x="42" y="727" width="1156" height="62" rx="9" fill="#e7f5f2"/>
+<text x="58" y="753" font-size="20" font-weight="600" text-anchor="start" fill="#174b4a">Use PORT.CUSTOM for external signals. G43 is shared by the speaker and microphone.</text>
+<text x="58" y="778" font-size="20" font-weight="600" text-anchor="start" fill="#174b4a">The onboard signals above are internal connections. This model has no 14-pin EXT header.</text>
+</svg>

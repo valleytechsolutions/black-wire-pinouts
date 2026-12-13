@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 870" width="1240" height="870" font-family="Arial, Helvetica, sans-serif"><title>Unit 8Encoder · U153 · connector pinout</title>
+<rect x="0" y="0" width="1240" height="870" rx="0" fill="white"/>
+<rect x="0" y="0" width="1240" height="134" rx="0" fill="#122333"/>
+<rect x="0" y="0" width="12" height="134" rx="0" fill="#0db2a3"/>
+<text x="42" y="39" font-size="21" font-weight="700" text-anchor="start" fill="#88e6d9">BLACK WIRE    /    M5STACK     +     U153</text>
+<text x="40" y="101" font-size="49" font-weight="700" text-anchor="start" fill="white">Unit 8Encoder</text>
+<text x="1198" y="99" font-size="22" font-weight="600" text-anchor="end" fill="#d0e3ee">CONNECTOR PINOUT</text>
+<text x="42" y="815" font-size="19" font-weight="600" text-anchor="start" fill="#42576b">Source    docs.m5stack.com/en/unit/8Encoder   ·   PinMap</text>
+<text x="42" y="848" font-size="18" font-weight="500" text-anchor="start" fill="#42576b">Diagram © 2026 Kal / Valleytech Solutions    ·    CC BY 4.0    ·    Verify the connector and hardware revision before wiring.</text>
+<text x="42" y="197" font-size="32" font-weight="700" text-anchor="start" fill="#00665f">HY2.0-4P    /    PORT.A</text>
+<text x="1198" y="193" font-size="23" font-weight="600" text-anchor="end" fill="#42576b">M5Stack cable colors    ·    Unit side</text>
+<text x="42" y="236" font-size="23" font-weight="500" text-anchor="start" fill="#42576b">Match each conductor by color. The socket may appear reversed when viewed from the opposite side.</text>
+<rect x="45" y="273" width="170" height="409" rx="22" fill="#263b4b"/>
+<rect x="64" y="310" width="132" height="337" rx="10" fill="#eff4f6"/>
+<rect x="86" y="315" width="88" height="46" rx="6" fill="#1b2d3d"/>
+<rect x="133" y="322" width="245" height="32" rx="6" fill="#41525e"/>
+<rect x="136" y="325" width="239" height="26" rx="5" fill="#151d29"/>
+<rect x="343" y="300" width="852" height="76" rx="10" fill="#eef3f6"/>
+<rect x="350" y="307" width="163" height="62" rx="7" fill="#151d29"/>
+<text x="431" y="346" font-size="23" font-weight="700" text-anchor="middle" fill="white">BLACK</text>
+<text x="542" y="348" font-size="30" font-weight="700" text-anchor="start" fill="#243044">GND</text>
+<text x="1165" y="346" font-size="23" font-weight="600" text-anchor="end" fill="#415569">Ground</text>
+<rect x="86" y="408" width="88" height="46" rx="6" fill="#1b2d3d"/>
+<rect x="133" y="415" width="245" height="32" rx="6" fill="#41525e"/>
+<rect x="136" y="418" width="239" height="26" rx="5" fill="#cc3240"/>
+<rect x="343" y="393" width="852" height="76" rx="10" fill="#eef3f6"/>
+<rect x="350" y="400" width="163" height="62" rx="7" fill="#cc3240"/>
+<text x="431" y="439" font-size="23" font-weight="700" text-anchor="middle" fill="white">RED</text>
+<text x="542" y="441" font-size="30" font-weight="700" text-anchor="start" fill="#b22c39">5V</text>
+<text x="1165" y="439" font-size="23" font-weight="600" text-anchor="end" fill="#415569">Power rail</text>
+<rect x="86" y="501" width="88" height="46" rx="6" fill="#1b2d3d"/>
+<rect x="133" y="508" width="245" height="32" rx="6" fill="#41525e"/>
+<rect x="136" y="511" width="239" height="26" rx="5" fill="#ffd42c"/>
+<rect x="343" y="486" width="852" height="76" rx="10" fill="#eef3f6"/>
+<rect x="350" y="493" width="163" height="62" rx="7" fill="#ffd42c"/>
+<text x="431" y="532" font-size="23" font-weight="700" text-anchor="middle" fill="#152437">YELLOW</text>
+<text x="542" y="534" font-size="30" font-weight="700" text-anchor="start" fill="#175db0">SDA</text>
+<text x="1165" y="532" font-size="23" font-weight="600" text-anchor="end" fill="#415569">I2C data</text>
+<rect x="86" y="594" width="88" height="46" rx="6" fill="#1b2d3d"/>
+<rect x="133" y="601" width="245" height="32" rx="6" fill="#41525e"/>
+<rect x="136" y="604" width="239" height="26" rx="5" fill="#ffffff"/>
+<rect x="343" y="579" width="852" height="76" rx="10" fill="#eef3f6"/>
+<rect x="350" y="586" width="163" height="62" rx="7" fill="#ffffff"/>
+<text x="431" y="625" font-size="23" font-weight="700" text-anchor="middle" fill="#152437">WHITE</text>
+<text x="542" y="627" font-size="30" font-weight="700" text-anchor="start" fill="#175db0">SCL</text>
+<text x="1165" y="625" font-size="23" font-weight="600" text-anchor="end" fill="#415569">I2C clock</text>
+<rect x="42" y="727" width="1156" height="62" rx="9" fill="#e7f5f2"/>
+<text x="58" y="753" font-size="20" font-weight="600" text-anchor="start" fill="#174b4a">SDA carries data and SCL carries the clock. Confirm the host GPIO assignment for this I2C port.</text>
+<text x="58" y="778" font-size="20" font-weight="600" text-anchor="start" fill="#174b4a">The 5V power label does not specify the signal voltage. Verify logic levels before connecting.</text>
+</svg>

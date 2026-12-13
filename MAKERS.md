@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**802 intake records**. 497 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**827 intake records**. 522 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -144,6 +144,20 @@ Search by product/controller code first; filter by interface, function, technolo
 | RYWB117 Wi-Fi and Bluetooth module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWB117.pdf) |
 | RYWDB51 dual-band Wi-Fi and Bluetooth module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWDB51_EN.pdf) |
 | RYWDB55 Wi-Fi 6 and BLE module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYWDB55_DS.pdf) |
+| WIZ550io | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/img/products/wiz550io/wiz550io_pinout_20140513_v4_mounthole_.jpg) |
+| WIZ610io | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/img/products/wiz610io/pinmap.png) |
+| WIZ630io | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/img/products/wiz630io/WIZ630io_pin_out_2.png) |
+| WIZ850io | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/img/products/wiz850io/wiz850io_pinmap.png) |
+| WIZ820io | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/pin_assign-1-9119124d21895053822d1e9cd8412e4f.jpg) |
+| WIZ107SR | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/pin_map1-4a4b53e66266377c85a42a92447ad80e.jpg) |
+| WIZ108SR | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/pinmap2-1024x294-2994ca00bbb05a8e45891a4d362b874f.jpg) |
+| WIZ120SR | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/pinmap1-1f960db313817a0eba22bb3164ef2704.jpg) |
+| WIZ140SR | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/140_pin-e5b4ce19f3977428a0043b316b088d46.jpg) |
+| WIZ145SR | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/pin_map-478be5df91e80491e6fac6981544484a.jpg) |
+| WIZ550web | WIZnet | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.wiznet.io/assets/images/wiz550web_rev1.1_20160721-57b4fc2c0b7cf876870f9e46a5cac320.png) |
+| nRFLR2012 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16412D/Pin_definition_of_nRFLR2012_LoRa_Module.jpg) |
+| ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D) | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports/M6-SP11.webp) |
+| nRF24L01+ PA + LNA Wireless Module | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://elecrow.com/wiki/image/thumb/c/cc/NRF24L011.JPG/400px-NRF24L011.JPG) |
 
 ## Compute modules
 
@@ -434,6 +448,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | Robotics & Power IO Extender for UNIHIKER K10 / micro:bit (DFR1231) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/512fd22894664c321b5f5f2e9b2f98f3_0x0.png.webp) |
 | Multi Function Expansion Board for UNIHIKER K10 and micro:bit (DFR1216) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60191ece025a892c98c6b90b/wikien/6ac038f99f4ba034addae77508640ea8_0x0.png.webp) |
 | UNIHIKER M10 Dual DC Motor Driver Expansion Board (DFR1136) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/599a45d540a65c6bb27c3b2a/wiki/92e022e096fc261c9a1e65205a180333_0x0.png.webp) |
+| Bitsy Expander M4 | StudioLab | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-Original-M4.png) |
+| Bitsy Expander RP2040 | StudioLab | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-RP2040.png) |
+| 6 Channel, 24-bit FeatherWing | NHB Systems | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://nhbsystems.com/img/2019-07-27T21_01_39.213Z-FB_FW_Pins_Med-804x1024.png) |
 
 ## Other modules
 
@@ -876,3 +893,11 @@ Search by product/controller code first; filter by interface, function, technolo
 | MaixSense-A010 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/maixsense/maixsense-a010/assets/ms_pin.jpg) |
 | SPMOD Weather | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_weather/back.png) |
 | SPMOD ToF | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_tof/back.png) |
+| TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023) | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/018/663/original/sensors_fabprint.png?1407261991) |
+| LPS28 Pressure Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/133/504/original/sensors_fab.png?1730842051) |
+| MCP9808 Precision I2C Temperature Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/103/008/original/adafruit_products_MCP9808_fab_print.png?1624466966) |
+| CCS811 Air Quality Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/098/283/original/adafruit_products_CCS811_fab_print.png?1609366157) |
+| SPA06-003 Temperature and Pressure Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/139/698/original/sensors_fab_spa06-003.png?1758124584) |
+| STHS34PF80 IR Presence / Motion Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/140/302/original/adafruit_products_fab.png?1760030153) |
+| OPT4048 XYZ Color Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/137/032/original/adafruit_products_fab.png?1747857763) |
+| VCNL4040 Proximity Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/078/736/original/adafruit_products_fab_print.png?1564449904) |

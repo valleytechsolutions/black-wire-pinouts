@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Gateway H2 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1128/U195_Sch_Unit_Gateway_H2_v0.3.pdf) · [saved document](../../../../library/media/e5428fd6d007d853db0cc8145ed1acdd09abad7afce7110ec2502d1f25216a19.pdf)
 - **hardware-guide / board**: [Unit Gateway H2 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Gateway_H2.pdf) · [saved document](../../../../library/media/63194a6919693e9b2f02fb6c0e5a7b5993f5bfed556f8bad5b978c794fb96a09.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5 V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit%20Gateway%20H2) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Gateway H2 · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Gateway H2 reference preview](../../../../library/thumbs/d375be332fdee76572f209d4c6f2ccc463bf1f5a63ca8a054d24df40d0e14def.webp)](../../../../library/media/d375be332fdee76572f209d4c6f2ccc463bf1f5a63ca8a054d24df40d0e14def.svg)
+
+[Open original reference](../../../../library/media/d375be332fdee76572f209d4c6f2ccc463bf1f5a63ca8a054d24df40d0e14def.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d375be332fdee76572f209d4c6f2ccc463bf1f5a63ca8a054d24df40d0e14def.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20Gateway%20H2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U195 · PCB revision unspecified
+
+SHA-256: `d375be332fdee76572f209d4c6f2ccc463bf1f5a63ca8a054d24df40d0e14def`
 
 ## Dimensions
 

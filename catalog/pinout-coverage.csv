@@ -390,8 +390,8 @@ m5stack-esp32-cores3-se-esp32s3-iot,CoreS3 SE ESP32S3 IoT,M5Stack,board,missing,
 m5stack-esp32-dial-smart-rotary-knob-with-touch-screen,Dial - Smart Rotary Knob with Touch Screen,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-esp32-basic-core-iot,ESP32 Basic Core IoT,M5Stack,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-m5paper-esp32-dev-kit,M5Paper ESP32 Dev Kit,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-esp32-cardputer-m5stamps3-powered-mini-computer,M5Stack CardPuter - M5StampS3 powered mini computer,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-esp32-cardputer-m5stamps3-powered-mini-computer-microros,M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS),M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+m5stack-esp32-cardputer-m5stamps3-powered-mini-computer,M5Stack CardPuter - M5StampS3 powered mini computer,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-esp32-cardputer-m5stamps3-powered-mini-computer-microros,M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS),M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-din-meter-w-m5stamps3,M5Stack Din Meter w/ M5StampS3,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-fire-iot,M5Stack FIRE IoT,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-esp32-tab5-iot-development-kit,M5Stack Tab5 IoT Development Kit,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -765,10 +765,10 @@ m5stack-expansion-stamp-addon-cam0308,Stamp-AddOn Cam0308,M5Stack,board,pinout-s
 m5stack-expansion-stamp-addon-cam3660,Stamp-AddOn Cam3660,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-expansion-unit-8servos2-i2c,Unit 8Servos2-I2C,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-expansion-unit-ac-measure,Unit AC Measure,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-expansion-unit-cardkb,Unit CardKB,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-expansion-unit-cardkb-v1-1,Unit CardKB v1.1,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-expansion-unit-pbhub,Unit PbHub,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-m5stack-expansion-unit-trace,Unit Trace,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+m5stack-expansion-unit-cardkb,Unit CardKB,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-expansion-unit-cardkb-v1-1,Unit CardKB v1.1,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-expansion-unit-pbhub,Unit PbHub,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-expansion-unit-trace,Unit Trace,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-expansion-unit-typec-to-grove,Unit TypeC to Grove,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 rakwireless-expansion-rak19001,RAK19001,RAKwireless,board,functions-only,0,,0,3,104,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 rakwireless-expansion-rak19003,RAK19003,RAKwireless,board,pinout-source,1,,0,3,48,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -867,8 +867,8 @@ m5stack-gpio-device-atomu,AtomU,M5Stack,board,pinout-source,1,,0,0,0,False,Indep
 m5stack-gpio-device-bala,Bala,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-capsule,Capsule,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-capsule-v1-1,Capsule v1.1,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-m5stack-gpio-device-cardputer-adv,Cardputer-Adv,M5Stack,board,pinout-source,1,,0,2,18,False,Independent all-connector completeness review; Revision match and electrical limits
-m5stack-gpio-device-cardputerzero,CardputerZero,M5Stack,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-gpio-device-cardputer-adv,Cardputer-Adv,M5Stack,board,pinout-source,2,,0,2,18,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-gpio-device-cardputerzero,CardputerZero,M5Stack,board,pinout-source,3,,0,2,18,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-core2,Core2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-core2-v1-1,Core2 v1.1,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-cores3-lite,CoreS3-Lite,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -879,7 +879,7 @@ m5stack-gpio-device-m5go-lite,M5GO-Lite,M5Stack,board,reference-only,0,,0,0,0,Fa
 m5stack-gpio-device-station-485,Station-485,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-station-bat,Station-Bat,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-stickc-plus,StickC-Plus,M5Stack,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-m5stack-gpio-device-unit-poe-p4,Unit PoE-P4,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+m5stack-gpio-device-unit-poe-p4,Unit PoE-P4,M5Stack,board,pinout-source,2,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-unitv-ov2640,UnitV-OV2640,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-unitv-ov7740,UnitV-OV7740,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 m5stack-gpio-device-xiaozhi-card-kit,Xiaozhi Card Kit,M5Stack,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -1818,10 +1818,10 @@ source-board-91f67729d0cbe1a390,IoT Base NBIoT-CN,M5Stack,board,reference-only,0
 source-board-4387171815548b2ff4,IoT Base Thermal Online CatM,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-5ecba9322a25331bc8,StackChan Body,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-c9149fec7e585fb545,Cap CC1101,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-58b723a0e6d0c4f9f5,Cap LoRa-1262,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-58b723a0e6d0c4f9f5,Cap LoRa-1262,M5Stack,board,pinout-source,1,,0,2,18,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-6feafee61eb3334d5e,Cap LoRa868,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-b1a05b454e3b933e4e,Cardputer,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-d77e014d519192bc08,Cardputer Mesh Kit,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-b1a05b454e3b933e4e,Cardputer,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-d77e014d519192bc08,Cardputer Mesh Kit,M5Stack,board,pinout-source,1,,0,2,18,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-f5f80748f890bf0b9a,Chain Angle,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-86185be9fb0acf9187,Chain Blank,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-018197c2ee57fb1b2f,Chain Buzzer,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1956,91 +1956,91 @@ source-board-19e516de7475584e02,M5Camera-X,M5Stack,board,reference-only,0,,0,0,0
 source-board-95245d48ae18b8809f,TimerCamera-F,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-65eb2a314dd301abcc,Unit 2Relay,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-11aeaf594ae1cec034,Unit 3.96,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-0711046c6ae397d072,Unit 8Angle,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-0711046c6ae397d072,Unit 8Angle,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-c9be29dd4aabd2546e,Unit Accel,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-5ed3e9384fdd5e49f7,Unit ACSSR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-c9be29dd4aabd2546e,Unit Accel,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-5ed3e9384fdd5e49f7,Unit ACSSR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-0cbb8cb1ff28e5754b,Unit ADC,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-6f842c1018055cc899,Unit AIN4-20mA,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-a7f71367218db84e3a,Unit AMeter,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-17bd07bc39eefffb8d,Unit Angle,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-8d4a15e405a597d1dd,Unit ASR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-6f842c1018055cc899,Unit AIN4-20mA,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-a7f71367218db84e3a,Unit AMeter,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-17bd07bc39eefffb8d,Unit Angle,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-8d4a15e405a597d1dd,Unit ASR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-5beb5c4cbdf08dc7a4,Unit AudioPlayer,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-a428555279fa49793a,Unit BLDC Driver,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-93f8f5b86b82e353c4,Unit Button,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-801de8099af0a1c5c4,Unit Buzzer,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-a5c1c864be6e705563,Unit ByteButton,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-a428555279fa49793a,Unit BLDC Driver,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-93f8f5b86b82e353c4,Unit Button,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-801de8099af0a1c5c4,Unit Buzzer,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-a5c1c864be6e705563,Unit ByteButton,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-49a7e629a0418a8886,Unit ByteSwitch,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-4cbd9ff0b6a21ef607,Unit C6L,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-4cbd9ff0b6a21ef607,Unit C6L,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-833dff9546137267f1,Unit Camera,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-83b053da889c2603e0,Unit CamS3,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-399179cf665cf2d916,Unit CardKB2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-d282e51761a64c9876,Unit Cat1-CN,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-6383c92a87a114d737,Unit Catch,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-4d02ce62687c830d61,Unit CatM GNSS,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-6383c92a87a114d737,Unit Catch,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-4d02ce62687c830d61,Unit CatM GNSS,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-676c051d840ed74fac,Unit ChainBus,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-f2b5b135d118cd8838,Unit CO2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-db86e14f80111eba4c,Unit CO2L,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-db86e14f80111eba4c,Unit CO2L,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-9a0f004d0cc6c8536e,Unit Color,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-8ce1cf3d0ee0a51ed1,Unit DAC,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-8ce1cf3d0ee0a51ed1,Unit DAC,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-18ed5c1f767cc2e793,Unit DAC2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-4a314d8882fe8ac2fe,Unit DDS,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-d890bd2a0d89c86ad4,Unit DLight,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-d890bd2a0d89c86ad4,Unit DLight,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-1c76a6c25ec80de5ed,Unit DMX,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-943d0b181f92dbfc8e,Unit Dual Button,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-695142eef6e58984e3,Unit Earth,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-a70dad63858e101475,Unit Encoder,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-0473b4084149e1e41f,Unit ENV-III,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-7d1e4ea106c3456c6e,Unit EXT.IO,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-57db784a8a3386d537,Unit ExtEncoder,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-f9da2d5a1b80c5b285,Unit Fader,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-48f3df202a3e5ba049,Unit Fan,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-8535ed7db495c46a54,Unit Finger,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-6f6f329bfe576d3657,Unit Fingerprint2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-c41af7f5f00e2de084,Unit FlashLight,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-19e3832e05505eee62,Unit Gateway H2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-46e754cf4dc301964c,Unit Gesture,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-0f797f4fc6408ab69e,Unit Glass,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-943d0b181f92dbfc8e,Unit Dual Button,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-695142eef6e58984e3,Unit Earth,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-a70dad63858e101475,Unit Encoder,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-0473b4084149e1e41f,Unit ENV-III,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-7d1e4ea106c3456c6e,Unit EXT.IO,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-57db784a8a3386d537,Unit ExtEncoder,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-f9da2d5a1b80c5b285,Unit Fader,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-48f3df202a3e5ba049,Unit Fan,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-8535ed7db495c46a54,Unit Finger,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-6f6f329bfe576d3657,Unit Fingerprint2,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-c41af7f5f00e2de084,Unit FlashLight,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-19e3832e05505eee62,Unit Gateway H2,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-46e754cf4dc301964c,Unit Gesture,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-0f797f4fc6408ab69e,Unit Glass,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-3cae9c1bced8e16a80,Unit Glass2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-4469908e23dfc1079d,Unit GPS,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-7cb5c281a1564e4e60,Unit Grove to Grove,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-7b051a6f89f7b3a4ec,Unit Heart,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-6d75103d33b3617063,Unit HEX,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-4469908e23dfc1079d,Unit GPS,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-7cb5c281a1564e4e60,Unit Grove to Grove,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-7b051a6f89f7b3a4ec,Unit Heart,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-6d75103d33b3617063,Unit HEX,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-ec1ecab334af3f64bb,Unit Hub,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-160e2efda6b63a95da,Unit ID,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-d82cd9b4c678a7e51d,Unit IR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-8b464318f392fbaf9c,Unit Joystick v1.1,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-637ca1de735dc5e859,Unit Joystick2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-91a88779058500669a,Unit Key,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-37fa4c27be8e1e21b0,Unit KMeter-ISO,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-160e2efda6b63a95da,Unit ID,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-d82cd9b4c678a7e51d,Unit IR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-8b464318f392fbaf9c,Unit Joystick v1.1,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-637ca1de735dc5e859,Unit Joystick2,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-91a88779058500669a,Unit Key,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-37fa4c27be8e1e21b0,Unit KMeter-ISO,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-4a0ca9b6dca33a5d46,Unit Laser RX,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-583a02cdb5e4a40a07,Unit LCD,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-13ce62af46e87a241c,Unit Light,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-583a02cdb5e4a40a07,Unit LCD,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-13ce62af46e87a241c,Unit Light,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-2527d2ea1ad559d94d,Unit Limit,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-cfb352c345e0ddda30,Unit LoRaE220-433,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-6d9ef7d2c385a09d32,Unit MIDI,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-470857140b66a94f21,Unit Mini BPS v1.1,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-3a474e2b3486b9fc9a,Unit Mini CAN,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-58a3464523a4a2c02e,Unit Mini IMU-Pro,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-006d629d6c06146f9f,Unit Mini OLED,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-cfb352c345e0ddda30,Unit LoRaE220-433,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-6d9ef7d2c385a09d32,Unit MIDI,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-470857140b66a94f21,Unit Mini BPS v1.1,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-3a474e2b3486b9fc9a,Unit Mini CAN,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-58a3464523a4a2c02e,Unit Mini IMU-Pro,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-006d629d6c06146f9f,Unit Mini OLED,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-018e46d081f1e9de6a,Unit Mini PDM,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-d98aa688f305d3abc1,Unit Mini Proto,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-ca806d76c33d111205,Unit Mini Scales,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-ae1823dbebbc124a83,Unit Mini ToF-90°,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-ca806d76c33d111205,Unit Mini Scales,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-ae1823dbebbc124a83,Unit Mini ToF-90°,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-30f44e0d1f3cddc27a,Unit MQ,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-5b1db598f87b36cea5,Unit MQTT,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-1e341275ea454a4761,Unit NBIoT2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-e91ee02407ca7da244,Unit NCIR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-41bab4646e04facc82,Unit NCIR2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-70d2c75f72335b6063,Unit Neco,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-71358175817868c0a7,Unit NeoHEX,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-78a7dee46ac529b42e,Unit NFC,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-5b1db598f87b36cea5,Unit MQTT,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-1e341275ea454a4761,Unit NBIoT2,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-e91ee02407ca7da244,Unit NCIR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-41bab4646e04facc82,Unit NCIR2,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-70d2c75f72335b6063,Unit Neco,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-71358175817868c0a7,Unit NeoHEX,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-78a7dee46ac529b42e,Unit NFC,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-ee98e1a23278e9d676,Unit OLED,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-f9ca4d6557f8a63eb1,Unit OP180,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-d8ff421aaf3fa9b688,Unit OP90,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-f9ca4d6557f8a63eb1,Unit OP180,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-d8ff421aaf3fa9b688,Unit OP90,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-ba9e5f605961dcedee,Unit PaHub,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-2d9e671dd6280fac66,Unit PaHub v2.1,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-ab6064cda4c6d6cbe9,Unit PIR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -2052,25 +2052,25 @@ source-board-1ca67ec53bf2a3ce3a,Unit QRCode,M5Stack,board,reference-only,0,,0,0,
 source-board-cfb551b6de8e6c1587,Unit RCA,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-3d09118d5e48953680,Unit Reflective IR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-d68745531c69f4b7db,Unit Relay,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-f9bf0afb3681ad50aa,Unit RGB,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-2f8863fd57f131c6f0,Unit Roller485,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-f9bf0afb3681ad50aa,Unit RGB,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-2f8863fd57f131c6f0,Unit Roller485,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-5b205f64cb5a1f17ef,Unit Scales,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-be68305d414b05d2df,Unit Scroll,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-0deb3cc52909696465,Unit SSR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-bcfccaf958283fb56a,Unit Step16,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-be68305d414b05d2df,Unit Scroll,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-0deb3cc52909696465,Unit SSR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-bcfccaf958283fb56a,Unit Step16,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-0e3122dd0f2d467be1,Unit Thermal2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-d3430af2798820c2fa,Unit TimerPWR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-310aca6f9b5384b17b,Unit TMOS PIR,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-b435576274d054c7ef,Unit ToF,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-e19808c11c1b09dfd3,Unit ToF4M,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-f128bcb679828e9993,Unit Tube Pressure,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-c360f4f6b8e1f0310a,Unit UHF-RFID,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-a2285d667efa547c38,Unit Ultrasonic,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-1944bd7d1e9fc877a6,Unit Ultrasonic-I2C,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-fd2e7091a16298609a,Unit UWB,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-cc26469cbed814787b,Unit Vibrator,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-4828539aa387945544,Unit Watering,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-12e23574aab03d88d0,Unit Weight,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-310aca6f9b5384b17b,Unit TMOS PIR,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-b435576274d054c7ef,Unit ToF,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-e19808c11c1b09dfd3,Unit ToF4M,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-f128bcb679828e9993,Unit Tube Pressure,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-c360f4f6b8e1f0310a,Unit UHF-RFID,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-a2285d667efa547c38,Unit Ultrasonic,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-1944bd7d1e9fc877a6,Unit Ultrasonic-I2C,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-fd2e7091a16298609a,Unit UWB,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-cc26469cbed814787b,Unit Vibrator,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-4828539aa387945544,Unit Watering,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
+source-board-12e23574aab03d88d0,Unit Weight,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-3f04e1ad26e264e446,Unit Weight-I2C,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-4e7417c1932cd71113,UnitV-M12,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-b6cf96dfe427e79e40,UnitV2,M5Stack,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -2995,6 +2995,26 @@ particle-b404-b402,B-SoM B404 / B402,Particle,board,pinout-source,1,,0,0,0,False
 particle-b404x,B-SoM B404X,Particle,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 particle-b524-b523,B-SoM B524 / B523,Particle,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 particle-b504e,B-SoM B504e,Particle,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+wiznet-w55mh32l-evb,W55MH32L-EVB,WIZnet,board,linked-pinout,0,2,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-w55mh32q-evb,W55MH32Q-EVB,WIZnet,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-w5500-evb,W5500-EVB,WIZnet,board,linked-pinout,0,2,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-w6100-evb,W6100-EVB,WIZnet,board,linked-pinout,0,3,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+ai-thinker-ec-01g-kit,EC-01G-Kit,Ai-Thinker,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+ai-thinker-tb-04-kit,TB-04-KIT,Ai-Thinker,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+cytron-technologies-maker-pi-pico,Maker Pi Pico,Cytron Technologies,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-jupiter,Jupiter,Milk-V,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+texas-instruments-lp-mspm0l1306,MSPM0L1306 LaunchPad (LP-MSPM0L1306),Texas Instruments,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+nhb-systems-jlogger-601,JLogger 601,NHB Systems,board,linked-pinout,0,2,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+cytron-technologies-maker-esp32,Maker ESP32,Cytron Technologies,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-matouch-1-9-tft-breakout,MaTouch 1.9-inch TFT Breakout,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-esp32-s3-spi-tft-touch-2-8,ESP32-S3 SPI TFT with Touch 2.8-inch,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-matouch-esp32-p4-10-1-mipi,MaTouch ESP32-P4 TFT with Touch 10.1-inch MIPI,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-matouch-lite-3-95-st7796,MaTouch Lite ESP32-S3 SPI with Touch 3.95-inch ST7796,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-maduino-lora-radio,Maduino LoRa Radio,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-maduino-zero-wifi-halow,Maduino Zero WiFi HaLow,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-maesp-esp8266-oled,MaESP ESP8266 OLED,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+makerfabs-esp32-s3-4g-lte-cat1-sim7670g,ESP32-S3 4G LTE CAT1 SIM7670G,Makerfabs,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+m5stack-cardputer-v1-1,Cardputer v1.1,M5Stack,board,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,pinout-source,1,,0,1,9,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -3006,10 +3026,10 @@ maker-existing-m5stack-expansion-stamp-lora-1262-i,Stamp LoRa-1262 I,M5Stack,mak
 maker-existing-m5stack-expansion-stamp-lora-1262-if,Stamp LoRa-1262 IF,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-stamp-uwb,Stamp UWB,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-stamp-uwb-f,Stamp UWB F,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-4d02ce62687c830d61,Unit CatM GNSS,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-4469908e23dfc1079d,Unit GPS,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-cfb352c345e0ddda30,Unit LoRaE220-433,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-fd2e7091a16298609a,Unit UWB,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-4d02ce62687c830d61,Unit CatM GNSS,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-4469908e23dfc1079d,Unit GPS,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-cfb352c345e0ddda30,Unit LoRaE220-433,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-fd2e7091a16298609a,Unit UWB,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-bluetooth-bee,Bluetooth Bee,Seeed Studio,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-dual-gigabit-ethernet-carrier-board-for-raspberry-pi-cm4,Dual Gigabit Ethernet Carrier Board for Raspberry Pi CM4,Seeed Studio,maker,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-gps-bee-kit,GPS Bee Kit,Seeed Studio,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3048,8 +3068,8 @@ maker-generic-ssd1306-oled-modules,SSD1306 OLED modules,Generic / manufacturer u
 maker-generic-st7735-tft-modules,ST7735 TFT modules,Generic / manufacturer unconfirmed,maker,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-generic-st7789-tft-modules,ST7789 TFT modules,Generic / manufacturer unconfirmed,maker,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-display-1-14-for-sticks3,Display 1.14 For StickS3,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-583a02cdb5e4a40a07,Unit LCD,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-006d629d6c06146f9f,Unit Mini OLED,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-583a02cdb5e4a40a07,Unit LCD,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-006d629d6c06146f9f,Unit Mini OLED,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-ee98e1a23278e9d676,Unit OLED,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-pimoroni-99fbaa8c4c7a,Inky pHAT (4 Colour ePaper/E Ink®/EPD),Pimoroni,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-1-47-inch-lcd-spi-display,1.47 inch LCD SPI Display,Seeed Studio,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3139,18 +3159,18 @@ maker-existing-m5stack-expansion-faces-qwerty,Faces QWERTY,M5Stack,maker,referen
 maker-existing-m5stack-expansion-hat-cardkb,Hat CardKB,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-6e3dc9690edea8068a,Module 4EncoderMotor,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-a56f7ffa7285274433,Module 4EncoderMotor v1.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-93f8f5b86b82e353c4,Unit Button,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-a5c1c864be6e705563,Unit ByteButton,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-93f8f5b86b82e353c4,Unit Button,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-a5c1c864be6e705563,Unit ByteButton,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-49a7e629a0418a8886,Unit ByteSwitch,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-m5stack-expansion-unit-cardkb,Unit CardKB,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-m5stack-expansion-unit-cardkb-v1-1,Unit CardKB v1.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-m5stack-expansion-unit-cardkb,Unit CardKB,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-m5stack-expansion-unit-cardkb-v1-1,Unit CardKB v1.1,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-399179cf665cf2d916,Unit CardKB2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-943d0b181f92dbfc8e,Unit Dual Button,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-a70dad63858e101475,Unit Encoder,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-57db784a8a3386d537,Unit ExtEncoder,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-8b464318f392fbaf9c,Unit Joystick v1.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-637ca1de735dc5e859,Unit Joystick2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-943d0b181f92dbfc8e,Unit Dual Button,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-a70dad63858e101475,Unit Encoder,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-57db784a8a3386d537,Unit ExtEncoder,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-8b464318f392fbaf9c,Unit Joystick v1.1,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-637ca1de735dc5e859,Unit Joystick2,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-3ed41ac2f7590b1856,Xadow - Q Touch Sensor,Seeed Studio,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-sparkfun-6f14efd964ef,SparkFun Qwiic Button Hookup Guide,SparkFun,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-adafruit-9b2288f1d41e,"Adafruit 2.8"" TFT Touch Shield v2 - Capacitive or Resistive",Adafruit,maker,pinout-source,1,,0,1,4,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3168,12 +3188,12 @@ maker-joy-it-1f772d976a4c,KY-053 Analog Digital Converter,Joy-IT,maker,pinout-so
 maker-existing-m5stack-expansion-base-bottom,Base Bottom,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-6e4b9ee9a0f3979694,Grove Converter,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-0cbb8cb1ff28e5754b,Unit ADC,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-8ce1cf3d0ee0a51ed1,Unit DAC,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-8ce1cf3d0ee0a51ed1,Unit DAC,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-18ed5c1f767cc2e793,Unit DAC2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-ec1ecab334af3f64bb,Unit Hub,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-ba9e5f605961dcedee,Unit PaHub,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-2d9e671dd6280fac66,Unit PaHub v2.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-m5stack-expansion-unit-pbhub,Unit PbHub,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-m5stack-expansion-unit-pbhub,Unit PbHub,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-pimoroni-9e49e0c90489,Breakout Garden Mini (I2C),Pimoroni,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-3d-gesture-tracking-shield-for-raspberry-pi-mgc3130,3D Gesture Tracking Shield for Raspberry Pi (MGC3130),Seeed Studio,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-seeed-studio-expansion-4-channel-16-bit-adc-for-raspberry-pi-ads1115,4-Channel 16-Bit ADC for Raspberry Pi (ADS1115),Seeed Studio,maker,pinout-source,4,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3242,67 +3262,67 @@ maker-existing-m5stack-expansion-stamp-addon-c6-for-p4,Stamp-AddOn C6 For P4,M5S
 maker-existing-m5stack-expansion-stamp-addon-cam0308,Stamp-AddOn Cam0308,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-stamp-addon-cam3660,Stamp-AddOn Cam3660,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-11aeaf594ae1cec034,Unit 3.96,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-0711046c6ae397d072,Unit 8Angle,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-0711046c6ae397d072,Unit 8Angle,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-unit-ac-measure,Unit AC Measure,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-5ed3e9384fdd5e49f7,Unit ACSSR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-6f842c1018055cc899,Unit AIN4-20mA,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-a7f71367218db84e3a,Unit AMeter,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-8d4a15e405a597d1dd,Unit ASR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-c9be29dd4aabd2546e,Unit Accel,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-17bd07bc39eefffb8d,Unit Angle,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-5ed3e9384fdd5e49f7,Unit ACSSR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-6f842c1018055cc899,Unit AIN4-20mA,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-a7f71367218db84e3a,Unit AMeter,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-8d4a15e405a597d1dd,Unit ASR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-c9be29dd4aabd2546e,Unit Accel,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-17bd07bc39eefffb8d,Unit Angle,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-5beb5c4cbdf08dc7a4,Unit AudioPlayer,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-a428555279fa49793a,Unit BLDC Driver,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-4cbd9ff0b6a21ef607,Unit C6L,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-a428555279fa49793a,Unit BLDC Driver,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-4cbd9ff0b6a21ef607,Unit C6L,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-f2b5b135d118cd8838,Unit CO2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-db86e14f80111eba4c,Unit CO2L,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-db86e14f80111eba4c,Unit CO2L,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-83b053da889c2603e0,Unit CamS3,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-833dff9546137267f1,Unit Camera,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-d282e51761a64c9876,Unit Cat1-CN,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-6383c92a87a114d737,Unit Catch,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-6383c92a87a114d737,Unit Catch,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-676c051d840ed74fac,Unit ChainBus,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-9a0f004d0cc6c8536e,Unit Color,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-4a314d8882fe8ac2fe,Unit DDS,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-d890bd2a0d89c86ad4,Unit DLight,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-d890bd2a0d89c86ad4,Unit DLight,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-1c76a6c25ec80de5ed,Unit DMX,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-0473b4084149e1e41f,Unit ENV-III,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-7d1e4ea106c3456c6e,Unit EXT.IO,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-695142eef6e58984e3,Unit Earth,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-f9da2d5a1b80c5b285,Unit Fader,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-48f3df202a3e5ba049,Unit Fan,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-8535ed7db495c46a54,Unit Finger,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-6f6f329bfe576d3657,Unit Fingerprint2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-c41af7f5f00e2de084,Unit FlashLight,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-19e3832e05505eee62,Unit Gateway H2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-46e754cf4dc301964c,Unit Gesture,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-0f797f4fc6408ab69e,Unit Glass,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-0473b4084149e1e41f,Unit ENV-III,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-7d1e4ea106c3456c6e,Unit EXT.IO,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-695142eef6e58984e3,Unit Earth,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-f9da2d5a1b80c5b285,Unit Fader,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-48f3df202a3e5ba049,Unit Fan,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-8535ed7db495c46a54,Unit Finger,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-6f6f329bfe576d3657,Unit Fingerprint2,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-c41af7f5f00e2de084,Unit FlashLight,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-19e3832e05505eee62,Unit Gateway H2,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-46e754cf4dc301964c,Unit Gesture,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-0f797f4fc6408ab69e,Unit Glass,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-3cae9c1bced8e16a80,Unit Glass2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-7cb5c281a1564e4e60,Unit Grove to Grove,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-6d75103d33b3617063,Unit HEX,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-7b051a6f89f7b3a4ec,Unit Heart,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-160e2efda6b63a95da,Unit ID,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-d82cd9b4c678a7e51d,Unit IR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-37fa4c27be8e1e21b0,Unit KMeter-ISO,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-91a88779058500669a,Unit Key,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-7cb5c281a1564e4e60,Unit Grove to Grove,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-6d75103d33b3617063,Unit HEX,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-7b051a6f89f7b3a4ec,Unit Heart,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-160e2efda6b63a95da,Unit ID,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-d82cd9b4c678a7e51d,Unit IR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-37fa4c27be8e1e21b0,Unit KMeter-ISO,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-91a88779058500669a,Unit Key,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-4a0ca9b6dca33a5d46,Unit Laser RX,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-13ce62af46e87a241c,Unit Light,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-13ce62af46e87a241c,Unit Light,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-2527d2ea1ad559d94d,Unit Limit,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-6d9ef7d2c385a09d32,Unit MIDI,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-6d9ef7d2c385a09d32,Unit MIDI,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-30f44e0d1f3cddc27a,Unit MQ,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-5b1db598f87b36cea5,Unit MQTT,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-470857140b66a94f21,Unit Mini BPS v1.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-3a474e2b3486b9fc9a,Unit Mini CAN,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-5b1db598f87b36cea5,Unit MQTT,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-470857140b66a94f21,Unit Mini BPS v1.1,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-3a474e2b3486b9fc9a,Unit Mini CAN,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-018e46d081f1e9de6a,Unit Mini PDM,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-d98aa688f305d3abc1,Unit Mini Proto,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-ca806d76c33d111205,Unit Mini Scales,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-ae1823dbebbc124a83,Unit Mini ToF-90°,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-1e341275ea454a4761,Unit NBIoT2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-e91ee02407ca7da244,Unit NCIR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-41bab4646e04facc82,Unit NCIR2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-78a7dee46ac529b42e,Unit NFC,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-70d2c75f72335b6063,Unit Neco,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-71358175817868c0a7,Unit NeoHEX,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-f9ca4d6557f8a63eb1,Unit OP180,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-d8ff421aaf3fa9b688,Unit OP90,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-ca806d76c33d111205,Unit Mini Scales,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-ae1823dbebbc124a83,Unit Mini ToF-90°,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-1e341275ea454a4761,Unit NBIoT2,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-e91ee02407ca7da244,Unit NCIR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-41bab4646e04facc82,Unit NCIR2,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-78a7dee46ac529b42e,Unit NFC,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-70d2c75f72335b6063,Unit Neco,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-71358175817868c0a7,Unit NeoHEX,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-f9ca4d6557f8a63eb1,Unit OP180,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-d8ff421aaf3fa9b688,Unit OP90,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-ab6064cda4c6d6cbe9,Unit PIR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-f995d7ef19a31f3d9a,Unit PoE CAM-W,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-2477653d0c88e3be88,Unit PoE CAM-W v1.1,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -3311,23 +3331,23 @@ maker-existing-source-board-762c4c86bf177e5fd1,Unit Proto Case,M5Stack,maker,ref
 maker-existing-source-board-d31271066d46e5fd4b,Unit Puzzle,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-1ca67ec53bf2a3ce3a,Unit QRCode,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-cfb551b6de8e6c1587,Unit RCA,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-f9bf0afb3681ad50aa,Unit RGB,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-f9bf0afb3681ad50aa,Unit RGB,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-3d09118d5e48953680,Unit Reflective IR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-2f8863fd57f131c6f0,Unit Roller485,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-0deb3cc52909696465,Unit SSR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-2f8863fd57f131c6f0,Unit Roller485,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-0deb3cc52909696465,Unit SSR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-5b205f64cb5a1f17ef,Unit Scales,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-be68305d414b05d2df,Unit Scroll,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-bcfccaf958283fb56a,Unit Step16,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-310aca6f9b5384b17b,Unit TMOS PIR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-be68305d414b05d2df,Unit Scroll,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-bcfccaf958283fb56a,Unit Step16,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-310aca6f9b5384b17b,Unit TMOS PIR,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-d3430af2798820c2fa,Unit TimerPWR,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-b435576274d054c7ef,Unit ToF,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-e19808c11c1b09dfd3,Unit ToF4M,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-m5stack-expansion-unit-trace,Unit Trace,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-b435576274d054c7ef,Unit ToF,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-e19808c11c1b09dfd3,Unit ToF4M,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-m5stack-expansion-unit-trace,Unit Trace,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-unit-typec-to-grove,Unit TypeC to Grove,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-c360f4f6b8e1f0310a,Unit UHF-RFID,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-cc26469cbed814787b,Unit Vibrator,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-4828539aa387945544,Unit Watering,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-12e23574aab03d88d0,Unit Weight,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-c360f4f6b8e1f0310a,Unit UHF-RFID,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-cc26469cbed814787b,Unit Vibrator,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-4828539aa387945544,Unit Watering,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-12e23574aab03d88d0,Unit Weight,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-3f04e1ad26e264e446,Unit Weight-I2C,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-rakwireless-expansion-rak19001,RAK19001,RAKwireless,maker,functions-only,0,,0,3,104,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-rakwireless-expansion-rak19003,RAK19003,RAKwireless,maker,pinout-source,1,,0,3,48,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3382,11 +3402,11 @@ maker-existing-m5stack-expansion-module-servo,Module Servo,M5Stack,maker,referen
 maker-existing-m5stack-expansion-module-stepmotor,Module Stepmotor,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-module13-2-stepmotor-driver-v1-1,Module13.2 Stepmotor Driver v1.1,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-65eb2a314dd301abcc,Unit 2Relay,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-unit-8servos2-i2c,Unit 8Servos2-I2C,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-801de8099af0a1c5c4,Unit Buzzer,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-801de8099af0a1c5c4,Unit Buzzer,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-d68745531c69f4b7db,Unit Relay,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-pololu-c9f3c19279b1,A4988 Stepper Motor Driver Carrier,Pololu,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-pololu-82ffefdddeb5,"DRV8825 Stepper Motor Driver Carrier, High Current",Pololu,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3437,11 +3457,11 @@ maker-joy-it-0bc3011cd3c8,KY-039 Heartbeat sensor,Joy-IT,maker,pinout-source,1,,
 maker-joy-it-a2559882a10a,KY-050 Ultrasonic distance sensor,Joy-IT,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-joy-it-000aa80ed2d4,KY-052 Pressure sensor / Temperature sensor (BMP280),Joy-IT,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-joy-it-92dad4744895,KY-054 Phototransistor,Joy-IT,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-58a3464523a4a2c02e,Unit Mini IMU-Pro,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-58a3464523a4a2c02e,Unit Mini IMU-Pro,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-0e3122dd0f2d467be1,Unit Thermal2,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-f128bcb679828e9993,Unit Tube Pressure,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-a2285d667efa547c38,Unit Ultrasonic,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-maker-existing-source-board-1944bd7d1e9fc877a6,Unit Ultrasonic-I2C,M5Stack,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-f128bcb679828e9993,Unit Tube Pressure,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-a2285d667efa547c38,Unit Ultrasonic,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+maker-existing-source-board-1944bd7d1e9fc877a6,Unit Ultrasonic-I2C,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-pololu-eec8e3eed80f,"MinIMU-9 v5 Gyro, Accelerometer, and Compass (LSM6DS33 and LIS3MDL Carrier)",Pololu,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-6a46acf091548bef03,MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6,Seeed Studio,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-09dd14dad4781f80a9,SenseCAP A1101 (LoRaWAN Vision AI Sensor),Seeed Studio,maker,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -3797,3 +3817,28 @@ reyax-rywb116,RYWB116 Wi-Fi and Bluetooth module,REYAX,maker,linked-pinout,0,1,0
 reyax-rywb117,RYWB117 Wi-Fi and Bluetooth module,REYAX,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 reyax-rywdb51,RYWDB51 dual-band Wi-Fi and Bluetooth module,REYAX,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 reyax-rywdb55,RYWDB55 Wi-Fi 6 and BLE module,REYAX,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz550io,WIZ550io,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz610io,WIZ610io,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz630io,WIZ630io,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz850io,WIZ850io,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz820io,WIZ820io,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz107sr,WIZ107SR,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz108sr,WIZ108SR,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz120sr,WIZ120SR,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz140sr,WIZ140SR,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz145sr,WIZ145SR,WIZnet,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+wiznet-wiz550web,WIZ550web,WIZnet,maker,linked-pinout,0,2,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+studiolab-bitsy-expander-m4,Bitsy Expander M4,StudioLab,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+studiolab-bitsy-expander-rp2040,Bitsy Expander RP2040,StudioLab,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+nhb-systems-6-channel-24-bit-featherwing,"6 Channel, 24-bit FeatherWing",NHB Systems,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+adafruit-tmp007-2023,TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023),Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+elecrow-nrflr2012-v1,nRFLR2012 LoRa Module V1.0,Elecrow,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+elecrow-thinknode-m6-lmm14606d,ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D),Elecrow,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+elecrow-nrf24l01-pa-lna,nRF24L01+ PA + LNA Wireless Module,Elecrow,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+adafruit-lps28dfw-breakout,LPS28 Pressure Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-mcp9808-breakout,MCP9808 Precision I2C Temperature Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-ccs811-breakout,CCS811 Air Quality Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-spa06-003-breakout,SPA06-003 Temperature and Pressure Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-sths34pf80-breakout,STHS34PF80 IR Presence / Motion Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-opt4048-breakout,OPT4048 XYZ Color Sensor,Adafruit,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+adafruit-vcnl4040-breakout,VCNL4040 Proximity Sensor,Adafruit,maker,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits

@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Unit Tube Pressure — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Tube_Pressure.pdf) · [saved document](../../../../library/media/b005b2079ddb48a9c7743e01a8e9058f56c1ab471ca86f2b941f20a4dc1b0bfd.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| NC / Yellow | No connection | Match the unit label and port. |
+| Analog Output / White | Analog Output | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/tube_pressure) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Tube Pressure · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Tube Pressure reference preview](../../../../library/thumbs/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.webp)](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
+
+[Open original reference](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg) · [Source 2](https://docs.m5stack.com/en/unit/tube_pressure) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U130 · PCB revision unspecified
+
+SHA-256: `c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee`
 
 ## Dimensions
 

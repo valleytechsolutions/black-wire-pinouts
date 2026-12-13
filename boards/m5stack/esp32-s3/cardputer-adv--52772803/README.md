@@ -2,9 +2,9 @@
 
 **M5Stack** · ESP32-S3
 
-Revision: Not identified
+Revision: K132-Adv · M5Stack PinMap
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=m5stack-gpio-device-cardputer-adv)
 
@@ -20,9 +20,67 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / recorded-source**: [Stamp-S3A Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf) · [saved document](../../../../library/media/2f9610aecc5a5d2ee51b33c75df31cf90c7639d2997e7a2bb147ba8d46b46966.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Cardputer-Adv) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## PORT.CUSTOM / HY2.0-4P
+
+Only the named external connector is covered. Other connectors and internal signals are not included.
+
+Use the manufacturer diagram for orientation. Source labels are preserved; physical order is not inferred.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference | Wire color from manufacturer table. Confirm voltage, configured function and orientation in source. |
+| 5V / Red | 5 V power rail | Wire color from manufacturer table. Confirm voltage, configured function and orientation in source. |
+| G2 / Yellow | Configurable GPIO 2 | Wire color from manufacturer table. Confirm voltage, configured function and orientation in source. |
+| G1 / White | Configurable GPIO 1 | Wire color from manufacturer table. Confirm voltage, configured function and orientation in source. |
+
+[Source evidence](https://docs.m5stack.com/en/core/Cardputer-Adv) · HY2.0-4P / PORT.CUSTOM · Transcribed from manufacturer table; independent electrical validation pending
+
+## EXT 2.54-14P
+
+Only the named external connector is covered. Other connectors and internal signals are not included.
+
+Use the manufacturer diagram for orientation. Source labels are preserved; physical order is not inferred.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| G3 / 1 | RESET | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| 5VIN / 2 | 5 V input | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G4 / 3 | INT | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| GND / 4 | Ground reference | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G6 / 5 | BUSY | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| 5VOUT / 6 | 5 V output | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G40 / 7 | SCK | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G8 / 8 | I2C_SDA | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G14 / 9 | MOSI | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G9 / 10 | I2C_SCL | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G39 / 11 | MISO | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G13 / 12 | UART_TX | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G5 / 13 | CS | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+| G15 / 14 | UART_RX | Function designation from manufacturer EXT table; check attached expansion and firmware. |
+
+[Source evidence](https://docs.m5stack.com/en/core/Cardputer-Adv) · EXT 2.54-14P · Transcribed from manufacturer table; independent electrical validation pending
+
+## Cardputer-Adv · 14-pin EXT and Grove pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Cardputer-Adv reference preview](../../../../library/thumbs/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.webp)](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
+
+[Open original reference](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg) · [Source 2](https://docs.m5stack.com/en/core/Cardputer-Adv) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
+
+Image revision: K132-Adv · M5Stack PinMap
+
+SHA-256: `fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4`
 
 ## Rear GPIO and peripheral reference label
 

@@ -358,6 +358,18 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## CCS811 Air Quality Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-ccs811-breakout)
+
+[![CCS811 Air Quality Sensor / pinout image](../../library/maker-thumbs/4b7fdc47c84d29ef1ccedb905a611510357f5b16e66e2ab6aa941a48d9dd4fd1.webp)](../../library/maker-media/4b7fdc47c84d29ef1ccedb905a611510357f5b16e66e2ab6aa941a48d9dd4fd1.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Kattni Rembor / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## Chain DLight
 
 M5Stack · Manufacturer documentation recorded
@@ -1272,6 +1284,18 @@ SparkFun · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## LPS28 Pressure Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-lps28dfw-breakout)
+
+[![LPS28 Pressure Sensor / pinout image](../../library/maker-thumbs/c03755e21a8d36dcbd1ca0815b68b69e5c36818638a96098da13aff5b8318e3d.webp)](../../library/maker-media/c03755e21a8d36dcbd1ca0815b68b69e5c36818638a96098da13aff5b8318e3d.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## MaixSense-A010
 
 Sipeed · Manufacturer documentation recorded
@@ -1281,6 +1305,18 @@ Sipeed · Manufacturer documentation recorded
 [MaixSense-A010 UART connector face](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/maixsense/maixsense-a010/assets/ms_pin.jpg) · manufacturer-hosted
 
 Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## MCP9808 Precision I2C Temperature Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-mcp9808-breakout)
+
+[![MCP9808 Precision I2C Temperature Sensor / pinout image](../../library/maker-thumbs/ee1da1f2ffb2f08f2b77a724d7c4a1a845c03b6cf28956be9b53bcdec3860adb.webp)](../../library/maker-media/ee1da1f2ffb2f08f2b77a724d7c4a1a845c03b6cf28956be9b53bcdec3860adb.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Kattni Rembor / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## Miniature Non-contact Liquid Level Sensor (SEN0715)
 
@@ -1384,6 +1420,18 @@ Seeed Studio · Source review pending
 
 Source rights not yet established
 
+## OPT4048 XYZ Color Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-opt4048-breakout)
+
+[![OPT4048 XYZ Color Sensor / pinout image](../../library/maker-thumbs/fdf0193a68a5c512346790549350fc8a1473fa23a6fdeb12bee1b20e9106cf4b.webp)](../../library/maker-media/fdf0193a68a5c512346790549350fc8a1473fa23a6fdeb12bee1b20e9106cf4b.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## Proximity Trinkey
 
 Adafruit · Manufacturer source references collected
@@ -1425,6 +1473,18 @@ Adafruit · Manufacturer source references collected
 **pinout image** · Reviewed source
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
+
+## SPA06-003 Temperature and Pressure Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-spa06-003-breakout)
+
+[![SPA06-003 Temperature and Pressure Sensor / pinout image](../../library/maker-thumbs/7cf798ac07ef3b44da49795a9a7fd6d5e6f99fcfcd5e1e5820c392e4761086c4.webp)](../../library/maker-media/7cf798ac07ef3b44da49795a9a7fd6d5e6f99fcfcd5e1e5820c392e4761086c4.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Tim C / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## SparkFun 6DoF IMU Breakout - BMI330 (Qwiic)
 
@@ -1470,6 +1530,18 @@ Sipeed · Manufacturer documentation recorded
 
 Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
 
+## STHS34PF80 IR Presence / Motion Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sths34pf80-breakout)
+
+[![STHS34PF80 IR Presence / Motion Sensor / pinout image](../../library/maker-thumbs/3d6f3d5dcb18a83f0ee6b72778b0df051bac883f383662ae4f39d45df3607806.webp)](../../library/maker-media/3d6f3d5dcb18a83f0ee6b72778b0df051bac883f383662ae4f39d45df3607806.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## TF-UW500 Underwater Single-Point LiDAR (SEN0755)
 
 DFRobot · Manufacturer documentation recorded
@@ -1479,6 +1551,18 @@ DFRobot · Manufacturer documentation recorded
 [SEN0755 TF-UW500 connector numbering](https://dfimg.dfrobot.com/95a9cd2bec674008b039ef43bcd5638e/wikien/0c4b0259a8d776bfba522a6395a96baf_0x0.png.webp) · manufacturer-hosted
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023)
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-tmp007-2023)
+
+[![TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023) / pinout image](../../library/maker-thumbs/754e8244905130e05c2ba00db0ee5d4affec70d2a90259f1f0ad8556c9287a5e.webp)](../../library/maker-media/754e8244905130e05c2ba00db0ee5d4affec70d2a90259f1f0ad8556c9287a5e.png)
+
+**pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
+
+lady ada / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## UART Capacitive Fingerprint Sensor (SEN0542)
 
@@ -1554,11 +1638,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-58a3464523a4a2c02e)
 
-[![Unit Mini IMU-Pro / source reference](../../library/thumbs/a643585c5155a74c30ba63499079e9964d7e18f1941779d5f58d216809807760.webp)](../../library/media/a643585c5155a74c30ba63499079e9964d7e18f1941779d5f58d216809807760.jpg)
+[![Unit Mini IMU-Pro / pinout image](../../library/thumbs/710e4dd4118dfd77e0bcb76a6822717bf06290ee513042043119baec6041ae4a.webp)](../../library/media/710e4dd4118dfd77e0bcb76a6822717bf06290ee513042043119baec6041ae4a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit Thermal2
 
@@ -1578,11 +1662,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-f128bcb679828e9993)
 
-[![Unit Tube Pressure / source reference](../../library/thumbs/b832473286455f634b94598e7271a3447015e0c8f0ee4e9531bf6eb667234169.webp)](../../library/media/b832473286455f634b94598e7271a3447015e0c8f0ee4e9531bf6eb667234169.jpg)
+[![Unit Tube Pressure / pinout image](../../library/thumbs/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.webp)](../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit Ultrasonic
 
@@ -1590,11 +1674,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a2285d667efa547c38)
 
-[![Unit Ultrasonic / source reference](../../library/thumbs/1a6b71200d0249ae5e906490d500ec39195734abb6273e6e349c2a5316f9587e.webp)](../../library/media/1a6b71200d0249ae5e906490d500ec39195734abb6273e6e349c2a5316f9587e.png)
+[![Unit Ultrasonic / pinout image](../../library/thumbs/cb3fff35dcda30bbcb3949a92f12274d3fa5f7f9acd6addc5aed528da25375db.webp)](../../library/media/cb3fff35dcda30bbcb3949a92f12274d3fa5f7f9acd6addc5aed528da25375db.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit Ultrasonic-I2C
 
@@ -1602,11 +1686,21 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-1944bd7d1e9fc877a6)
 
-[![Unit Ultrasonic-I2C / source reference](../../library/thumbs/e241d461687544cc6ff1d9813ca02a9eba7e12e1e18ea8e3d72cc0cdffe159dc.webp)](../../library/media/e241d461687544cc6ff1d9813ca02a9eba7e12e1e18ea8e3d72cc0cdffe159dc.jpg)
+[![Unit Ultrasonic-I2C / pinout image](../../library/thumbs/130b51b32534454bd7d75d73fe5914965e096c917fdb7f1da50991c37528a516.webp)](../../library/media/130b51b32534454bd7d75d73fe5914965e096c917fdb7f1da50991c37528a516.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+
+## VCNL4040 Proximity Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-vcnl4040-breakout)
+
+[VCNL4040 labeled breakout header and PCB dimensions](https://cdn-learn.adafruit.com/assets/assets/000/078/736/original/adafruit_products_fab_print.png?1564449904) · manufacturer-hosted
+
+Adafruit manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
 
 ## VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera
 

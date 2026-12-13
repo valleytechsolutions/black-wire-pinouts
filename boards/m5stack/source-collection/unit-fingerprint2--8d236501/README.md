@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Fingerprint2 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1186/SCH_Unit_Fingerprint2_SCH_MAIN_V1.0_20250822_2025_09_22_14_45_23.pdf) · [saved document](../../../../library/media/db0091ab764cf01a862addf0ac1b807562b0ca6d7278408d078006e7e965ab17.pdf)
 - **hardware-guide / board**: [Unit Fingerprint2 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Fingerprint2.pdf) · [saved document](../../../../library/media/2a94e6e1b6ededd38b65d88fbf51a65f659d34c0f792611b889626ec665fee70.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit_Fingerprint2) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Fingerprint2 · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Fingerprint2 reference preview](../../../../library/thumbs/ce1171725d2bdc1da02983997829b366592e98fa65cd47ec299e502c75409dc9.webp)](../../../../library/media/ce1171725d2bdc1da02983997829b366592e98fa65cd47ec299e502c75409dc9.svg)
+
+[Open original reference](../../../../library/media/ce1171725d2bdc1da02983997829b366592e98fa65cd47ec299e502c75409dc9.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ce1171725d2bdc1da02983997829b366592e98fa65cd47ec299e502c75409dc9.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Fingerprint2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U203 · PCB revision unspecified
+
+SHA-256: `ce1171725d2bdc1da02983997829b366592e98fa65cd47ec299e502c75409dc9`
 
 ## Dimensions
 

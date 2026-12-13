@@ -28,6 +28,16 @@ Seeed Studio · Source review pending
 
 Manufacturer source artwork. Reproduction rights not established; excluded from the printed book.
 
+## 6 Channel, 24-bit FeatherWing
+
+NHB Systems · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=nhb-systems-6-channel-24-bit-featherwing)
+
+[AD7794 FeatherWing header and jumper locations](https://nhbsystems.com/img/2019-07-27T21_01_39.213Z-FB_FW_Pins_Med-804x1024.png) · manufacturer-hosted
+
+NHB Systems original. Redistribution and print permissions are unconfirmed. The guide links to the manufacturer.
+
 ## Adafruit 2.8" TFT Touch Shield v2 - Capacitive or Resistive
 
 Adafruit · Manufacturer documentation recorded
@@ -171,6 +181,26 @@ M5Stack · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## Bitsy Expander M4
+
+StudioLab · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=studiolab-bitsy-expander-m4)
+
+[Bitsy Expander M4 connector layout](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-Original-M4.png) · manufacturer-hosted
+
+StudioLab documentation. Link to the original only. Redistribution permission has not been established.
+
+## Bitsy Expander RP2040
+
+StudioLab · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=studiolab-bitsy-expander-rp2040)
+
+[Bitsy Expander RP2040 connector layout](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-RP2040.png) · manufacturer-hosted
+
+StudioLab documentation. Link to the original only. Redistribution permission has not been established.
 
 ## Breakout Garden Mini (I2C)
 
@@ -776,11 +806,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-8ce1cf3d0ee0a51ed1)
 
-[![Unit DAC / source reference](../../library/thumbs/81924274754982fab26aef5ff3b0e8fc1c2ca7d483ac100c6399dd82eaee33c4.webp)](../../library/media/81924274754982fab26aef5ff3b0e8fc1c2ca7d483ac100c6399dd82eaee33c4.jpg)
+[![Unit DAC / pinout image](../../library/thumbs/279c2d2370f36c9e29844615a82d5f79733cf5a75569c90f2cceaed71db2dc0f.webp)](../../library/media/279c2d2370f36c9e29844615a82d5f79733cf5a75569c90f2cceaed71db2dc0f.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit DAC2
 
@@ -836,11 +866,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-unit-pbhub)
 
-[![Unit PbHub / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Unit PbHub / pinout image](../../library/thumbs/70ebf9cab675b2accab15edc94a4c95b1ef316b3f96001abb3adb085c604eac6.webp)](../../library/media/70ebf9cab675b2accab15edc94a4c95b1ef316b3f96001abb3adb085c604eac6.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Not established; source attribution retained
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Wifi Shield V1.2
 

@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Unit OP90 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_OP90.pdf) · [saved document](../../../../library/media/91a740780028d7a62e8295de60fa17e5dc503842492e639492a54ca94bfad1da.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| NC / Yellow | No connection | Match the unit label and port. |
+| Digital Output / White | Digital Output | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/OP.90) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit OP90 · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit OP90 reference preview](../../../../library/thumbs/7a1bd82d6a0674447d4643d8ac29405800109e5a9ff1faa49d02abbd4aa0017e.webp)](../../../../library/media/7a1bd82d6a0674447d4643d8ac29405800109e5a9ff1faa49d02abbd4aa0017e.svg)
+
+[Open original reference](../../../../library/media/7a1bd82d6a0674447d4643d8ac29405800109e5a9ff1faa49d02abbd4aa0017e.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7a1bd82d6a0674447d4643d8ac29405800109e5a9ff1faa49d02abbd4aa0017e.svg) · [Source 2](https://docs.m5stack.com/en/unit/OP.90) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U057 · PCB revision unspecified
+
+SHA-256: `7a1bd82d6a0674447d4643d8ac29405800109e5a9ff1faa49d02abbd4aa0017e`
 
 ## Dimensions
 

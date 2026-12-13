@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Unit Fader — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Fader.pdf) · [saved document](../../../../library/media/95d5fffe8a3664a50f0841ecb579815e85165fb7d2fd8c5ef61e9e43ad84e598.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| RGB / Yellow | RGB | Match the unit label and port. |
+| Analog Input / White | Analog Input | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/fader) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Fader · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Fader reference preview](../../../../library/thumbs/210fa43a08fcf3d7f6b666a06522683c5f65a23536351bc960541bb1e7702603.webp)](../../../../library/media/210fa43a08fcf3d7f6b666a06522683c5f65a23536351bc960541bb1e7702603.svg)
+
+[Open original reference](../../../../library/media/210fa43a08fcf3d7f6b666a06522683c5f65a23536351bc960541bb1e7702603.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/210fa43a08fcf3d7f6b666a06522683c5f65a23536351bc960541bb1e7702603.svg) · [Source 2](https://docs.m5stack.com/en/unit/fader) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U123 · PCB revision unspecified
+
+SHA-256: `210fa43a08fcf3d7f6b666a06522683c5f65a23536351bc960541bb1e7702603`
 
 ## Dimensions
 

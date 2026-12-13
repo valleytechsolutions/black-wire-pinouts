@@ -16,7 +16,11 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.4**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.5**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## December 13 GPIO pinouts / 2026.12.5
+
+This update adds 45 listings and revises 91 across 11 brands. It includes 140 distinct physical pinout drawings and one supporting location diagram. The offline library gains 90 Black Wire connector maps and seven Adafruit drawings. Another 44 references open on their publishers’ sites. [Browse diagrams and revisions](docs/EXPANSION-2026.12.5.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md) · [Source recovery](docs/SOURCE-RECOVERY-2026.12.5.md)
 
 ## December 12 board pinouts / 2026.12.4
 

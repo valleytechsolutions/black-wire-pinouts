@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Unit Mini Scales Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/629/SCH_UNIT_MiniScales_V1.0.pdf) · [saved document](../../../../library/media/b6ed408a46c34d088369062946b5dae15dd51f94e92c5c824135159ba692e0ba.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit-Mini%20Scales) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Mini Scales · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Mini Scales reference preview](../../../../library/thumbs/e9797bc5d9351eb6c8ac3cfafb76c112be41b781bcc98329b4ad586a749f22b1.webp)](../../../../library/media/e9797bc5d9351eb6c8ac3cfafb76c112be41b781bcc98329b4ad586a749f22b1.svg)
+
+[Open original reference](../../../../library/media/e9797bc5d9351eb6c8ac3cfafb76c112be41b781bcc98329b4ad586a749f22b1.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e9797bc5d9351eb6c8ac3cfafb76c112be41b781bcc98329b4ad586a749f22b1.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-Mini%20Scales) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U177 · PCB revision unspecified
+
+SHA-256: `e9797bc5d9351eb6c8ac3cfafb76c112be41b781bcc98329b4ad586a749f22b1`
 
 ## Dimensions
 

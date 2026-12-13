@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Dual Button Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/578/Sch_UNIT_DualButton_v1.1.pdf) · [saved document](../../../../library/media/864802a38bbec0c053bb9a1b6d7840c70b7d637196690b2de47fe0edd8c056b5.pdf)
 - **hardware-guide / board**: [Unit Dual Button — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Dual_Button.pdf) · [saved document](../../../../library/media/79d62044c073f3d2a6781b764df2c603a05020f8ac10f8bb369a1d9dd549c3f8.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| Red Btn / Yellow | Red Btn | Match the unit label and port. |
+| Blue Btn / White | Blue Btn | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/dual_button) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Dual Button · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Dual Button reference preview](../../../../library/thumbs/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.webp)](../../../../library/media/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.svg)
+
+[Open original reference](../../../../library/media/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.svg) · [Source 2](https://docs.m5stack.com/en/unit/dual_button) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U025 · PCB revision unspecified
+
+SHA-256: `3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49`
 
 ## Dimensions
 

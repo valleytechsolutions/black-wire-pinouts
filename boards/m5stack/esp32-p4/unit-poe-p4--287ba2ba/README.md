@@ -22,9 +22,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/unit/Unit_PoE-P4) · online
 - **hardware-guide / board**: [Unit PoE-P4 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_PoE-P4.pdf) · [saved document](../../../../library/media/c28aa82eb3957ea3bfe3fcc929567fe89e8197846eca2be2b3c22b5d6d59254b.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.CUSTOM only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.CUSTOM
+
+HY2.0-4P cable colors and signal labels for PORT.CUSTOM only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| G53 / Yellow | G53 | Match the unit label and port. |
+| G54 / White | G54 | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit_PoE-P4) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit PoE-P4 · PORT.CUSTOM cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit PoE-P4 reference preview](../../../../library/thumbs/6fdede200810861d4e75c28167cadf34c87438ccaa7dcef6204ba6c914514a51.webp)](../../../../library/media/6fdede200810861d4e75c28167cadf34c87438ccaa7dcef6204ba6c914514a51.svg)
+
+[Open original reference](../../../../library/media/6fdede200810861d4e75c28167cadf34c87438ccaa7dcef6204ba6c914514a51.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6fdede200810861d4e75c28167cadf34c87438ccaa7dcef6204ba6c914514a51.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_PoE-P4) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.CUSTOM only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U213 · PCB revision unspecified
+
+SHA-256: `6fdede200810861d4e75c28167cadf34c87438ccaa7dcef6204ba6c914514a51`
 
 ## Pinout
 

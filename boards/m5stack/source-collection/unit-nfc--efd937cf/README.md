@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit NFC Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1229/SCH_Unit_NFC_V0.1_2025_11_28_12_15_35.pdf) · [saved document](../../../../library/media/d0535fef7510b6b1771a85755c6d355b5afde6abdf0d05d2140c8bf11b630e58.pdf)
 - **hardware-guide / board**: [Unit NFC — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_NFC.pdf) · [saved document](../../../../library/media/7e1a526b9c2a68f232990cc9a99ffe48dd13ed553ca4c12aa7fcac1293a184ac.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit_NFC) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit NFC · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit NFC reference preview](../../../../library/thumbs/0dc1479cd70a269b6499e7153b3abd9458fe95e09e08e4da88ffad2f9b934f97.webp)](../../../../library/media/0dc1479cd70a269b6499e7153b3abd9458fe95e09e08e4da88ffad2f9b934f97.svg)
+
+[Open original reference](../../../../library/media/0dc1479cd70a269b6499e7153b3abd9458fe95e09e08e4da88ffad2f9b934f97.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0dc1479cd70a269b6499e7153b3abd9458fe95e09e08e4da88ffad2f9b934f97.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_NFC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U216 · PCB revision unspecified
+
+SHA-256: `0dc1479cd70a269b6499e7153b3abd9458fe95e09e08e4da88ffad2f9b934f97`
 
 ## Dimensions
 

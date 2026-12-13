@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Mini ToF-90° Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1143/U196_SCH.pdf) · [saved document](../../../../library/media/39b18f4bc6c64601645b6e053ef26666cf3125166da4e6b162e83bf3fd6530d9.pdf)
 - **hardware-guide / board**: [Unit Mini ToF-90 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Mini_ToF-90.pdf) · [saved document](../../../../library/media/446f519a57a683897dc9d00299a02a51d29609cf156606d2b155a0f8a2c23132.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit%20Mini%20ToF-90) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Mini ToF-90° · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Mini ToF-90° reference preview](../../../../library/thumbs/270ab28637130da6aedf9d059d312f8c966be4b2c7d98e7bce15b5f239c0284e.webp)](../../../../library/media/270ab28637130da6aedf9d059d312f8c966be4b2c7d98e7bce15b5f239c0284e.svg)
+
+[Open original reference](../../../../library/media/270ab28637130da6aedf9d059d312f8c966be4b2c7d98e7bce15b5f239c0284e.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/270ab28637130da6aedf9d059d312f8c966be4b2c7d98e7bce15b5f239c0284e.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20Mini%20ToF-90) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U196 · PCB revision unspecified
+
+SHA-256: `270ab28637130da6aedf9d059d312f8c966be4b2c7d98e7bce15b5f239c0284e`
 
 ## Dimensions
 

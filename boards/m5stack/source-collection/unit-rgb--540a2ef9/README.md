@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Unit RGB Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/760/U003-UNIT_RGB-SCHE.pdf) · [saved document](../../../../library/media/bd8b046e1b0539f9b3e228ee68b94c7e7a6c2eab86e5560d960f60dc2b4ac68a.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| LED Signal / Yellow | LED Signal | Match the unit label and port. |
+| NC / White | No connection | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/rgb) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit RGB · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit RGB reference preview](../../../../library/thumbs/aecdd0efd1ece0edd89f3631f1edc26219c7f0fd971dfafe0a2d197bffd9f0f8.webp)](../../../../library/media/aecdd0efd1ece0edd89f3631f1edc26219c7f0fd971dfafe0a2d197bffd9f0f8.svg)
+
+[Open original reference](../../../../library/media/aecdd0efd1ece0edd89f3631f1edc26219c7f0fd971dfafe0a2d197bffd9f0f8.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aecdd0efd1ece0edd89f3631f1edc26219c7f0fd971dfafe0a2d197bffd9f0f8.svg) · [Source 2](https://docs.m5stack.com/en/unit/rgb) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U003 · PCB revision unspecified
+
+SHA-256: `aecdd0efd1ece0edd89f3631f1edc26219c7f0fd971dfafe0a2d197bffd9f0f8`
 
 ## Dimensions
 

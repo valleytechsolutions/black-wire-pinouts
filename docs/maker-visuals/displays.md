@@ -1364,11 +1364,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-583a02cdb5e4a40a07)
 
-[![Unit LCD / source reference](../../library/thumbs/a404c5023c2da8465b515cc546bb229fcdb488b864f8a9015abd65cec296dadd.webp)](../../library/media/a404c5023c2da8465b515cc546bb229fcdb488b864f8a9015abd65cec296dadd.jpg)
+[![Unit LCD / pinout image](../../library/thumbs/51384c0f42eeb6252ff696ed1fb14e8dcbedb7fac1387667751a3707c7642329.webp)](../../library/media/51384c0f42eeb6252ff696ed1fb14e8dcbedb7fac1387667751a3707c7642329.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit Mini OLED
 
@@ -1376,11 +1376,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-006d629d6c06146f9f)
 
-[![Unit Mini OLED / source reference](../../library/thumbs/2bc616562f18cc3396c39def8059f3d6e2a46594d5f72c09e6d16512435ad75e.webp)](../../library/media/2bc616562f18cc3396c39def8059f3d6e2a46594d5f72c09e6d16512435ad75e.jpg)
+[![Unit Mini OLED / pinout image](../../library/thumbs/c8640b401a7887ea4c6f936fa358ad0086a3786e54f9d44e52dbae37d44b1db2.webp)](../../library/media/c8640b401a7887ea4c6f936fa358ad0086a3786e54f9d44e52dbae37d44b1db2.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit OLED
 

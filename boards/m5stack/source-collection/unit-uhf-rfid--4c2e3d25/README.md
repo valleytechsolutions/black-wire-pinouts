@@ -15,9 +15,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.m5stack.com/en/unit/uhf_rfid)
 
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/uhf_rfid) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit UHF-RFID · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit UHF-RFID reference preview](../../../../library/thumbs/39f5dcab2940939e11917a2bb28d7c447983795d09b54e2e7cd6b95db8ab7485.webp)](../../../../library/media/39f5dcab2940939e11917a2bb28d7c447983795d09b54e2e7cd6b95db8ab7485.svg)
+
+[Open original reference](../../../../library/media/39f5dcab2940939e11917a2bb28d7c447983795d09b54e2e7cd6b95db8ab7485.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/39f5dcab2940939e11917a2bb28d7c447983795d09b54e2e7cd6b95db8ab7485.svg) · [Source 2](https://docs.m5stack.com/en/unit/uhf_rfid) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U107 · PCB revision unspecified
+
+SHA-256: `39f5dcab2940939e11917a2bb28d7c447983795d09b54e2e7cd6b95db8ab7485`
 
 ## Dimensions
 

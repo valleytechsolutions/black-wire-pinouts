@@ -1,10 +1,10 @@
 # Cardputer
 
-**M5Stack** · Source collection
+**M5Stack** · ESP32-S3
 
-Revision: Unverified source identity
+Revision: K132 · M5Stack PinMap
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. Includes separate LCD, microSD, microphone, speaker, IR, battery and keyboard assignments.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b1a05b454e3b933e4e)
 
@@ -18,10 +18,44 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Cardputer Base Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/481/Sch_M5cardputer_Base.pdf) · [saved document](../../../../library/media/29542fe18b8687e4bd5fe7c533decd6a21e434cac8ac4b3f4cb1a6dd407be2cc.pdf)
 - **schematic / board**: [Stamp-S3 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/522/Sch_M5StampS3_v0.2.pdf) · [saved document](../../../../library/media/6d92e1aef6577838b9abffcf1adf6c86e1b0c8374fcd372af451bb58ef19eb94.pdf)
+- **hardware-guide / board**: [M5Stack hardware and signal tables](https://docs.m5stack.com/en/core/Cardputer) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. Includes separate LCD, microSD, microphone, speaker, IR, battery and keyboard assignments.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P
+
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail.
+
+Cable color key. Match conductors by color before connecting.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Check the port and wire color. |
+| 5V / Red | 5 V rail | Check the port and wire color. |
+| G2 / Yellow | GPIO 2 | Check the port and wire color. |
+| G1 / White | GPIO 1 | Check the port and wire color. |
+
+[Source evidence](https://docs.m5stack.com/en/core/Cardputer) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Cardputer · external GPIO and onboard signals
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Cardputer reference preview](../../../../library/thumbs/a4930d408502aa3cf531ab2ba5515eb9302aec77dc67c9d5b41271b6829872b8.webp)](../../../../library/media/a4930d408502aa3cf531ab2ba5515eb9302aec77dc67c9d5b41271b6829872b8.svg)
+
+[Open original reference](../../../../library/media/a4930d408502aa3cf531ab2ba5515eb9302aec77dc67c9d5b41271b6829872b8.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a4930d408502aa3cf531ab2ba5515eb9302aec77dc67c9d5b41271b6829872b8.svg) · [Source 2](https://docs.m5stack.com/en/core/Cardputer) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. Includes separate LCD, microSD, microphone, speaker, IR, battery and keyboard assignments.
+
+Image revision: K132 · M5Stack PinMap
+
+SHA-256: `a4930d408502aa3cf531ab2ba5515eb9302aec77dc67c9d5b41271b6829872b8`
 
 ## Dimensions
 

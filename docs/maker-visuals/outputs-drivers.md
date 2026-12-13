@@ -522,11 +522,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-7a1c360932c2af5e64)
 
-[![Unit 4Relay / source reference](../../library/thumbs/3432bf885d49a5ae90007605c6819be5bad54eeb379dd4ccaedd03004edfae54.webp)](../../library/media/3432bf885d49a5ae90007605c6819be5bad54eeb379dd4ccaedd03004edfae54.png)
+[![Unit 4Relay / pinout image](../../library/thumbs/ff06b0c85317f6baf426194e67feed0b660bd99ecda948a119c2133c269b6a70.webp)](../../library/media/ff06b0c85317f6baf426194e67feed0b660bd99ecda948a119c2133c269b6a70.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit 8Servos
 
@@ -534,11 +534,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-aac83aba13e5a6ef0c)
 
-[![Unit 8Servos / source reference](../../library/thumbs/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.webp)](../../library/media/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.jpg)
+[![Unit 8Servos / pinout image](../../library/thumbs/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.webp)](../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit 8Servos2-Chain
 
@@ -570,11 +570,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-801de8099af0a1c5c4)
 
-[![Unit Buzzer / source reference](../../library/thumbs/f325a2e06246acb311a0fd71b8b1c5c02866a5b76e6cccf768b2ebcdad455020.webp)](../../library/media/f325a2e06246acb311a0fd71b8b1c5c02866a5b76e6cccf768b2ebcdad455020.jpg)
+[![Unit Buzzer / pinout image](../../library/thumbs/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.webp)](../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
-Source rights not yet established
+Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
 
 ## Unit EncoderMotor Driver
 

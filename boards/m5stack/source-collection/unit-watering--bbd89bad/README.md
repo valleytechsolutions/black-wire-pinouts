@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Watering Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/729/U101_Unit-Watering_SCH.pdf) · [saved document](../../../../library/media/fcd3df7679087b62c2bbd159ecd1094a8a4e328476ae243257a4c5f9103d24b4.pdf)
 - **hardware-guide / board**: [Unit Watering — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Watering.pdf) · [saved document](../../../../library/media/206b227d77910f24db266d348edd468520c75d85640f57bb7671c27949a4a513.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| PUMP_EN / Yellow | PUMP_EN | Match the unit label and port. |
+| Analog Output / White | Analog Output | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/watering) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Watering · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Watering reference preview](../../../../library/thumbs/b61338c7ffcb991f101e77233b768d294f142b35fa1f5e443e39814b86173c95.webp)](../../../../library/media/b61338c7ffcb991f101e77233b768d294f142b35fa1f5e443e39814b86173c95.svg)
+
+[Open original reference](../../../../library/media/b61338c7ffcb991f101e77233b768d294f142b35fa1f5e443e39814b86173c95.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b61338c7ffcb991f101e77233b768d294f142b35fa1f5e443e39814b86173c95.svg) · [Source 2](https://docs.m5stack.com/en/unit/watering) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U101 · PCB revision unspecified
+
+SHA-256: `b61338c7ffcb991f101e77233b768d294f142b35fa1f5e443e39814b86173c95`
 
 ## Dimensions
 

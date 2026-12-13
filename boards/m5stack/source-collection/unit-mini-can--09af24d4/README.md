@@ -17,9 +17,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit Mini CAN Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/631/SCH_UNIT_Mini_CAN_V1.0.pdf) · [saved document](../../../../library/media/40224697df3b7731a7bb9a25172cf50d1dd044e124e0be2476816656b3c37706.pdf)
 - **hardware-guide / board**: [Unit Mini CAN — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Mini_CAN.pdf) · [saved document](../../../../library/media/0fafa2dd1b718fdc3d92ec58d5abaf63f13a22b1394db1bf8ad35b66aee1762a.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| CAN_TX / Yellow | CAN_TX | Match the unit label and port. |
+| CAN_RX / White | CAN_RX | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit-Mini%20CAN) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Mini CAN · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Mini CAN reference preview](../../../../library/thumbs/adeacc65806176d207edb93d1dfaa1126ca02e828a58e42497aa125009ef8825.webp)](../../../../library/media/adeacc65806176d207edb93d1dfaa1126ca02e828a58e42497aa125009ef8825.svg)
+
+[Open original reference](../../../../library/media/adeacc65806176d207edb93d1dfaa1126ca02e828a58e42497aa125009ef8825.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/adeacc65806176d207edb93d1dfaa1126ca02e828a58e42497aa125009ef8825.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-Mini%20CAN) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U179 · PCB revision unspecified
+
+SHA-256: `adeacc65806176d207edb93d1dfaa1126ca02e828a58e42497aa125009ef8825`
 
 ## Dimensions
 

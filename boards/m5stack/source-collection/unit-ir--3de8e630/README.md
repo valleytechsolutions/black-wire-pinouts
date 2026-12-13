@@ -15,9 +15,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.m5stack.com/en/unit/ir)
 
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.B
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| IR_TX / Yellow | IR_TX | Match the unit label and port. |
+| IR_RX / White | IR_RX | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/ir) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit IR · PORT.B cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit IR reference preview](../../../../library/thumbs/e91a9d09b53dab0825f28c513dd0486eb8c05ea6c78edec8068b83324c1fb655.webp)](../../../../library/media/e91a9d09b53dab0825f28c513dd0486eb8c05ea6c78edec8068b83324c1fb655.svg)
+
+[Open original reference](../../../../library/media/e91a9d09b53dab0825f28c513dd0486eb8c05ea6c78edec8068b83324c1fb655.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e91a9d09b53dab0825f28c513dd0486eb8c05ea6c78edec8068b83324c1fb655.svg) · [Source 2](https://docs.m5stack.com/en/unit/ir) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U002 · PCB revision unspecified
+
+SHA-256: `e91a9d09b53dab0825f28c513dd0486eb8c05ea6c78edec8068b83324c1fb655`
 
 ## Dimensions
 

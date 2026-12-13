@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Unit ASR Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/635/SCH_UNIT_ASR_V1.0.pdf) · [saved document](../../../../library/media/719e2beec4c22e5dbcb30bc66e9f86f9c452b8e790d6d30e2c6d9676352785cd.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit%20ASR) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit ASR · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit ASR reference preview](../../../../library/thumbs/11e5b10fad0bfe475daa1be9bf1f191b773b5c1355cc61df386133612fb5bebd.webp)](../../../../library/media/11e5b10fad0bfe475daa1be9bf1f191b773b5c1355cc61df386133612fb5bebd.svg)
+
+[Open original reference](../../../../library/media/11e5b10fad0bfe475daa1be9bf1f191b773b5c1355cc61df386133612fb5bebd.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/11e5b10fad0bfe475daa1be9bf1f191b773b5c1355cc61df386133612fb5bebd.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20ASR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U194 · PCB revision unspecified
+
+SHA-256: `11e5b10fad0bfe475daa1be9bf1f191b773b5c1355cc61df386133612fb5bebd`
 
 ## Dimensions
 

@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Unit Encoder — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Encoder.pdf) · [saved document](../../../../library/media/47ff7ab2541a37a77f3ec8e6a9d2640866d7bbbd008e87d7183e7abdae45afb5.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/encoder) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit Encoder · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Encoder reference preview](../../../../library/thumbs/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.webp)](../../../../library/media/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.svg)
+
+[Open original reference](../../../../library/media/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.svg) · [Source 2](https://docs.m5stack.com/en/unit/encoder) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U135 · PCB revision unspecified
+
+SHA-256: `03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841`
 
 ## Dimensions
 

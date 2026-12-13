@@ -15,9 +15,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.m5stack.com/en/unit/gps)
 
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/gps) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit GPS · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit GPS reference preview](../../../../library/thumbs/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.webp)](../../../../library/media/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.svg)
+
+[Open original reference](../../../../library/media/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.svg) · [Source 2](https://docs.m5stack.com/en/unit/gps) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U032 · PCB revision unspecified
+
+SHA-256: `616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983`
 
 ## Dimensions
 

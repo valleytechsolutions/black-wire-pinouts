@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Unit LoRaE220-433 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/624/SCH_UNIT_LoraE220_433MHz.pdf) · [saved document](../../../../library/media/8bf327f78ba8d2a1e8063263b74b286393d748067a4b241189cb430ad89c5e1e.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.C
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| UART_RX / Yellow | UART receive | Match the unit label and port. |
+| UART_TX / White | UART transmit | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/Unit%20LoRaE220-433) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit LoRaE220-433 · PORT.C cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit LoRaE220-433 reference preview](../../../../library/thumbs/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.webp)](../../../../library/media/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.svg)
+
+[Open original reference](../../../../library/media/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20LoRaE220-433) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.C only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U170-433 · PCB revision unspecified
+
+SHA-256: `5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a`
 
 ## Dimensions
 

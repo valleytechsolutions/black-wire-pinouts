@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**415 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**418 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -186,7 +186,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 0 | 6 |
-| M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 1 | 6 |
+| M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 2 | 7 |
 | Particle | [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
 | Seeed Studio | [SenseCAP M2 Multi-Platform Gateway](boards/seeed-studio/source-collection/sensecap-m2-multi-platform-gateway--1dfbbd2c/README.md) | Not recorded | 0 | 2 |
 | Smart Panlee | [ZX7621 4G/5G CPE](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-cpe--f8d823df/README.md) | MediaTek MT7621A | 0 | 0 |
@@ -350,11 +350,14 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | LILYGO | [T-Embed CC1101 Plus](boards/lilygo/esp32-s3/t-embed-cc1101-plus--03a154ce/README.md) | ESP32-S3 | 2 | 2 |
 | LILYGO | [T-Embed SI4732](boards/lilygo/esp32-s3/t-embed-si4732--3e5f171e/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-Keyboard S3 Pro](boards/lilygo/esp32-s3/t-keyboard-s3-pro--1d7e38f0/README.md) | ESP32-S3 | 1 | 1 |
-| M5Stack | [Cardputer](boards/m5stack/source-collection/cardputer--dc0288bf/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [Cardputer](boards/m5stack/source-collection/cardputer--dc0288bf/README.md) | ESP32-S3 | 1 | 4 |
 | M5Stack | [Cardputer Accessory Kit](boards/m5stack/source-collection/cardputer-accessory-kit--b728559a/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Cardputer Mesh Kit](boards/m5stack/source-collection/cardputer-mesh-kit--411284d3/README.md) | Not recorded | 0 | 4 |
-| M5Stack | [Cardputer-Adv](boards/m5stack/esp32-s3/cardputer-adv--52772803/README.md) | ESP32-S3 | 1 | 4 |
-| M5Stack | [CardputerZero](boards/m5stack/raspberry-pi-cm0/cardputerzero--f53c0029/README.md) · pre-release documentation | Raspberry Pi CM0 | 2 | 3 |
+| M5Stack | [Cardputer Mesh Kit](boards/m5stack/source-collection/cardputer-mesh-kit--411284d3/README.md) | ESP32-S3 | 1 | 5 |
+| M5Stack | [Cardputer v1.1](boards/m5stack/esp32-s3/cardputer-v1-1--084cf66d/README.md) | ESP32-S3 | 1 | 1 |
+| M5Stack | [Cardputer-Adv](boards/m5stack/esp32-s3/cardputer-adv--52772803/README.md) | ESP32-S3 | 2 | 5 |
+| M5Stack | [CardputerZero](boards/m5stack/raspberry-pi-cm0/cardputerzero--f53c0029/README.md) · pre-release documentation | Raspberry Pi CM0 | 3 | 4 |
+| M5Stack | [M5Stack CardPuter - M5StampS3 powered mini computer](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer--72476bc2/README.md) | ESP32-S3 | 1 | 3 |
+| M5Stack | [M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS)](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer-microros--52fedaa4/README.md) | ESP32-S3 | 1 | 3 |
 | OpenSourceSDRLab | [PortaPack H4M](boards/opensourcesdrlab/gpio-device/portapack-h4m--aaba0987/README.md) | Not recorded | 1 | 1 |
 | WiPhone | [WiPhone Bus Pirate Daughter Board V1.1](boards/wiphone/pic24fj64ga002/wiphone-bus-pirate-daughter-board-v1-1--2bc59329/README.md) | PIC24FJ64GA002 | 3 | 4 |
 

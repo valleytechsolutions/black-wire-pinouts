@@ -16,9 +16,42 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Unit TMOS PIR — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_TMOS_PIR.pdf) · [saved document](../../../../library/media/f47a565e12ea6ac5b117f1a3cd904e753108ff6f4492059d4334252dfa9681f4.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## HY2.0-4P / PORT.A
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Wire colors in M5Stack table order. Do not infer socket orientation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground | Match the unit label and port. |
+| 5V / Red | Power rail | Match the unit label and port. |
+| SDA / Yellow | I2C data | Match the unit label and port. |
+| SCL / White | I2C clock | Match the unit label and port. |
+
+[Source evidence](https://docs.m5stack.com/en/unit/UNIT-TMOS%20PIR) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
+
+## Unit TMOS PIR · PORT.A cable pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit TMOS PIR reference preview](../../../../library/thumbs/0bb075402d898b610646c76164007cb7262570e7e01902fd9c9e4f8bc9e0aa77.webp)](../../../../library/media/0bb075402d898b610646c76164007cb7262570e7e01902fd9c9e4f8bc9e0aa77.svg)
+
+[Open original reference](../../../../library/media/0bb075402d898b610646c76164007cb7262570e7e01902fd9c9e4f8bc9e0aa77.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0bb075402d898b610646c76164007cb7262570e7e01902fd9c9e4f8bc9e0aa77.svg) · [Source 2](https://docs.m5stack.com/en/unit/UNIT-TMOS%20PIR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U185 · PCB revision unspecified
+
+SHA-256: `0bb075402d898b610646c76164007cb7262570e7e01902fd9c9e4f8bc9e0aa77`
 
 ## Dimensions
 
