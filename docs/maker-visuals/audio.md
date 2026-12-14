@@ -26,6 +26,16 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## MAX98357A I2S Digital Amplifier Module (DFR0954)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0954)
+
+[DFR0954 · Both rows of audio input, supply and speaker connection pads](https://dfimg.dfrobot.com/nobody/wiki/647332db075b9fc8e9d56ad6e86107ef_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## MP3 Voice Prompt Module (DFR1173)
 
 DFRobot · Manufacturer documentation recorded
@@ -35,6 +45,16 @@ DFRobot · Manufacturer documentation recorded
 [DFR1173 MP3 module eight solder contacts](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/84b770dba31b9a084485360901753a2e_0x0.png.webp) · manufacturer-hosted
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Pico-Audio
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-audio)
+
+[Pico-Audio host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-Audio/Pico-Audio-details-inter-old.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
 ## RYA8000 2.4 GHz audio module
 

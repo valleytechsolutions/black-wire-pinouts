@@ -256,6 +256,26 @@ Sunrom (seller; OEM unconfirmed) · Seller identification; technical review need
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## Pico-UPS-A
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-ups-a)
+
+[Pico-UPS-A host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-A/Pico-UPS-A-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-UPS-B
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-ups-b)
+
+[Pico-UPS-B host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-B/Pico-UPS-B-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
 ## Pololu 5V Step-Up Voltage Regulator U1V11F5
 
 Pololu · Manufacturer documentation recorded

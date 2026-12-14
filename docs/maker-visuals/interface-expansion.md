@@ -272,6 +272,26 @@ Seeed Studio · Source review pending
 
 Not established; source attribution retained
 
+## Fermion: TXS0104E 4-Bit Level Translator (DFR0843)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0843)
+
+[DFR0843 · Four-channel translator with labeled A and B sides and OE](https://dfimg.dfrobot.com/nobody/wiki/634b1a8ae9e5118ed0a0e203a07e12ec_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: TXS0108E 8-Bit Level Translator (DFR0844)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0844)
+
+[DFR0844 · Eight-channel translator with labeled A and B sides and OE](https://dfimg.dfrobot.com/nobody/wiki/3349183e61fb2871c2a3ba3e840a62ca_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Flipper Add-On CAN bus
 
 Electronic Cats · Manufacturer documentation recorded
@@ -696,6 +716,36 @@ Generic / manufacturer unconfirmed · Identification needed
 
 Matching image still needed.
 
+## Pico-DALI2
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-dali2)
+
+[Pico-DALI2 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-DALI2/Pico-DALI2-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-Eval-Board
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-eval-board)
+
+[Pico-Eval-Board host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-Eval-Board/Pico-Eval-Board-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Raspberry Pi 4B GPIO Terminal Block HAT (DFR0918)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0918)
+
+[DFR0918 · Four terminal strips for the Raspberry Pi 4B GPIO header](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/cdcffb571cda40b7803e978e7a46f6d5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Robotics & Power IO Extender for UNIHIKER K10 / micro:bit (DFR1231)
 
 DFRobot · Manufacturer documentation recorded
@@ -741,6 +791,56 @@ Seeed Studio · Source review pending
 **board labeling image** · Reviewed source
 
 Not established; source attribution retained
+
+## T-Display TF Card Shield
+
+LILYGO · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=lilygo-t-display-tf-card-shield)
+
+[T-Display TF Card Shield · TF card pads and alternate positions for the T-Display and T-Display S3 hosts](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3TFCardShield.jpg?v=1675822187) · manufacturer-hosted
+
+LILYGO manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## T-FPGA Shield
+
+LILYGO · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=lilygo-t-fpga-shield)
+
+[T-FPGA Shield · Four-position expansion connector on the carrier board](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H631-T-FPGA-LILYGO_7.jpg?v=1681350401) · manufacturer-hosted
+
+LILYGO manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Terminal Block Shield for Arduino (DFR0920)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0920)
+
+[DFR0920 · Arduino terminal shield with grouped pin and supply labels](https://dfimg.dfrobot.com/nobody/wiki/c2e658be623d702ed78cabf636cbc559_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Terminal Block Shield for Arduino Mega (DFR0921)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0921)
+
+[DFR0921 · Arduino Mega terminal shield with grouped pin and supply labels](https://dfimg.dfrobot.com/nobody/wiki/c72b78c46635bd455281ba9c205cc5ee_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## TFT I2C Connector Shield
+
+Wemos · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wemos-d1-mini-tft-i2c-connector-shield)
+
+[TFT I2C Connector Shield connector pinout](https://www.wemos.cc/en/latest/_images/tft_i2c_con_v1.1.0_3_16x9.jpg) · manufacturer-hosted
+
+WEMOS artwork. Link to the original only. Redistribution permission has not been established.
 
 ## UartSB Frame
 

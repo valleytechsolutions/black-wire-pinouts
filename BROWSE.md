@@ -53,6 +53,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Adafruit Mini Sparkle Motion](boards/adafruit/esp32-original/adafruit-mini-sparkle-motion--3cb6425c/README.md) | ESP32 original | 2 | 1 |
 | [Adafruit QT Py ESP32 Pico](boards/adafruit/esp32/adafruit-qt-py-esp32-pico--f12f4c43/README.md) | ESP32 | 2 | 1 |
 | [Adafruit QT Py ESP32-S2 (including uFL version)](boards/adafruit/esp32-s2/adafruit-qt-py-esp32-s2-including-ufl-version--ad4a9acc/README.md) | ESP32-S2 | 2 | 1 |
+| [Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM](boards/adafruit/esp32-s3/adafruit-qt-py-esp32-s3-4mb-flash-2mb-psram--10029881/README.md) | ESP32-S3 | 0 | 0 |
+| [Adafruit QT Py ESP32-S3 8MB Flash No PSRAM](boards/adafruit/esp32-s3/adafruit-qt-py-esp32-s3-8mb-flash-no-psram--5d7d093e/README.md) | ESP32-S3 | 0 | 0 |
 | [Adafruit Sparkle Motion](boards/adafruit/esp32-original/adafruit-sparkle-motion--3db12a34/README.md) | ESP32 original | 4 | 2 |
 | [CH552 QT Py](boards/adafruit/ch552/ch552-qt-py--e5dc55fc/README.md) | CH552 | 2 | 1 |
 | [Circuit Playground Bluefruit](boards/adafruit/other/circuit-playground-bluefruit--323e2e67/README.md) | Other | 2 | 1 |
@@ -244,6 +246,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-Leaf-S3](boards/banana-pi/esp32-s3/bpi-leaf-s3--5c821d98/README.md) | ESP32-S3 | 0 | 0 |
 | [BPI-M1](boards/banana-pi/other-sbc/bpi-m1--048a6312/README.md) | Other SBC | 2 | 2 |
 | [BPI-M1 Plus](boards/banana-pi/other-sbc/bpi-m1-plus--ba28388f/README.md) | Other SBC | 1 | 1 |
+| [BPI-M2 Zero](boards/banana-pi/allwinner-h3-h2/bpi-m2-zero--6ee0cf98/README.md) | Allwinner H3 / H2+ | 0 | 0 |
 | [BPI-M4 Berry](boards/banana-pi/other-sbc/bpi-m4-berry--4dce36ad/README.md) | Other SBC | 1 | 1 |
 | [BPI-M7S](boards/banana-pi/rockchip-rk3588s/bpi-m7s--a7ea0b29/README.md) | Rockchip RK3588S | 0 | 0 |
 | [BPI-Pico-2040](boards/banana-pi/rp2040/bpi-pico-2040--134a004e/README.md) | RP2040 | 0 | 0 |
@@ -819,6 +822,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [T-ETH Elite LTE Shield](boards/lilygo/t-eth-elite-host-esp32-s3/t-eth-elite-lte-shield--6280bfa7/README.md) | T-ETH Elite host (ESP32-S3) | 0 | 0 |
 | [T-ETH Lite](boards/lilygo/esp32-original/t-eth-lite--a5f2b084/README.md) | ESP32 original | 1 | 1 |
 | [T-ETH Lite S3](boards/lilygo/esp32-s3/t-eth-lite-s3--bfa85d98/README.md) | ESP32-S3 | 1 | 1 |
+| [T-FPGA V1.0](boards/lilygo/esp32-s3-gw1nsr-lv4cqn48pc6-i5/t-fpga-v1-0--6a36d040/README.md) | ESP32-S3 / GW1NSR-LV4CQN48PC6/I5 | 0 | 0 |
 | [T-Glass](boards/lilygo/esp32/t-glass--9ccc558e/README.md) | ESP32-S3 | 2 | 1 |
 | [T-Halow](boards/lilygo/esp32-s3/t-halow--ebdfc0c0/README.md) | ESP32-S3 | 1 | 1 |
 | [T-Halow P4](boards/lilygo/esp32-p4/t-halow-p4--92213728/README.md) | ESP32-P4 | 1 | 1 |
@@ -847,12 +851,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [T-Radar](boards/lilygo/other/t-radar--a848a6ca/README.md) | Other | 1 | 1 |
 | [T-Relay-8](boards/lilygo/esp32-original/t-relay-8--bbda6a32/README.md) | ESP32 original | 1 | 1 |
 | [T-Relay-S3](boards/lilygo/esp32-s3/t-relay-s3--2ff020c1/README.md) | ESP32-S3 | 1 | 1 |
+| [T-RSS3](boards/lilygo/esp32-s3/t-rss3--f4e1146f/README.md) | ESP32-S3 | 0 | 0 |
 | [T-SIM7000G-S3 Standard](boards/lilygo/esp32-s3/t-sim7000g-s3-standard--8d19b1a2/README.md) | ESP32-S3 | 1 | 1 |
 | [T-SIM7080X-S3](boards/lilygo/esp32-s3/t-sim7080x-s3--4739d1c1/README.md) | ESP32-S3 | 1 | 1 |
 | [T-Spe](boards/lilygo/esp32-original/t-spe--3dae6c4d/README.md) | ESP32 original | 1 | 1 |
+| [T-Touch Bar AMOLED](boards/lilygo/esp32-s3r8/t-touch-bar-amoled--1ef384ff/README.md) | ESP32-S3R8 | 0 | 0 |
+| [T-Touch Bar LCD](boards/lilygo/esp32-s3r8/t-touch-bar-lcd--e16414a5/README.md) | ESP32-S3R8 | 0 | 0 |
+| [T-TV](boards/lilygo/esp32/t-tv--c0cf8866/README.md) | ESP32 | 0 | 0 |
 | [T-TWR](boards/lilygo/esp32-s3/t-twr--32d9dc25/README.md) | ESP32-S3 | 1 | 1 |
 | [T-TWR-Plus](boards/lilygo/esp32-s3/t-twr-plus--9f789403/README.md) | ESP32-S3 | 1 | 1 |
 | [T-U2T](boards/lilygo/expansion/t-u2t--8eb347f5/README.md) | Expansion | 2 | 2 |
+| [T-Vending](boards/lilygo/esp32-s3-wroom-1/t-vending--0da033e3/README.md) | ESP32-S3-WROOM-1 | 0 | 0 |
 | [T-Watch 2019](boards/lilygo/esp32-original/t-watch-2019--02e5ed4c/README.md) | ESP32 original | 1 | 0 |
 | [T-Watch 2021 V1.0](boards/lilygo/esp32/t-watch-2021-v1.0--91b987a8/README.md) | ESP32 | 1 | 0 |
 | [T-Watch 2021 V1.1](boards/lilygo/esp32/t-watch-2021-v1.1--1e8b0461/README.md) | ESP32 | 2 | 0 |
@@ -886,6 +895,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [TTGO T8 V1.1](boards/lilygo/esp32/ttgo-t8-v1-1--24e7cc02/README.md) | ESP32 | 0 | 0 |
 | [TTGO T8 V1.3](boards/lilygo/esp32/ttgo-t8-v1-3--e61189d4/README.md) | ESP32 | 0 | 0 |
 | [TTGO T8 V1.7 ESP32](boards/lilygo/esp32-original/ttgo-t8-v1-7-esp32--654ba902/README.md) | ESP32 original | 0 | 0 |
+| [Watch-Keyboard-C3 V1.0](boards/lilygo/esp32-c3/watch-keyboard-c3-v1-0--31f3dbf7/README.md) | ESP32-C3 | 0 | 0 |
 
 ## LOLIN
 
@@ -1009,6 +1019,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [AtomS3 Dev Kit w/ 0.85-inch Screen](boards/m5stack/esp32-s3/atoms3-dev-kit-w-0.85-inch-screen--473300c4/README.md) | ESP32-S3 | 1 | 1 |
 | [AtomS3 Lite ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3-lite-esp32s3-dev-kit--3dbd4798/README.md) | ESP32-S3 | 3 | 1 |
 | [AtomS3R](boards/m5stack/esp32-s3/atoms3r--c2a8bea8/README.md) | ESP32-S3 | 1 | 1 |
+| [AtomS3R AI Chatbot Kit V1B](boards/m5stack/esp32-s3/atoms3r-ai-chatbot-kit-v1b--5083fee4/README.md) | ESP32-S3 | 0 | 0 |
 | [AtomS3R-CAM](boards/m5stack/esp32-s3/atoms3r-cam--d82f4c24/README.md) | ESP32-S3 | 5 | 1 |
 | [AtomS3R-CAM AI Chatbot](boards/m5stack/esp32-s3/atoms3r-cam-ai-chatbot--8305f722/README.md) | ESP32-S3 | 3 | 1 |
 | [AtomS3R-Ext](boards/m5stack/esp32-s3/atoms3r-ext--ee5b2e49/README.md) | ESP32-S3 | 4 | 1 |
@@ -1090,6 +1101,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 3 | 0 |
 | [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Source collection | 1 | 0 |
 | [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 2 | 0 |
+| [CoreS3-Lite V1B](boards/m5stack/esp32-s3/cores3-lite-v1b--35ff74d1/README.md) | ESP32-S3 | 0 | 0 |
 | [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 1 | 0 |
 | [Corner](boards/m5stack/source-collection/corner--e95db1f2/README.md) | Source collection | 3 | 0 |
 | [Demo Board](boards/m5stack/source-collection/demo-board--a56ce74e/README.md) | Source collection | 2 | 0 |
@@ -1262,6 +1274,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Stamp-S3](boards/m5stack/esp32-s3/stamp-s3--98d81433/README.md) | ESP32-S3 | 2 | 1 |
 | [Stamp-S3 BreakOut](boards/m5stack/source-collection/stamp-s3-breakout--379e162f/README.md) | Source collection | 2 | 0 |
 | [Stamp-S3 GroveBreakOut](boards/m5stack/source-collection/stamp-s3-grovebreakout--9bdd20d5/README.md) | Source collection | 3 | 0 |
+| [Stamp-S3 Mini](boards/m5stack/esp32-s3-pico-1-n8r8/stamp-s3-mini--0c325928/README.md) | ESP32-S3-PICO-1-N8R8 | 0 | 0 |
+| [Stamp-S3 Mini DIP](boards/m5stack/esp32-s3-pico-1-n8r8/stamp-s3-mini-dip--9b1fdc40/README.md) | ESP32-S3-PICO-1-N8R8 | 0 | 0 |
 | [Stamp-S3 PIN1.27](boards/m5stack/esp32-s3/stamp-s3-pin1.27--43530682/README.md) | ESP32-S3 | 2 | 2 |
 | [Stamp-S3 PIN2.54](boards/m5stack/esp32-s3/stamp-s3-pin2.54--1d07636e/README.md) | ESP32-S3 | 3 | 2 |
 | [Stamp-S3A](boards/m5stack/esp32-s3/stamp-s3a--d5dbf56a/README.md) | ESP32-S3 | 3 | 1 |
@@ -1627,6 +1641,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [OrangeCrab r0.2](boards/orangecrab/lattice-ecp5-25f/orangecrab-r0-2--07a59297/README.md) | Lattice ECP5-25F | 0 | 0 |
 
+## PINE64
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Ox64](boards/pine64/bouffalo-lab-bl808/ox64--3ac7fb12/README.md) | Bouffalo Lab BL808 | 0 | 0 |
+| [PineCube](boards/pine64/allwinner-s3/pinecube--6bdd5a5b/README.md) | Allwinner S3 | 0 | 0 |
+| [Quartz64 Model A](boards/pine64/rockchip-rk3566/quartz64-model-a--9183313f/README.md) | Rockchip RK3566 | 0 | 0 |
+| [Quartz64 Model B](boards/pine64/rockchip-rk3566/quartz64-model-b--19e58ded/README.md) | Rockchip RK3566 | 0 | 0 |
+| [STAR64](boards/pine64/starfive-jh7110/star64--901933c6/README.md) | StarFive JH7110 | 0 | 0 |
+| [StarPro64](boards/pine64/eswin-eic7700x/starpro64--c83f310d/README.md) | ESWIN EIC7700X | 0 | 0 |
+
 ## PJRC
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1705,6 +1730,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Tiny 2040](boards/pimoroni/rp2040/tiny-2040--fd7f2dcd/README.md) | RP2040 | 1 | 1 |
 | [Tiny 2350](boards/pimoroni/rp2350/tiny-2350--9dac0e09/README.md) | RP2350 | 3 | 2 |
 | [Tiny FX](boards/pimoroni/rp2040/tiny-fx--e304160f/README.md) | RP2040 | 3 | 2 |
+| [Yukon](boards/pimoroni/rp2040/yukon--46d5c80f/README.md) | RP2040 | 0 | 0 |
 
 ## Pololu
 
@@ -2796,6 +2822,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [OS05A20 5MP USB Camera (B)](boards/waveshare/expansion/os05a20-5mp-usb-camera-b--39f305e5/README.md) | Expansion | 1 | 1 |
 | [OS05A20 5MP USB Camera (C)](boards/waveshare/expansion/os05a20-5mp-usb-camera-c--8391470a/README.md) | Expansion | 1 | 1 |
 | [PCIe TO MiniPCIe GbE USB3.2 HAT Plus](boards/waveshare/expansion/pcie-to-minipcie-gbe-usb3.2-hat-plus--07829872/README.md) | Expansion | 1 | 1 |
+| [PICO-Cam-A](boards/waveshare/rp2040/pico-cam-a--9928bab2/README.md) | RP2040 | 0 | 0 |
 | [R3 PLUS](boards/waveshare/other/r3-plus--a0e00bc9/README.md) | Other | 1 | 1 |
 | [RP2040-BLE](boards/waveshare/rp2040/rp2040-ble--4f94e486/README.md) | RP2040 | 2 | 2 |
 | [RP2040-ETH](boards/waveshare/rp2040/rp2040-eth--9c3a21e0/README.md) | RP2040 | 3 | 1 |
@@ -3000,6 +3027,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [WisdPi Tiny RP2040](boards/wisdpi/rp2040/wisdpi-tiny-rp2040--b27dc3ec/README.md) | RP2040 | 1 | 1 |
 
+## Yuzuki
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Avaota A1](boards/yuzuki/allwinner-a527/avaota-a1--a8c6aa5a/README.md) | Allwinner A527 | 0 | 0 |
+
 ## bleeptrack
 
 | Board / device | Processor / family | References | Pinout images |
@@ -3042,6 +3075,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [pico-ice](boards/tinyvision-ai/rp2040-lattice-ice40up5k/pico-ice--d68ea552/README.md) | RP2040 / Lattice iCE40UP5K | 0 | 0 |
+| [pico2-ice](boards/tinyvision-ai/rp2350b-lattice-ice40up5k/pico2-ice--ae2ab64d/README.md) | RP2350B / Lattice iCE40UP5K | 0 | 0 |
 
 ## uPesy
 

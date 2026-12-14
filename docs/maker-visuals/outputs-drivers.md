@@ -28,6 +28,28 @@ Elechouse · Manufacturer documentation recorded
 
 Elechouse / original diagram and document contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
 
+## 8x8 RGB Shield
+
+Wemos · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=wemos-d1-mini-8x8-rgb-shield)
+
+[8x8 RGB Shield connector pinout](https://www.wemos.cc/en/latest/_images/8x8_rgb_v1.0.0_4_16x9.jpg) · manufacturer-hosted
+
+WEMOS artwork. Link to the original only. Redistribution permission has not been established.
+
+## A4988 Stepper Motor Driver Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-a4988-6109)
+
+[![A4988 Stepper Motor Driver Breakout / pinout image](../../library/maker-thumbs/987c7c5753e9e908c0892138b2d5c5911f91cacd3a3e2e6870f608f3a6ceb9bf.webp)](../../library/maker-media/987c7c5753e9e908c0892138b2d5c5911f91cacd3a3e2e6870f608f3a6ceb9bf.png)
+
+**pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## A4988 Stepper Motor Driver Carrier
 
 Pololu · Manufacturer documentation recorded
@@ -39,6 +61,16 @@ Pololu · Manufacturer documentation recorded
 **pinout image** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## AD9837 DDS Waveform Generator Module (DFR0973)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0973)
+
+[DFR0973 · Serial control header and analog output header on both faces](https://dfimg.dfrobot.com/nobody/wiki/a2e643b048375e0db5169bcef2a07f0d_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Adafruit DRV8833 DC/Stepper Motor Driver Breakout Board
 
@@ -76,6 +108,30 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
 
+## DRV2605L Haptic Motor Controller – Original
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-drv2605l-2305-original)
+
+[![DRV2605L Haptic Motor Controller – Original / pinout image](../../library/maker-thumbs/c1834d9ff2f97f6095c384e42cb622d61128da89dd3bfe39f0d4b0085d491603.webp)](../../library/maker-media/c1834d9ff2f97f6095c384e42cb622d61128da89dd3bfe39f0d4b0085d491603.png)
+
+**pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
+
+lady ada / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## DRV2605L Haptic Motor Controller – STEMMA QT
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-drv2605l-2305-qt)
+
+[![DRV2605L Haptic Motor Controller – STEMMA QT / pinout image](../../library/maker-thumbs/6cc140d039d7a41ebc4c013556e72a5fbf680d10c430172acaae4afc514665cc.webp)](../../library/maker-media/6cc140d039d7a41ebc4c013556e72a5fbf680d10c430172acaae4afc514665cc.png)
+
+**pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## DRV8825 Stepper Motor Driver Carrier, High Current
 
 Pololu · Manufacturer documentation recorded
@@ -88,6 +144,30 @@ Pololu · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## DRV8871 Brushed DC Motor Driver Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-drv8871-3190)
+
+[![DRV8871 Brushed DC Motor Driver Breakout / pinout image](../../library/maker-thumbs/29bfba7376da4d3c07d4b42a729b7d2682b60e210b9885508025ee26763e394c.webp)](../../library/maker-media/29bfba7376da4d3c07d4b42a729b7d2682b60e210b9885508025ee26763e394c.png)
+
+**pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
+
+lady ada / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## EMC2101 Fan Controller and Temperature Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-emc2101-4808)
+
+[![EMC2101 Fan Controller and Temperature Sensor / pinout image](../../library/maker-thumbs/2a1069d4e3f0b9b74055ccb3b8f4f138b6c3ee146498a7a73a69ce483978e8a9.webp)](../../library/maker-media/2a1069d4e3f0b9b74055ccb3b8f4f138b6c3ee146498a7a73a69ce483978e8a9.png)
+
+**pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
+
+Bryan Siepert / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## Generic relay module variants
 
 Generic / manufacturer unconfirmed · Identification needed
@@ -95,6 +175,26 @@ Generic / manufacturer unconfirmed · Identification needed
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-generic-generic-relay-module-variants)
 
 Matching image still needed.
+
+## Gravity: GP8302 I2C to 0-25mA Analog Current Module (DFR0972)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0972)
+
+[DFR0972 · Separate power input, current output and I2C connector callouts](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/5b46245f8460048ee08578c224b9429c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Gravity: GP8403 2-Channel I2C 0-10V DAC Module (DFR0971)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0971)
+
+[DFR0971 · Two analog output terminals and Gravity I2C connector](https://dfimg.dfrobot.com/nobody/wiki/6013b449b7985bbc6d0c38d2c9af1f83_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Gravity: GP8501 2-Channel PWM to 0-2.5V/VCC DAC Module (DFR1037)
 
@@ -483,6 +583,36 @@ Arduino · Manufacturer documentation recorded
 **pinout image** · Manufacturer artwork and model identity reviewed November 25, 2026. Independent electrical verification pending.
 
 Arduino Documentation, CC BY-SA 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Original diagram by Arduino, reproduced unchanged. Documentation licence: https://github.com/arduino/docs-content/blob/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/LICENSE.md
+
+## Pico-Motor-Driver
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-motor-driver)
+
+[Pico-Motor-Driver host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-Motor-Driver/Pico-Motor-Driver-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-Relay-B
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-relay-b)
+
+[Pico-Relay-B host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-Relay-B/Pico-Relay-B-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-RGB-LED
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-rgb-led)
+
+[Pico-RGB-LED host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-RGB-LED/Pico-RGB-LED-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
 ## SPMOD Servo
 

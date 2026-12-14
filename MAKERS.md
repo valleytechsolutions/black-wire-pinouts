@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**827 intake records**. 522 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**920 intake records**. 615 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -20,6 +20,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Fermion: MEMS Microphone Module (SEN0487) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/17f5e7910259b385f85f94477068246d_0x0.png.webp) |
 | MP3 Voice Prompt Module (DFR1173) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/84b770dba31b9a084485360901753a2e_0x0.png.webp) |
 | RYA8000 2.4 GHz audio module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYA8000_EN.pdf) |
+| Pico-Audio | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Audio/Pico-Audio-details-inter-old.jpg) |
+| MAX98357A I2S Digital Amplifier Module (DFR0954) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/647332db075b9fc8e9d56ad6e86107ef_0x0.png.webp) |
 
 ## Communication
 
@@ -158,6 +160,24 @@ Search by product/controller code first; filter by interface, function, technolo
 | nRFLR2012 LoRa Module V1.0 | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.elecrow.com/media/wysiwyg/products/2026/LMM16412D/Pin_definition_of_nRFLR2012_LoRa_Module.jpg) |
 | ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D) | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports/M6-SP11.webp) |
 | nRF24L01+ PA + LNA Wireless Module | Elecrow | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://elecrow.com/wiki/image/thumb/c/cc/NRF24L011.JPG/400px-NRF24L011.JPG) |
+| Pico-SIM7020E-NB-IoT | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM7020E-NB-IoT/Pico-SIM7020E-NB-IoT-details-inter.jpg) |
+| Pico-2CH-RS232 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-2CH-RS232/Pico-2CH-RS232-details-inter.jpg) |
+| Pico-SIM7080G-Cat-M/NB-IoT | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM7080G-Cat-M-NB-IoT/Pico-SIM7080G-Cat-M-NB-IoT-details-inter.jpg) |
+| Pico-2CH-RS485 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-2CH-RS485/Pico-2CH-RS485-details-inter.jpg) |
+| Pico-ESP8266 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-ESP8266/Pico-ESP8266-details-inter.jpg) |
+| Pico-SIM868-GSM/GPRS/GNSS | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM868-GSM-GPRS-GNSS/Pico-SIM868-GSM-GPRS-GNSS-details-inter.jpg) |
+| Pico-CAN-A | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-CAN-A/Pico-CAN-A-details-inter.jpg) |
+| Pico-LoRa-SX1262 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-LoRa-SX1262-868M/Pico-LoRa-SX1262-868M-details-inter.jpg) |
+| Pico-ETH-CH9121 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-ETH-CH9121/Pico-ETH-CH9121-details-inter.jpg) |
+| Pico-BLE | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-BLE/Pico-BLE-details-inter.jpg) |
+| Pico-CAN-B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-CAN-B/Pico-CAN-B-details-inter.jpg) |
+| ESP8266 Serial-to-WIFI Module (TEL0092) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/7c7a88fa72d54b0b890fae93423ddda5/wikien/0213567d83aedd01dea4448621d80643_0x0.png.webp) |
+| MT7681 WiFi Bee Module (TEL0107) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/40492df5366ade4eafde0aa58812d79f_0x0.png.webp) |
+| FireBeetle SX127x LoRa 433MHz Wireless Transmission Module (TEL0121) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/044e9dd7df9f37ccd0cbc21e1ec260eb_0x0.png.webp) |
+| FireBeetle SX127x LoRa 915MHz Wireless Transmission Module (TEL0122) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/3effc3e1388418422b3290c9fa69bf29_0x0.png.webp) |
+| FireBeetle SX1276 LoRa 868MHz Wireless Transmission Module (TEL0125) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/6fcc9784700e917da7182bdfdff39917_0x0.png.webp) |
+| GPS + BDS BeiDou Dual Module (TEL0132) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/81e0d3cd9c9f49126df71207cd684afe_0x0.png.webp) |
+| A9G GSM/GPRS+GPS Module (TEL0134) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/2e0125c2434bcc54d249ee3b3df43ac5_0x0.png.webp) |
 
 ## Compute modules
 
@@ -309,6 +329,21 @@ Search by product/controller code first; filter by interface, function, technolo
 | Fruit Jam Touch Deck Rev A | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://circuit.adafruit-playground.com/b/fruit-jam-touchdeck-rev-a.png) |
 | SPMOD Eink 1.54 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_eink/sp_eink_back.jpg) |
 | SPMOD LCD 1.14 | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_lcd1.14/back.jpg) |
+| Pico-LCD-1.14 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.14/Pico-LCD-1.14-details-inter.jpg) |
+| Pico-OLED-1.3 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-OLED-1.3/Pico-OLED-1.3-details-inter.jpg) |
+| Pico-LCD-1.8 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.8/Pico-LCD-1.8-details-inter.jpg) |
+| Pico-LCD-1.3 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.3/Pico-LCD-1.3-details-inter.jpg) |
+| Pico-OLED-2.23 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-OLED-2.23/Pico-OLED-2.23-details-inter.jpg) |
+| Pico-LCD-0.96 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-0.96/Pico-LCD-0.96-details-inter.jpg) |
+| Pico-ResTouch-LCD-2.8 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-ResTouch-LCD-2.8/Pico-ResTouch-LCD-2.8-details-inter.jpg) |
+| Pico-8SEG-LED | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-8SEG-LED/Pico-8SEG-LED-details-inter.jpg) |
+| Pico-LCD-1.44 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.44/Pico-LCD-1.44-details-inter.jpg) |
+| Pico-ResTouch-LCD-3.5 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-ResTouch-LCD-3.5/Pico-ResTouch-LCD-3.5-details-inter.jpg) |
+| Pico-LCD-2 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-2/Pico-LCD-2-details-inter.jpg) |
+| PICO-DVI-7inch | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/LCD/PICO-DVI-7inch/PICO-DVI-7inch-details-inter.jpg) |
+| ST7735 0.96" 160x80 Color Display Module (DFR0847) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/113180fa119bc74d9dc0e8e9dfead4bf_0x0.png.webp) |
+| Fermion: 1.8" 128x160 IPS TFT LCD Display Module (DFR0928) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/3341820e0057b7c2a26973e923f79520_0x0.Png.webp) |
+| T-Beam Shield Display V1.0 | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM-Shield-LCD.jpg?v=1695089940) |
 
 ## FPGA
 
@@ -324,6 +359,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Product or family | Manufacturer | Record status | Source |
 |---|---|---|---|
 | RAK13003 WisBlock IO Expansion Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13003/datasheet/rak13003_pinout.svg) |
+| Gravity: CH423 I2C 24 Digital IO Expansion Module (DFR0979) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62d52567aa9508d63a4247a1/wikien/a738184d4f5da1548be950614e3b4c70_0x0.png.webp) |
 
 ## Input controls
 
@@ -367,6 +403,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Joystick | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-joystick/) |
 | Modulino Buttons | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-buttons/) |
 | Modulino Knob | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-knob/) |
+| Gravity: I2C RGB LED Button Module (DFR0991) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/231fbefa382bae91c8a4cdfee82fcb21_0x0.png.webp) |
+| T-Display Keyboard Module | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902) |
 
 ## Interface & expansion
 
@@ -451,6 +489,16 @@ Search by product/controller code first; filter by interface, function, technolo
 | Bitsy Expander M4 | StudioLab | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-Original-M4.png) |
 | Bitsy Expander RP2040 | StudioLab | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://id-studiolab.github.io/Connected-Interaction-Kit/components/bitsy-expander/assets/Bitsy-Expander-RP2040.png) |
 | 6 Channel, 24-bit FeatherWing | NHB Systems | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://nhbsystems.com/img/2019-07-27T21_01_39.213Z-FB_FW_Pins_Med-804x1024.png) |
+| Pico-Eval-Board | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Eval-Board/Pico-Eval-Board-details-inter.jpg) |
+| Pico-DALI2 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-DALI2/Pico-DALI2-details-inter.jpg) |
+| TFT I2C Connector Shield | Wemos | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.wemos.cc/en/latest/_images/tft_i2c_con_v1.1.0_3_16x9.jpg) |
+| Fermion: TXS0104E 4-Bit Level Translator (DFR0843) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/634b1a8ae9e5118ed0a0e203a07e12ec_0x0.jpg.webp) |
+| Fermion: TXS0108E 8-Bit Level Translator (DFR0844) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/3349183e61fb2871c2a3ba3e840a62ca_0x0.jpg.webp) |
+| Raspberry Pi 4B GPIO Terminal Block HAT (DFR0918) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/cdcffb571cda40b7803e978e7a46f6d5_0x0.png.webp) |
+| Terminal Block Shield for Arduino (DFR0920) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/c2e658be623d702ed78cabf636cbc559_0x0.png.webp) |
+| Terminal Block Shield for Arduino Mega (DFR0921) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/c72b78c46635bd455281ba9c205cc5ee_0x0.png.webp) |
+| T-FPGA Shield | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H631-T-FPGA-LILYGO_7.jpg?v=1681350401) |
+| T-Display TF Card Shield | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3TFCardShield.jpg?v=1675822187) |
 
 ## Other modules
 
@@ -627,6 +675,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | IDO-SOM3506-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20251024/fec08bdb3104561c5a1d8ba14c7efbd7.pdf) |
 | IDO-SOM5301-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20251208/c82b503dfc995a7b34774b814c7e6c35.pdf) |
 | IDO-SOM2708-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20260427/67cfd9ec3aeedce0e2512a4217f55d93.pdf) |
+| Fermion: SD3031 RTC Module (DFR0998) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/fdf611a040048132f5d79c56b56a8d59_0x0.png.webp) |
 
 ## Outputs & drivers
 
@@ -684,6 +733,18 @@ Search by product/controller code first; filter by interface, function, technolo
 | Gravity: GP8600 1-Channel I2C & PWM to 0-5V / 0-10V / 4-20mA DAC Module (DFR1229) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/13c2a56a1e12236c661df6bd0034d47c_0x0.png.webp) |
 | Gravity: GP8501 2-Channel PWM to 0-2.5V/VCC DAC Module (DFR1037) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/60c1e008bddfc41c3293de80/wiki/9b4ae24da8752d914bb6e9804270e0f3_0x0.png.webp) |
 | SPMOD Servo | Sipeed | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_servo/sp_servo_pin.png) |
+| Pico-Relay-B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Relay-B/Pico-Relay-B-details-inter.jpg) |
+| Pico-RGB-LED | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-RGB-LED/Pico-RGB-LED-details-inter.jpg) |
+| Pico-Motor-Driver | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Motor-Driver/Pico-Motor-Driver-details-inter.jpg) |
+| 8x8 RGB Shield | Wemos | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.wemos.cc/en/latest/_images/8x8_rgb_v1.0.0_4_16x9.jpg) |
+| Gravity: GP8403 2-Channel I2C 0-10V DAC Module (DFR0971) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/6013b449b7985bbc6d0c38d2c9af1f83_0x0.jpg.webp) |
+| Gravity: GP8302 I2C to 0-25mA Analog Current Module (DFR0972) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/5b46245f8460048ee08578c224b9429c_0x0.png.webp) |
+| AD9837 DDS Waveform Generator Module (DFR0973) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/a2e643b048375e0db5169bcef2a07f0d_0x0.jpg.webp) |
+| A4988 Stepper Motor Driver Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/134/143/original/adafruit_products_fab.png?1734116059) |
+| DRV2605L Haptic Motor Controller – STEMMA QT | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/113/384/original/adafruit_products_fab.png?1658416335) |
+| DRV2605L Haptic Motor Controller – Original | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/021/845/original/components_fabprint.png?1418853466) |
+| EMC2101 Fan Controller and Temperature Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/097/900/original/adafruit_products_image.png?1608093633) |
+| DRV8871 Brushed DC Motor Driver Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/033/666/original/adafruit_products_fapbirnt.png?1467833220) |
 
 ## Power & charging
 
@@ -727,6 +788,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | 5V Power DC Buck Wire | Elechouse | product-reference / Manufacturer documentation recorded | [Documentation](https://www.elechouse.com/product/5v-power-dc-buck-wire/) |
 | WTP4MINI-PWR | Wireless-Tag | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/77q677/20250825/13e6c52f21934869fd6785942c8e48f3.pdf) |
 | RYP2850 programmable power module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYP2850_DS.pdf) |
+| Pico-UPS-A | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-A/Pico-UPS-A-details-inter.jpg) |
+| Pico-UPS-B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-B/Pico-UPS-B-details-inter.jpg) |
 
 ## RFID & NFC
 
@@ -901,3 +964,33 @@ Search by product/controller code first; filter by interface, function, technolo
 | STHS34PF80 IR Presence / Motion Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/140/302/original/adafruit_products_fab.png?1760030153) |
 | OPT4048 XYZ Color Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/137/032/original/adafruit_products_fab.png?1747857763) |
 | VCNL4040 Proximity Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/078/736/original/adafruit_products_fab_print.png?1564449904) |
+| Pico-RTC-DS3231 | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-RTC-DS3231/Pico-RTC-DS3231-details-inter.jpg) |
+| Pico-10DOF-IMU | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-10DOF-IMU/Pico-10DOF-IMU-details-inter.jpg) |
+| Pico-GPS-L76B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-GPS-L76B/Pico-GPS-L76B-details-inter.jpg) |
+| Pico-Environment-Sensor | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Environment-Sensor/Pico-Environment-Sensor-details-inter.jpg) |
+| Pico-GPS-L76K | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-GPS-L76K/Pico-GPS-L76K-details-inter.jpg) |
+| Gravity: CCS811 Air Quality Sensor (SEN0318) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/adfcae4cbecb046f67a26601502bfd27_0x0.jpg.webp) |
+| Fermion: CCS811 Air Quality Sensor (SEN0339) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/237f089e8ee3edd7e352776cfe5dd675_0x0.jpg.webp) |
+| Fermion: LWLP5000 Differential Pressure Sensor (SEN0343) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/48eca62adaa811d3be16fdc4fe4a74c4) |
+| Fermion: MAX30102 Heart Rate and Oximeter Sensor (SEN0344) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/7cf018f2483b44524299a436674798d5_0x0.png.webp) |
+| Fermion: AS7341 11-Channel Visible Light Sensor (SEN0365) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0ba13daabb4174e150c5ac0236f71d3c_0x0.png.webp) |
+| Fermion: BMP388 Digital Pressure Sensor (SEN0371) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/e8263375554ce891479afea136aad1b3_0x0.jpg.webp) |
+| Fermion: BMP280 Digital Pressure Sensor (SEN0372) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/6bd1eb42a4dc950f676c37c52fd27ff4_0x0.jpg.webp) |
+| BMX160 9-Axis Sensor Module (SEN0373) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/ca72f3947c3bf04f4bb3061e4a66a35b_0x0.jpg.webp) |
+| Fermion: BNO055 Intelligent 9-axis Sensor (SEN0374) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/298220215d53f101b9948e6b6d35c83f_0x0.jpg.webp) |
+| BME680 4-in-1 Environmental Sensor (SEN0375) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/ae1b7b73c26a1b857f35e8445df26d57_0x0.png.webp) |
+| Fermion: VL53L3CX ToF Distance Ranging Sensor (SEN0378) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/9ceb52c42da7778875ef5b37388fb88d_0x0.png.webp) |
+| B_LUX_V30B Ambient Light Sensor (SEN0390) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/ebbedeaa1618d96eff782f12a2032f12_0x0.png.webp) |
+| Fermion: TCS3430 Tristimulus Color Sensor (SEN0403) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/7933201a9d4ffbf7a0d2d06de41cef47_0x0.png.webp) |
+| Gravity: TCS3430 Tristimulus Color Sensor (SEN0404) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/d3eb3b9e26b89faafcb76a5d5248e287_0x0.png.webp) |
+| Fermion: SHTC3 Temperature & Humidity Sensor (SEN0414) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/e44677ea80dc79a86a35b84c58fdccbd_0x0.png.webp) |
+| Fermion: BMM150 3-Axis Digital Geomagnetic Sensor (SEN0419) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/5249018a98840c48c5e0258a6e0a2145_0x0.png.webp) |
+| Fermion: VL6180X ToF Distance Ranging Sensor (5-100mm) (SEN0427) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/83e937525c18115714430c8d4ed3d3a5_0x0.png.webp) |
+| Fermion: SHT40 Temperature & Humidity Sensor (SEN0428) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0a41f37da8e2c4746b9d3b672bbe3165_0x0.png.webp) |
+| Fermion: TMF8701 ToF Distance Ranging Sensor (10cm-60cm) (SEN0429) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/87c21b4bf585f4cece639ecb636b524a_0x0.png.webp) |
+| Fermion: STS35 High Accuracy Digital Temperature Sensor (SEN0434) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/bc49f943d69f76a53486a1828d2ff295_0x0.png.webp) |
+| Fermion: MCP9808 High Accuracy Digital Temperature Sensor (SEN0435) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/93a8355e8cd7b379673434e95c298e57_0x0.png.webp) |
+| Fermion: SHT30 Digital Temperature & Humidity Sensor (SEN0330) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/7cd185cc8fdcda17835ec128b2ba8421_0x0.jpg.webp) |
+| Fermion: SHT31 Digital Temperature & Humidity Sensor (SEN0331) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/12744c1fd22487523bad257f94660938_0x0.jpg.webp) |
+| Fermion: SHT31-F Temperature and Humidity Sensor (SEN0332) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/9d96d00bff94b5d558a615f6d9d90d2f_0x0.jpg.webp) |
+| Fermion: SHT35 Temperature and Humidity Sensor (SEN0333) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0338075c5e1214e479a6b9f3e0906e7f_0x0.jpg.webp) |

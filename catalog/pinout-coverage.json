@@ -1,23 +1,23 @@
 {
-  "checked": "2026-12-13",
-  "listingCount": 3843,
+  "checked": "2026-12-14",
+  "listingCount": 3957,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
       "pinout-source": 1244,
       "reference-only": 901,
-      "missing": 561,
-      "linked-pinout": 238,
+      "missing": 558,
+      "linked-pinout": 262,
       "functions-only": 38,
       "linked-reference": 34
     },
     "maker": {
-      "pinout-source": 281,
+      "pinout-source": 286,
       "reference-only": 279,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 195,
+      "linked-pinout": 283,
       "linked-reference": 10
     }
   },
@@ -1223,15 +1223,16 @@
       "name": "Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM",
       "brand": "Adafruit",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -1241,15 +1242,16 @@
       "name": "Adafruit QT Py ESP32-S3 8MB Flash No PSRAM",
       "brand": "Adafruit",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23479,15 +23481,16 @@
       "name": "BPI-M2 Zero",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
+      "linkedPhysicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -53375,6 +53378,405 @@
       ]
     },
     {
+      "id": "waveshare-pico-cam-a",
+      "name": "PICO-Cam-A",
+      "brand": "Waveshare",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-rss3",
+      "name": "T-RSS3",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-tv",
+      "name": "T-TV",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-vending",
+      "name": "T-Vending",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-fpga-v1-0",
+      "name": "T-FPGA V1.0",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-touch-bar-lcd",
+      "name": "T-Touch Bar LCD",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-touch-bar-amoled",
+      "name": "T-Touch Bar AMOLED",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-watch-keyboard-c3-v1-0",
+      "name": "Watch-Keyboard-C3 V1.0",
+      "brand": "LILYGO",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pimoroni-yukon",
+      "name": "Yukon",
+      "brand": "Pimoroni",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "m5stack-k128-lite-v1b",
+      "name": "CoreS3-Lite V1B",
+      "brand": "M5Stack",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "m5stack-k147-v1b",
+      "name": "AtomS3R AI Chatbot Kit V1B",
+      "brand": "M5Stack",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "m5stack-s018",
+      "name": "Stamp-S3 Mini",
+      "brand": "M5Stack",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "m5stack-s018-dip",
+      "name": "Stamp-S3 Mini DIP",
+      "brand": "M5Stack",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-ox64",
+      "name": "Ox64",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-pinecube",
+      "name": "PineCube",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-quartz64-model-a",
+      "name": "Quartz64 Model A",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-quartz64-model-b",
+      "name": "Quartz64 Model B",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-star64",
+      "name": "STAR64",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-starpro64",
+      "name": "StarPro64",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "yuzuki-avaota-a1",
+      "name": "Avaota A1",
+      "brand": "Yuzuki",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "tinyvision-ai-pico2-ice",
+      "name": "pico2-ice",
+      "brand": "tinyVision.ai",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
       "id": "maker-adafruit-ca3cc11716cc",
       "name": "Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono",
       "brand": "Adafruit",
@@ -68190,6 +68592,1763 @@
       "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
         "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-1-14",
+      "name": "Pico-LCD-1.14",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-rtc-ds3231",
+      "name": "Pico-RTC-DS3231",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-10dof-imu",
+      "name": "Pico-10DOF-IMU",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-oled-1-3",
+      "name": "Pico-OLED-1.3",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-ups-a",
+      "name": "Pico-UPS-A",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-sim7020e-nb-iot",
+      "name": "Pico-SIM7020E-NB-IoT",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-1-8",
+      "name": "Pico-LCD-1.8",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-1-3",
+      "name": "Pico-LCD-1.3",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-oled-2-23",
+      "name": "Pico-OLED-2.23",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-0-96",
+      "name": "Pico-LCD-0.96",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-restouch-lcd-2-8",
+      "name": "Pico-ResTouch-LCD-2.8",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-8seg-led",
+      "name": "Pico-8SEG-LED",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-1-44",
+      "name": "Pico-LCD-1.44",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-restouch-lcd-3-5",
+      "name": "Pico-ResTouch-LCD-3.5",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-2ch-rs232",
+      "name": "Pico-2CH-RS232",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lcd-2",
+      "name": "Pico-LCD-2",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-sim7080g-cat-m-nb-iot",
+      "name": "Pico-SIM7080G-Cat-M/NB-IoT",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-gps-l76b",
+      "name": "Pico-GPS-L76B",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-ups-b",
+      "name": "Pico-UPS-B",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-eval-board",
+      "name": "Pico-Eval-Board",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-2ch-rs485",
+      "name": "Pico-2CH-RS485",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-audio",
+      "name": "Pico-Audio",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-relay-b",
+      "name": "Pico-Relay-B",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-esp8266",
+      "name": "Pico-ESP8266",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-sim868-gsm-gprs-gnss",
+      "name": "Pico-SIM868-GSM/GPRS/GNSS",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-environment-sensor",
+      "name": "Pico-Environment-Sensor",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-can-a",
+      "name": "Pico-CAN-A",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-rgb-led",
+      "name": "Pico-RGB-LED",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-motor-driver",
+      "name": "Pico-Motor-Driver",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-lora-sx1262",
+      "name": "Pico-LoRa-SX1262",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-eth-ch9121",
+      "name": "Pico-ETH-CH9121",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-ble",
+      "name": "Pico-BLE",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-can-b",
+      "name": "Pico-CAN-B",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-dvi-7inch",
+      "name": "PICO-DVI-7inch",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-dali2",
+      "name": "Pico-DALI2",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "waveshare-pico-gps-l76k",
+      "name": "Pico-GPS-L76K",
+      "brand": "Waveshare",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wemos-d1-mini-8x8-rgb-shield",
+      "name": "8x8 RGB Shield",
+      "brand": "Wemos",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "wemos-d1-mini-tft-i2c-connector-shield",
+      "name": "TFT I2C Connector Shield",
+      "brand": "Wemos",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0318",
+      "name": "Gravity: CCS811 Air Quality Sensor (SEN0318)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0339",
+      "name": "Fermion: CCS811 Air Quality Sensor (SEN0339)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0343",
+      "name": "Fermion: LWLP5000 Differential Pressure Sensor (SEN0343)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0344",
+      "name": "Fermion: MAX30102 Heart Rate and Oximeter Sensor (SEN0344)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0365",
+      "name": "Fermion: AS7341 11-Channel Visible Light Sensor (SEN0365)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0371",
+      "name": "Fermion: BMP388 Digital Pressure Sensor (SEN0371)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0372",
+      "name": "Fermion: BMP280 Digital Pressure Sensor (SEN0372)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0373",
+      "name": "BMX160 9-Axis Sensor Module (SEN0373)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0374",
+      "name": "Fermion: BNO055 Intelligent 9-axis Sensor (SEN0374)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0375",
+      "name": "BME680 4-in-1 Environmental Sensor (SEN0375)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0378",
+      "name": "Fermion: VL53L3CX ToF Distance Ranging Sensor (SEN0378)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0390",
+      "name": "B_LUX_V30B Ambient Light Sensor (SEN0390)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0403",
+      "name": "Fermion: TCS3430 Tristimulus Color Sensor (SEN0403)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0404",
+      "name": "Gravity: TCS3430 Tristimulus Color Sensor (SEN0404)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0414",
+      "name": "Fermion: SHTC3 Temperature & Humidity Sensor (SEN0414)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0419",
+      "name": "Fermion: BMM150 3-Axis Digital Geomagnetic Sensor (SEN0419)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0427",
+      "name": "Fermion: VL6180X ToF Distance Ranging Sensor (5-100mm) (SEN0427)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0428",
+      "name": "Fermion: SHT40 Temperature & Humidity Sensor (SEN0428)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0429",
+      "name": "Fermion: TMF8701 ToF Distance Ranging Sensor (10cm-60cm) (SEN0429)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0434",
+      "name": "Fermion: STS35 High Accuracy Digital Temperature Sensor (SEN0434)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0435",
+      "name": "Fermion: MCP9808 High Accuracy Digital Temperature Sensor (SEN0435)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0330",
+      "name": "Fermion: SHT30 Digital Temperature & Humidity Sensor (SEN0330)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0331",
+      "name": "Fermion: SHT31 Digital Temperature & Humidity Sensor (SEN0331)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0332",
+      "name": "Fermion: SHT31-F Temperature and Humidity Sensor (SEN0332)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-sen0333",
+      "name": "Fermion: SHT35 Temperature and Humidity Sensor (SEN0333)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0092",
+      "name": "ESP8266 Serial-to-WIFI Module (TEL0092)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0107",
+      "name": "MT7681 WiFi Bee Module (TEL0107)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0121",
+      "name": "FireBeetle SX127x LoRa 433MHz Wireless Transmission Module (TEL0121)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0122",
+      "name": "FireBeetle SX127x LoRa 915MHz Wireless Transmission Module (TEL0122)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0125",
+      "name": "FireBeetle SX1276 LoRa 868MHz Wireless Transmission Module (TEL0125)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0132",
+      "name": "GPS + BDS BeiDou Dual Module (TEL0132)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-tel0134",
+      "name": "A9G GSM/GPRS+GPS Module (TEL0134)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0843",
+      "name": "Fermion: TXS0104E 4-Bit Level Translator (DFR0843)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0844",
+      "name": "Fermion: TXS0108E 8-Bit Level Translator (DFR0844)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0847",
+      "name": "ST7735 0.96\" 160x80 Color Display Module (DFR0847)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0918",
+      "name": "Raspberry Pi 4B GPIO Terminal Block HAT (DFR0918)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0920",
+      "name": "Terminal Block Shield for Arduino (DFR0920)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0921",
+      "name": "Terminal Block Shield for Arduino Mega (DFR0921)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0928",
+      "name": "Fermion: 1.8\" 128x160 IPS TFT LCD Display Module (DFR0928)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0954",
+      "name": "MAX98357A I2S Digital Amplifier Module (DFR0954)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0971",
+      "name": "Gravity: GP8403 2-Channel I2C 0-10V DAC Module (DFR0971)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0972",
+      "name": "Gravity: GP8302 I2C to 0-25mA Analog Current Module (DFR0972)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0973",
+      "name": "AD9837 DDS Waveform Generator Module (DFR0973)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0979",
+      "name": "Gravity: CH423 I2C 24 Digital IO Expansion Module (DFR0979)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0991",
+      "name": "Gravity: I2C RGB LED Button Module (DFR0991)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "dfrobot-dfr0998",
+      "name": "Fermion: SD3031 RTC Module (DFR0998)",
+      "brand": "DFRobot",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-fpga-shield",
+      "name": "T-FPGA Shield",
+      "brand": "LILYGO",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-beam-shield-display-v1-0",
+      "name": "T-Beam Shield Display V1.0",
+      "brand": "LILYGO",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-display-tf-card-shield",
+      "name": "T-Display TF Card Shield",
+      "brand": "LILYGO",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lilygo-t-display-keyboard-module",
+      "name": "T-Display Keyboard Module",
+      "brand": "LILYGO",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-a4988-6109",
+      "name": "A4988 Stepper Motor Driver Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 16,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-drv2605l-2305-qt",
+      "name": "DRV2605L Haptic Motor Controller – STEMMA QT",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-drv2605l-2305-original",
+      "name": "DRV2605L Haptic Motor Controller – Original",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-emc2101-4808",
+      "name": "EMC2101 Fan Controller and Temperature Sensor",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-drv8871-3190",
+      "name": "DRV8871 Brushed DC Motor Driver Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 4,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]

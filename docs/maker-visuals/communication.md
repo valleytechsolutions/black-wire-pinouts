@@ -28,6 +28,16 @@ Elechouse · Manufacturer documentation recorded
 
 Elechouse / original diagram and document contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
 
+## A9G GSM/GPRS+GPS Module (TEL0134)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0134)
+
+[TEL0134 · Development board headers with serial and peripheral assignments around the module](https://dfimg.dfrobot.com/nobody/wiki/2e0125c2434bcc54d249ee3b3df43ac5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## BlueSMiRF v2
 
 SparkFun · Manufacturer source references collected
@@ -75,6 +85,56 @@ Seeed Studio · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## ESP8266 Serial-to-WIFI Module (TEL0092)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0092)
+
+[TEL0092 · WiFi Bee ESP V1 header and boot switch](https://dfimg.dfrobot.com/7c7a88fa72d54b0b890fae93423ddda5/wikien/0213567d83aedd01dea4448621d80643_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## FireBeetle SX1276 LoRa 868MHz Wireless Transmission Module (TEL0125)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0125)
+
+[TEL0125 · 868 MHz FireBeetle cover header map](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/6fcc9784700e917da7182bdfdff39917_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## FireBeetle SX127x LoRa 433MHz Wireless Transmission Module (TEL0121)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0121)
+
+[TEL0121 · 433 MHz FireBeetle cover header map](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/044e9dd7df9f37ccd0cbc21e1ec260eb_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## FireBeetle SX127x LoRa 915MHz Wireless Transmission Module (TEL0122)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0122)
+
+[TEL0122 · 915 MHz FireBeetle cover header map](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/3effc3e1388418422b3290c9fa69bf29_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## GPS + BDS BeiDou Dual Module (TEL0132)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0132)
+
+[TEL0132 · GPS and BeiDou connector with labeled VCC, GND, TX, RX and PPS pads](https://dfimg.dfrobot.com/nobody/wiki/81e0d3cd9c9f49126df71207cd684afe_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## GPS Bee Kit
 
@@ -352,6 +412,16 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## MT7681 WiFi Bee Module (TEL0107)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-tel0107)
+
+[TEL0107 · WiFi Bee serial header and IO0 to IO2](https://dfimg.dfrobot.com/8116b3fb111c496b92a0efac795320fc/wikien/40492df5366ade4eafde0aa58812d79f_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## nRF24L01+ PA + LNA Wireless Module
 
 Elecrow · Manufacturer documentation recorded
@@ -381,6 +451,116 @@ Elecrow · Manufacturer documentation recorded
 [nRFLR2021 V1.0 module pad map](https://www.elecrow.com/wiki/assets/images/Elecrow_nRFLR2021_Wireless_Module-with_nRF52840_LR2021/nRFLR2021_Pin_Definition.webp) · manufacturer-hosted
 
 Elecrow manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
+
+## Pico-2CH-RS232
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-2ch-rs232)
+
+[Pico-2CH-RS232 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-2CH-RS232/Pico-2CH-RS232-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-2CH-RS485
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-2ch-rs485)
+
+[Pico-2CH-RS485 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-2CH-RS485/Pico-2CH-RS485-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-BLE
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-ble)
+
+[Pico-BLE host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-BLE/Pico-BLE-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-CAN-A
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-can-a)
+
+[Pico-CAN-A host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-CAN-A/Pico-CAN-A-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-CAN-B
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-can-b)
+
+[Pico-CAN-B host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-CAN-B/Pico-CAN-B-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-ESP8266
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-esp8266)
+
+[Pico-ESP8266 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-ESP8266/Pico-ESP8266-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-ETH-CH9121
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-eth-ch9121)
+
+[Pico-ETH-CH9121 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-ETH-CH9121/Pico-ETH-CH9121-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LoRa-SX1262
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lora-sx1262)
+
+[Pico-LoRa-SX1262 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-LoRa-SX1262-868M/Pico-LoRa-SX1262-868M-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-SIM7020E-NB-IoT
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-sim7020e-nb-iot)
+
+[Pico-SIM7020E-NB-IoT host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM7020E-NB-IoT/Pico-SIM7020E-NB-IoT-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-SIM7080G-Cat-M/NB-IoT
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-sim7080g-cat-m-nb-iot)
+
+[Pico-SIM7080G-Cat-M/NB-IoT host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM7080G-Cat-M-NB-IoT/Pico-SIM7080G-Cat-M-NB-IoT-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-SIM868-GSM/GPRS/GNSS
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-sim868-gsm-gprs-gnss)
+
+[Pico-SIM868-GSM/GPRS/GNSS host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-SIM868-GSM-GPRS-GNSS/Pico-SIM868-GSM-GPRS-GNSS-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
 ## PN5180 NFC MODULE
 

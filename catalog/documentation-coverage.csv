@@ -66,8 +66,8 @@ adafruit-esp32-mini-sparkle-motion,Adafruit Mini Sparkle Motion,Adafruit,board,0
 adafruit-esp32-p4-gpio,Adafruit P4 GPIO,Adafruit,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://github.com/adafruit/circuitpython/tree/main/ports/espressif/boards/adafruit_p4gpio
 adafruit-esp32-qt-py-esp32-pico,Adafruit QT Py ESP32 Pico,Adafruit,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5395
 adafruit-esp32-qt-py-esp32-s2-including-ufl-version,Adafruit QT Py ESP32-S2 (including uFL version),Adafruit,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-qt-py-esp32-s2/pinouts
-adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,Adafruit,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.adafruit.com/product/5700
-adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,Adafruit,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.adafruit.com/product/5426
+adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,Adafruit,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5700
+adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,Adafruit,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5426
 adafruit-esp32-sparkle-motion,Adafruit Sparkle Motion,Adafruit,board,0,1,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sparkle-motion/pinouts
 adafruit-esp32-vindie-s2,Adafruit Vindie S2,Adafruit,board,0,0,0,0,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
 adafruit-esp32-esp32-s2-reverse-tft-feather,ESP32-S2 Reverse TFT Feather,Adafruit,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/esp32-s2-reverse-tft-feather/pinouts
@@ -1339,7 +1339,7 @@ banana-pi-other-sbc-bpi-m2-plus,BPI-M2 Plus,Banana Pi,board,0,0,0,0,0,recorded-n
 banana-pi-other-sbc-bpi-m2-pro,BPI-M2 Pro,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M2_Pro/BananaPi_BPI-M2_Pro
 banana-pi-other-sbc-bpi-m2-super,BPI-M2 Super,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M2_Super/BananaPi_BPI-M2_Super
 banana-pi-other-sbc-bpi-m2-ultra,BPI-M2 Ultra,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra
-banana-pi-other-sbc-bpi-m2-zero,BPI-M2 Zero,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero
+banana-pi-other-sbc-bpi-m2-zero,BPI-M2 Zero,Banana Pi,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero
 banana-pi-other-sbc-bpi-m2c,BPI-M2C,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C
 banana-pi-other-sbc-bpi-m3,BPI-M3,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M3/BananaPi_BPI-M3
 banana-pi-other-sbc-bpi-m4,BPI-M4,Banana Pi,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.banana-pi.org/en/BPI-M4/BananaPi_BPI-M4
@@ -3015,6 +3015,27 @@ makerfabs-maduino-zero-wifi-halow,Maduino Zero WiFi HaLow,Makerfabs,board,0,1,0,
 makerfabs-maesp-esp8266-oled,MaESP ESP8266 OLED,Makerfabs,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.makerfabs.com/MaESP_ESP8266_OLED.html
 makerfabs-esp32-s3-4g-lte-cat1-sim7670g,ESP32-S3 4G LTE CAT1 SIM7670G,Makerfabs,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.makerfabs.com/ESP32S3%204G%20LTE%20CAT1%20SIM7670G.html
 m5stack-cardputer-v1-1,Cardputer v1.1,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Cardputer_v1.1
+waveshare-pico-cam-a,PICO-Cam-A,Waveshare,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-cam-a.htm
+lilygo-t-rss3,T-RSS3,LILYGO,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-rs-s3
+lilygo-t-tv,T-TV,LILYGO,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-tv
+lilygo-t-vending,T-Vending,LILYGO,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-vending
+lilygo-t-fpga-v1-0,T-FPGA V1.0,LILYGO,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-fpga
+lilygo-t-touch-bar-lcd,T-Touch Bar LCD,LILYGO,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-touch-bar
+lilygo-t-touch-bar-amoled,T-Touch Bar AMOLED,LILYGO,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-touch-bar
+lilygo-watch-keyboard-c3-v1-0,Watch-Keyboard-C3 V1.0,LILYGO,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/watch-keyboard-c3-v1-0
+pimoroni-yukon,Yukon,Pimoroni,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://shop.pimoroni.com/products/yukon
+m5stack-k128-lite-v1b,CoreS3-Lite V1B,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/K128-LITE-V1B
+m5stack-k147-v1b,AtomS3R AI Chatbot Kit V1B,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/K147-V1B
+m5stack-s018,Stamp-S3 Mini,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3_Mini
+m5stack-s018-dip,Stamp-S3 Mini DIP,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/S018-DIP
+pine64-ox64,Ox64,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Ox64/
+pine64-pinecube,PineCube,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/PineCube/
+pine64-quartz64-model-a,Quartz64 Model A,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Quartz64/
+pine64-quartz64-model-b,Quartz64 Model B,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Quartz64/
+pine64-star64,STAR64,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/STAR64/
+pine64-starpro64,StarPro64,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/StarPro64/
+yuzuki-avaota-a1,Avaota A1,Yuzuki,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Yuzuki_Avaota-A1/
+tinyvision-ai-pico2-ice,pico2-ice,tinyVision.ai,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pico2-ice.tinyvision.ai/
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pinouts
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
@@ -3842,3 +3863,96 @@ adafruit-spa06-003-breakout,SPA06-003 Temperature and Pressure Sensor,Adafruit,m
 adafruit-sths34pf80-breakout,STHS34PF80 IR Presence / Motion Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sths34pf80-ir-presence-motion-sensor/downloads
 adafruit-opt4048-breakout,OPT4048 XYZ Color Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-opt4048-xyz-color-sensor/downloads
 adafruit-vcnl4040-breakout,VCNL4040 Proximity Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-vcnl4040-proximity-sensor/downloads
+waveshare-pico-lcd-1-14,Pico-LCD-1.14,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-1.14.htm
+waveshare-pico-rtc-ds3231,Pico-RTC-DS3231,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-rtc-ds3231.htm
+waveshare-pico-10dof-imu,Pico-10DOF-IMU,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-10dof-imu.htm
+waveshare-pico-oled-1-3,Pico-OLED-1.3,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-oled-1.3.htm
+waveshare-pico-ups-a,Pico-UPS-A,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-ups-a.htm
+waveshare-pico-sim7020e-nb-iot,Pico-SIM7020E-NB-IoT,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-sim7020e-nb-iot.htm
+waveshare-pico-lcd-1-8,Pico-LCD-1.8,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-1.8.htm
+waveshare-pico-lcd-1-3,Pico-LCD-1.3,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-1.3.htm
+waveshare-pico-oled-2-23,Pico-OLED-2.23,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-oled-2.23.htm
+waveshare-pico-lcd-0-96,Pico-LCD-0.96,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-0.96.htm
+waveshare-pico-restouch-lcd-2-8,Pico-ResTouch-LCD-2.8,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-restouch-lcd-2.8.htm
+waveshare-pico-8seg-led,Pico-8SEG-LED,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-8seg-led.htm
+waveshare-pico-lcd-1-44,Pico-LCD-1.44,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-1.44.htm
+waveshare-pico-restouch-lcd-3-5,Pico-ResTouch-LCD-3.5,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-restouch-lcd-3.5.htm
+waveshare-pico-2ch-rs232,Pico-2CH-RS232,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-2ch-rs232.htm
+waveshare-pico-lcd-2,Pico-LCD-2,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-2.htm
+waveshare-pico-sim7080g-cat-m-nb-iot,Pico-SIM7080G-Cat-M/NB-IoT,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-sim7080g-cat-m-nb-iot.htm
+waveshare-pico-gps-l76b,Pico-GPS-L76B,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-gps-l76b.htm
+waveshare-pico-ups-b,Pico-UPS-B,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-ups-b.htm
+waveshare-pico-eval-board,Pico-Eval-Board,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-eval-board.htm
+waveshare-pico-2ch-rs485,Pico-2CH-RS485,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-2ch-rs485.htm
+waveshare-pico-audio,Pico-Audio,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-audio.htm
+waveshare-pico-relay-b,Pico-Relay-B,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-relay-b.htm
+waveshare-pico-esp8266,Pico-ESP8266,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-esp8266.htm
+waveshare-pico-sim868-gsm-gprs-gnss,Pico-SIM868-GSM/GPRS/GNSS,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-sim868-gsm-gprs-gnss.htm
+waveshare-pico-environment-sensor,Pico-Environment-Sensor,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-environment-sensor.htm
+waveshare-pico-can-a,Pico-CAN-A,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-can-a.htm
+waveshare-pico-rgb-led,Pico-RGB-LED,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-rgb-led.htm
+waveshare-pico-motor-driver,Pico-Motor-Driver,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-motor-driver.htm
+waveshare-pico-lora-sx1262,Pico-LoRa-SX1262,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lora-sx1262-868m.htm
+waveshare-pico-eth-ch9121,Pico-ETH-CH9121,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-eth-ch9121.htm
+waveshare-pico-ble,Pico-BLE,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-ble.htm
+waveshare-pico-can-b,Pico-CAN-B,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-can-b.htm
+waveshare-pico-dvi-7inch,PICO-DVI-7inch,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-dvi.htm
+waveshare-pico-dali2,Pico-DALI2,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-dali2.htm
+waveshare-pico-gps-l76k,Pico-GPS-L76K,Waveshare,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-gps-l76k.htm
+wemos-d1-mini-8x8-rgb-shield,8x8 RGB Shield,Wemos,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/d1_mini_shield/8x8_rgb.html
+wemos-d1-mini-tft-i2c-connector-shield,TFT I2C Connector Shield,Wemos,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.wemos.cc/en/latest/d1_mini_shield/tft_i2c_connector.html
+dfrobot-sen0318,Gravity: CCS811 Air Quality Sensor (SEN0318),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0318/
+dfrobot-sen0339,Fermion: CCS811 Air Quality Sensor (SEN0339),DFRobot,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0339/
+dfrobot-sen0343,Fermion: LWLP5000 Differential Pressure Sensor (SEN0343),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0343/
+dfrobot-sen0344,Fermion: MAX30102 Heart Rate and Oximeter Sensor (SEN0344),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0344/
+dfrobot-sen0365,Fermion: AS7341 11-Channel Visible Light Sensor (SEN0365),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0365/
+dfrobot-sen0371,Fermion: BMP388 Digital Pressure Sensor (SEN0371),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0371/
+dfrobot-sen0372,Fermion: BMP280 Digital Pressure Sensor (SEN0372),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0372/
+dfrobot-sen0373,BMX160 9-Axis Sensor Module (SEN0373),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0373/
+dfrobot-sen0374,Fermion: BNO055 Intelligent 9-axis Sensor (SEN0374),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0374/
+dfrobot-sen0375,BME680 4-in-1 Environmental Sensor (SEN0375),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0375/
+dfrobot-sen0378,Fermion: VL53L3CX ToF Distance Ranging Sensor (SEN0378),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0378/
+dfrobot-sen0390,B_LUX_V30B Ambient Light Sensor (SEN0390),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0390/
+dfrobot-sen0403,Fermion: TCS3430 Tristimulus Color Sensor (SEN0403),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0403/
+dfrobot-sen0404,Gravity: TCS3430 Tristimulus Color Sensor (SEN0404),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0404/
+dfrobot-sen0414,Fermion: SHTC3 Temperature & Humidity Sensor (SEN0414),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0414/
+dfrobot-sen0419,Fermion: BMM150 3-Axis Digital Geomagnetic Sensor (SEN0419),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0419/
+dfrobot-sen0427,Fermion: VL6180X ToF Distance Ranging Sensor (5-100mm) (SEN0427),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0427/
+dfrobot-sen0428,Fermion: SHT40 Temperature & Humidity Sensor (SEN0428),DFRobot,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0428/
+dfrobot-sen0429,Fermion: TMF8701 ToF Distance Ranging Sensor (10cm-60cm) (SEN0429),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0429/
+dfrobot-sen0434,Fermion: STS35 High Accuracy Digital Temperature Sensor (SEN0434),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0434/
+dfrobot-sen0435,Fermion: MCP9808 High Accuracy Digital Temperature Sensor (SEN0435),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0435/
+dfrobot-sen0330,Fermion: SHT30 Digital Temperature & Humidity Sensor (SEN0330),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0330/
+dfrobot-sen0331,Fermion: SHT31 Digital Temperature & Humidity Sensor (SEN0331),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0331/
+dfrobot-sen0332,Fermion: SHT31-F Temperature and Humidity Sensor (SEN0332),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0332/
+dfrobot-sen0333,Fermion: SHT35 Temperature and Humidity Sensor (SEN0333),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0333/
+dfrobot-tel0092,ESP8266 Serial-to-WIFI Module (TEL0092),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0092/
+dfrobot-tel0107,MT7681 WiFi Bee Module (TEL0107),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0107/
+dfrobot-tel0121,FireBeetle SX127x LoRa 433MHz Wireless Transmission Module (TEL0121),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0121/
+dfrobot-tel0122,FireBeetle SX127x LoRa 915MHz Wireless Transmission Module (TEL0122),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0122/
+dfrobot-tel0125,FireBeetle SX1276 LoRa 868MHz Wireless Transmission Module (TEL0125),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0125/
+dfrobot-tel0132,GPS + BDS BeiDou Dual Module (TEL0132),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0132/
+dfrobot-tel0134,A9G GSM/GPRS+GPS Module (TEL0134),DFRobot,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/tel0134/
+dfrobot-dfr0843,Fermion: TXS0104E 4-Bit Level Translator (DFR0843),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0843/
+dfrobot-dfr0844,Fermion: TXS0108E 8-Bit Level Translator (DFR0844),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0844/
+dfrobot-dfr0847,"ST7735 0.96"" 160x80 Color Display Module (DFR0847)",DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0847/
+dfrobot-dfr0918,Raspberry Pi 4B GPIO Terminal Block HAT (DFR0918),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0918/
+dfrobot-dfr0920,Terminal Block Shield for Arduino (DFR0920),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0920/
+dfrobot-dfr0921,Terminal Block Shield for Arduino Mega (DFR0921),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0921/
+dfrobot-dfr0928,"Fermion: 1.8"" 128x160 IPS TFT LCD Display Module (DFR0928)",DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0928/
+dfrobot-dfr0954,MAX98357A I2S Digital Amplifier Module (DFR0954),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0954/
+dfrobot-dfr0971,Gravity: GP8403 2-Channel I2C 0-10V DAC Module (DFR0971),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0971/
+dfrobot-dfr0972,Gravity: GP8302 I2C to 0-25mA Analog Current Module (DFR0972),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0972/
+dfrobot-dfr0973,AD9837 DDS Waveform Generator Module (DFR0973),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0973/
+dfrobot-dfr0979,Gravity: CH423 I2C 24 Digital IO Expansion Module (DFR0979),DFRobot,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0979/
+dfrobot-dfr0991,Gravity: I2C RGB LED Button Module (DFR0991),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0991/
+dfrobot-dfr0998,Fermion: SD3031 RTC Module (DFR0998),DFRobot,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/dfr0998/
+lilygo-t-fpga-shield,T-FPGA Shield,LILYGO,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-fpga
+lilygo-t-beam-shield-display-v1-0,T-Beam Shield Display V1.0,LILYGO,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-beam-shiled-v1-0
+lilygo-t-display-tf-card-shield,T-Display TF Card Shield,LILYGO,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-display-tf-shied
+lilygo-t-display-keyboard-module,T-Display Keyboard Module,LILYGO,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://lilygo.cc/products/t-display-keyboard
+adafruit-a4988-6109,A4988 Stepper Motor Driver Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-a4988-stepper-motor-driver-breakout-board/downloads
+adafruit-drv2605l-2305-qt,DRV2605L Haptic Motor Controller – STEMMA QT,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/downloads
+adafruit-drv2605l-2305-original,DRV2605L Haptic Motor Controller – Original,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/downloads
+adafruit-emc2101-4808,EMC2101 Fan Controller and Temperature Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/emc2101-fan-controller-and-temperature-sensor/downloads
+adafruit-drv8871-3190,DRV8871 Brushed DC Motor Driver Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-drv8871-brushed-dc-motor-driver-breakout/download

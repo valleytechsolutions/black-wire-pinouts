@@ -348,6 +348,36 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## B_LUX_V30B Ambient Light Sensor (SEN0390)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0390)
+
+[SEN0390 · Five-position connector with numbered VCC, SCL, SDA, GND and EN assignments](https://dfimg.dfrobot.com/nobody/wiki/ebbedeaa1618d96eff782f12a2032f12_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## BME680 4-in-1 Environmental Sensor (SEN0375)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0375)
+
+[SEN0375 · I2C header above the sensor and SPI header below](https://dfimg.dfrobot.com/nobody/wiki/ae1b7b73c26a1b857f35e8445df26d57_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## BMX160 9-Axis Sensor Module (SEN0373)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0373)
+
+[SEN0373 · Sensor axes and seven header signals](https://dfimg.dfrobot.com/nobody/wiki/ca72f3947c3bf04f4bb3061e4a66a35b_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## C1001 mmWave Human Detection Sensor(11 Meters) (SEN0623)
 
 DFRobot · Manufacturer documentation recorded
@@ -430,6 +460,16 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## Fermion: AS7341 11-Channel Visible Light Sensor (SEN0365)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0365)
+
+[SEN0365 · Six pads shown on both sides](https://dfimg.dfrobot.com/nobody/wiki/0ba13daabb4174e150c5ac0236f71d3c_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Fermion: BME688 AI Environmental Sensor (SEN0629)
 
 DFRobot · Manufacturer documentation recorded
@@ -470,6 +510,56 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## Fermion: BMM150 3-Axis Digital Geomagnetic Sensor (SEN0419)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0419)
+
+[SEN0419 · Nine labeled pads including PS, DRDY and INT](https://dfimg.dfrobot.com/nobody/wiki/5249018a98840c48c5e0258a6e0a2145_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: BMP280 Digital Pressure Sensor (SEN0372)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0372)
+
+[SEN0372 · Four pads at the right edge marked VCC, GND, SCL and SDA](https://dfimg.dfrobot.com/nobody/wiki/6bd1eb42a4dc950f676c37c52fd27ff4_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: BMP388 Digital Pressure Sensor (SEN0371)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0371)
+
+[SEN0371 · I2C and SPI headers](https://dfimg.dfrobot.com/nobody/wiki/e8263375554ce891479afea136aad1b3_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: BNO055 Intelligent 9-axis Sensor (SEN0374)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0374)
+
+[SEN0374 · Dual headers with interrupt, boot and reset labels](https://dfimg.dfrobot.com/nobody/wiki/298220215d53f101b9948e6b6d35c83f_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: CCS811 Air Quality Sensor (SEN0339)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0339)
+
+[SEN0339 · Seven pads and address selector](https://dfimg.dfrobot.com/nobody/wiki/237f089e8ee3edd7e352776cfe5dd675_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Fermion: ENS160 Smart Air Quality Sensor (SEN0515)
 
 DFRobot · Manufacturer documentation recorded
@@ -489,6 +579,146 @@ DFRobot · Manufacturer documentation recorded
 [SEN0516 Barometer breakout header](https://dfimg.dfrobot.com/nobody/wiki/790f5808dda142e3a30697e16bf0ffd9_0x0.png.webp) · manufacturer-hosted
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Fermion: LWLP5000 Differential Pressure Sensor (SEN0343)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0343)
+
+[SEN0343 · Four labeled pads on both sides](https://dfimg.dfrobot.com/nobody/wiki/48eca62adaa811d3be16fdc4fe4a74c4) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: MAX30102 Heart Rate and Oximeter Sensor (SEN0344)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0344)
+
+[SEN0344 · Side headers in the sensor top view](https://dfimg.dfrobot.com/nobody/wiki/7cf018f2483b44524299a436674798d5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: MCP9808 High Accuracy Digital Temperature Sensor (SEN0435)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0435)
+
+[SEN0435 · Eight pads on both faces, including the alert and three address signals](https://dfimg.dfrobot.com/nobody/wiki/93a8355e8cd7b379673434e95c298e57_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHT30 Digital Temperature & Humidity Sensor (SEN0330)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0330)
+
+[SEN0330 · Both faces of the six-pad header with interrupt, reset and address selector](https://dfimg.dfrobot.com/nobody/wiki/7cd185cc8fdcda17835ec128b2ba8421_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHT31 Digital Temperature & Humidity Sensor (SEN0331)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0331)
+
+[SEN0331 · Both faces of the six-pad header with interrupt, reset and address selector](https://dfimg.dfrobot.com/nobody/wiki/12744c1fd22487523bad257f94660938_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHT31-F Temperature and Humidity Sensor (SEN0332)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0332)
+
+[SEN0332 · Both faces of the six-pad header with interrupt, reset and address selector](https://dfimg.dfrobot.com/nobody/wiki/9d96d00bff94b5d558a615f6d9d90d2f_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHT35 Temperature and Humidity Sensor (SEN0333)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0333)
+
+[SEN0333 · Both faces of the six-pad header with interrupt, reset and address selector](https://dfimg.dfrobot.com/nobody/wiki/0338075c5e1214e479a6b9f3e0906e7f_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHT40 Temperature & Humidity Sensor (SEN0428)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0428)
+
+[SEN0428 · SDA, SCL, GND and VCC pads on both faces](https://dfimg.dfrobot.com/nobody/wiki/0a41f37da8e2c4746b9d3b672bbe3165_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: SHTC3 Temperature & Humidity Sensor (SEN0414)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0414)
+
+[SEN0414 · Four pads on both faces](https://dfimg.dfrobot.com/nobody/wiki/e44677ea80dc79a86a35b84c58fdccbd_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: STS35 High Accuracy Digital Temperature Sensor (SEN0434)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0434)
+
+[SEN0434 · Six-pad header with address and reset signals](https://dfimg.dfrobot.com/nobody/wiki/bc49f943d69f76a53486a1828d2ff295_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: TCS3430 Tristimulus Color Sensor (SEN0403)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0403)
+
+[SEN0403 · Paired board views with the sensor header and LED switch](https://dfimg.dfrobot.com/nobody/wiki/7933201a9d4ffbf7a0d2d06de41cef47_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: TMF8701 ToF Distance Ranging Sensor (10cm-60cm) (SEN0429)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0429)
+
+[SEN0429 · Eight-pad board drawing with INT, EN, PIN0 and PIN1](https://dfimg.dfrobot.com/nobody/wiki/87c21b4bf585f4cece639ecb636b524a_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: VL53L3CX ToF Distance Ranging Sensor (SEN0378)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0378)
+
+[SEN0378 · Six pads on both faces with shutdown and interrupt signals](https://dfimg.dfrobot.com/nobody/wiki/9ceb52c42da7778875ef5b37388fb88d_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## Fermion: VL6180X ToF Distance Ranging Sensor (5-100mm) (SEN0427)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0427)
+
+[SEN0427 · Six pads shown from both sides with interrupt and shutdown signals](https://dfimg.dfrobot.com/nobody/wiki/83e937525c18115714430c8d4ed3d3a5_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Gravity SFA40 Formaldehyde Sensor (SEN0661)
 
@@ -654,6 +884,16 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## Gravity: CCS811 Air Quality Sensor (SEN0318)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0318)
+
+[SEN0318 · Two rows of labeled pads](https://dfimg.dfrobot.com/nobody/wiki/adfcae4cbecb046f67a26601502bfd27_0x0.jpg.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Gravity: Color Temperature Illuminance Sensor (SEN0611)
 
 DFRobot · Manufacturer documentation recorded
@@ -807,6 +1047,16 @@ DFRobot · Manufacturer documentation recorded
 [SEN0394 four-pin Gravity I2C connector](https://dfimg.dfrobot.com/nobody/wiki/6f0d9353b08632bd86c5269c45ce04d3_0x0.png.webp) · manufacturer-hosted
 
 DFRobot artwork; asset-specific redistribution permission unconfirmed. Refer to the publisher-hosted original.
+
+## Gravity: TCS3430 Tristimulus Color Sensor (SEN0404)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-sen0404)
+
+[SEN0404 · Gravity I2C socket with power, C and D labels beside the four contacts](https://dfimg.dfrobot.com/nobody/wiki/d3eb3b9e26b89faafcb76a5d5248e287_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Gravity: Tipping Bucket Rainfall Sensor (SEN0575)
 
@@ -1431,6 +1681,56 @@ Adafruit · Manufacturer documentation recorded
 **pinout image** · Physical signal labels and manufacturer documentation reviewed December 13, 2026. No electrical testing.
 
 Liz Clark / Adafruit, CC BY-SA 3.0. Unchanged original. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## Pico-10DOF-IMU
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-10dof-imu)
+
+[Pico-10DOF-IMU host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-10DOF-IMU/Pico-10DOF-IMU-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-Environment-Sensor
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-environment-sensor)
+
+[Pico-Environment-Sensor host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-Environment-Sensor/Pico-Environment-Sensor-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-GPS-L76B
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-gps-l76b)
+
+[Pico-GPS-L76B host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-GPS-L76B/Pico-GPS-L76B-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-GPS-L76K
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-gps-l76k)
+
+[Pico-GPS-L76K host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-GPS-L76K/Pico-GPS-L76K-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-RTC-DS3231
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-rtc-ds3231)
+
+[Pico-RTC-DS3231 host header pinout](https://www.waveshare.com/img/devkit/accBoard/Pico-RTC-DS3231/Pico-RTC-DS3231-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
 ## Proximity Trinkey
 

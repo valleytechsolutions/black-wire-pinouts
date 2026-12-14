@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## December 14 hardware pinouts / 2026.12.6
+
+This update adds 114 listings and revises three across 11 brands. The 116 distinct physical pinout drawings cover boards, accessories and individual connectors. Five Adafruit layouts are available offline. Another 113 references open on their publishers’ sites, including a supporting locator for the Banana Pi M2 Zero. [Browse diagrams and revisions](docs/EXPANSION-2026.12.6.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md)
+
 ## December 13 GPIO pinouts / 2026.12.5
 
 This update adds 45 listings and revises 91 across 11 brands. It includes 140 distinct physical pinout drawings and one supporting location diagram. The offline library gains 90 Black Wire connector maps and seven Adafruit drawings. Another 44 references open on their publishers’ sites. [Browse diagrams and revisions](docs/EXPANSION-2026.12.5.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md) · [Source recovery](docs/SOURCE-RECOVERY-2026.12.5.md)

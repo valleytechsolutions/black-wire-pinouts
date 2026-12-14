@@ -76,6 +76,16 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## Fermion: SD3031 RTC Module (DFR0998)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0998)
+
+[DFR0998 · RTC header on both faces, including INT, NC and 32K](https://dfimg.dfrobot.com/nobody/wiki/fdf611a040048132f5d79c56b56a8d59_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Grove - Joint V2.0
 
 Seeed Studio · Source review pending

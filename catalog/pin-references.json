@@ -1,4 +1,569 @@
 {
+  "adafruit-a4988-6109": [
+    {
+      "connector": "Lower control header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/134/143/original/adafruit_products_fab.png?1734116059",
+        "sha256": "987c7c5753e9e908c0892138b2d5c5911f91cacd3a3e2e6870f608f3a6ceb9bf",
+        "locator": "A4988 · Six terminals · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VDD",
+          "purpose": "Logic supply",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "DIR",
+          "purpose": "Direction",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "STEP",
+          "purpose": "Step pulse",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "MS1",
+          "purpose": "Microstep selection",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "MS2",
+          "purpose": "Microstep selection",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "MS3",
+          "purpose": "Microstep selection",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 9",
+          "label": "SLP",
+          "purpose": "Sleep",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 10",
+          "label": "EN",
+          "purpose": "Output enable",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Upper terminals",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/134/143/original/adafruit_products_fab.png?1734116059",
+        "sha256": "987c7c5753e9e908c0892138b2d5c5911f91cacd3a3e2e6870f608f3a6ceb9bf",
+        "locator": "A4988 · Six terminals · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "+",
+          "purpose": "Motor supply",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "−",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "2B",
+          "purpose": "Motor winding output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "2A",
+          "purpose": "Motor winding output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "1A",
+          "purpose": "Motor winding output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "1B",
+          "purpose": "Motor winding output",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-drv2605l-2305-original": [
+    {
+      "connector": "Lower control header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/021/845/original/components_fabprint.png?1418853466",
+        "sha256": "c1834d9ff2f97f6095c384e42cb622d61128da89dd3bfe39f0d4b0085d491603",
+        "locator": "DRV2605L · Original without STEMMA QT · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IN",
+          "purpose": "Trigger or audio input",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-drv2605l-2305-qt": [
+    {
+      "connector": "Lower control header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/113/384/original/adafruit_products_fab.png?1658416335",
+        "sha256": "6cc140d039d7a41ebc4c013556e72a5fbf680d10c430172acaae4afc514665cc",
+        "locator": "DRV2605L · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "INT",
+          "purpose": "Trigger or audio input",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-drv8871-3190": [
+    {
+      "connector": "Lower control header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/033/666/original/adafruit_products_fapbirnt.png?1467833220",
+        "sha256": "29bfba7376da4d3c07d4b42a729b7d2682b60e210b9885508025ee26763e394c",
+        "locator": "DRV8871 · Four terminals · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "IN2",
+          "purpose": "Motor driver input 2",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "IN1",
+          "purpose": "Motor driver input 1",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "VM",
+          "purpose": "Motor supply",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-emc2101-4808": [
+    {
+      "connector": "Upper fan and diode header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/097/900/original/adafruit_products_image.png?1608093633",
+        "sha256": "2a1069d4e3f0b9b74055ccb3b8f4f138b6c3ee146498a7a73a69ce483978e8a9",
+        "locator": "EMC2101 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "TACH",
+          "purpose": "Tachometer input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "FAN",
+          "purpose": "Fan control output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "DN",
+          "purpose": "Temperature diode negative",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "DP",
+          "purpose": "Temperature diode positive",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Lower control header",
+      "orientation": "Component side, board name upright. Read left to right. Entry numbers indicate reading order.",
+      "scope": "Header positions on the component side. Use the pin sheet for the physical label order. Check the board variant before wiring.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/097/900/original/adafruit_products_image.png?1608093633",
+        "sha256": "2a1069d4e3f0b9b74055ccb3b8f4f138b6c3ee146498a7a73a69ce483978e8a9",
+        "locator": "EMC2101 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "ALERT",
+          "purpose": "Alert, shared with TACH via jumper",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram": [
+    {
+      "connector": "Left header",
+      "orientation": "Component side with USB at the top. Read downwards from the USB end.",
+      "scope": "Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5700. The STEMMA QT bus uses separate I2C pins.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364",
+        "sha256": "d390d33df170d44290ed189fd83e810f26a4081530593f1497343bf136132ff0",
+        "locator": "QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5700"
+      },
+      "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "A0",
+          "purpose": "GPIO18",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "A1",
+          "purpose": "GPIO17",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "A2",
+          "purpose": "GPIO9",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "A3",
+          "purpose": "GPIO8",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "GPIO7",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SCL",
+          "purpose": "GPIO6",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "TX",
+          "purpose": "GPIO5",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Right header",
+      "orientation": "Component side with USB at the top. Read downwards from the USB end.",
+      "scope": "Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5700. The STEMMA QT bus uses separate I2C pins.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364",
+        "sha256": "d390d33df170d44290ed189fd83e810f26a4081530593f1497343bf136132ff0",
+        "locator": "QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5700"
+      },
+      "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "5V",
+          "purpose": "Power rail",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "3.3V",
+          "purpose": "Power rail",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "MOSI",
+          "purpose": "GPIO35",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "MISO",
+          "purpose": "GPIO37",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SCK",
+          "purpose": "GPIO36",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "RX",
+          "purpose": "GPIO16",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram": [
+    {
+      "connector": "Left header",
+      "orientation": "Component side with USB at the top. Read downwards from the USB end.",
+      "scope": "Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5426. The STEMMA QT bus uses separate I2C pins.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364",
+        "sha256": "d390d33df170d44290ed189fd83e810f26a4081530593f1497343bf136132ff0",
+        "locator": "QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5426"
+      },
+      "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "A0",
+          "purpose": "GPIO18",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "A1",
+          "purpose": "GPIO17",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "A2",
+          "purpose": "GPIO9",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "A3",
+          "purpose": "GPIO8",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "GPIO7",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SCL",
+          "purpose": "GPIO6",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "TX",
+          "purpose": "GPIO5",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Right header",
+      "orientation": "Component side with USB at the top. Read downwards from the USB end.",
+      "scope": "Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5426. The STEMMA QT bus uses separate I2C pins.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364",
+        "sha256": "d390d33df170d44290ed189fd83e810f26a4081530593f1497343bf136132ff0",
+        "locator": "QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5426"
+      },
+      "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "5V",
+          "purpose": "Power rail",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "3.3V",
+          "purpose": "Power rail",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "MOSI",
+          "purpose": "GPIO35",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "MISO",
+          "purpose": "GPIO37",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SCK",
+          "purpose": "GPIO36",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "RX",
+          "purpose": "GPIO16",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
   "m5stack-cardputer-v1-1": [
     {
       "connector": "HY2.0-4P",

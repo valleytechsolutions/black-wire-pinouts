@@ -52,6 +52,16 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## Gravity: I2C RGB LED Button Module (DFR0991)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0991)
+
+[DFR0991 · Gravity I2C socket and address selector](https://dfimg.dfrobot.com/nobody/wiki/231fbefa382bae91c8a4cdfee82fcb21_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Hat CardKB
 
 M5Stack · Source review pending
@@ -295,6 +305,16 @@ SparkFun · Manufacturer documentation recorded
 **source reference** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## T-Display Keyboard Module
+
+LILYGO · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=lilygo-t-display-keyboard-module)
+
+[T-Display Keyboard Module · Keypad matrix and TF card GPIO assignments for this add-on](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902) · manufacturer-hosted
+
+LILYGO manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Unit 8Encoder
 

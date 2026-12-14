@@ -1000,6 +1000,16 @@ M5Stack · Source review pending
 
 Not established; source attribution retained
 
+## Fermion: 1.8" 128x160 IPS TFT LCD Display Module (DFR0928)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0928)
+
+[DFR0928 · Rear pad labels for the SPI display and card interface](https://dfimg.dfrobot.com/nobody/wiki/3341820e0057b7c2a26973e923f79520_0x0.Png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## Fermion: 2.8” 320x240 TFT LCD Resistive Touchscreen Display Module / DFR0665
 
 DFRobot · Manufacturer documentation recorded
@@ -1258,6 +1268,126 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit manufacturer illustration with Black Wire connector callouts, adapted under CC BY-SA 3.0. Attribution and share-alike terms apply to this sheet.
 
+## Pico-8SEG-LED
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-8seg-led)
+
+[Pico-8SEG-LED host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-8SEG-LED/Pico-8SEG-LED-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## PICO-DVI-7inch
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-dvi-7inch)
+
+[PICO-DVI-7inch host header pinout](https://www.waveshare.com/img/devkit/LCD/PICO-DVI-7inch/PICO-DVI-7inch-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-0.96
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-0-96)
+
+[Pico-LCD-0.96 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-0.96/Pico-LCD-0.96-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-1.14
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-1-14)
+
+[Pico-LCD-1.14 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.14/Pico-LCD-1.14-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-1.3
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-1-3)
+
+[Pico-LCD-1.3 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.3/Pico-LCD-1.3-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-1.44
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-1-44)
+
+[Pico-LCD-1.44 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.44/Pico-LCD-1.44-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-1.8
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-1-8)
+
+[Pico-LCD-1.8 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-1.8/Pico-LCD-1.8-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-LCD-2
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-lcd-2)
+
+[Pico-LCD-2 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-LCD-2/Pico-LCD-2-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-OLED-1.3
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-oled-1-3)
+
+[Pico-OLED-1.3 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-OLED-1.3/Pico-OLED-1.3-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-OLED-2.23
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-oled-2-23)
+
+[Pico-OLED-2.23 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-OLED-2.23/Pico-OLED-2.23-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-ResTouch-LCD-2.8
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-restouch-lcd-2-8)
+
+[Pico-ResTouch-LCD-2.8 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-ResTouch-LCD-2.8/Pico-ResTouch-LCD-2.8-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
+## Pico-ResTouch-LCD-3.5
+
+Waveshare · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=waveshare-pico-restouch-lcd-3-5)
+
+[Pico-ResTouch-LCD-3.5 host header pinout](https://www.waveshare.com/img/devkit/LCD/Pico-ResTouch-LCD-3.5/Pico-ResTouch-LCD-3.5-details-inter.jpg) · manufacturer-hosted
+
+Waveshare artwork. Link to the original only. Redistribution permission has not been established.
+
 ## PyPortal
 
 Adafruit · Manufacturer source references collected
@@ -1342,6 +1472,16 @@ Generic / manufacturer unconfirmed · Identification needed
 
 Matching image still needed.
 
+## ST7735 0.96" 160x80 Color Display Module (DFR0847)
+
+DFRobot · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=dfrobot-dfr0847)
+
+[DFR0847 · Display flex connector and SPI pad labels](https://dfimg.dfrobot.com/nobody/wiki/113180fa119bc74d9dc0e8e9dfead4bf_0x0.png.webp) · manufacturer-hosted
+
+DFRobot manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
 ## ST7735 TFT modules
 
 Generic / manufacturer unconfirmed · Identification needed
@@ -1357,6 +1497,16 @@ Generic / manufacturer unconfirmed · Identification needed
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-generic-st7789-tft-modules)
 
 Matching image still needed.
+
+## T-Beam Shield Display V1.0
+
+LILYGO · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=lilygo-t-beam-shield-display-v1-0)
+
+[T-Beam Shield Display V1.0 · Display, touch and expansion interface assignments](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM-Shield-LCD.jpg?v=1695089940) · manufacturer-hosted
+
+LILYGO manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
 
 ## Unit LCD
 

@@ -8,8 +8,10 @@ def coverage(record,assets):
     functions=record.get('pinReferences',[]) or [a for a in assets if a['type']=='pin function reference']
     linked=[r for r in record.get('documentation',{}).get('resources',[]) if r.get('kind')=='connector-reference' and isinstance(r.get('physicalPinout'),bool) and not r.get('file') and r.get('url','').startswith('https://')]
     linked_maps={r['url'] for r in linked if r['physicalPinout']}
-    if linked and not physical and not functions:
-        return {'status':'linked-pinout' if linked_maps else 'linked-reference','physicalCount':0,'linkedPhysicalCount':len(linked_maps),'functionTableCount':0,'functionSheetCount':0,'purposeRows':0,'completeDeviceApproved':False,
+    if linked and not physical and (linked_maps or not functions):
+        return {'status':'linked-pinout' if linked_maps else 'linked-reference','physicalCount':0,'linkedPhysicalCount':len(linked_maps),
+                'functionTableCount':len(functions),'functionSheetCount':sum(a['type']=='pin function reference' for a in assets),
+                'purposeRows':sum(len(t['pins']) for t in record.get('pinReferences',[])),'completeDeviceApproved':False,
                 'scope':'Manufacturer-hosted physical diagram available online.' if linked_maps else 'Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.',
                 'missing':([] if linked_maps else ['Physical connector map'])+['Offline physical pinout','Independent all-connector completeness review','Revision match and electrical limits']}
     return {
