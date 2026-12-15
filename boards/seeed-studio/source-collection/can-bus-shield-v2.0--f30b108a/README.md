@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: CAN-BUS Shield V2.0 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the labeled host rows and SPI positions in the shield drawing. The DB9 contact order is outside this view.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-82e0c9235720f8e4b0)
 
@@ -12,14 +12,28 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/)
 
 - **datasheet / component**: [MCP2551 datasheet](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/resource/Mcp2551.pdf) · online
 - **datasheet / component**: [MCP2515 datasheet](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/resource/MCP2515.pdf) · online
+- **connector-reference / connector**: [CAN-BUS Shield V2.0 · Arduino and SPI contacts](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/image/PINMAP.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the labeled host rows and SPI positions in the shield drawing. The DB9 contact order is outside this view.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `c69c4e9d3a6ead96d4a424b6094d288b77785efa7dce1461adb899a6204df2c9`
+
+- **schematic / board**: [CAN-BUS Shield V2.0 schematic](https://files.seeedstudio.com/wiki/CAN-BUS-Shield-V2.0/res/CAN-BUS%20Shield%20%20v2.0.pdf) · online
+- **hardware-guide / board**: [CAN-BUS Shield V2.0 hardware guide](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/) · online
+
+Use the labeled host rows and SPI positions in the shield drawing. The DB9 contact order is outside this view.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/)
 
 ## Hardware Overview
 

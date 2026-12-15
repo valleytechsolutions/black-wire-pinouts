@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reComputer Mini J3011 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reComputer Mini J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5fbb170630fc19a33d)
 
@@ -12,13 +12,50 @@ Coverage: Source collection; review pending
 
 Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/recomputer_jetson_mini_hardware_interfaces_usage/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_mini_hardware_interfaces_usage/)
 
 - **datasheet / board**: [reComputer Mini J30/40 datasheet · J3010 and J3011](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf) · online
+- **connector-reference / connector**: [Mini · J48 UART1 and J47 console · p. 23](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf#page=23) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Each socket shows pin 1 on the left. Follow the TXD and RXD net names. The direction column is ambiguous. Pin 4 on J47 is unused.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
+
+- **connector-reference / connector**: [Mini · CAN0 and CAN1 · p. 24](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf#page=24) · online
+
+Use J4 and J5 on the extension board for the CAN0 view. J5 and J6 on the separate JST board show CAN1, with contact 1 on the right.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
+
+- **connector-reference / connector**: [Mini · J7 and J4 I2C · p. 25](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf#page=25) · online
+
+JST board only. Both sockets have contact 1 on the right. J7 carries I2C0 and J4 carries I2C1.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
+
+- **connector-reference / connector**: [Mini · SPI0 J17 · p. 26](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf#page=26) · online
+
+Optional extension board only. Use the six-contact J17 drawing at the top of the page, with contact 1 on the right.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
+
+- **hardware-guide / board**: [reComputer Mini J3011 hardware guide](https://wiki.seeedstudio.com/recomputer_jetson_mini_hardware_interfaces_usage/) · online
+
+Connector views for reComputer Mini J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_mini_hardware_interfaces_usage/)
 
 ## Hardware Overview (Inside)
 

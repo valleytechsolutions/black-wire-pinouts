@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_mr60bha2_mmwave_kit/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_mr60bha2_mmwave_kit/)
 
+- **schematic / board**: [MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 schematic](https://files.seeedstudio.com/wiki/mmwave-for-xiao/mr60/sch/mmWave_Sensor_SCH_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_Q_Touch_Sensor/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Q_Touch_Sensor/)
 
+- **schematic / board**: [Xadow - Q Touch Sensor V1.0 schematic](https://files.seeedstudio.com/wiki/Xadow_Q_Touch_Sensor/res/Xadow-Q_Touch_Sensor_v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

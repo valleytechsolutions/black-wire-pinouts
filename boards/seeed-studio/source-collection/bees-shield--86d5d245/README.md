@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Bees_Shield/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Bees_Shield/)
 
+- **schematic / board**: [Bees Shield schematic](https://files.seeedstudio.com/wiki/Bees_Shield/res/Bees_Shield%20Sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

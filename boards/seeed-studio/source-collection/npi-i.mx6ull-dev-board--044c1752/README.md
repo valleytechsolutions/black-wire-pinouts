@@ -12,8 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/NPi-i.MX6ULL-Dev-Board-Linux-SBC/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/NPi-i.MX6ULL-Dev-Board-Linux-SBC/)
 
+- **schematic / board**: [NPi i.MX6ULL breakout board schematic](https://files.seeedstudio.com/wiki/NPi-i-MX6ULL-Dev-Board/REG/NPi-i.MX6ULL-Breakout-Board-Schematic-V1.0.pdf) · online
+- **schematic / board**: [NPi i.MX6ULL core module schematic](https://files.seeedstudio.com/wiki/NPi-i-MX6ULL-Dev-Board/REG/NPi-i.MX6ULL-Core-Module-Schematic-V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

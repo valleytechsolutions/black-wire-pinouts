@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reComputer_J2021_J202_Flash_Jetpack/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/reComputer_J2021_J202_Flash_Jetpack/)
 
+- **datasheet / board**: [J202 carrier board datasheet](https://files.seeedstudio.com/wiki/reComputer/reComputer-J202-carrier-board-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

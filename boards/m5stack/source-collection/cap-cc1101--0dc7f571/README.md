@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Cap CC1101 · U219 · M5Stack manual 2026-12-12 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Grove interface only. This sheet excludes the separate Cap-Bus header. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-c9149fec7e585fb545)
 
@@ -12,15 +12,52 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/cap/Cap_CC1101)
+[Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf)
 
 - **schematic / board**: [Cap CC1101 Schematic PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1250/SCH_Cap_CC1101_SCH_V0.3_20260528.pdf) · [saved document](../../../../library/media/2c24e78ff5fff44ca2ddb274ad4a514fb736caefb5c8969dacf57f481a965e0b.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/cap/Cap_CC1101) · online
 - **hardware-guide / board**: [Cap CC1101 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [saved document](../../../../library/media/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Grove interface only. This sheet excludes the separate Cap-Bus header. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Grove interface only. This sheet excludes the separate Cap-Bus header.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| SDA / Yellow | I2C data |  |
+| SCL / White | I2C clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U219 manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A · cable view
+
+**pinout image** · M5Stack U219 manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Cap CC1101 reference preview](../../../../library/thumbs/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.webp)](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
+
+[Open original reference](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Grove interface only. This sheet excludes the separate Cap-Bus header.
+
+Image revision: Cap CC1101 · U219 · M5Stack manual 2026-12-12 · match your PCB revision
+
+SHA-256: `5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64`
 
 ## Dimensions
 

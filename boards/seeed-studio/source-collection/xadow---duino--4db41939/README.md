@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Xadow - Duino · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Read each side connector independently and locate the VLED, DIN and GND positions at the lower edge.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-f14ef57c3dbead5c50)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_Duino/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Duino/)
 
+- **connector-reference / connector**: [Xadow Duino · side connectors and LED contacts](https://files.seeedstudio.com/wiki/Xadow-Duino/images/Xadow_Duino_Pin_definitions.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read each side connector independently and locate the VLED, DIN and GND positions at the lower edge.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `100d5561108a420445be914e65b967a99585db342f4479bbb056d1e0a85d917b`
+
+- **hardware-guide / board**: [Xadow - Duino hardware guide](https://wiki.seeedstudio.com/Xadow_Duino/) · online
+
+Read each side connector independently and locate the VLED, DIN and GND positions at the lower edge.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Duino/)
 
 ## Duino - Hardware Overview
 

@@ -2,9 +2,9 @@
 
 **Waveshare** · RP2350
 
-Revision: Not identified
+Revision: RP2350-Touch-ePaper-1.54 · PCB revision unspecified
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Only J1 on the documented board. IO25 shares the green LED. Pins 7 and 9 carry USB. Match the RP2350 version. Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-rp2350-rp2350-touch-epaper-1-54)
 
@@ -18,10 +18,56 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/RP2350-Touch-ePaper-1.54) · online
 - **schematic / board**: [Pico 2 Schematic — schematic](https://files.waveshare.com/wiki/common/Pico-2-schematic.pdf) · [saved document](../../../../library/media/66093b01f7b4cb3cfdd35cf0c4419c2630495f585e584bacbdfafa8676b937e6.pdf)
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
+- **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.waveshare.com/RP2350-Touch-LCD-1.54/Resources-And-Documents) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only J1 on the documented board. IO25 shares the green LED. Pins 7 and 9 carry USB. Match the RP2350 version. Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/RP2350-Touch-LCD-1.54/Resources-And-Documents)
+
+## J1 · Expansion · 12 contacts
+
+J1 only. IO25 shares the green LED. Pins 7 and 9 carry USB. Match the RP2350 version.
+
+Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| IO21 / 1 | I/O line |  |
+| VSYS / 2 | Supply rail |  |
+| IO22 / 3 | I/O line |  |
+| 3V3 / 4 | Supply rail |  |
+| IO25 / 5 | I/O line |  |
+| GND / 6 | Ground |  |
+| U_N / 7 | USB data |  |
+| GPIO7 / 8 | I/O line |  |
+| U_P / 9 | USB data |  |
+| GPIO6 / 10 | I/O line |  |
+| GPIO26 / 11 | I/O line |  |
+| GPIO27 / 12 | I/O line |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02.svg) · J1 · contact numbers · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J1 · Expansion · 12 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![RP2350-Touch-ePaper-1.54 reference preview](../../../../library/thumbs/ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02.webp)](../../../../library/media/ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02.svg)
+
+[Open original reference](../../../../library/media/ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02.svg) · [Source 2](https://docs.waveshare.com/RP2350-Touch-LCD-1.54/Resources-And-Documents) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only J1 on the documented board. IO25 shares the green LED. Pins 7 and 9 carry USB. Match the RP2350 version.
+
+Image revision: RP2350-Touch-ePaper-1.54 · PCB revision unspecified
+
+SHA-256: `ea9dea92e75e0fe91034f2949d200af3595942a2c3142930b61b960d0d96ac02`
 
 ## Onboard Resources ​
 

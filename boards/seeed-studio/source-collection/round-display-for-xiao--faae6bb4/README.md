@@ -12,8 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/get_start_round_display/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/get_start_round_display/)
 
+- **schematic / board**: [Round Display for XIAO V1.0 schematic](https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.0_SCH_230308.pdf) · online
+- **schematic / board**: [Round Display for XIAO V1.1 schematic](https://files.seeedstudio.com/wiki/round_display_for_xiao/SeeedStudio_Round_Display_for_XIAO_v1.1_SCH_230407.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

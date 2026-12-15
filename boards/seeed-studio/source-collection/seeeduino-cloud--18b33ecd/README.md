@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_Cloud/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Cloud/)
 
+- **schematic / board**: [Seeeduino Cloud schematic](https://files.seeedstudio.com/wiki/Seeeduino_Cloud/res/Seeeduino_Cloud_PDF.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

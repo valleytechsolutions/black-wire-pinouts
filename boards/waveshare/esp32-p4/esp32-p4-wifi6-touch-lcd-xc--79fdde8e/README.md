@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-P4
 
-Revision: Not identified
+Revision: ESP32-P4-WIFI6-Touch-LCD-XC · XC circuit
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Only J6 / J4 on the documented board. J4 UART and IO9 belong to the C6. The XC schematic is shared by several display sizes. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-p4-wifi6-touch-lcd-xc)
 
@@ -12,15 +12,67 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC)
 
 - **schematic / board**: [ESP32-P4-WIFI6-Touch-LCD-XC Schematic](https://files.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-XC/ESP32-P4-WIFI6-Touch-LCD-XC-Schematic.pdf) · [saved document](../../../../library/media/7a12998f1e641c49ab5e38f4765bdaf76aad2269e908e87ccffd572316647d68.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC) · online
 - **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only J6 / J4 on the documented board. J4 UART and IO9 belong to the C6. The XC schematic is shared by several display sizes. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC)
+
+## J6 · I²C and UART · 4 contacts
+
+J6 only. J4 UART and IO9 belong to the C6. The XC schematic is shared by several display sizes.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| ESP_3V3 / 2 | Supply rail |  |
+| ESP_I2C_SDA / 3 | Serial data |  |
+| ESP_I2C_SCL / 4 | Serial clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.svg) · J6 · contact numbers · Waveshare schematic PDF page 1, J6 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J4 · I²C and UART · 4 contacts
+
+J4 only. J4 UART and IO9 belong to the C6. The XC schematic is shared by several display sizes.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| C6_U0TXD / 1 | UART transmit |  |
+| C6_U0RXD / 2 | UART receive |  |
+| GND / 3 | Ground |  |
+| C6_IO9 / 4 | Signal |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.svg) · J4 · contact numbers · Waveshare schematic PDF page 1, J6 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J6 / J4 · I²C and UART · 8 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, J6 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-P4-WIFI6-Touch-LCD-XC reference preview](../../../../library/thumbs/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.webp)](../../../../library/media/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.svg)
+
+[Open original reference](../../../../library/media/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800.svg) · [Source 2](https://docs.waveshare.com/ESP32-P4-WIFI6-Touch-LCD-XC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only J6 / J4 on the documented board. J4 UART and IO9 belong to the C6. The XC schematic is shared by several display sizes.
+
+Image revision: ESP32-P4-WIFI6-Touch-LCD-XC · XC circuit
+
+SHA-256: `d505253587b2c6a3e27b445e58106d1925f16a17dcc82b3e64b911d9d73fc800`
 
 ## Hardware Description ​
 

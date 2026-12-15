@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Starter Shield EN · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Read the Arduino digital and analog positions from the component-side labels on this shield.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b932254fe511e4237b)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Starter_Shield_EN/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Starter_Shield_EN/)
 
+- **connector-reference / connector**: [Starter Shield · edge contacts](https://files.seeedstudio.com/wiki/Starter_Shield_EN/img/Tick_Shield_Interface_Function.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read the Arduino digital and analog positions from the component-side labels on this shield.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0712b9dad97c833542b7ce6bf8a7d933bde1da9cdc1bbfb29f6537571e7769dc`
+
+- **schematic / board**: [Starter Shield EN V1.1 schematic](https://files.seeedstudio.com/wiki/Starter_Shield_EN/res/Starter_Shield_v1.1.pdf) · online
+- **hardware-guide / board**: [Starter Shield EN hardware guide](https://wiki.seeedstudio.com/Starter_Shield_EN/) · online
+
+Read the Arduino digital and analog positions from the component-side labels on this shield.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Starter_Shield_EN/)
 
 ## Hardware Overview
 

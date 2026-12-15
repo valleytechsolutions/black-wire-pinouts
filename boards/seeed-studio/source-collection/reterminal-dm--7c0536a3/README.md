@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reTerminal DM · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reTerminal DM. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-20a7df6f0ca907b518)
 
@@ -12,14 +12,52 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reterminal-dm/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/reterminal-dm/)
 
+- **connector-reference / connector**: [reTerminal DM · digital I/O terminals](https://files.seeedstudio.com/wiki/reTerminalDM/interface/DI-DO.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the highlighted positions on the two-row terminal block. Read the lower row, input and output groups.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `27b2e27fa51fc8608dbbe5ac7ecb28bb83105712c7e4cf7ac279b10a613c38ba`
+
+- **connector-reference / connector**: [reTerminal DM · RS485 terminals](https://files.seeedstudio.com/wiki/reTerminalDM/interface/RS485.png) · online
+
+Use the highlighted positions on the two-row terminal block. Read the upper row, RA, RB and GS.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `4c9072ebb5f22f16c99d9899cc9aea8762e84ad9d0c3ecb3496eb278564419a9`
+
+- **connector-reference / connector**: [reTerminal DM · RS232 terminals](https://files.seeedstudio.com/wiki/reTerminalDM/interface/rs232.png) · online
+
+Use the highlighted positions on the two-row terminal block. Read the upper row, RT, RX and GD.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `4dcb7da1e8a31aee881a5c936f612b8b665412361227a2747b824c7452469764`
+
+- **connector-reference / connector**: [reTerminal DM · CAN terminals](https://files.seeedstudio.com/wiki/reTerminalDM/interface/can.png) · online
+
+Use the highlighted positions on the two-row terminal block. Read the upper row, CH, CL and GS.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `5b4a334562d681a7e9dddabc887350123d06dc49ef2310a05a72f6898a8c3292`
+
+- **datasheet / board**: [reTerminal DM datasheet](https://files.seeedstudio.com/wiki/reTerminalDM/reTerminalDM_datasheet.pdf) · online
+- **hardware-guide / board**: [reTerminal DM user manual](https://files.seeedstudio.com/wiki/reTerminalDM/reTerminal-DM-User-Manual.pdf) · online
+
+Connector views for reTerminal DM. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/reterminal-dm/)
 
 ## Block Diagram (I2C)
 

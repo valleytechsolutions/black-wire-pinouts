@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/xiao_soil_moisture_sensor/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_soil_moisture_sensor/)
 
+- **schematic / board**: [XIAO Soil Moisture Sensor schematic](https://files.seeedstudio.com/wiki/XIAO_Soil_Moisture_Sensor/res/SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -12,8 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/)
 
+- **design-files / board**: [BeagleBone Green Eco mechanical drawing](https://files.seeedstudio.com/products/102111198/res/BBG_Eco_Structure_Reference_20251219.pdf) · online
+- **schematic / board**: [BeagleBone Green Eco V1.0 schematic](https://files.seeedstudio.com/products/102111198/res/BeagleBone%20Green%20Eco_V1.0_SCH_250814.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

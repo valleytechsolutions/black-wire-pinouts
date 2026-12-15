@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: 24GHz mmWave for XIAO · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the matching face of the module to identify the GPIO edge contacts and underside test pads. The two views are mirrored.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-9196615d93d4734b0d)
 
@@ -12,12 +12,27 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/mmwave_for_xiao/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/mmwave_for_xiao/)
 
+- **connector-reference / connector**: [24GHz mmWave for XIAO · edge and test pads](https://files.seeedstudio.com/wiki/mmwave-for-xiao/2.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the matching face of the module to identify the GPIO edge contacts and underside test pads. The two views are mirrored.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `1ae5943dac898008d64e47a476b8749aa7293ea54f6213a9df3ba9397db25c22`
+
+- **hardware-guide / board**: [24GHz mmWave for XIAO user manual · pin definitions on page 7](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz_mmWave_for_XIAO-Datasheet-V1.00.pdf) · online
+- **hardware-guide / board**: [24GHz mmWave for XIAO protocol manual V1.00](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz_mmWave_for_XIAO-Usermanual-V1.00.pdf) · online
+- **schematic / board**: [24GHz mmWave for XIAO schematic](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz-mmWave-for-xiao-SCH.pdf) · online
+
+Use the matching face of the module to identify the GPIO edge contacts and underside test pads. The two views are mirrored.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/mmwave_for_xiao/)
 
 ## Hardware Overview
 

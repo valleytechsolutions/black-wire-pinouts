@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/BLE_Micro/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/BLE_Micro/)
 
+- **schematic / board**: [BLE Micro schematic](https://files.seeedstudio.com/wiki/BLE_Micro/res/BLE_Micro.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -2,9 +2,9 @@
 
 **DFRobot** · ATmega328P
 
-Revision: Not identified
+Revision: Bluno Beetle V1.0 · DFR0339
 
-Coverage: Supporting documentation; physical pinout still needed
+Coverage: USB at left. Read the outer edge labels. Check the manual for shared functions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=dfrobot-dfr0339)
 
@@ -14,12 +14,20 @@ Architecture: **AVR**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Original manufacturer product documentation](https://wiki.dfrobot.com/dfr0339/)
+[Manufacturer model documentation](https://wiki.dfrobot.com/dfr0339/)
 
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr0339/) · online
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/17652/DFR0339_beetle-ble-board_schematics_1.0.pdf) · [saved document](../../../../library/media/581afafd0dced5c283787817002b982da056c78b34788fc8f65100ea0347018e.pdf)
+- **connector-reference / connector**: [Edge contacts · analog, digital and supply pads](https://dfimg.dfrobot.com/nobody/wiki/a35f06a9dc8215e671d0d5dac083f887_0x0.png.webp) · online
 
-Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
+USB at left. Read the outer edge labels. Check the manual for shared functions.
+
+Manufacturer-hosted link only. Redistribution rights unconfirmed.
+
+SHA-256 of manufacturer original: `5bbd1ef9d4eb894af576725dc7defb505caa8c64d9c6b42cd24871bbc0487098`
+
+
+USB at left. Read the outer edge labels. Check the manual for shared functions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

@@ -464,11 +464,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-f9cdecc7e49d)
 
-[![UPS Module Mini / identification photo](../../library/maker-thumbs/fd8763fead24ace979df956bd592eaa57869b5e1fa33c554d19260e431b6ea30.webp)](../../library/maker-media/fd8763fead24ace979df956bd592eaa57869b5e1fa33c554d19260e431b6ea30.jpg)
+[![UPS Module Mini / pinout image](../../library/maker-thumbs/55397e37b05c49ce7cf4f6f52c3eb9930da1fa354ed39f36a058ea0a5ad8ddc2.webp)](../../library/maker-media/55397e37b05c49ce7cf4f6f52c3eb9930da1fa354ed39f36a058ea0a5ad8ddc2.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## UPS Power Module (C)
 

@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_v2.21/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_v2.21/)
 
+- **schematic / board**: [Seeeduino V2.21 schematic](https://files.seeedstudio.com/wiki/Seeeduino_v2.21/res/Seeeduino_v2.21.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

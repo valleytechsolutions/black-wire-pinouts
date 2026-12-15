@@ -12,8 +12,9 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_wifi_halow_module_for_xiao/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_wifi_halow_module_for_xiao/)
 
+- **schematic / board**: [Wi-Fi HaLow Module for XIAO schematic](https://files.seeedstudio.com/wiki/wifi_halow/res/WI-FI_HALOW_FGH100M_EXT01_V30_SCH_20241107.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

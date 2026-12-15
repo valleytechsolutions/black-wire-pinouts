@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: SenseCAP Watcher · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the dark rear two-row expansion header to the contact grid at lower right. The white Grove port is separate. Check orientation against the housing before reading across the rows.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-77ca519cf5f8247c4a)
 
@@ -14,12 +14,25 @@ Device category: **Wearables**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/watcher_hardware_overview/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/watcher_hardware_overview/)
 
+- **connector-reference / connector**: [Watcher · expansion connector](https://files.seeedstudio.com/wiki/watcher_getting_started/hardware-2.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the dark rear two-row expansion header to the contact grid at lower right. The white Grove port is separate. Check orientation against the housing before reading across the rows.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fcf19e2fb0203b2f5b2d4a5bbcad2f6031ecafb7104fefac75658c8a347fd17b`
+
+- **hardware-guide / board**: [SenseCAP Watcher hardware guide](https://wiki.seeedstudio.com/watcher_hardware_overview/) · online
+
+Match the dark rear two-row expansion header to the contact grid at lower right. The white Grove port is separate. Check orientation against the housing before reading across the rows.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/watcher_hardware_overview/)
 
 ## Block Diagram
 

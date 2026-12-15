@@ -12,8 +12,9 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/)
 
+- **schematic / board**: [LTE Cat 1 Pi HAT V1.0 schematic](https://files.seeedstudio.com/wiki/LTE_Cat_1_Pi_HAT/res/LTE%20CAT.1%20Pi%20HAT%20v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

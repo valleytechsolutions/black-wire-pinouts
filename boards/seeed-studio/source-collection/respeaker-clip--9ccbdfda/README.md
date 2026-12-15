@@ -14,8 +14,9 @@ Device category: **Cameras & audio**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/respeaker_clip/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/respeaker_clip/)
 
+- **hardware-guide / board**: [reSpeaker Clip user manual](https://files.seeedstudio.com/wiki/reSpeaker_Clip/respeaker_clip_user_manual.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

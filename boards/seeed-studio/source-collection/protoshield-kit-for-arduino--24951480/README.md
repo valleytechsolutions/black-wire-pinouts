@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Protoshield Kit for Arduino · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Follow the labeled hole groups for host pins and the separate power and ground rows. Verify continuity on the fitted board before using a rail.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-8d91194d92869ea61f)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Protoshield_Kit_for_Arduino/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Protoshield_Kit_for_Arduino/)
 
+- **connector-reference / connector**: [Arduino Protoshield · contact rows and rails](https://files.seeedstudio.com/wiki/Protoshield_Kit_for_Arduino/img/ProtoShield_Kit.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Follow the labeled hole groups for host pins and the separate power and ground rows. Verify continuity on the fitted board before using a rail.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `4e13969d73c5ca0a7a54ca337a2b09efae6a7be94806386674c8ab50bfbf0236`
+
+- **hardware-guide / board**: [Protoshield Kit for Arduino hardware guide](https://wiki.seeedstudio.com/Protoshield_Kit_for_Arduino/) · online
+
+Follow the labeled hole groups for host pins and the separate power and ground rows. Verify continuity on the fitted board before using a rail.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Protoshield_Kit_for_Arduino/)
 
 ## Hardware Overview
 

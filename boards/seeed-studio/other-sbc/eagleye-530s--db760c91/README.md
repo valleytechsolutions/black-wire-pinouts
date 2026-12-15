@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Other SBC
 
-Revision: Not identified
+Revision: Eagleye 530s · verify PCB revision
 
-Coverage: Board labels only; pinout needed
+Coverage: Figure 18 locates the connector next to the ARTIK module. Match the 1/2 end first, then use the adjacent odd and even columns in table 3.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=seeed-studio-other-sbc-eagleye-530s)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Eagleye_530s/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Eagleye_530s/)
 
+- **connector-reference / connector**: [Eagleye 530s · 40-pin expansion header · p. 22](https://files.seeedstudio.com/wiki/Eagleye_530s/res/Eagleye%20530s%20User%20Guide.pdf#page=22) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Figure 18 locates the connector next to the ARTIK module. Match the 1/2 end first, then use the adjacent odd and even columns in table 3.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `26df3641590bc32ca93530e168961389d01985392c15e304a25ca5956319adef`
+
+- **hardware-guide / board**: [Eagleye 530s user guide · expansion port on page 22](https://files.seeedstudio.com/wiki/Eagleye_530s/res/Eagleye%20530s%20User%20Guide.pdf) · online
+
+Figure 18 locates the connector next to the ARTIK module. Match the 1/2 end first, then use the adjacent odd and even columns in table 3.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Eagleye_530s/)
 
 ## Pinout
 

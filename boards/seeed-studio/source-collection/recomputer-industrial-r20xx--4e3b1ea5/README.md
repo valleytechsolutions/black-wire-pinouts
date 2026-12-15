@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reComputer Industrial R20xx · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reComputer Industrial R20xx. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b59a2c2c3e25128d7c)
 
@@ -12,12 +12,41 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/)
 
+- **connector-reference / connector**: [R20xx · serial terminal block](https://files.seeedstudio.com/wiki/reComputer-AI-Industrial/R2000/discord_2.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the two columns of serial terminals to the RS485 and RS232 labels for this enclosure.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `98434a14bf0e5416cf0d8c1818baaa8eb3457b97fd56ab65735efba1e372c61a`
+
+- **connector-reference / connector**: [R20xx · RX1 and TX1 group](https://files.seeedstudio.com/wiki/reComputer-AI-Industrial/R2000/232_introduction_1.png) · online
+
+Read the illustrated group from top to bottom as GND, RX1 and TX1.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `cd3a58393273891c2cdba530579521b4412fbac2c773631fccabe61298852173`
+
+- **connector-reference / connector**: [R20xx · digital inputs and outputs](https://files.seeedstudio.com/wiki/reComputer-AI-Industrial/R2000/DI_DO_1.png) · online
+
+Read outputs on the left and inputs on the right. Both banks run from channel 8 down to channel 1 below their respective ground terminals.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `80c7578b68f4e97a8637ade2f07b6ba8a863d3229b970ebdd9050d198a27b7e4`
+
+- **hardware-guide / board**: [reComputer Industrial R20xx hardware guide](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/) · online
+
+Connector views for reComputer Industrial R20xx. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/)
 
 ## Block Diagram (I-O Board)
 

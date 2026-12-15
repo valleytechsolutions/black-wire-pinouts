@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Expansion
 
-Revision: Not identified
+Revision: Grove Shield for Arduino Nano · verify PCB revision
 
-Coverage: Board labels only; pinout needed
+Coverage: Use the underside view to read the individual Grove contact groups. The order mirrors the component side.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=seeed-studio-expansion-grove-shield-for-arduino-nano)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano/)
 
+- **connector-reference / connector**: [Nano shield · rear Grove contact banks](https://files.seeedstudio.com/wiki/Grove-shield-for-Arduino-Nano/img/Grove-Shoeld-for-Arduino-Nano-back-rr.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the underside view to read the individual Grove contact groups. The order mirrors the component side.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `46e99c66ddfb0b1891833ca05a88bb778a47452bc1dc86b3513ec35ba0b432e6`
+
+- **hardware-guide / board**: [Grove Shield for Arduino Nano hardware guide](https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano/) · online
+
+Use the underside view to read the individual Grove contact groups. The order mirrors the component side.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano/)
 
 ## Pinout (Back)
 

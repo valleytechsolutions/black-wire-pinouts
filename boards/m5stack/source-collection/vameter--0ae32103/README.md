@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: VAMeter · K136 · M5Stack manual 2026-11-27 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the expansion cable is shown. This sheet excludes the measurement terminals. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-e1d2f2e92df36ccd92)
 
@@ -12,14 +12,51 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/VA%20Meter)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/VAMeter)
 
 - **hardware-guide / board**: [VAMeter — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/VAMeter.pdf) · [saved document](../../../../library/media/5119e0dc618f6b11820fdc89a4b651f8549ebd83c8b4de45b2662452aa4a589e.pdf)
 - **schematic / board**: [VAMeter Base Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/518/Sch_VAMeter_base_V1.0.pdf) · [saved document](../../../../library/media/0d7cbecb4d6dc8349bb48200ede42f68ce3840eb7c85f0d75e155e593277d28c.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the expansion cable is shown. This sheet excludes the measurement terminals. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/core/VAMeter)
+
+## PORT.CUSTOM / HY2.0-4P
+
+Grove cable contacts only. Only the expansion cable is shown. This sheet excludes the measurement terminals.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G8 / Yellow | GPIO 8 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G9 / White | GPIO 9 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack K136 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.CUSTOM · cable view
+
+**pinout image** · M5Stack K136 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![VAMeter reference preview](../../../../library/thumbs/6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665.webp)](../../../../library/media/6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665.svg)
+
+[Open original reference](../../../../library/media/6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665.svg) · [Source 2](https://docs.m5stack.com/en/core/VAMeter) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the expansion cable is shown. This sheet excludes the measurement terminals.
+
+Image revision: VAMeter · K136 · M5Stack manual 2026-11-27 · match your PCB revision
+
+SHA-256: `6df71e66cf577c70e71dc5d2183f6bfb8fc258a8f8df848994d1771b97d1f665`
 
 ## Dimensions
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · ESP32-S3
 
-Revision: Not identified
+Revision: CoreS3 · K128 · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Ports B and C require the matching CoreS3 base. Check which base is fitted. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=m5stack-esp32-cores3-esp32-iot)
 
@@ -14,16 +14,83 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/cores3)
+[Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf)
 
 - **schematic / board**: [Base DIN Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/559/SCH_DinBase_V1.1.pdf) · [saved document](../../../../library/media/91298e0fbfb2b73b92f8d53a6f24dd68f543e40adba93f3be1b686b515515af2.pdf)
 - **schematic / board**: [CoreS3 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/490/Sch_M5_CoreS3_v1.0.pdf) · [saved document](../../../../library/media/58a15454eccb11d2668e1a9a3ad85943b9a58b104c5f1ed137b790192ec27c04.pdf)
 - **hardware-guide / board**: [CoreS3 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf) · [saved document](../../../../library/media/a8c62ec1e4ce230898ca44ef3fdeeee6d2870198eaead647dc9f9d44ef4529ac.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Ports B and C require the matching CoreS3 base. Check which base is fitted. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Ports B and C require the matching CoreS3 base. Check which base is fitted.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G2 / Yellow | GPIO 2 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G1 / White | GPIO 1 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K128 manual p. 15. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.B / HY2.0-4P
+
+Grove cable contacts only. Ports B and C require the matching CoreS3 base. Check which base is fitted.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G9 / Yellow | GPIO 9 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G8 / White | GPIO 8 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K128 manual p. 15. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.C / HY2.0-4P
+
+Grove cable contacts only. Ports B and C require the matching CoreS3 base. Check which base is fitted.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G17 / Yellow | GPIO 17 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G18 / White | GPIO 18 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K128 manual p. 15. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
+
+**pinout image** · M5Stack K128 manual p. 15. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![CoreS3 ESP32 IoT reference preview](../../../../library/thumbs/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.webp)](../../../../library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg)
+
+[Open original reference](../../../../library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Ports B and C require the matching CoreS3 base. Check which base is fitted.
+
+Image revision: CoreS3 · K128 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `9f78fb97a3b724b17d56176a9a8b5227aa9297f857c685e939096144fa307bc3`
 
 ## Base DIN Schematics PDF — schematic
 

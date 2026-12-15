@@ -10,14 +10,15 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/)
 
 - **schematic / recorded-source**: [XIAO ESP32-S3 Schematic](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/new-res/202003751_XIAO%20ESP32S3_v1.4_SCH_260226.pdf.pdf) · [saved document](../../../../library/media/15993097cd695d177af352f4664ca91290a99c833f51d122d1165ef222f9923c.pdf)
 - **schematic / recorded-source**: [XIAO ESP32-S3 ExpBoard Schematic](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32S3/res/XIAO_ESP32S3_ExpBoard_v1.0_SCH.pdf) · [saved document](../../../../library/media/8224252d259a7ab09d19748a461970627f8b28029857a224c747e0de25040c0c.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / board**: [XIAO ESP32-S3 series datasheet · standard, Sense and Plus](https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

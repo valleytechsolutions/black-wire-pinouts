@@ -14,8 +14,9 @@ Device category: **Radios & GNSS**
 
 Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/SenseCAP-Vision-AI-Get-Started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/SenseCAP-Vision-AI-Get-Started/)
 
+- **specifications / board**: [SenseCAP A1101 specifications and dimensions](https://files.seeedstudio.com/wiki/SenseCAP-A1101/SenseCAP_A1101_spec.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

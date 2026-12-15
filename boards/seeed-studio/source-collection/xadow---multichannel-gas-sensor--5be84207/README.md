@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_Multichannel_Gas_Sensor/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Multichannel_Gas_Sensor/)
 
+- **schematic / board**: [Xadow - Multichannel Gas Sensor V1.0 schematic](https://files.seeedstudio.com/wiki/Xadow_Multichannel_Gas_Sensor/res/Xadow_-_Multichannel_Gas_Sensor_v1.0_sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

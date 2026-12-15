@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_seeed_iot_button/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_seeed_iot_button/)
 
+- **schematic / board**: [IoT Button C6 V2.0 schematic](https://files.seeedstudio.com/wiki/IoT_Botton_ESPHOME/Seeed%20IoT%20Button-C6%20v2.0_SCH_250721.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

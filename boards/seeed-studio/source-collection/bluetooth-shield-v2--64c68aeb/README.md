@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Bluetooth Shield V2 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: V2 component view. Follow the Arduino header markings and the separate serial selection positions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-11f5675979fe1c1234)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Bluetooth_Shield_V2/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Bluetooth_Shield_V2/)
 
+- **connector-reference / connector**: [Bluetooth Shield V2 · host and serial headers](https://files.seeedstudio.com/wiki/Bluetooth_Shield_V2/img/Bluetooth_Shield_V2.0_K.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+V2 component view. Follow the Arduino header markings and the separate serial selection positions.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0e75e75550ed026d1ee47b8ddd48ae20634c2a1ee8b88a23847acd2a0bd43e8e`
+
+- **hardware-guide / board**: [Bluetooth Shield V2 hardware guide](https://wiki.seeedstudio.com/Bluetooth_Shield_V2/) · online
+
+V2 component view. Follow the Arduino header markings and the separate serial selection positions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Bluetooth_Shield_V2/)
 
 ## Hardware Overview
 

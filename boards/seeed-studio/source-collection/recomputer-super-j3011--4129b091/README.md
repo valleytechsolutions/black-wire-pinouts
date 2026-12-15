@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reComputer Super J3011 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reComputer Super J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-7cf65477191ee9846a)
 
@@ -12,12 +12,33 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/)
 
+- **connector-reference / connector**: [Super J3011 · 40-pin expansion header · p. 34](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_super_user_manual.pdf#page=34) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Figure 8 gives the two-row header positions. See also the assignment table on pages 34 and 35.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8dda6e84e67b4df852eb8926e3488295d28fbbbab9212b8e8139d205a496e6ec`
+
+- **connector-reference / connector**: [Super J3011 · 12-pin J2 controls and UART · p. 43](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_super_user_manual.pdf#page=43) · online
+
+Figure 9 identifies the individual control and UART contacts. Use the signal table beginning on the same page.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8dda6e84e67b4df852eb8926e3488295d28fbbbab9212b8e8139d205a496e6ec`
+
+- **hardware-guide / board**: [reComputer Super user manual · J3011 included](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_super_user_manual.pdf) · online
+
+Connector views for reComputer Super J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/)
 
 ## Hardware Overview
 

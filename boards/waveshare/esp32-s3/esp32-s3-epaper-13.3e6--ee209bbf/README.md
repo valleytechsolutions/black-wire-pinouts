@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: ESP32-S3-ePaper-13.3E6 · ESP32-S3 driver
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Only P1 / P2 on the documented board. The schematic marks the two header footprints NC. Check assembly before connecting. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-epaper-13-3e6)
 
@@ -16,10 +16,69 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-ePaper-13.3E6 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-ePaper-13.3E6/ESP32-S3-ePaper-Driver-Board.pdf) · [saved document](../../../../library/media/4d5962d9b617bcf90653feb2a974bd66241a5bc27c2ee62951c226a7f9cb4f4d.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6/Resources-And-Documents) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only P1 / P2 on the documented board. The schematic marks the two header footprints NC. Check assembly before connecting. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6/Resources-And-Documents)
+
+## P1 · Driver pads · 7 contacts
+
+P1 only. The schematic marks the two header footprints NC. Check assembly before connecting.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VDDUSB / 1 | Supply rail |  |
+| 3V3 / 2 | Supply rail |  |
+| GPIO17 / 3 | I/O line |  |
+| GPIO18 / 4 | I/O line |  |
+| GPIO8 / 5 | I/O line |  |
+| GPIO9 / 6 | I/O line |  |
+| GND / 7 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.svg) · P1 · contact numbers · Waveshare schematic PDF page 1, P1 / P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## P2 · Driver pads · 7 contacts
+
+P2 only. The schematic marks the two header footprints NC. Check assembly before connecting.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply rail |  |
+| U0TXD / 2 | UART transmit |  |
+| U0RXD / 3 | UART receive |  |
+| GPIO42 / 4 | I/O line |  |
+| GPIO41 / 5 | I/O line |  |
+| GPIO40 / 6 | I/O line |  |
+| GND / 7 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.svg) · P2 · contact numbers · Waveshare schematic PDF page 1, P1 / P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## P1 / P2 · Driver pads · 14 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, P1 / P2. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-S3-ePaper-13.3E6 reference preview](../../../../library/thumbs/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.webp)](../../../../library/media/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.svg)
+
+[Open original reference](../../../../library/media/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88.svg) · [Source 2](https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6/Resources-And-Documents) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only P1 / P2 on the documented board. The schematic marks the two header footprints NC. Check assembly before connecting.
+
+Image revision: ESP32-S3-ePaper-13.3E6 · ESP32-S3 driver
+
+SHA-256: `26fc0e84faf6c9c0d970a150f8120851f0820092fad5bbdde57c01ec4df3cd88`
 
 ## GPIO peripheral assignments
 

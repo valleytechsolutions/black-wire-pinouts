@@ -12,8 +12,9 @@ Coverage: Partial pinout collected; full reference still needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wifi_Shield_V1.2/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Wifi_Shield_V1.2/)
 
+- **schematic / board**: [Wifi Shield V1.2 schematic](https://files.seeedstudio.com/wiki/Wifi_shield_v1.2/res/Wifi_Shield_V1.2_schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

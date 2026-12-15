@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Music Shield V2.2 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Component view. The Arduino edge contacts and separate I2S labels refer to the V2.2 assembly.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-2eeb4df5cafb6816af)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Music_Shield_V2.2/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Music_Shield_V2.2/)
 
+- **connector-reference / connector**: [Music Shield V2.2 · Arduino headers and I2S](https://files.seeedstudio.com/wiki/Music_Shield_V2.2/img/Music_shield_frame.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Component view. The Arduino edge contacts and separate I2S labels refer to the V2.2 assembly.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `d4cd44bd56a3fd193f57892eaf8e12dcc0113137603ae094d8a77cb4a37a0cad`
+
+- **schematic / board**: [Music Shield V2.2 schematic](https://files.seeedstudio.com/wiki/Music_Shield_V2.2/res/Music_Shield_v2.2_pdf.pdf) · online
+- **hardware-guide / board**: [Music Shield V2.2 hardware guide](https://wiki.seeedstudio.com/Music_Shield_V2.2/) · online
+
+Component view. The Arduino edge contacts and separate I2S labels refer to the V2.2 assembly.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Music_Shield_V2.2/)
 
 ## Hardware Overview
 

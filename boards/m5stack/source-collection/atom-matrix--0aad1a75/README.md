@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atom-Matrix · C008-B · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-41f8fa131b3051248e)
 
@@ -14,13 +14,50 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/ATOM%20Matrix)
+[Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf)
 
 - **hardware-guide / board**: [Atom-Matrix — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf) · [saved document](../../../../library/media/a0aab04ac5b0dfffef63b2fb4ae35c09b79e5423ae295e133e789a41b5ba88e5.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf)
+
+## PORT.CUSTOM / HY2.0-4P
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G26 / Yellow | GPIO 26 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G32 / White | GPIO 32 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack C008-B manual p. 7. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.CUSTOM · cable view
+
+**pinout image** · M5Stack C008-B manual p. 7. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Atom-Matrix reference preview](../../../../library/thumbs/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.webp)](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
+
+[Open original reference](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Atom-Matrix · C008-B · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41`
 
 ## Dimensions
 

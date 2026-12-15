@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reSpeaker USB 4-Mic Array XVF3000 V3.0 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the J5 and J6 pad banks to the circular array in the manufacturer pin map. Verify the connector layout against your revision before using these labels.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d621c05b7c575ff0d3)
 
@@ -14,12 +14,25 @@ Device category: **Cameras & audio**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/respeaker_mic_array_v3.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/respeaker_mic_array_v3.0/)
 
+- **connector-reference / connector**: [XVF3000 · J5 and J6 pads](https://files.seeedstudio.com/wiki/ReSpeaker_Mic_Array_V2/img/Pin_Map.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the J5 and J6 pad banks to the circular array in the manufacturer pin map. Verify the connector layout against your revision before using these labels.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `1fdf127168dc4104708a2fcfee8ecb772a1039a4414914fb4942775c2ef8279a`
+
+- **hardware-guide / board**: [reSpeaker USB 4-Mic Array XVF3000 V3.0 hardware guide](https://wiki.seeedstudio.com/respeaker_mic_array_v3.0/) · online
+
+Match the J5 and J6 pad banks to the circular array in the manufacturer pin map. Verify the connector layout against your revision before using these labels.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/respeaker_mic_array_v3.0/)
 
 ## Block Diagram
 

@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Bluetooth Shield · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Original shield. Read the digital, analog and power rows from the component side. Match the fitted serial jumper arrangement.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-46065da89493865d31)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Bluetooth_Shield/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Bluetooth_Shield/)
 
+- **connector-reference / connector**: [Bluetooth Shield · host headers](https://files.seeedstudio.com/wiki/Bluetooth-Shield/img/BluetoothInterface.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Original shield. Read the digital, analog and power rows from the component side. Match the fitted serial jumper arrangement.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `eb6a7a4c8e4e781a51c247977d11f55f8ac5c3de5cdd7a6bbcff88def455dab4`
+
+- **schematic / board**: [Bluetooth Shield schematic](https://files.seeedstudio.com/wiki/Bluetooth-Shield/res/BlueTooth%20Shield%20SCH.pdf) · online
+- **hardware-guide / board**: [Bluetooth Shield hardware guide](https://wiki.seeedstudio.com/Bluetooth_Shield/) · online
+
+Original shield. Read the digital, analog and power rows from the component side. Match the fitted serial jumper arrangement.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Bluetooth_Shield/)
 
 ## Hardware Overview
 

@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Lipo_Rider_Pro/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Lipo_Rider_Pro/)
 
+- **schematic / board**: [Lipo Rider Pro V0.9b schematic](https://files.seeedstudio.com/wiki/Lipo_Rider_Pro/res/LiPo_Rider_Pro_v0.9b.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

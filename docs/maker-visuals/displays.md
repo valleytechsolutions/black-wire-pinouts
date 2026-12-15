@@ -10,11 +10,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-9a5a6596f5ff)
 
-[![0.91inch OLED Module / identification photo](../../library/maker-thumbs/e53e9501bd8a903c1d2404cd015077f93a9a365a0a1e8608520930dab6d64e6b.webp)](../../library/maker-media/e53e9501bd8a903c1d2404cd015077f93a9a365a0a1e8608520930dab6d64e6b.jpg)
+[![0.91inch OLED Module / pinout image](../../library/maker-thumbs/3d3381bfcc44144810efcf75d46bcf6f1d9066d670a4db5dbbd1d829e4c1cca2.webp)](../../library/maker-media/3d3381bfcc44144810efcf75d46bcf6f1d9066d670a4db5dbbd1d829e4c1cca2.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 0.95inch RGB OLED (A)
 
@@ -22,11 +22,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-5ac502d2453f)
 
-[![0.95inch RGB OLED (A) / identification photo](../../library/maker-thumbs/03e669f2e4570f47bf067b12a8adad54b66798c6875f445862fb49e3449b54dd.webp)](../../library/maker-media/03e669f2e4570f47bf067b12a8adad54b66798c6875f445862fb49e3449b54dd.jpg)
+[![0.95inch RGB OLED (A) / pinout image](../../library/maker-thumbs/02a86f0936e3c8c4a80f56768bbc45ba7d1eadc2fe4de1bd077414b02eee1e3d.webp)](../../library/maker-media/02a86f0936e3c8c4a80f56768bbc45ba7d1eadc2fe4de1bd077414b02eee1e3d.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, CN1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 0.95inch RGB OLED (B)
 
@@ -34,11 +34,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-ccb8a9d6d370)
 
-[![0.95inch RGB OLED (B) / identification photo](../../library/maker-thumbs/c6f714407d954b5ae0622973715e3a237fc351aaf67b8b2a067d3b43a75dacfc.webp)](../../library/maker-media/c6f714407d954b5ae0622973715e3a237fc351aaf67b8b2a067d3b43a75dacfc.jpg)
+[![0.95inch RGB OLED (B) / pinout image](../../library/maker-thumbs/3f1b59880c3940c054bbd3b6d9311bfe11c6919e0d27ff7630fa9d18f5f52cab.webp)](../../library/maker-media/3f1b59880c3940c054bbd3b6d9311bfe11c6919e0d27ff7630fa9d18f5f52cab.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, CN1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 0.96" mini Color OLED
 
@@ -58,11 +58,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-919a4c1e2397)
 
-[![0.96inch LCD Module / identification photo](../../library/maker-thumbs/492dc4329803d57deab7087424e1ba814bdd116810c78d9686b4833c89b8daf1.webp)](../../library/maker-media/492dc4329803d57deab7087424e1ba814bdd116810c78d9686b4833c89b8daf1.jpg)
+[![0.96inch LCD Module / pinout image](../../library/maker-thumbs/2667bbf75e6655aaaef70d1e3dac378c53d8ed2f16a915704edfb3eb4124c8de.webp)](../../library/maker-media/2667bbf75e6655aaaef70d1e3dac378c53d8ed2f16a915704edfb3eb4124c8de.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 0.96inch OLED (A)
 
@@ -70,11 +70,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-373c12f5f380)
 
-[![0.96inch OLED (A) / identification photo](../../library/maker-thumbs/42aa5622d38141da9129382d984b345ab3ab6ce1161f6954cb6fc7b479bc1630.webp)](../../library/maker-media/42aa5622d38141da9129382d984b345ab3ab6ce1161f6954cb6fc7b479bc1630.jpg)
+[![0.96inch OLED (A) / pinout image](../../library/maker-thumbs/6a12ef66ed6e97ffc541864f25a76c7843e7f64c602531bb0631593f88b6b9fd.webp)](../../library/maker-media/6a12ef66ed6e97ffc541864f25a76c7843e7f64c602531bb0631593f88b6b9fd.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 0.96inch OLED (B)
 
@@ -82,11 +82,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-5275c80a3c4f)
 
-[![0.96inch OLED (B) / identification photo](../../library/maker-thumbs/40d67261884eb473161392d33d97be3751b70a95c9de407a960579627f0e03c6.webp)](../../library/maker-media/40d67261884eb473161392d33d97be3751b70a95c9de407a960579627f0e03c6.jpg)
+[![0.96inch OLED (B) / pinout image](../../library/maker-thumbs/26e1c458826ed4aa46e5419f13d73ab38d4232a93af5286c45a956ef7735f0be.webp)](../../library/maker-media/26e1c458826ed4aa46e5419f13d73ab38d4232a93af5286c45a956ef7735f0be.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.14inch LCD Module
 
@@ -94,11 +94,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-a8bb3247b32e)
 
-[![1.14inch LCD Module / identification photo](../../library/maker-thumbs/ccc71506428f2ccd63d059504242e6645ac0c2eb1691bc996b20d3246daa23bc.webp)](../../library/maker-media/ccc71506428f2ccd63d059504242e6645ac0c2eb1691bc996b20d3246daa23bc.jpg)
+[![1.14inch LCD Module / pinout image](../../library/maker-thumbs/9e2e328f0ccd1879be56b576419fda4a5a702404cde1e730fd8e9e0c773a91ec.webp)](../../library/maker-media/9e2e328f0ccd1879be56b576419fda4a5a702404cde1e730fd8e9e0c773a91ec.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.28inch LCD Module
 
@@ -106,11 +106,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-9926a68263bc)
 
-[![1.28inch LCD Module / identification photo](../../library/maker-thumbs/9f6e82052954325d3173a004316b6033fcfc9cd0082a1f8f41959a540e2e2733.webp)](../../library/maker-media/9f6e82052954325d3173a004316b6033fcfc9cd0082a1f8f41959a540e2e2733.jpg)
+[![1.28inch LCD Module / pinout image](../../library/maker-thumbs/249ca6e57f982438803e07ef1daf40754f045b5bff3a2c1b3bd7893178d4615e.webp)](../../library/maker-media/249ca6e57f982438803e07ef1daf40754f045b5bff3a2c1b3bd7893178d4615e.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.3inch OLED (A)
 
@@ -118,11 +118,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-34cae83a82fb)
 
-[![1.3inch OLED (A) / identification photo](../../library/maker-thumbs/2eccaef725e26093f5c9576a39b13ef87bf9566d8c6f6c9a142693b4f409b795.webp)](../../library/maker-media/2eccaef725e26093f5c9576a39b13ef87bf9566d8c6f6c9a142693b4f409b795.jpg)
+[![1.3inch OLED (A) / pinout image](../../library/maker-thumbs/d5b7db2a71c1e6921101c424bc50d9299b730c81a1ce35ac094905b1a2472c28.webp)](../../library/maker-media/d5b7db2a71c1e6921101c424bc50d9299b730c81a1ce35ac094905b1a2472c28.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.3inch OLED (B)
 
@@ -130,11 +130,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-85832ce2eb1a)
 
-[![1.3inch OLED (B) / identification photo](../../library/maker-thumbs/2eccaef725e26093f5c9576a39b13ef87bf9566d8c6f6c9a142693b4f409b795.webp)](../../library/maker-media/2eccaef725e26093f5c9576a39b13ef87bf9566d8c6f6c9a142693b4f409b795.jpg)
+[![1.3inch OLED (B) / pinout image](../../library/maker-thumbs/577f8cb6d7d817ce3b6e135db59025d6111573a5cac013910038888a6eca763d.webp)](../../library/maker-media/577f8cb6d7d817ce3b6e135db59025d6111573a5cac013910038888a6eca763d.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.3inch OLED Module (C)
 
@@ -142,11 +142,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-cfe7acc968c7)
 
-[![1.3inch OLED Module (C) / identification photo](../../library/maker-thumbs/0483a7ee255e25936a8bcf7de6d502d0ba1d7f6d74f5ebc1de0f6593e6691720.webp)](../../library/maker-media/0483a7ee255e25936a8bcf7de6d502d0ba1d7f6d74f5ebc1de0f6593e6691720.jpg)
+[![1.3inch OLED Module (C) / pinout image](../../library/maker-thumbs/9387ef3b2d1c3919c1ce3ca0e9ff7b9da29d7555633345f2bc474d1ed7dee867.webp)](../../library/maker-media/9387ef3b2d1c3919c1ce3ca0e9ff7b9da29d7555633345f2bc474d1ed7dee867.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.47 inch LCD SPI Display
 
@@ -166,11 +166,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-650eb3657ddc)
 
-[![1.54inch e-Paper Module / identification photo](../../library/maker-thumbs/d7327d8a1d95f5bb777f0c57926dbf17c7970caa9e8e044a68c59428b7f390ca.webp)](../../library/maker-media/d7327d8a1d95f5bb777f0c57926dbf17c7970caa9e8e044a68c59428b7f390ca.jpg)
+[![1.54inch e-Paper Module / pinout image](../../library/maker-thumbs/663fea9da9f67c6d53b2f8f3873f3cfa57ecd9e644d32667f7c67d26b443cf6b.webp)](../../library/maker-media/663fea9da9f67c6d53b2f8f3873f3cfa57ecd9e644d32667f7c67d26b443cf6b.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.54inch e-Paper Module (B)
 
@@ -178,11 +178,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-d0854e2e3aac)
 
-[![1.54inch e-Paper Module (B) / identification photo](../../library/maker-thumbs/4c9fc41ad3bb0e69e02513afbea6fa50671cfdf624a720b244f8bb369d57c529.webp)](../../library/maker-media/4c9fc41ad3bb0e69e02513afbea6fa50671cfdf624a720b244f8bb369d57c529.jpg)
+[![1.54inch e-Paper Module (B) / pinout image](../../library/maker-thumbs/43f67cb58c51de95e83fd0c19fdf0993607f0460ead2a197c07fd0a231089a3a.webp)](../../library/maker-media/43f67cb58c51de95e83fd0c19fdf0993607f0460ead2a197c07fd0a231089a3a.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.54inch e-Paper Module (C)
 
@@ -190,11 +190,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-b620a7fafe92)
 
-[![1.54inch e-Paper Module (C) / identification photo](../../library/maker-thumbs/eb95120040a1fe7c0db876fe62f8ee0d9e847eddfee72ad75e3111b11779a86a.webp)](../../library/maker-media/eb95120040a1fe7c0db876fe62f8ee0d9e847eddfee72ad75e3111b11779a86a.jpg)
+[![1.54inch e-Paper Module (C) / pinout image](../../library/maker-thumbs/e5535ebf01e743eaa59c75e1f0cce96496f447ea429142cfe05e6c4597904887.webp)](../../library/maker-media/e5535ebf01e743eaa59c75e1f0cce96496f447ea429142cfe05e6c4597904887.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.54inch LCD Module
 
@@ -202,11 +202,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-41d89c7fc84c)
 
-[![1.54inch LCD Module / identification photo](../../library/maker-thumbs/3fab650969db21bc0991f7cbd06cb50d3d929f4b107018bfb0d1221c7d315950.webp)](../../library/maker-media/3fab650969db21bc0991f7cbd06cb50d3d929f4b107018bfb0d1221c7d315950.jpg)
+[![1.54inch LCD Module / pinout image](../../library/maker-thumbs/84b3e2b5d309cd54a04ee13b0459e959efd32dd8471b9dbf86096263f8d3869d.webp)](../../library/maker-media/84b3e2b5d309cd54a04ee13b0459e959efd32dd8471b9dbf86096263f8d3869d.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.5inch OLED Module
 
@@ -214,11 +214,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-ace990e37982)
 
-[![1.5inch OLED Module / identification photo](../../library/maker-thumbs/0ce42740879b18e1a01f5bc1d5864f14697502702582b6bb442daa0882149bc3.webp)](../../library/maker-media/0ce42740879b18e1a01f5bc1d5864f14697502702582b6bb442daa0882149bc3.jpg)
+[![1.5inch OLED Module / pinout image](../../library/maker-thumbs/ac5ce28811611134de4eef531e36ed75668488953bf5895058d4fe580ae634b3.webp)](../../library/maker-media/ac5ce28811611134de4eef531e36ed75668488953bf5895058d4fe580ae634b3.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.5inch RGB OLED Module
 
@@ -226,11 +226,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-570622d23479)
 
-[![1.5inch RGB OLED Module / identification photo](../../library/maker-thumbs/8f827c210e2f3b388b66969344181b460a6d9141d06c31074af4c34d6464bf7e.webp)](../../library/maker-media/8f827c210e2f3b388b66969344181b460a6d9141d06c31074af4c34d6464bf7e.png)
+[![1.5inch RGB OLED Module / pinout image](../../library/maker-thumbs/20824c410662e83d453384be7465d5f626bb472f9eeb9ba9513e85fc595d889c.webp)](../../library/maker-media/20824c410662e83d453384be7465d5f626bb472f9eeb9ba9513e85fc595d889c.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.64inch e-Paper Module (G)
 
@@ -238,11 +238,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-215ef83b82ed)
 
-[![1.64inch e-Paper Module (G) / identification photo](../../library/maker-thumbs/d19e9e46a08f948af3eb225a9154caac66f11dbc6c528c1c1bcd559aabc50d09.webp)](../../library/maker-media/d19e9e46a08f948af3eb225a9154caac66f11dbc6c528c1c1bcd559aabc50d09.jpg)
+[![1.64inch e-Paper Module (G) / pinout image](../../library/maker-thumbs/ac483eaa79e296a27b6a928ceb8e295c06403b8edcd1cdc77793588046bc80e4.webp)](../../library/maker-media/ac483eaa79e296a27b6a928ceb8e295c06403b8edcd1cdc77793588046bc80e4.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 1.69 inch LCD SPI Display
 
@@ -274,11 +274,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-1108cb7746dd)
 
-[![10.3inch e-Paper HAT / identification photo](../../library/maker-thumbs/4ad5295f6d603cc3fe8d5dedf732e15a8e433e57927fec495095204ef9f0d6ad.webp)](../../library/maker-media/4ad5295f6d603cc3fe8d5dedf732e15a8e433e57927fec495095204ef9f0d6ad.jpg)
+[![10.3inch e-Paper HAT / pinout image](../../library/maker-thumbs/115a6132e0f3c5f7e07e3228a13b008a4c26f9bc68090c115553363d5245ef12.webp)](../../library/maker-media/115a6132e0f3c5f7e07e3228a13b008a4c26f9bc68090c115553363d5245ef12.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 10.3inch e-Paper HAT (D)
 
@@ -286,11 +286,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-550c10c9a80a)
 
-[![10.3inch e-Paper HAT (D) / identification photo](../../library/maker-thumbs/a98ec3d80226cc0f483a16767a04a2913430b36a21ecc98462602f7c4645d5c2.webp)](../../library/maker-media/a98ec3d80226cc0f483a16767a04a2913430b36a21ecc98462602f7c4645d5c2.jpg)
+[![10.3inch e-Paper HAT (D) / pinout image](../../library/maker-thumbs/fb288a5f9138235282c4ea31f162351fd9106ae5abdd7ef07ca6b9c77e6e2869.webp)](../../library/maker-media/fb288a5f9138235282c4ea31f162351fd9106ae5abdd7ef07ca6b9c77e6e2869.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 12.48inch e-Paper Module
 
@@ -298,11 +298,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-24322c40a629)
 
-[![12.48inch e-Paper Module / identification photo](../../library/maker-thumbs/6a190d250e145fd5e5fcee25577a45f1f480f2f67a75cd1caf9ca35268c84beb.webp)](../../library/maker-media/6a190d250e145fd5e5fcee25577a45f1f480f2f67a75cd1caf9ca35268c84beb.jpg)
+[![12.48inch e-Paper Module / pinout image](../../library/maker-thumbs/137dc3a401dedf7970e6961bd719b5970989a50c00853a2f8e220b897b1fa1f7.webp)](../../library/maker-media/137dc3a401dedf7970e6961bd719b5970989a50c00853a2f8e220b897b1fa1f7.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P3. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 12.48inch e-Paper Module (B)
 
@@ -310,11 +310,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-7f5c496e7ca7)
 
-[![12.48inch e-Paper Module (B) / identification photo](../../library/maker-thumbs/fdb0a9cedc8b0b71a4ccac62bd3e5114df1cf339a5bd65f084bfe81e953644dc.webp)](../../library/maker-media/fdb0a9cedc8b0b71a4ccac62bd3e5114df1cf339a5bd65f084bfe81e953644dc.jpg)
+[![12.48inch e-Paper Module (B) / pinout image](../../library/maker-thumbs/b6436079efe7b8ba268f7ebaa9f5ce57f26b965e222bd32d42df7c01b00d261f.webp)](../../library/maker-media/b6436079efe7b8ba268f7ebaa9f5ce57f26b965e222bd32d42df7c01b00d261f.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P3. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 13.3inch e-Paper HAT
 
@@ -322,11 +322,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-0a7b41d142f9)
 
-[![13.3inch e-Paper HAT / identification photo](../../library/maker-thumbs/06b86eb19c89a9fc976afff59d7199a9d7e1016754fc533096c17721541815ac.webp)](../../library/maker-media/06b86eb19c89a9fc976afff59d7199a9d7e1016754fc533096c17721541815ac.png)
+[![13.3inch e-Paper HAT / pinout image](../../library/maker-thumbs/75d4dbe5c64a2f34e73a3694fc87bd6a166a7c73a2d79c1f803bee7032054aae.webp)](../../library/maker-media/75d4dbe5c64a2f34e73a3694fc87bd6a166a7c73a2d79c1f803bee7032054aae.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 13.3inch e-Paper HAT (K)
 
@@ -334,11 +334,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-2321eac99561)
 
-[![13.3inch e-Paper HAT (K) / identification photo](../../library/maker-thumbs/56dde248a7ce5765a0f5843aedca6d397a3d8c2a357d6fbccdef6e7d8a05c1b3.webp)](../../library/maker-media/56dde248a7ce5765a0f5843aedca6d397a3d8c2a357d6fbccdef6e7d8a05c1b3.jpg)
+[![13.3inch e-Paper HAT (K) / pinout image](../../library/maker-thumbs/98206909f4306b1dc67e6b33ff7823c9eef8f266a7ed642616849606af4c4cba.webp)](../../library/maker-media/98206909f4306b1dc67e6b33ff7823c9eef8f266a7ed642616849606af4c4cba.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.13inch e-Paper Cloud Module
 
@@ -346,11 +346,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-d97e93508b6f)
 
-[![2.13inch e-Paper Cloud Module / identification photo](../../library/maker-thumbs/648062f5132fabca8d534c714e08a712e250d6556243b6fcbad991e6b32d9b61.webp)](../../library/maker-media/648062f5132fabca8d534c714e08a712e250d6556243b6fcbad991e6b32d9b61.jpg)
+[![2.13inch e-Paper Cloud Module / pinout image](../../library/maker-thumbs/9bbf77017e671994517c5e087538be033c998498655a6d0ec71167443d91d346.webp)](../../library/maker-media/9bbf77017e671994517c5e087538be033c998498655a6d0ec71167443d91d346.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2 / P3. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.13inch e-Paper HAT
 
@@ -358,11 +358,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-bd07805881af)
 
-[![2.13inch e-Paper HAT / identification photo](../../library/maker-thumbs/75877ef6c9e13eedeebbf2bc6125125faec26bb1c2f5df04bbc9422092b5a908.webp)](../../library/maker-media/75877ef6c9e13eedeebbf2bc6125125faec26bb1c2f5df04bbc9422092b5a908.jpg)
+[![2.13inch e-Paper HAT / pinout image](../../library/maker-thumbs/c91e6169d329af136d4ae4cd9d216f663c76779a8cb1b4c79e1961e4a518166c.webp)](../../library/maker-media/c91e6169d329af136d4ae4cd9d216f663c76779a8cb1b4c79e1961e4a518166c.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P3. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.13inch e-Paper HAT (B)
 
@@ -370,11 +370,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-3345ab94c78d)
 
-[![2.13inch e-Paper HAT (B) / source reference](../../library/maker-thumbs/e4d87d1436ddb7740d555c9437fb565b61752dac5d069a93956d8068c374918f.webp)](../../library/maker-media/e4d87d1436ddb7740d555c9437fb565b61752dac5d069a93956d8068c374918f.jpg)
+[![2.13inch e-Paper HAT (B) / pinout image](../../library/maker-thumbs/4cb596909e50f05a734be79bea4a365db221884a55b567d534a4a19d2e333fe8.webp)](../../library/maker-media/4cb596909e50f05a734be79bea4a365db221884a55b567d534a4a19d2e333fe8.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P3. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.13inch e-Paper HAT (C)
 
@@ -394,11 +394,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-16f7dc0a1d9b)
 
-[![2.13inch e-Paper HAT (D) / source reference](../../library/maker-thumbs/9e5523cdba3bdeac8fa04b33119d6de8e89dbcac4b916fcec2fad1ac5909cea1.webp)](../../library/maker-media/9e5523cdba3bdeac8fa04b33119d6de8e89dbcac4b916fcec2fad1ac5909cea1.jpg)
+[![2.13inch e-Paper HAT (D) / pinout image](../../library/maker-thumbs/ff611b89fd55d5b52dbe77178f47e7833877e5ed0359dc8bc0a204b045ca696c.webp)](../../library/maker-media/ff611b89fd55d5b52dbe77178f47e7833877e5ed0359dc8bc0a204b045ca696c.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.13inch Touch e-Paper HAT
 
@@ -430,11 +430,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-2442ca9ad5a2)
 
-[![2.23inch OLED HAT / identification photo](../../library/maker-thumbs/c270dd0f7dd158c979b17a0c935cad7fb96bef7bd36b32beafe93f7855510b50.webp)](../../library/maker-media/c270dd0f7dd158c979b17a0c935cad7fb96bef7bd36b32beafe93f7855510b50.jpg)
+[![2.23inch OLED HAT / pinout image](../../library/maker-thumbs/d7a54956e08ed154f298cf318d05a918389ee3bd904b63656be77288a23d9e5e.webp)](../../library/maker-media/d7a54956e08ed154f298cf318d05a918389ee3bd904b63656be77288a23d9e5e.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H7. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.4inch LCD Module
 
@@ -442,11 +442,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-ab108237da08)
 
-[![2.4inch LCD Module / identification photo](../../library/maker-thumbs/05e3f2b0c22625cee51c6534666a7dd9a71493321e8e653347ebcb4ba72216dc.webp)](../../library/maker-media/05e3f2b0c22625cee51c6534666a7dd9a71493321e8e653347ebcb4ba72216dc.jpg)
+[![2.4inch LCD Module / pinout image](../../library/maker-thumbs/4dbcfd4b1c1fdf5ee651e8ea53de24e5251d01f579d9eaa4fed6e38117cbc149.webp)](../../library/maker-media/4dbcfd4b1c1fdf5ee651e8ea53de24e5251d01f579d9eaa4fed6e38117cbc149.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.66inch e-Paper Module
 
@@ -454,11 +454,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-6773e8d3e990)
 
-[![2.66inch e-Paper Module / identification photo](../../library/maker-thumbs/5afbcc8942ef231202ede13ebb926c3aeeb06e62fd4e6063e732d48e69376f68.webp)](../../library/maker-media/5afbcc8942ef231202ede13ebb926c3aeeb06e62fd4e6063e732d48e69376f68.jpg)
+[![2.66inch e-Paper Module / pinout image](../../library/maker-thumbs/c5555ce7bc813126322ad1133498831d27735533fc4371ad26beab71601a3e4d.webp)](../../library/maker-media/c5555ce7bc813126322ad1133498831d27735533fc4371ad26beab71601a3e4d.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.66inch e-Paper Module (B)
 
@@ -466,11 +466,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-8039850471d4)
 
-[![2.66inch e-Paper Module (B) / identification photo](../../library/maker-thumbs/7a9a71b6229744e2fe489fd7d255b2dbf67bb95b6f8e09f1795d330ba81e8637.webp)](../../library/maker-media/7a9a71b6229744e2fe489fd7d255b2dbf67bb95b6f8e09f1795d330ba81e8637.jpg)
+[![2.66inch e-Paper Module (B) / pinout image](../../library/maker-thumbs/be4c5475134a4f6ae9d40fbcf842e550976679e9c6c73428b20c69005caff278.webp)](../../library/maker-media/be4c5475134a4f6ae9d40fbcf842e550976679e9c6c73428b20c69005caff278.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.7inch e-Paper HAT
 
@@ -478,11 +478,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-4471a6117c04)
 
-[![2.7inch e-Paper HAT / source reference](../../library/maker-thumbs/327dceb10e2614a492823303a4668c32ee9b5303dd6d927eb6a5c710b042d6bd.webp)](../../library/maker-media/327dceb10e2614a492823303a4668c32ee9b5303dd6d927eb6a5c710b042d6bd.jpg)
+[![2.7inch e-Paper HAT / pinout image](../../library/maker-thumbs/8c0b775a5ddf8cf80b63c840801bf27c41b973e36e49005d2deeb18a638565e0.webp)](../../library/maker-media/8c0b775a5ddf8cf80b63c840801bf27c41b973e36e49005d2deeb18a638565e0.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.7inch e-Paper HAT (B)
 
@@ -490,11 +490,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-7bf8c5902568)
 
-[![2.7inch e-Paper HAT (B) / identification photo](../../library/maker-thumbs/6e2faf3e347a517de7332f32ff4e69a47740757bd219bb3519a87292f3e3e525.webp)](../../library/maker-media/6e2faf3e347a517de7332f32ff4e69a47740757bd219bb3519a87292f3e3e525.jpg)
+[![2.7inch e-Paper HAT (B) / pinout image](../../library/maker-thumbs/793745fd38283367a3c9e258722310c2a71a8c7f47fbb4efefdb83a82c990592.webp)](../../library/maker-media/793745fd38283367a3c9e258722310c2a71a8c7f47fbb4efefdb83a82c990592.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.8inch Resistive Touch LCD
 
@@ -502,11 +502,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-91a5be63d277)
 
-[![2.8inch Resistive Touch LCD / identification photo](../../library/maker-thumbs/903535f12a380ae17ad4c8d00a04c495f771bba1f6128b0a767b93fe22f0d888.webp)](../../library/maker-media/903535f12a380ae17ad4c8d00a04c495f771bba1f6128b0a767b93fe22f0d888.jpg)
+[![2.8inch Resistive Touch LCD / pinout image](../../library/maker-thumbs/e92f8524cec49997c43677a03d6eb7e96eafb22902b6c733f97f9a754b717c36.webp)](../../library/maker-media/e92f8524cec49997c43677a03d6eb7e96eafb22902b6c733f97f9a754b717c36.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.9inch e-Paper HAT (D)
 
@@ -514,11 +514,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-95878eb54795)
 
-[![2.9inch e-Paper HAT (D) / source reference](../../library/maker-thumbs/57618cb47a598a6f5ad6b628a070ab2052a1ec50893b21f91d5333f5193ea701.webp)](../../library/maker-media/57618cb47a598a6f5ad6b628a070ab2052a1ec50893b21f91d5333f5193ea701.jpg)
+[![2.9inch e-Paper HAT (D) / pinout image](../../library/maker-thumbs/5f0e2c84d84f9d36dd3c611d6608d8c897a088a09e70d580964321a3cb6e4d68.webp)](../../library/maker-media/5f0e2c84d84f9d36dd3c611d6608d8c897a088a09e70d580964321a3cb6e4d68.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.9inch e-Paper Module
 
@@ -526,11 +526,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-d69b009b4393)
 
-[![2.9inch e-Paper Module / identification photo](../../library/maker-thumbs/17397c20c7a5ccfc1b2f0a61a8337f72c29dbe568c7658ef75fb1bf8584b25ef.webp)](../../library/maker-media/17397c20c7a5ccfc1b2f0a61a8337f72c29dbe568c7658ef75fb1bf8584b25ef.jpg)
+[![2.9inch e-Paper Module / pinout image](../../library/maker-thumbs/d40a93f3743985bd5075c6435fd7db1369233fba4a58749b3c1fc0c5f70d53b1.webp)](../../library/maker-media/d40a93f3743985bd5075c6435fd7db1369233fba4a58749b3c1fc0c5f70d53b1.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.9inch e-Paper Module (B)
 
@@ -538,11 +538,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-ad87a11a3c9b)
 
-[![2.9inch e-Paper Module (B) / identification photo](../../library/maker-thumbs/154f7b1f499c0e27728bc78578b4293caba37ddac50c14b80d963dd20e6748e4.webp)](../../library/maker-media/154f7b1f499c0e27728bc78578b4293caba37ddac50c14b80d963dd20e6748e4.jpg)
+[![2.9inch e-Paper Module (B) / pinout image](../../library/maker-thumbs/ea0c135d8592789c43aba2b49f6943bb31384fdd6b47b69e6723e1aaaf49fce1.webp)](../../library/maker-media/ea0c135d8592789c43aba2b49f6943bb31384fdd6b47b69e6723e1aaaf49fce1.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2.9inch e-Paper Module (C)
 
@@ -562,11 +562,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-faad3351cbb4)
 
-[![2.9inch Touch e-Paper HAT / identification photo](../../library/maker-thumbs/e4ece0e0e34bcaa4cbb4dd1fdd2afe7a10041cf0750cc3f9f574277350d17322.webp)](../../library/maker-media/e4ece0e0e34bcaa4cbb4dd1fdd2afe7a10041cf0750cc3f9f574277350d17322.jpg)
+[![2.9inch Touch e-Paper HAT / pinout image](../../library/maker-thumbs/7629369fda58c97b4c3cd1e0fcd095a5ccc862dd1adf8ecd241d2b26633916d8.webp)](../../library/maker-media/7629369fda58c97b4c3cd1e0fcd095a5ccc862dd1adf8ecd241d2b26633916d8.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 2inch LCD Module
 
@@ -574,11 +574,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-1cd781a89574)
 
-[![2inch LCD Module / identification photo](../../library/maker-thumbs/63c38455cf8c93758ca7a0568ee2e724ec1ef5035e9c5366bbbe7d6ab9daf692.webp)](../../library/maker-media/63c38455cf8c93758ca7a0568ee2e724ec1ef5035e9c5366bbbe7d6ab9daf692.jpg)
+[![2inch LCD Module / pinout image](../../library/maker-thumbs/265cc21ec22a2006f87d7055b106ba2f4e1ea028fd7f494d2600d03a719c94bb.webp)](../../library/maker-media/265cc21ec22a2006f87d7055b106ba2f4e1ea028fd7f494d2600d03a719c94bb.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, J2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 3.52inch e-Paper HAT
 
@@ -586,11 +586,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-e2262dadb5e8)
 
-[![3.52inch e-Paper HAT / identification photo](../../library/maker-thumbs/3982e4b1ab8ba28bfe1ac6ff3dafc29bece53627eef23e93b51d86bd95341a0e.webp)](../../library/maker-media/3982e4b1ab8ba28bfe1ac6ff3dafc29bece53627eef23e93b51d86bd95341a0e.jpg)
+[![3.52inch e-Paper HAT / pinout image](../../library/maker-thumbs/1159dd28ef9f49e36aa0ead3f46c928509ce367211893d4565bbf52ecc1b082e.webp)](../../library/maker-media/1159dd28ef9f49e36aa0ead3f46c928509ce367211893d4565bbf52ecc1b082e.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 3.7inch e-Paper HAT
 
@@ -598,11 +598,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-f052759af7bf)
 
-[![3.7inch e-Paper HAT / source reference](../../library/maker-thumbs/1853ffc6702cb80360b6d4559993d4c678f46882780f9b59dd4772e8355ed868.webp)](../../library/maker-media/1853ffc6702cb80360b6d4559993d4c678f46882780f9b59dd4772e8355ed868.jpg)
+[![3.7inch e-Paper HAT / pinout image](../../library/maker-thumbs/3bb89cc5ff2016283b8c5d448afa27039c5d40848df8ba944651315c8bce7896.webp)](../../library/maker-media/3bb89cc5ff2016283b8c5d448afa27039c5d40848df8ba944651315c8bce7896.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, H1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 3inch e-Paper Module (G)
 
@@ -610,11 +610,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-6861e5e11fc6)
 
-[![3inch e-Paper Module (G) / identification photo](../../library/maker-thumbs/c0bd60980038fce23840f4cbf1df293e9268364c5d8245a0db6edf7f79c48ec8.webp)](../../library/maker-media/c0bd60980038fce23840f4cbf1df293e9268364c5d8245a0db6edf7f79c48ec8.jpg)
+[![3inch e-Paper Module (G) / pinout image](../../library/maker-thumbs/86534a29907e132ea198c2e7dbdfdcd42d21d0596369406a869c624b8dfdaea8.webp)](../../library/maker-media/86534a29907e132ea198c2e7dbdfdcd42d21d0596369406a869c624b8dfdaea8.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 4.01inch e-Paper HAT (F)
 
@@ -622,11 +622,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-95f16767c5b0)
 
-[![4.01inch e-Paper HAT (F) / source reference](../../library/maker-thumbs/9bb8ddcae9e48ce1eeb64a394fdbd153f26d06fd48b4f0fd8b9b0b8fa263d752.webp)](../../library/maker-media/9bb8ddcae9e48ce1eeb64a394fdbd153f26d06fd48b4f0fd8b9b0b8fa263d752.jpg)
+[![4.01inch e-Paper HAT (F) / pinout image](../../library/maker-thumbs/fe941360507c2f0cc6aa1db2faea8e39c3c968f5831370c7490752b0a9c5cd93.webp)](../../library/maker-media/fe941360507c2f0cc6aa1db2faea8e39c3c968f5831370c7490752b0a9c5cd93.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 4.01inch e-Paper Module (F)
 
@@ -658,11 +658,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-7ad311da1c26)
 
-[![4.2inch e-Paper Module / source reference](../../library/maker-thumbs/259a959d1589d6acbf5e767dd1bb74c17e481a43038e3fc6ce02499796ff267c.webp)](../../library/maker-media/259a959d1589d6acbf5e767dd1bb74c17e481a43038e3fc6ce02499796ff267c.jpg)
+[![4.2inch e-Paper Module / pinout image](../../library/maker-thumbs/e8c975ef4d9c18ab8f2ea0e221028988792cb28c436f8d45ccbda3861c9ea29b.webp)](../../library/maker-media/e8c975ef4d9c18ab8f2ea0e221028988792cb28c436f8d45ccbda3861c9ea29b.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 4.2inch e-Paper Module (B)
 
@@ -670,11 +670,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-1ce8fb9f0b76)
 
-[![4.2inch e-Paper Module (B) / identification photo](../../library/maker-thumbs/fc7b6ab3a0683d5f8b851eceaa5ecd00cc8030a07281451876a6c2cbbe7ea612.webp)](../../library/maker-media/fc7b6ab3a0683d5f8b851eceaa5ecd00cc8030a07281451876a6c2cbbe7ea612.jpg)
+[![4.2inch e-Paper Module (B) / pinout image](../../library/maker-thumbs/a78e7502af323a73b66ababa1987de0415d20088b707b7642567b9da14e8c298.webp)](../../library/maker-media/a78e7502af323a73b66ababa1987de0415d20088b707b7642567b9da14e8c298.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 4.2inch e-Paper Module (C)
 
@@ -682,11 +682,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-4b51a4011fe6)
 
-[![4.2inch e-Paper Module (C) / source reference](../../library/maker-thumbs/db2ee1383cc89b6baceefeef458a57e633b89d0d2e666759d503fc38265d37e2.webp)](../../library/maker-media/db2ee1383cc89b6baceefeef458a57e633b89d0d2e666759d503fc38265d37e2.jpg)
+[![4.2inch e-Paper Module (C) / pinout image](../../library/maker-thumbs/a8b5355cb143108091d1ab551bafeb62b391bc3eb77e08e09dbdb604db2c15b6.webp)](../../library/maker-media/a8b5355cb143108091d1ab551bafeb62b391bc3eb77e08e09dbdb604db2c15b6.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 4.3inch e-Paper UART Module
 
@@ -706,11 +706,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-dda30e9fd090)
 
-[![5.65inch e-Paper Module (F) / identification photo](../../library/maker-thumbs/606c74aabaa671c7d1cd8863208342d4a1438853fafe04b5fc977542a11ed732.webp)](../../library/maker-media/606c74aabaa671c7d1cd8863208342d4a1438853fafe04b5fc977542a11ed732.jpg)
+[![5.65inch e-Paper Module (F) / pinout image](../../library/maker-thumbs/33907136dbd8ffa9f384ada55fea0e1e56cc3c576574d3ed9522c55ecc32238d.webp)](../../library/maker-media/33907136dbd8ffa9f384ada55fea0e1e56cc3c576574d3ed9522c55ecc32238d.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 5.83inch e-Paper HAT
 
@@ -718,11 +718,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-84506f22447b)
 
-[![5.83inch e-Paper HAT / identification photo](../../library/maker-thumbs/e4e62e48f93310cbc438710febaa36945289f86f109564c4f77aab8185c86e7a.webp)](../../library/maker-media/e4e62e48f93310cbc438710febaa36945289f86f109564c4f77aab8185c86e7a.jpg)
+[![5.83inch e-Paper HAT / pinout image](../../library/maker-thumbs/242b4c4a0e03647bba2fb002bbd6d6e0a77bcbf2731a723042ddaf4db0a961ae.webp)](../../library/maker-media/242b4c4a0e03647bba2fb002bbd6d6e0a77bcbf2731a723042ddaf4db0a961ae.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 5.83inch e-Paper HAT (B)
 
@@ -730,11 +730,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-6a6c3a42824b)
 
-[![5.83inch e-Paper HAT (B) / identification photo](../../library/maker-thumbs/47739bbfd78ebfcdb8c5c41799ead632e91c82fda5a99a321427d6effaa97fb8.webp)](../../library/maker-media/47739bbfd78ebfcdb8c5c41799ead632e91c82fda5a99a321427d6effaa97fb8.jpg)
+[![5.83inch e-Paper HAT (B) / pinout image](../../library/maker-thumbs/2950a42ba857e675bfefbe0ea920ca3ef6bd90d6178e4b2fa9133b45203ab86f.webp)](../../library/maker-media/2950a42ba857e675bfefbe0ea920ca3ef6bd90d6178e4b2fa9133b45203ab86f.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 5.83inch e-Paper HAT (C)
 
@@ -754,11 +754,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-476460b2cfcd)
 
-[![6inch e-Paper HAT / identification photo](../../library/maker-thumbs/685fbfd8138605427c91285301550910e7e6ee3ce42aa9491048af64beadd898.webp)](../../library/maker-media/685fbfd8138605427c91285301550910e7e6ee3ce42aa9491048af64beadd898.jpg)
+[![6inch e-Paper HAT / pinout image](../../library/maker-thumbs/7c30fcd4acecafc338de362a88c1e7e189bae35b658037c94c1ea582fb69bef8.webp)](../../library/maker-media/7c30fcd4acecafc338de362a88c1e7e189bae35b658037c94c1ea582fb69bef8.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 6inch HD e-Paper HAT
 
@@ -766,11 +766,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-227ca87dad49)
 
-[![6inch HD e-Paper HAT / identification photo](../../library/maker-thumbs/4ada97b0cbd92ebf703e2c55cc44f8fce341c8d731970b69855c5f2fbd582efa.webp)](../../library/maker-media/4ada97b0cbd92ebf703e2c55cc44f8fce341c8d731970b69855c5f2fbd582efa.jpg)
+[![6inch HD e-Paper HAT / pinout image](../../library/maker-thumbs/3a2275fef2c07a755f3afb4c97c118240a54c4ac7bec4b806ba59dbb43afc79a.webp)](../../library/maker-media/3a2275fef2c07a755f3afb4c97c118240a54c4ac7bec4b806ba59dbb43afc79a.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.3inch e-Paper HAT (G)
 
@@ -778,11 +778,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-c1e1bc056690)
 
-[![7.3inch e-Paper HAT (G) / identification photo](../../library/maker-thumbs/d3fa85070c46edb029516e277caf53d1ef3c068ccff51acaa6415a6eb63588c6.webp)](../../library/maker-media/d3fa85070c46edb029516e277caf53d1ef3c068ccff51acaa6415a6eb63588c6.jpg)
+[![7.3inch e-Paper HAT (G) / pinout image](../../library/maker-thumbs/07ed9b3a977fa066ba306f21868b362eed138152c146ae003a2a86851493cad5.webp)](../../library/maker-media/07ed9b3a977fa066ba306f21868b362eed138152c146ae003a2a86851493cad5.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.5inch e-Paper (G)
 
@@ -802,11 +802,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-e35cd3f2ab4a)
 
-[![7.5inch e-Paper HAT / identification photo](../../library/maker-thumbs/a7e3536570341dc3886912d51b3c83e6a6c5f45516ddf9f623c883059a14f038.webp)](../../library/maker-media/a7e3536570341dc3886912d51b3c83e6a6c5f45516ddf9f623c883059a14f038.jpg)
+[![7.5inch e-Paper HAT / pinout image](../../library/maker-thumbs/b4612e2b65f068dd9be39997b4c9154b42b4f411e3703ad815a452bac60a4e3b.webp)](../../library/maker-media/b4612e2b65f068dd9be39997b4c9154b42b4f411e3703ad815a452bac60a4e3b.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.5inch e-Paper HAT (B)
 
@@ -814,11 +814,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-b98c577cb381)
 
-[![7.5inch e-Paper HAT (B) / source reference](../../library/maker-thumbs/d9351070e6625a3bb74bea8260214cde1c19f3376821d4ac423b44c3f3298feb.webp)](../../library/maker-media/d9351070e6625a3bb74bea8260214cde1c19f3376821d4ac423b44c3f3298feb.jpg)
+[![7.5inch e-Paper HAT (B) / pinout image](../../library/maker-thumbs/d17bd6cd883bc07d1a3fad3d9e18231af692e1bcc31bfea2e514975cb714de99.webp)](../../library/maker-media/d17bd6cd883bc07d1a3fad3d9e18231af692e1bcc31bfea2e514975cb714de99.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.5inch e-Paper HAT (C)
 
@@ -826,11 +826,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-cd213f214956)
 
-[![7.5inch e-Paper HAT (C) / identification photo](../../library/maker-thumbs/8112865563c50ed8c6d43da48a541cf8edb613f9096b8a46e0d36d9df273051c.webp)](../../library/maker-media/8112865563c50ed8c6d43da48a541cf8edb613f9096b8a46e0d36d9df273051c.jpg)
+[![7.5inch e-Paper HAT (C) / pinout image](../../library/maker-thumbs/fa8192f0de8b83e63ccb1110ef7bb0fb42c2969988573647c7430408c549f7e0.webp)](../../library/maker-media/fa8192f0de8b83e63ccb1110ef7bb0fb42c2969988573647c7430408c549f7e0.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.5inch HD e-Paper HAT
 
@@ -838,11 +838,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-79b43c26938d)
 
-[![7.5inch HD e-Paper HAT / identification photo](../../library/maker-thumbs/e5a7dff497ff7b1b4194435c6dee4c941140fae39447e748e17d2e8abcd79b3b.webp)](../../library/maker-media/e5a7dff497ff7b1b4194435c6dee4c941140fae39447e748e17d2e8abcd79b3b.jpg)
+[![7.5inch HD e-Paper HAT / pinout image](../../library/maker-thumbs/69a7443e955426403a10e379c078669cbfae7e667b538877c89e63ccf7e73464.webp)](../../library/maker-media/69a7443e955426403a10e379c078669cbfae7e667b538877c89e63ccf7e73464.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.5inch HD e-Paper HAT (B)
 
@@ -850,11 +850,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-b350e0bcb5a6)
 
-[![7.5inch HD e-Paper HAT (B) / identification photo](../../library/maker-thumbs/dc2ca620c9b4f5b33d0405c157deaa391e1dd79e40c47ae1a6035b4a6bfcd611.webp)](../../library/maker-media/dc2ca620c9b4f5b33d0405c157deaa391e1dd79e40c47ae1a6035b4a6bfcd611.jpg)
+[![7.5inch HD e-Paper HAT (B) / pinout image](../../library/maker-thumbs/f82c531d0744520ee875888c789b667ffaa88efa53cf34f0fd42ef1c8ce2429e.webp)](../../library/maker-media/f82c531d0744520ee875888c789b667ffaa88efa53cf34f0fd42ef1c8ce2429e.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, P2. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 7.8inch e-Paper HAT
 
@@ -862,11 +862,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-57eb73e46ab7)
 
-[![7.8inch e-Paper HAT / identification photo](../../library/maker-thumbs/d1d3543c00e252224b645aa61c9e888cfb6c566ec71c3ae62b75dd1592d80078.webp)](../../library/maker-media/d1d3543c00e252224b645aa61c9e888cfb6c566ec71c3ae62b75dd1592d80078.jpg)
+[![7.8inch e-Paper HAT / pinout image](../../library/maker-thumbs/41b377e1ddb07b3f5c94ed9f7e2bcd2b3258481796b00297635de5c3fbfc64ad.webp)](../../library/maker-media/41b377e1ddb07b3f5c94ed9f7e2bcd2b3258481796b00297635de5c3fbfc64ad.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## 9.7inch e-Paper HAT
 
@@ -874,11 +874,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-1323e6016990)
 
-[![9.7inch e-Paper HAT / identification photo](../../library/maker-thumbs/b7807ccc17ec558846712d51c1483f54a472a5d987141b8fcf9d85444c715ff0.webp)](../../library/maker-media/b7807ccc17ec558846712d51c1483f54a472a5d987141b8fcf9d85444c715ff0.jpg)
+[![9.7inch e-Paper HAT / pinout image](../../library/maker-thumbs/6b2617e5bfd4e41bb11851de7485d484c9e98aacece832b4e5be30b8ac7f92cb.webp)](../../library/maker-media/6b2617e5bfd4e41bb11851de7485d484c9e98aacece832b4e5be30b8ac7f92cb.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Waveshare schematic PDF page 1, SPI1. Contact numbers and signals reviewed December 15, 2026. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.
 
 ## Adafruit 1.27" and 1.5" Color OLED Breakout Board
 
@@ -1558,11 +1558,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-ee98e1a23278e9d676)
 
-[![Unit OLED / source reference](../../library/thumbs/9726f63756b63a6330cccbdb1628e3eaac8ccd97a9735790d2e9dec407642eff.webp)](../../library/media/9726f63756b63a6330cccbdb1628e3eaac8ccd97a9735790d2e9dec407642eff.jpg)
+[![Unit OLED / pinout image](../../library/maker-thumbs/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.webp)](../../library/maker-media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U119 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## WTP4C5MP07S
 

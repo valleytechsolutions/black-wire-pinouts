@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Grove - Protoshield · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: J1 is at the left. Follow S0, S1 and the marked supply contacts to the associated hole groups.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-9c816d9f975c7f0db0)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Grove-Protoshield/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Grove-Protoshield/)
 
+- **connector-reference / connector**: [Grove Protoshield · J1 and distribution rows](https://files.seeedstudio.com/wiki/Grove-Protoshield/img/Grove-Protoshield_Interface_1.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+J1 is at the left. Follow S0, S1 and the marked supply contacts to the associated hole groups.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `6bbcb97115191d56dee4eac947c04a900e723793db26fbecea968bc5e607b59e`
+
+- **hardware-guide / board**: [Grove - Protoshield hardware guide](https://wiki.seeedstudio.com/Grove-Protoshield/) · online
+
+J1 is at the left. Follow S0, S1 and the marked supply contacts to the associated hole groups.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Grove-Protoshield/)
 
 ## Protoshield - Interfaces
 

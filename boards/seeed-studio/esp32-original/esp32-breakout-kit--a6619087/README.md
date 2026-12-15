@@ -12,9 +12,10 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ESP32_Breakout_Kit/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/ESP32_Breakout_Kit/)
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
+- **schematic / board**: [ESP32 Breakout Kit V1.0 schematic](https://files.seeedstudio.com/wiki/ESP32_Breakout_Kit/res/ESP32%20Extension%20Board%20v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

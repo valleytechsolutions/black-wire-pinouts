@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Hercules_Dual_15A_6-20V_Motor_Controller/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Hercules_Dual_15A_6-20V_Motor_Controller/)
 
+- **schematic / board**: [Hercules Dual 15A 6-20V Motor Controller schematic](https://files.seeedstudio.com/wiki/Hercules_Dual_15A_6-20V_Motor_Controller/res/4WD_Robot_Controller_Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

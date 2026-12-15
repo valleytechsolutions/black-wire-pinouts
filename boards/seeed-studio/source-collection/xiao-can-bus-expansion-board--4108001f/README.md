@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: XIAO CAN Bus Expansion Board · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Read the rear D0 to D10 and SPI labels together with the separate CANH, CANL, ground and supply positions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-bc55b23b3301baeb8e)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/xiao-can-bus-expansion/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/xiao-can-bus-expansion/)
 
+- **connector-reference / connector**: [XIAO CAN Bus Expansion Board · rear pins](https://files.seeedstudio.com/wiki/xiao_can_bus_board/3.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read the rear D0 to D10 and SPI labels together with the separate CANH, CANL, ground and supply positions.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `7355f8645cc7b96c9eefc3207f313238af4aa183ae3c10826dd7b67629b601e5`
+
+- **hardware-guide / board**: [XIAO CAN Bus Expansion Board hardware guide](https://wiki.seeedstudio.com/xiao-can-bus-expansion/) · online
+
+Read the rear D0 to D10 and SPI labels together with the separate CANH, CANL, ground and supply positions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao-can-bus-expansion/)
 
 ## Hardware Overview (Back)
 

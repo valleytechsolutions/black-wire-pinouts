@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Edge Box RPi-200 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for Edge Box RPi-200. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-a9d27e11131283217b)
 
@@ -12,13 +12,42 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Edge_Box_introduction/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Edge_Box_introduction/)
 
 - **hardware-guide / board**: [EdgeBox RPi-200 user manual](https://files.seeedstudio.com/wiki/Edge_Box/EdgeBox-RPi-200_Edge_Computing_Controller_User_Manual.pdf) · online
+- **connector-reference / connector**: [Edge Box RPi-200 · field terminal block](https://files.seeedstudio.com/wiki/Edge_Box/Edgebox_intro/pinout.PNG) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+The odd positions run across the upper row and the even positions across the lower row. Match the pictured 16-contact block.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0b97f0193311f113f0bcd1603ba6678780b28440f9067b28c576e47f4784e3c3`
+
+- **connector-reference / connector**: [Edge Box RPi-200 · digital terminal subset](https://files.seeedstudio.com/wiki/Edge_Box/Edgebox_intro/digital.PNG) · online
+
+Use the numbered positions 9 to 16 for the digital signal assignments in this view.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `d218b76ee30624a06af3df75614e6a16ac3cac24e579df46bd5c1959aaf15d03`
+
+- **connector-reference / connector**: [Edge Box RPi-200 · serial terminals · p. 11](https://files.seeedstudio.com/wiki/Edge_Box/EdgeBox-RPi-200_Edge_Computing_Controller_User_Manual.pdf#page=11) · online
+
+Use the first highlighted group for RS232 and the second for RS485. The two views refer to the same terminal block.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `58b7e2c71ff6a29839dd1ca6948b9d80bdc576ab1aea466e18c49e6b74a7d92f`
+
+- **hardware-guide / board**: [Edge Box RPi-200 hardware guide](https://wiki.seeedstudio.com/Edge_Box_introduction/) · online
+
+Connector views for Edge Box RPi-200. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Edge_Box_introduction/)
 
 ## Block Diagram
 

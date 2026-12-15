@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Xadow - BLE · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the two 12-position flat cable connectors to the left and right labels in the board view.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d1f05dd33e46312345)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_BLE/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_BLE/)
 
+- **connector-reference / connector**: [Xadow BLE · J1 and J2 FPC contacts](https://files.seeedstudio.com/wiki/Xadow_BLE/img/Xadow_ble_pin.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the two 12-position flat cable connectors to the left and right labels in the board view.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `808518dfd9ac90475dca7ba981fc668742c1c4d6fd8f8c198aa5ef7100d2b14d`
+
+- **hardware-guide / board**: [Xadow - BLE hardware guide](https://wiki.seeedstudio.com/Xadow_BLE/) · online
+
+Match the two 12-position flat cable connectors to the left and right labels in the board view.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_BLE/)
 
 ## BLE - Pinout
 

@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Grove_AI_HAT_for_Edge_Computing/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Grove_AI_HAT_for_Edge_Computing/)
 
+- **schematic / board**: [Grove AI HAT for Edge Computing V1.0 schematic](https://files.seeedstudio.com/wiki/Grove-AI-HAT-for-Edge-Computing/res/Grove%20AI%20HAT%20for%20Edge%20Computing_v1.0_SCH_190426.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

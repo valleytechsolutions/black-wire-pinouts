@@ -12,8 +12,11 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_Edison_Kit/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Edison_Kit/)
 
+- **schematic / board**: [Xadow Edison schematic](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow-Edison_sch_v1.0.pdf) · online
+- **schematic / board**: [Xadow Edison programmer schematic](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow_-_Edision_Programmer_sch_v1.0.pdf) · online
+- **schematic / board**: [Xadow Edison SD schematic](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow_-_Edison_SD_sch_v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

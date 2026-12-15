@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: ESP32-S3-Touch-LCD-3.49 · V1
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Only J5 / J6 on the documented board. Only V1. The later J3 layout reverses the J5 numbering. IO19 and IO20 share USB. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-touch-lcd-3-49)
 
@@ -17,10 +17,77 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-3.49) · online
 - **schematic / board**: [ESP32-S3-Touch-LCD-3.49 V1 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-3.49/ESP32-S3-Touch-LCD-3.49-Schematic.pdf) · [saved document](../../../../library/media/2bc315a0bb3e3d3654d502c9d6ce84da18ad875511c77e73a198e8e2cd204a10.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.49/Resources-And-Documents) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only J5 / J6 on the documented board. Only V1. The later J3 layout reverses the J5 numbering. IO19 and IO20 share USB. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.49/Resources-And-Documents)
+
+## J5 · Expansion · 11 contacts
+
+J5 only. Only V1. The later J3 layout reverses the J5 numbering. IO19 and IO20 share USB.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VBAT / 1 | Battery rail |  |
+| 3V3 / 2 | Supply rail |  |
+| GND / 3 | Ground |  |
+| IO48 / 4 | I/O line |  |
+| IO47 / 5 | I/O line |  |
+| IO44 / 6 | I/O line |  |
+| IO43 / 7 | I/O line |  |
+| IO41 / 8 | I/O line |  |
+| IO40 / 9 | I/O line |  |
+| IO39 / 10 | I/O line |  |
+| IO38 / 11 | I/O line |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.svg) · J5 · contact numbers · Waveshare schematic PDF page 1, J5 / J6. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J6 · Expansion · 11 contacts
+
+J6 only. Only V1. The later J3 layout reverses the J5 numbering. IO19 and IO20 share USB.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| IO0 / 1 | I/O line |  |
+| IO1 / 2 | I/O line |  |
+| IO2 / 3 | I/O line |  |
+| IO3 / 4 | I/O line |  |
+| IO4 / 5 | I/O line |  |
+| IO5 / 6 | I/O line |  |
+| IO19 / 7 | I/O line |  |
+| IO20 / 8 | I/O line |  |
+| GND / 9 | Ground |  |
+| 3V3 / 10 | Supply rail |  |
+| VBUS / 11 | Supply rail |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.svg) · J6 · contact numbers · Waveshare schematic PDF page 1, J5 / J6. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J5 / J6 · Expansion · 22 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, J5 / J6. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-S3-Touch-LCD-3.49 reference preview](../../../../library/thumbs/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.webp)](../../../../library/media/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.svg)
+
+[Open original reference](../../../../library/media/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52.svg) · [Source 2](https://docs.waveshare.com/ESP32-S3-Touch-LCD-3.49/Resources-And-Documents) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only J5 / J6 on the documented board. Only V1. The later J3 layout reverses the J5 numbering. IO19 and IO20 share USB.
+
+Image revision: ESP32-S3-Touch-LCD-3.49 · V1
+
+SHA-256: `843f4500892a5f70970d4f83e4ad7f09569238f0d0ed2aa56f448d0e67de1f52`
 
 ## Onboard Resources
 

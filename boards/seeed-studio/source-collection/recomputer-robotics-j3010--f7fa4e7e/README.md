@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reComputer Robotics J3010 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reComputer Robotics J3010. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5c1db1d671dea0dbc2)
 
@@ -12,13 +12,42 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
 
 - **hardware-guide / board**: [reComputer Robotics user manual · J401 carrier and J3010](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf) · online
+- **connector-reference / connector**: [Robotics J401 · fan sockets · p. 33](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=33) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use each fan socket’s own printed labels and orientation. Verify the fitted fan rating separately. The second table continues on page 34.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **connector-reference / connector**: [Robotics J401 · CAN0 and I2C · p. 38](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=38) · online
+
+Use the pictured connector faces to identify CAN0 on J4 and J5 and the two I2C sockets. The I2C table continues on page 39.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **connector-reference / connector**: [Robotics J401 · UART and CAN1 · p. 39](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=39) · online
+
+Match J8 to the UART net names in section 2.15 despite the I2C table caption. The three sockets below are CAN1.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **hardware-guide / board**: [reComputer Robotics J3010 hardware guide](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/) · online
+
+Connector views for reComputer Robotics J3010. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
 
 ## Hardware Overview (Front)
 

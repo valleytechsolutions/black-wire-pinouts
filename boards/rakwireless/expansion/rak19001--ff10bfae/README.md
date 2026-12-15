@@ -2,9 +2,9 @@
 
 **RAKwireless** · Expansion
 
-Revision: Not identified
+Revision: RAK19001
 
-Coverage: Board labels only; pinout needed
+Coverage: Underside pin labels for J10 and J15 only. Match the square pads.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=rakwireless-expansion-rak19001)
 
@@ -12,13 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://docs.rakwireless.com/product-categories/wisblock/rak19001/datasheet/)
+[Manufacturer model documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19001/datasheet/)
 
 - **datasheet / board**: [RAK19001 WisBlock Dual IO Base Board Datasheet](https://docs.rakwireless.com/product-categories/wisblock/rak19001/datasheet/) · online
+- **connector-reference / connector**: [J10 and J15 · bottom view](https://images.docs.rakwireless.com/wisblock/rak19001/datasheet/j10_j15_label.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Underside pin labels for J10 and J15 only. Match the square pads.
+
+Manufacturer-hosted link only. Redistribution rights unconfirmed.
+
+SHA-256 of manufacturer original: `970cad111a063e3316a9a1732f1afcc3f3f9a42153124169e942fa45b072effd`
+
+
+Underside pin labels for J10 and J15 only. Match the square pads.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19001/datasheet/)
 
 ## Pin Definition ​ / manufacturer pin table
 

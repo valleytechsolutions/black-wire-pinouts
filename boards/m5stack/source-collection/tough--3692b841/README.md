@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Tough · K034 · M5Stack manual 2026-12-01 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Original Tough K034 only. ToughC5 uses a different controller and connector map. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-16add3f5d8350cb185)
 
@@ -14,13 +14,81 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/tough)
+[Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tough.pdf)
 
 - **schematic / board**: [Tough Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/647/Tough-Schematics-PDF.pdf) · [saved document](../../../../library/media/0ca43ae786abc18a20b3cf9292e444a311a8f8acd661a56bfdcea8e631e2c3ab.pdf)
+- **hardware-guide / board**: [M5Stack K034 · manual p. 8 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tough.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Original Tough K034 only. ToughC5 uses a different controller and connector map. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tough.pdf)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Original Tough K034 only. ToughC5 uses a different controller and connector map.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G32 / Yellow | GPIO 32 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G33 / White | GPIO 33 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K034 manual p. 8. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.B / HY2.0-4P
+
+Grove cable contacts only. Original Tough K034 only. ToughC5 uses a different controller and connector map.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G26 / Yellow | GPIO 26 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G36 / White | GPIO 36 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K034 manual p. 8. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.C / HY2.0-4P
+
+Grove cable contacts only. Original Tough K034 only. ToughC5 uses a different controller and connector map.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G14 / Yellow | GPIO 14 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G13 / White | GPIO 13 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K034 manual p. 8. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
+
+**pinout image** · M5Stack K034 manual p. 8. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Tough reference preview](../../../../library/thumbs/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.webp)](../../../../library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg)
+
+[Open original reference](../../../../library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tough.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Original Tough K034 only. ToughC5 uses a different controller and connector map.
+
+Image revision: Tough · K034 · M5Stack manual 2026-12-01 · match your PCB revision
+
+SHA-256: `c4d9231c5ffed277dcd88211397c3edd0545cd03723174219e5388ca3922abe3`
 
 ## Dimensions
 

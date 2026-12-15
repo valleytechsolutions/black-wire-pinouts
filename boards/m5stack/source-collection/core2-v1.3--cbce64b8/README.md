@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Core2 v1.3 · K010-V13 · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Main unit only. Check the attached base separately for B and C. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-4bb8e8491bfda69bc4)
 
@@ -14,15 +14,53 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://docs.m5stack.com/en/core/Core2_v1.3)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/Core2_v1.3)
 
 - **schematic / board**: [Core2 v1.3 Core Section Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/644/CORE2_V1.0_SCH.pdf) · [saved document](../../../../library/media/4a59d16291c7de9d9deda31fe154c8b5ac3c8f92209f6f8206d72f97afeea94f.pdf)
 - **schematic / board**: [Core2 v1.3 Expansion Board Section Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/486/core2_v1.3_SCH_2025_11_14_09_40_33.pdf) · [saved document](../../../../library/media/7b5def96336139b8ff3b91871ffa476c9b8cd845725263db82e4a8ad8881cea9.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Core2_v1.3) · online
+- **hardware-guide / board**: [M5Stack K010-V13 · manual p. 10 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Core2_v1.3.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Main unit only. Check the attached base separately for B and C. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/core/Core2_v1.3)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Main unit only. Check the attached base separately for B and C.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G32 / Yellow | GPIO 32 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G33 / White | GPIO 33 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K010-V13 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A · cable view
+
+**pinout image** · M5Stack K010-V13 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Core2 v1.3 reference preview](../../../../library/thumbs/26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c.webp)](../../../../library/media/26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c.svg)
+
+[Open original reference](../../../../library/media/26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c.svg) · [Source 2](https://docs.m5stack.com/en/core/Core2_v1.3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Main unit only. Check the attached base separately for B and C.
+
+Image revision: Core2 v1.3 · K010-V13 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `26f7140416843943f15a5f08b419f11b77e08c8b0169159eafc88e2a99f70e5c`
 
 ## Dimensions
 

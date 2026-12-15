@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/MT3620_Mini_Dev_Board/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/MT3620_Mini_Dev_Board/)
 
+- **schematic / board**: [MT3620 Mini Dev Board schematic](https://files.seeedstudio.com/wiki/MT3620_Mini_Dev_Board/res/MT3620%20Dev%20Board%20V2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

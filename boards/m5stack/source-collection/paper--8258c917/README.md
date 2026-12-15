@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Paper · K049 · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The original Paper has its own port map. Check the model before wiring. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5654dd9b9e82931965)
 
@@ -14,13 +14,81 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/m5paper)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/Paper)
 
 - **schematic / board**: [Paper Schematics PDF — schematic](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/schematic/Core/m5paper/M5_PAPER_SCH.pdf) · [saved document](../../../../library/media/885e5b4aed56b3a429096b20892f50f1679efd772e6d6b1729bfd677db57a8c2.pdf)
+- **hardware-guide / board**: [M5Stack K049 · manual p. 10 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Paper.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The original Paper has its own port map. Check the model before wiring. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/core/Paper)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G25 / Yellow | GPIO 25 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G32 / White | GPIO 32 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.B / HY2.0-4P
+
+Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G26 / Yellow | GPIO 26 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G33 / White | GPIO 33 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.C / HY2.0-4P
+
+Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G18 / Yellow | GPIO 18 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G19 / White | GPIO 19 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
+
+**pinout image** · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Paper reference preview](../../../../library/thumbs/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.webp)](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
+
+[Open original reference](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · [Source 2](https://docs.m5stack.com/en/core/Paper) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
+
+Image revision: Paper · K049 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f`
 
 ## Dimensions
 

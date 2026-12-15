@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/GPRS_Shield_V3.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/GPRS_Shield_V3.0/)
 
+- **schematic / board**: [GPRS Shield V3.0 schematic](https://files.seeedstudio.com/wiki/GPRS_Shield_V3.0/res/GPRS_Shield_v3.0%20sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

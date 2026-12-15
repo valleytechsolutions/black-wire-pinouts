@@ -12,8 +12,9 @@ Coverage: Partial connector source collected; full-device review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/MT3620_Grove_Breakout/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/MT3620_Grove_Breakout/)
 
+- **schematic / board**: [MT3620 Grove Breakout V1.0 schematic](https://files.seeedstudio.com/wiki/MT3620_Grove_Breakout/res/MT3620%20grove%20breakout%20v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

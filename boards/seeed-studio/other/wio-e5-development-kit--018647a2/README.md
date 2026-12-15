@@ -12,10 +12,11 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/LoRa_E5_Dev_Board/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/LoRa_E5_Dev_Board/)
 
 - **datasheet / component**: [Wio-E5 module v1.1 datasheet](https://files.seeedstudio.com/products/317990687/res/LoRa-E5%20module%20datasheet_V1.1.pdf) · online
 - **datasheet / component**: [STM32WLE5JC datasheet](https://files.seeedstudio.com/products/317990687/res/STM32WLE5JC%20Datasheet.pdf) · online
+- **schematic / board**: [Wio-E5 Development Kit V1.0 schematic](https://files.seeedstudio.com/products/113990934/LoRa-E5%20Dev%20Board%20v1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

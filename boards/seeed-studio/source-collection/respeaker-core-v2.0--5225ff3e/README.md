@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reSpeaker Core V2.0 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the illustrated GPIO rows to the ground markings on the right. Read the even GPIO labels on top and odd labels below.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-ef3849c9841f7e80da)
 
@@ -14,12 +14,26 @@ Device category: **Cameras & audio**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ReSpeaker_Core_v2.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_Core_v2.0/)
 
+- **connector-reference / connector**: [reSpeaker Core V2.0 · GPIO positions](https://files.seeedstudio.com/wiki/Respeaker_V2/img/GPIO.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the illustrated GPIO rows to the ground markings on the right. Read the even GPIO labels on top and odd labels below.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `1664e304c5619a8a5f88b71a92d3e59adfd8c62fc3893f83a1a2b6b2631f4e26`
+
+- **hardware-guide / board**: [reSpeaker Core V2.0 hardware guide](https://files.seeedstudio.com/wiki/Respeaker_V2/res/ReSpeaker_Core_v2.pdf) · online
+- **design-files / board**: [reSpeaker Core V2.0 dimensions](https://files.seeedstudio.com/wiki/Respeaker_V2/res/ReSpeaker_Core_v2_Demensions.pdf) · online
+
+Match the illustrated GPIO rows to the ground markings on the right. Read the even GPIO labels on top and odd labels below.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_Core_v2.0/)
 
 ## Block Diagram
 

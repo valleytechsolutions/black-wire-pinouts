@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: ESP32-S3-RGB-Matrix · PCB revision unspecified
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Only U8 on the documented board. Only the four U8 contacts. Check boot strap restrictions on IO45 and IO46. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-rgb-matrix)
 
@@ -12,14 +12,52 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://docs.waveshare.com/ESP32-S3-RGB-Matrix)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-RGB-Matrix)
 
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-S3-RGB-Matrix) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [Waveshare schematic · ESP32-S3-RGB-Matrix · U8 on page 1](https://raw.githubusercontent.com/waveshareteam/ESP32-S3-RGB-Matrix/main/hardware/schematics/ESP32-S3-RGB-Matrix-Schematics.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only U8 on the documented board. Only the four U8 contacts. Check boot strap restrictions on IO45 and IO46. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-RGB-Matrix)
+
+## U8 · GPIO · 4 contacts
+
+U8 only. Only the four U8 contacts. Check boot strap restrictions on IO45 and IO46.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| IO45 / 1 | I/O line |  |
+| IO46 / 2 | I/O line |  |
+| 3V3 / 3 | Supply rail |  |
+| GND / 4 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a.svg) · U8 · contact numbers · Waveshare schematic PDF page 1, U8. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## U8 · GPIO · 4 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, U8. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-S3-RGB-Matrix reference preview](../../../../library/thumbs/ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a.webp)](../../../../library/media/ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a.svg)
+
+[Open original reference](../../../../library/media/ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a.svg) · [Source 2](https://docs.waveshare.com/ESP32-S3-RGB-Matrix) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only U8 on the documented board. Only the four U8 contacts. Check boot strap restrictions on IO45 and IO46.
+
+Image revision: ESP32-S3-RGB-Matrix · PCB revision unspecified
+
+SHA-256: `ddf779509af9e3258ea83ebc4e4dd2ab07ec5d48e13179243d357323031e5e0a`
 
 ## Onboard Resources ​
 

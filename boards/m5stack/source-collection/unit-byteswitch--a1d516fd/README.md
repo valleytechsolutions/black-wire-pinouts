@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Unit ByteSwitch · U191 · M5Stack manual 2026-11-13 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-49a7e629a0418a8886)
 
@@ -12,14 +12,51 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit%20ByteSwitch)
+[Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_ByteSwitch)
 
 - **schematic / board**: [Unit ByteSwitch Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/820/SCH_Unit-ByteSwitch_V1.0.pdf) · [saved document](../../../../library/media/9ebf269e73617b99e7537e96627617d7632e8765d1b121911332e5df559e8fb4.pdf)
 - **hardware-guide / board**: [Unit ByteSwitch — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_ByteSwitch.pdf) · [saved document](../../../../library/media/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_ByteSwitch)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| SDA / Yellow | I2C data |  |
+| SCL / White | I2C clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A · cable view
+
+**pinout image** · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit ByteSwitch reference preview](../../../../library/thumbs/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.webp)](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
+
+[Open original reference](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ByteSwitch) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit ByteSwitch · U191 · M5Stack manual 2026-11-13 · match your PCB revision
+
+SHA-256: `a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61`
 
 ## Dimensions
 

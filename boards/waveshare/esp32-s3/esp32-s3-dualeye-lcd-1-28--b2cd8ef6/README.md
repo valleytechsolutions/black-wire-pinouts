@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: ESP32-S3-DualEye-LCD-1.28 · PCB revision unspecified
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Only P2 / P1 on the documented board. P2 serves LCD1, P1 serves LCD2. A TP2 label alone does not confirm a fitted touch panel. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-dualeye-lcd-1-28)
 
@@ -12,15 +12,87 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-DualEye-LCD-1.28)
+[Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-S3-DualEye-LCD-1.28)
 
 - **schematic / recorded-source**: [Schematic](https://files.waveshare.com/wiki/ESP32-S3-DualEye-Touch-LCD-1.28/ESP32-S3-DualEye-LCD-1.28-Schematic.pdf) · [saved document](../../../../library/media/a5bbdc79c2ce9faea029a55b23b06940a4d9f61c5768bdc37c4433ef95e64912.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-DualEye-LCD-1.28) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only P2 / P1 on the documented board. P2 serves LCD1, P1 serves LCD2. A TP2 label alone does not confirm a fitted touch panel. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-S3-DualEye-LCD-1.28)
+
+## P2 · Interconnect · 14 contacts
+
+P2 only. P2 serves LCD1, P1 serves LCD2. A TP2 label alone does not confirm a fitted touch panel.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| USB_5V / 1 | Supply rail |  |
+| GND / 2 | Ground |  |
+| D_N / 3 | USB data |  |
+| D_P / 4 | USB data |  |
+| 3V3 / 5 | Supply rail |  |
+| GND / 6 | Ground |  |
+| SDA / 7 | Serial data |  |
+| SCL / 8 | Serial clock |  |
+| UART_RXD / 9 | UART receive |  |
+| UART_TXD / 10 | UART transmit |  |
+| TP2_SDA / 11 | Serial data |  |
+| TP2_SCL / 12 | Serial clock |  |
+| GPIO0 / 13 | I/O line |  |
+| RESET / 14 | Reset |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.svg) · P2 · contact numbers · Waveshare schematic PDF page 1, P2 / P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## P1 · Interconnect · 14 contacts
+
+P1 only. P2 serves LCD1, P1 serves LCD2. A TP2 label alone does not confirm a fitted touch panel.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply rail |  |
+| GND / 2 | Ground |  |
+| SD_MISO / 3 | SD signal |  |
+| SD_MOSI / 4 | SD signal |  |
+| SD_SCLK / 5 | SD signal |  |
+| SD_CS / 6 | SD signal |  |
+| LCD_CS2' / 7 | LCD signal |  |
+| LCD_DC / 8 | LCD signal |  |
+| LCD_RST2 / 9 | LCD signal |  |
+| LCD_BL2 / 10 | LCD signal |  |
+| TP2_SDA / 11 | Serial data |  |
+| TP2_SCL / 12 | Serial clock |  |
+| TP2_INT / 13 | Interrupt |  |
+| TP2_RST / 14 | Reset |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.svg) · P1 · contact numbers · Waveshare schematic PDF page 1, P2 / P1. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## P2 / P1 · Interconnect · 28 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, P2 / P1. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-S3-DualEye-LCD-1.28 reference preview](../../../../library/thumbs/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.webp)](../../../../library/media/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.svg)
+
+[Open original reference](../../../../library/media/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4.svg) · [Source 2](https://www.waveshare.com/wiki/ESP32-S3-DualEye-LCD-1.28) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only P2 / P1 on the documented board. P2 serves LCD1, P1 serves LCD2. A TP2 label alone does not confirm a fitted touch panel.
+
+Image revision: ESP32-S3-DualEye-LCD-1.28 · PCB revision unspecified
+
+SHA-256: `0cc23f047c5afd31c005b80989088869a1e32bacdcca54ec580c88d95257b2f4`
 
 ## Onboard Resources
 

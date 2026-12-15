@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Fan_Pinout/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Fan_Pinout/)
 
+- **hardware-guide / board**: [ODYSSEY X86J4105 user manual · pinout on page 15](https://files.seeedstudio.com/products/102110399/Documents/ODYSSEY-X86%20User-Manual-v1.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

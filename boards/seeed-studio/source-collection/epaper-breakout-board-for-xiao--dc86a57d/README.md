@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: ePaper Breakout Board for XIAO · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: With the socket on the left, follow the eight contacts down the right edge from BUSY through GND to 3V3.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0238ffd3a86f18796a)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/)
 
+- **connector-reference / connector**: [XIAO ePaper breakout · eight contacts](https://files.seeedstudio.com/wiki/eInk/xiao-expansion/xiao-expansion.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+With the socket on the left, follow the eight contacts down the right edge from BUSY through GND to 3V3.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `87739d72ca72b69c02cbc9591c9d51b4f732a07b17f82567af8e26a772339857`
+
+- **hardware-guide / board**: [ePaper Breakout Board for XIAO hardware guide](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/) · online
+
+With the socket on the left, follow the eight contacts down the right edge from BUSY through GND to 3V3.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/)
 
 ## Hardware Overview (Back)
 

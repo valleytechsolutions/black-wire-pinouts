@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Unit ADC · U013 · M5Stack manual 2026-11-28 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. I2C cable only. Check the separate analog input range in the model guide. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0cbb8cb1ff28e5754b)
 
@@ -12,13 +12,50 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/unit/adc)
+[Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_ADC)
 
 - **hardware-guide / board**: [Unit ADC — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_ADC.pdf) · [saved document](../../../../library/media/86f6718ae2d569f7439e4398fe063ef682937314395f393c325973c929a0e542.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. I2C cable only. Check the separate analog input range in the model guide. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_ADC)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. I2C cable only. Check the separate analog input range in the model guide.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| SDA / Yellow | I2C data |  |
+| SCL / White | I2C clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U013 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A · cable view
+
+**pinout image** · M5Stack U013 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit ADC reference preview](../../../../library/thumbs/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.webp)](../../../../library/media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg)
+
+[Open original reference](../../../../library/media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ADC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. I2C cable only. Check the separate analog input range in the model guide.
+
+Image revision: Unit ADC · U013 · M5Stack manual 2026-11-28 · match your PCB revision
+
+SHA-256: `d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1`
 
 ## Dimensions
 

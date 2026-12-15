@@ -12,8 +12,12 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_Lotus/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Lotus/)
 
+- **design-files / board**: [Seeeduino Lotus PCB V1.0](https://files.seeedstudio.com/wiki/Seeeduino_Lotus/res/Seeeduino_Lotus_v1.0_PCB.pdf) · online
+- **design-files / board**: [Seeeduino Lotus PCB V1.1](https://files.seeedstudio.com/wiki/Seeeduino_Lotus/res/Seeeduino%20Lotus%20v1.1%20PCB.pdf) · online
+- **schematic / board**: [Seeeduino Lotus V1.0 schematic](https://files.seeedstudio.com/wiki/Seeeduino_Lotus/res/Seeeduino_Lotus_v1.0_SCH.pdf) · online
+- **schematic / board**: [Seeeduino Lotus V1.1 schematic](https://files.seeedstudio.com/wiki/Seeeduino_Lotus/res/Seeeduino%20Lotus%20v1.1%20SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

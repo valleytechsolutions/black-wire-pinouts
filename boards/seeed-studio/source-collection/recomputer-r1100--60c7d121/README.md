@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reComputer R1100 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for reComputer R1100. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-113b9f4130aafe6eec)
 
@@ -12,13 +12,50 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/recomputer_r1100_intro/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_r1100_intro/)
 
 - **hardware-guide / board**: [reComputer R1100 user manual](https://files.seeedstudio.com/R11/reComputer%20R1100%20User%20Manual-V1.0.pdf) · online
+- **connector-reference / connector**: [R1100 · dual RS485 terminals](https://files.seeedstudio.com/wiki/R1100/rs485.PNG) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read A1, B1 and ground across the upper row and A2, B2 and ground across the lower row in the pictured orientation.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `1d3fa25886715c137db946981335b770768ca63391db4c34a39279aa49acc08b`
+
+- **connector-reference / connector**: [R1100 · RS232 · p. 21](https://files.seeedstudio.com/R11/reComputer%20R1100%20User%20Manual-V1.0.pdf#page=21) · online
+
+Use the terminal illustration beside the RS232 contact table. Match the terminal block orientation to the printed enclosure labels.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fa3c36f223d7da22f284658d03f80e9c871a424af524ae612665c5317ebe369c`
+
+- **connector-reference / connector**: [R1100 · digital inputs · p. 22](https://files.seeedstudio.com/R11/reComputer%20R1100%20User%20Manual-V1.0.pdf#page=22) · online
+
+Use the terminal illustration beside the digital inputs contact table. Match the terminal block orientation to the printed enclosure labels.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fa3c36f223d7da22f284658d03f80e9c871a424af524ae612665c5317ebe369c`
+
+- **connector-reference / connector**: [R1100 · digital outputs · p. 23](https://files.seeedstudio.com/R11/reComputer%20R1100%20User%20Manual-V1.0.pdf#page=23) · online
+
+Use the terminal illustration beside the digital outputs contact table. Match the terminal block orientation to the printed enclosure labels.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fa3c36f223d7da22f284658d03f80e9c871a424af524ae612665c5317ebe369c`
+
+- **hardware-guide / board**: [reComputer R1100 hardware guide](https://wiki.seeedstudio.com/recomputer_r1100_intro/) · online
+
+Connector views for reComputer R1100. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_r1100_intro/)
 
 ## Block Diagram (I2C)
 

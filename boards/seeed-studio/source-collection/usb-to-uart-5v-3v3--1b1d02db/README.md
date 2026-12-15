@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: USB To Uart 5V-3V3 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: In the illustrated orientation, read J3 from top to bottom as DTR, RX, TX, VCC, CTS, GND and RTS. Confirm the exact adapter variant and logic level.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-06371a7dd03c1eeea5)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/)
 
+- **connector-reference / connector**: [USB To Uart 5V-3V3 · J3 serial header](https://files.seeedstudio.com/wiki/USB_To_Uart_5V_3V3/img/USB_To_Uart_5V_3V3.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+In the illustrated orientation, read J3 from top to bottom as DTR, RX, TX, VCC, CTS, GND and RTS. Confirm the exact adapter variant and logic level.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `39f08987bdd14f8ec58f1f20a883dec12f8fe3837ff780bc123f794359a907c8`
+
+- **schematic / board**: [USB To Uart 5V-3V3 V1 schematic](https://files.seeedstudio.com/wiki/USB_To_Uart_5V_3V3/res/USB_To_Uart_5V_3V3_v1.pdf) · online
+- **hardware-guide / board**: [USB To Uart 5V-3V3 hardware guide](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/) · online
+
+In the illustrated orientation, read J3 from top to bottom as DTR, RX, TX, VCC, CTS, GND and RTS. Confirm the exact adapter variant and logic level.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/)
 
 ## Interfaces
 

@@ -14,8 +14,9 @@ Device category: **Displays & HMI**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003/)
 
+- **schematic / board**: [reTerminal E1003 V1.0 schematic](https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/202004522_reTerminal_E1003_V1.0_SCH_251231.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

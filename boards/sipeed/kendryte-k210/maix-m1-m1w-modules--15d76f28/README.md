@@ -10,7 +10,7 @@ Coverage: Manufacturer diagram available online. The module drawing labels all f
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/maix/core_module.md)
 
@@ -23,8 +23,9 @@ Sipeed documentation. The repository includes an MIT license. Coverage of this p
 SHA-256 of manufacturer original: `701434dcd24044c4d6d42e2a437979f496518faddcdef8072b6c5334be945535`
 
 - **hardware-guide / board**: [Maix M1 / M1W modules hardware guide and specifications](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/maix/core_module.md) · online
+- **datasheet / board**: [Sipeed M1 · datasheet v1.12 · M1](https://dl.sipeed.com/fileList/MAIX/HDK/Sipeed-M1%26M1W/Specifications/Sipeed%20M1%20Datasheet%20EN%20V1.12.pdf) · online
 
-The module drawing labels all four edges, with camera data and display data along the top. Wi-Fi control signals apply to M1W with its ESP8285. The M1 lacks this on-board radio.
+The module drawing labels all four edges, with camera data and display data along the top. Wi-Fi control signals apply to M1W with its ESP8285. The M1 lacks this on-board radio. The linked datasheet covers the M1. Confirm M1W differences separately.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

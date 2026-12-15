@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Seeeduino Lite · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the digital and analog rows and the serial socket to the component-side markings.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-fa2828bb33736dc422)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_Lite/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Lite/)
 
+- **connector-reference / connector**: [Seeeduino Lite · channel and serial pins](https://files.seeedstudio.com/wiki/Seeeduino_Lite/image/Seeeduino_Lite_Intrface_Function.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the digital and analog rows and the serial socket to the component-side markings.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `6d12e7810d844b2327e548751a97d3400d59f2a42f7c3ca274861d92b0ad3adb`
+
+- **hardware-guide / board**: [Seeeduino Lite hardware guide](https://wiki.seeedstudio.com/Seeeduino_Lite/) · online
+
+Match the digital and analog rows and the serial socket to the component-side markings.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Lite/)
 
 ## Interfaces
 

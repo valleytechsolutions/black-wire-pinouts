@@ -14,8 +14,11 @@ Device category: **Cameras & audio**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/)
 
+- **design-files / board**: [reSpeaker 2-Mics Pi HAT PCB](https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_PCB.pdf) · online
+- **schematic / board**: [reSpeaker 2-Mics Pi HAT original schematic](https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf) · online
+- **schematic / board**: [reSpeaker 2-Mics Pi HAT V2.0 schematic](https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

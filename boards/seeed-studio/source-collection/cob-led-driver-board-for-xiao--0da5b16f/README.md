@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: COB LED Driver Board for XIAO · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the front and rear terminal labels to the fitted COB driver. The illustrated contacts do not establish the allowable load.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0779a1bafc1bf0d053)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/)
 
+- **connector-reference / connector**: [XIAO COB LED driver · terminal positions](https://files.seeedstudio.com/wiki/COBLED_Driver_Board_for_XIAO/IO.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the front and rear terminal labels to the fitted COB driver. The illustrated contacts do not establish the allowable load.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `5ab2e9b8b0f3db86048fc8f2a94633a265a28fb984dc27d72326547a353410fc`
+
+- **schematic / board**: [COB LED Driver Board for XIAO V1.2 schematic](https://files.seeedstudio.com/wiki/COBLED_Driver_Board_for_XIAO/SCH_Sch_V1.2_2025-11-21.pdf) · online
+- **hardware-guide / board**: [COB LED Driver Board for XIAO hardware guide](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/) · online
+
+Match the front and rear terminal labels to the fitted COB driver. The illustrated contacts do not establish the allowable load.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/)
 
 ## Hardware Overview
 

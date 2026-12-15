@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Wifi Shield V1.1 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the V1.1 serial selection area before following the individual host pin markings.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-ce1f990d20c98b6b79)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wifi_Shield_V1.1/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Wifi_Shield_V1.1/)
 
+- **connector-reference / connector**: [WiFi Shield V1.1 · host and serial positions](https://files.seeedstudio.com/wiki/Wifi_Shield_V1.1/img/WIFI_Shield_Interface_Function.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the V1.1 serial selection area before following the individual host pin markings.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `a636c52fec6996ae8ddb9d2789b19d5ed1cc199f0a48277c988e5b8f377045fd`
+
+- **schematic / board**: [Wifi Shield V1.1 schematic](https://files.seeedstudio.com/wiki/Wifi_Shield_V1.1/res/wifi%20Shield%20V1.1%20SCH.pdf) · online
+- **hardware-guide / board**: [Wifi Shield V1.1 hardware guide](https://wiki.seeedstudio.com/Wifi_Shield_V1.1/) · online
+
+Match the V1.1 serial selection area before following the individual host pin markings.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Wifi_Shield_V1.1/)
 
 ## Hardware Overview
 

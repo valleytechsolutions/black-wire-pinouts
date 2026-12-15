@@ -12,8 +12,9 @@ Coverage: Partial pinout collected; full reference still needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/XIAO-RS485-Expansion-Board/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/XIAO-RS485-Expansion-Board/)
 
+- **schematic / board**: [RS485 Expansion Board for XIAO V1.2 schematic](https://files.seeedstudio.com/wiki/rs485_ExpansionBoard/RS485-Breakout-Board-for-XIAO_V1.2_SCH_20260917.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

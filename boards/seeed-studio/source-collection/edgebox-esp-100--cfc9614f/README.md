@@ -2,22 +2,37 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: EdgeBox-ESP-100 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the four highlighted PCB test points only. The manufacturer enclosure artwork and the manual disagree on numbering for the separate 24-position field connector. Verify that connector directly with Seeed before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b767d4380f07dca705)
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Edgebox-ESP-100-Arduino/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Edgebox-ESP-100-Arduino/)
 
+- **connector-reference / connector**: [EdgeBox-ESP-100 · test pads · p. 22](https://files.seeedstudio.com/wiki/edge_box_esp/EdgeBox-ESP-100-User_manual-V1.1.pdf#page=22) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the four highlighted PCB test points only. The manufacturer enclosure artwork and the manual disagree on numbering for the separate 24-position field connector. Verify that connector directly with Seeed before wiring.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `da6f9d5cfaa50583b61ef610d11bdf944b5e0339d667a5ed5bb33f71d2542e23`
+
+- **hardware-guide / board**: [EdgeBox-ESP-100 V1.1 user manual · verify terminal numbering separately](https://files.seeedstudio.com/wiki/edge_box_esp/EdgeBox-ESP-100-User_manual-V1.1.pdf) · online
+- **datasheet / board**: [EdgeBox-ESP-100 product datasheet](https://files.seeedstudio.com/wiki/edge_box_esp/Seeed_Studio_Edgebox-ESP-100.pdf) · online
+- **schematic / board**: [EdgeBox-ESP-100 schematic](https://files.seeedstudio.com/wiki/edge_box_esp/Seeed_Studio_EdgeBox-ESP-100_Schematic.pdf) · online
+
+Use the four highlighted PCB test points only. The manufacturer enclosure artwork and the manual disagree on numbering for the separate 24-position field connector. Verify that connector directly with Seeed before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Edgebox-ESP-100-Arduino/)
 
 ## Hardware Overview (Front)
 

@@ -12,8 +12,9 @@ Coverage: Partial connector source collected; full-device review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/get_start_l76k_gnss/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/get_start_l76k_gnss/)
 
+- **schematic / board**: [L76K GNSS Module for XIAO schematic](https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/GPS_Module/L76K/109100021-L76K-GNSS-Module-for-Seeed-Studio-XIAO-Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

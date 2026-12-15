@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Mini_GSM_GPRS_GPS_Breakout_SIM808/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Mini_GSM_GPRS_GPS_Breakout_SIM808/)
 
+- **schematic / board**: [LoNet 808 - Mini GSM-GPRS + GPS Breakout schematic](https://files.seeedstudio.com/wiki/Mini-GSM-GPRS-GPS-Breakout-SIM808/res/LoNet_DesignSchematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

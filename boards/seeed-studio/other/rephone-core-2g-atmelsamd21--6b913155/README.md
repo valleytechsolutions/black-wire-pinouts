@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Rephone_core_2G-AtmelSAMD21/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Rephone_core_2G-AtmelSAMD21/)
 
+- **schematic / board**: [RePhone Core 2G-AtmelSAMD21 schematic](https://files.seeedstudio.com/wiki/RePhone-core-2G-AtmelSAMD21/res/pdf_sch_rephone_2g.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

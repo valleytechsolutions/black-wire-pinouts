@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Relay Shield V1.0 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the digital host contacts for relay control only. This view does not establish relay load ratings or isolation.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-fa842f6706aa8b0e1c)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Relay_Shield_V1/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Relay_Shield_V1/)
 
+- **connector-reference / connector**: [Relay Shield V1.0 · host header contacts](https://files.seeedstudio.com/wiki/Relay-Shield_V1.0/img/Relayshield_schematic.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the digital host contacts for relay control only. This view does not establish relay load ratings or isolation.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `2148b94b1f4836e3fde4e219f0df523728084324562239aaaa4a72ef5c94513b`
+
+- **schematic / board**: [Relay Shield V1.0 schematic](https://files.seeedstudio.com/wiki/Relay-Shield_V1.0/res/Relay_shield_Schematic.pdf) · online
+- **hardware-guide / board**: [Relay Shield V1.0 hardware guide](https://wiki.seeedstudio.com/Relay_Shield_V1/) · online
+
+Use the digital host contacts for relay control only. This view does not establish relay load ratings or isolation.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Relay_Shield_V1/)
 
 ## Hardware Overview
 

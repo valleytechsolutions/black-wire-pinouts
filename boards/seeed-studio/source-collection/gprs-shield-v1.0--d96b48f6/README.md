@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: GPRS Shield V1.0 · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: On the original shield, locate the SIM900 GPIO header at upper right and the UART terminals at lower right. The serial selection area is at lower left.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-71023119c4e0204aef)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/)
 
+- **connector-reference / connector**: [GPRS Shield V1.0 · SIM900 GPIO and serial header](https://files.seeedstudio.com/wiki/GPRS_Shield_v1.0/img/GPRS_Shield_interface.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+On the original shield, locate the SIM900 GPIO header at upper right and the UART terminals at lower right. The serial selection area is at lower left.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `eb39632b6420c49367478071410f3ba6f1c97bdfa7378011aae7ccde9eb7d727`
+
+- **hardware-guide / board**: [GPRS Shield V1.0 hardware guide](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/) · online
+
+On the original shield, locate the SIM900 GPIO header at upper right and the UART terminals at lower right. The serial selection area is at lower left.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/GPRS_Shield_v1.0/)
 
 ## Hardware Overview
 

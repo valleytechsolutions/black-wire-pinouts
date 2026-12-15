@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Base Dual 16340 · A179 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. B and C show the manufacturer’s signal labels. Host pin numbers vary. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b06551639f7a523f9f)
 
@@ -18,9 +18,61 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/base/Base_Dual_16340) · online
 - **hardware-guide / board**: [Base Dual 16340 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_Dual_16340.pdf) · [saved document](../../../../library/media/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. B and C show the manufacturer’s signal labels. Host pin numbers vary. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/base/Base_Dual_16340)
+
+## PORT.B / HY2.0-4P
+
+Grove cable contacts only. B and C show the manufacturer’s signal labels. Host pin numbers vary.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| PORT.B OUTPUT / Yellow | Signal as marked by M5Stack. Check the selected interface or host. |  |
+| PORT.B INPUT / White | Signal as marked by M5Stack. Check the selected interface or host. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.C / HY2.0-4P
+
+Grove cable contacts only. B and C show the manufacturer’s signal labels. Host pin numbers vary.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| TXD / Yellow | Signal as marked by M5Stack. Check the selected interface or host. |  |
+| RXD / White | Signal as marked by M5Stack. Check the selected interface or host. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.B, PORT.C · cable view
+
+**pinout image** · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Base Dual 16340 reference preview](../../../../library/thumbs/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.webp)](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
+
+[Open original reference](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_Dual_16340) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. B and C show the manufacturer’s signal labels. Host pin numbers vary.
+
+Image revision: Base Dual 16340 · A179 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f`
 
 ## Dimensions
 

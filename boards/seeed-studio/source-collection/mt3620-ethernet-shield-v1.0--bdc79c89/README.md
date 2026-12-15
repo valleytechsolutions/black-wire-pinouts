@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/MT3620_Ethernet_Shield_v1.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/MT3620_Ethernet_Shield_v1.0/)
 
+- **schematic / board**: [MT3620 Ethernet Shield V1.0 schematic](https://files.seeedstudio.com/wiki/MT3620_Ethernet_Shield_v1.0/res/MT3620%20Ethernet%20Shield_v1.0_SCH_181220.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

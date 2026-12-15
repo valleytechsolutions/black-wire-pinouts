@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: BeagleBone Green · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for BeagleBone Green. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-be7cc52b09843da466)
 
@@ -12,12 +12,69 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/BeagleBone_Green/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/BeagleBone_Green/)
 
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 digital GPIO](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_IO.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `e2019ee0c971838dfb5c2fe77605a4ef254e66472cefcd7f3ed54fefbdcfeb85`
+
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 PWM and timers](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_TIMER.png) · online
+
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `2d7496af4425279d7b4470a4c76b5fe6f8f1218df6bb210b6fe06d1d51b4bacc`
+
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 analog inputs](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_ANALOG.png) · online
+
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `de3335d8f13cf69bac8c4d9286b52f46a57973aeec6c54235ebdfb0a87040467`
+
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 UART](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_UART.png) · online
+
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `6296f700630038d15f9f9357d29eca75ed9c10ee65e6f0c8da6d9c43fc4b2c2f`
+
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 I2C](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_I2C.png) · online
+
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `9061a2a53f486724614c516a89a2cb781c8c30ced95d140bc2d305b5f3ced690`
+
+- **connector-reference / connector**: [BeagleBone Green · P9 and P8 SPI](https://files.seeedstudio.com/wiki/BeagleBone_Green/images/PINMAP_SPI.png) · online
+
+Each drawing uses P9 on the left and P8 on the right. Match pin 1 of each 46-position header before reading its two columns. Check the selected pin mode.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `db5396c623e74c9fdbfdfeb7101249ce8b83c3e4befa570d029b26ea423a0a1c`
+
+- **hardware-guide / board**: [BeagleBone Green system reference manual V1a](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BBG_SRM_V1a_20151009.pdf) · online
+- **design-files / board**: [BeagleBone Green assembly drawing](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BBG-PCBA.pdf) · online
+- **schematic / board**: [BeagleBone Green Rev 1.1 schematic](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BeagleBone_Green_REV1.1_SCH.pdf) · online
+- **schematic / board**: [BeagleBone Green Rev 1.2 schematic](https://files.seeedstudio.com/products/102010027/Res/BeagleBone_Green_REV1.2_SCH_240816.pdf) · online
+- **schematic / board**: [BeagleBone Green V1.0 schematic](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BEAGLEBONE_GREEN_V1.pdf) · online
+
+Connector views for BeagleBone Green. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/BeagleBone_Green/)
 
 ## Dimensions 2
 

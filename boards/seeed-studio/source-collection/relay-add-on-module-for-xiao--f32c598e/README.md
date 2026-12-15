@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/relay_add_on_module_for_xiao/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/relay_add_on_module_for_xiao/)
 
+- **schematic / board**: [Relay Add On Module for XIAO schematic](https://files.seeedstudio.com/wiki/XIAO/Gadgets/relay_module_for_xiao/relay_SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

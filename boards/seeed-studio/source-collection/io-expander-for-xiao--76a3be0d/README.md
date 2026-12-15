@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: IO Expander for XIAO · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the underside labels to locate the expander channels. The numbered callouts identify groups. The contact order mirrors the component side.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5b3ae6e603546a5545)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/io_expander_for_xiao/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/io_expander_for_xiao/)
 
+- **connector-reference / connector**: [XIAO IO Expander · rear I/O banks](https://files.seeedstudio.com/wiki/gpio-expander-for-xiao/2.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the underside labels to locate the expander channels. The numbered callouts identify groups. The contact order mirrors the component side.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `7224b835ebcbc1fbb597b7d0f33a43fc623369a4558e7d86d5d8cb1c5153a6d7`
+
+- **hardware-guide / board**: [IO Expander for XIAO hardware guide](https://wiki.seeedstudio.com/io_expander_for_xiao/) · online
+
+Use the underside labels to locate the expander channels. The numbered callouts identify groups. The contact order mirrors the component side.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/io_expander_for_xiao/)
 
 ## Hardware Overview
 

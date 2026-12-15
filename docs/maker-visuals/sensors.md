@@ -2436,11 +2436,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-bmm350)
 
-[![Unit BMM350 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
+[![Unit BMM350 / pinout image](../../library/maker-thumbs/de107f208392d32b447cc691010b5e5962b28b02c74dd35019e1ed77fcae5d98.webp)](../../library/maker-media/de107f208392d32b447cc691010b5e5962b28b02c74dd35019e1ed77fcae5d98.svg)
 
-**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
+**pinout image** · M5Stack U231 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit DoF10
 
@@ -2448,11 +2448,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof10)
 
-[![Unit DoF10 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
+[![Unit DoF10 / pinout image](../../library/maker-thumbs/24d346b7e92520f313d08edc93d17e5c83a49cd627cde4c8927e5963d111336c.webp)](../../library/maker-media/24d346b7e92520f313d08edc93d17e5c83a49cd627cde4c8927e5963d111336c.svg)
 
-**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
+**pinout image** · M5Stack U230 manual p. 5. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit DoF6
 
@@ -2460,11 +2460,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof6)
 
-[![Unit DoF6 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
+[![Unit DoF6 / pinout image](../../library/maker-thumbs/93cac3b03ba50584bd544d7db929f8b164a172f11152fd2daba165f849650987.webp)](../../library/maker-media/93cac3b03ba50584bd544d7db929f8b164a172f11152fd2daba165f849650987.svg)
 
-**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
+**pinout image** · M5Stack U228 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit DoF9
 
@@ -2472,11 +2472,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof9)
 
-[![Unit DoF9 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
+[![Unit DoF9 / pinout image](../../library/maker-thumbs/7fc0f067dc50b6d24f99bd005be8cf24f743e46d44b25e71acb0d6d15746e287.webp)](../../library/maker-media/7fc0f067dc50b6d24f99bd005be8cf24f743e46d44b25e71acb0d6d15746e287.svg)
 
-**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
+**pinout image** · M5Stack U229 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Mini IMU-Pro
 
@@ -2496,11 +2496,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-0e3122dd0f2d467be1)
 
-[![Unit Thermal2 / source reference](../../library/thumbs/8b10bfba61caf882c04cf8fee0a96b2d38ae0b46c6e7c45cec3695ed4b23fd71.webp)](../../library/media/8b10bfba61caf882c04cf8fee0a96b2d38ae0b46c6e7c45cec3695ed4b23fd71.png)
+[![Unit Thermal2 / pinout image](../../library/maker-thumbs/bed6fd4be6859b63086f149aa450a7596d2dc271b68e3bbeca804e0459e7b05e.webp)](../../library/maker-media/bed6fd4be6859b63086f149aa450a7596d2dc271b68e3bbeca804e0459e7b05e.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U149 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Tube Pressure
 

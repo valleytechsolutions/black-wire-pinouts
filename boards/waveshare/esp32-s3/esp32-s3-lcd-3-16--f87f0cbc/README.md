@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: ESP32-S3-LCD-3.16 · V2 · Rev 1.1 file
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Only J3 / J4 on the documented board. Verify the exact board layout and connector before wiring. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-lcd-3-16)
 
@@ -12,7 +12,7 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-LCD-3.16)
+[Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-S3-LCD-3.16)
 
 - **schematic / board**: [ESP32-S3-LCD-3.16 V1 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-LCD-3.16/ESP32-S3-LCD-3.16-Schematic.pdf) · [saved document](../../../../library/media/cd09f01687b9fa91a10b4623b7a82d7d63c31b746fbdbdcef9ad4418043e6018.pdf)
 - **schematic / board**: [ESP32-S3-LCD-3.16 V2 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-LCD-3.16/ESP32-S3-LCD-3.16-Rev1.1.pdf) · [saved document](../../../../library/media/8e64a379000b8c5f63b87e68f3aafdadca951c60abe8769c3fed77b7ca6ad169.pdf)
@@ -21,9 +21,61 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C_datasheet_rev_0.9.pdf) · online
 - **datasheet / component**: [ST7701 datasheet](https://files.waveshare.com/wiki/common/ST7701S_SPEC_V1.1.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only J3 / J4 on the documented board. Verify the exact board layout and connector before wiring. Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-S3-LCD-3.16)
+
+## J3 · I²C and UART · 4 contacts
+
+J3 only. Verify the exact board layout and connector before wiring.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| 3V3 / 2 | Supply rail |  |
+| SDA / 3 | Serial data |  |
+| SCL / 4 | Serial clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.svg) · J3 · contact numbers · Waveshare schematic PDF page 1, J3 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J4 · I²C and UART · 4 contacts
+
+J4 only. Verify the exact board layout and connector before wiring.
+
+Each strip starts at pin 1 and proceeds by contact number. Match the pin 1 mark on the PCB. Do not infer cable orientation from the page.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| 3V3 / 2 | Supply rail |  |
+| TXD / 3 | UART transmit |  |
+| RXD / 4 | UART receive |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.svg) · J4 · contact numbers · Waveshare schematic PDF page 1, J3 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J3 / J4 · I²C and UART · 8 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, J3 / J4. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-S3-LCD-3.16 reference preview](../../../../library/thumbs/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.webp)](../../../../library/media/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.svg)
+
+[Open original reference](../../../../library/media/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea.svg) · [Source 2](https://www.waveshare.com/wiki/ESP32-S3-LCD-3.16) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only J3 / J4 on the documented board. Verify the exact board layout and connector before wiring.
+
+Image revision: ESP32-S3-LCD-3.16 · V2 · Rev 1.1 file
+
+SHA-256: `c070fa77f1cdb38d2c5f2758911d8e8aa2ec9e26aa27f4f75a8ea62b129687ea`
 
 ## Onboard Resources
 

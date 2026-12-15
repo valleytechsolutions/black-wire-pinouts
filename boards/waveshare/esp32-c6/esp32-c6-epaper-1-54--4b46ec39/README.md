@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-C6
 
-Revision: Not identified
+Revision: ESP32-C6-ePaper-1.54 · PCB revision unspecified
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: Only J1 on the documented board. Pins 7 and 9 share USB. Match the C6 model before using this connector. Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side. Rail names alone do not establish safe input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-c6-epaper-1-54)
 
@@ -12,14 +12,60 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://docs.waveshare.com/ESP32-C6-ePaper-1.54)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-ePaper-1.54)
 
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-C6-ePaper-1.54) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
+- **schematic / board**: [Waveshare schematic · ESP32-C6-ePaper-1.54 · J1 on page 1](https://raw.githubusercontent.com/waveshareteam/ESP32-C6-ePaper-1.54/main/04_Schematic/ESP32-C6-ePaper-1.54-Schematic.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Only J1 on the documented board. Pins 7 and 9 share USB. Match the C6 model before using this connector. Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side. Rail names alone do not establish safe input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-ePaper-1.54)
+
+## J1 · Expansion · 12 contacts
+
+J1 only. Pins 7 and 9 share USB. Match the C6 model before using this connector.
+
+Place pin 1 at top left and pin 2 at top right. Use odd contacts down the left, even down the right. Verify the marked side.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GP3 / 1 | I/O line |  |
+| VSYS / 2 | Supply rail |  |
+| GP4 / 3 | I/O line |  |
+| VCC3V3 / 4 | Supply rail |  |
+| GP9 / 5 | I/O line |  |
+| GND / 6 | Ground |  |
+| USB_N / 7 | USB data |  |
+| GP8 / 8 | I/O line |  |
+| USB_P / 9 | USB data |  |
+| GP18 / 10 | I/O line |  |
+| GP16 / 11 | I/O line |  |
+| GP17 / 12 | I/O line |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154.svg) · J1 · contact numbers · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test.
+
+## J1 · Expansion · 12 contacts
+
+**pinout image** · Waveshare schematic PDF page 1, J1. Contact numbers and signals reviewed December 15, 2026. No bench test. · SVG
+
+[![ESP32-C6-ePaper-1.54 reference preview](../../../../library/thumbs/febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154.webp)](../../../../library/media/febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154.svg)
+
+[Open original reference](../../../../library/media/febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Waveshare pin assignments. The license covers this drawing only.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154.svg) · [Source 2](https://docs.waveshare.com/ESP32-C6-ePaper-1.54) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only J1 on the documented board. Pins 7 and 9 share USB. Match the C6 model before using this connector.
+
+Image revision: ESP32-C6-ePaper-1.54 · PCB revision unspecified
+
+SHA-256: `febb53790f12e3b4a7a7caca42f7a3e1b2603796fbfd8e8f57c1e8d73670a154`
 
 ## Onboard Resources ​
 

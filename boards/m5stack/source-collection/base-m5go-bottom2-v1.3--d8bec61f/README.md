@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Base M5GO Bottom2 v1.3 · A014-C-V13 · M5Stack manual 2026-09-29 · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Use with the matching Core2 host. Check the revision printed on the base. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-f7de86290aace08049)
 
@@ -18,9 +18,61 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3) · online
 - **hardware-guide / board**: [Base M5GO Bottom2 v1.3 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_M5GO_Bottom2_v1.3.pdf) · [saved document](../../../../library/media/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Use with the matching Core2 host. Check the revision printed on the base. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3)
+
+## PORT.B / HY2.0-4P
+
+Grove cable contacts only. Use with the matching Core2 host. Check the revision printed on the base.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G26 / Yellow | GPIO 26 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G36 / White | GPIO 36 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## PORT.C / HY2.0-4P
+
+Grove cable contacts only. Use with the matching Core2 host. Check the revision printed on the base.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G14 / Yellow | GPIO 14 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G13 / White | GPIO 13 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.B, PORT.C · cable view
+
+**pinout image** · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Base M5GO Bottom2 v1.3 reference preview](../../../../library/thumbs/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.webp)](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
+
+[Open original reference](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Use with the matching Core2 host. Check the revision printed on the base.
+
+Image revision: Base M5GO Bottom2 v1.3 · A014-C-V13 · M5Stack manual 2026-09-29 · match your PCB revision
+
+SHA-256: `0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01`
 
 ## Dimensions
 

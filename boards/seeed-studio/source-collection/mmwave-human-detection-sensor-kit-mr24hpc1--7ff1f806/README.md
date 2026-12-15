@@ -12,8 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/mmwave_human_detection_kit/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/mmwave_human_detection_kit/)
 
+- **schematic / board**: [MR24HPC1 sensor kit schematic](https://files.seeedstudio.com/wiki/mmwave_kit/sch_mmware_kit.pdf) · online
+- **schematic / board**: [mmWave Human Detection Sensor Kit (MR24HPC1) V2 schematic](https://files.seeedstudio.com/wiki/mmwave_kit/mmwave_kit_sch_V2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · ESP32-S3
 
-Revision: Not identified
+Revision: CoreS3-Lite · K128-LITE/K128-LITE-V1B · M5Stack manual 2026-12-14 · match your PCB revision
 
-Coverage: GPIO reference collected; physical pinout needed
+Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the two K128-LITE variants listed in this manual. Check the installed revision. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=m5stack-gpio-device-cores3-lite)
 
@@ -14,13 +14,51 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://docs.m5stack.com/en/core/CoreS3-Lite)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/CoreS3-Lite)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **hardware-guide / board**: [M5Stack K128-LITE/K128-LITE-V1B · manual p. 13 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3-Lite.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the two K128-LITE variants listed in this manual. Check the installed revision. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/core/CoreS3-Lite)
+
+## PORT.A / HY2.0-4P
+
+Grove cable contacts only. Only the two K128-LITE variants listed in this manual. Check the installed revision.
+
+Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| 5V / Red | 5 V supply rail. Confirm direction and available current first. |  |
+| G2 / Yellow | GPIO 2 as labeled by M5Stack. Confirm direction and shared functions. |  |
+| G1 / White | GPIO 1 as labeled by M5Stack. Confirm direction and shared functions. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K128-LITE/K128-LITE-V1B manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## HY2.0-4P · PORT.A · cable view
+
+**pinout image** · M5Stack K128-LITE/K128-LITE-V1B manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![CoreS3-Lite reference preview](../../../../library/thumbs/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.webp)](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
+
+[Open original reference](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg) · [Source 2](https://docs.m5stack.com/en/core/CoreS3-Lite) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the two K128-LITE variants listed in this manual. Check the installed revision.
+
+Image revision: CoreS3-Lite · K128-LITE/K128-LITE-V1B · M5Stack manual 2026-12-14 · match your PCB revision
+
+SHA-256: `7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15`
 
 ## Pinout
 

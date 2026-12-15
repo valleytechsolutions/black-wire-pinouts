@@ -12,9 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/h68kv2_datasheet/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/h68kv2_datasheet/)
 
 - **hardware-guide / board**: [LinkStar H68K V2 • hardware overview](https://wiki.seeedstudio.com/h68kv2_datasheet/) · online
+- **schematic / board**: [LinkStar H68K V2 schematic](https://files.seeedstudio.com/wiki/LinkStar_V2/H68K_V2_Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

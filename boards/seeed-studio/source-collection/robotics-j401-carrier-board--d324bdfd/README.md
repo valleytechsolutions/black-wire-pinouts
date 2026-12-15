@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Robotics J401 Carrier Board · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Connector views for Robotics J401 Carrier Board. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5d54dc68faf9496bcc)
 
@@ -12,13 +12,59 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
 
 - **hardware-guide / board**: [reComputer Robotics user manual · J401 carrier and J3010](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf) · online
+- **connector-reference / connector**: [Robotics J401 · CAN1 J9, J10 and J11](https://files.seeedstudio.com/wiki/reComputer-Jetson/robotics_j401/can1_datasheet.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the illustrated GH connector face. Each CAN1 socket has pin 1 at the right and pin 4 at the left.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `1501e8d95049622c340dd8295fc63c25b153be5c5d2baa62cfb4ac78fde9c0d7`
+
+- **connector-reference / connector**: [Robotics J401 · UART contact order](https://files.seeedstudio.com/wiki/reComputer-Jetson/robotics_j401/uart_c.jpg) · online
+
+Use the board-side contact names above the photo callouts. The adapter labels below the callouts show the opposite end of the connection.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `a78fe235e2f9e70a4ef5eb2fe0b25867f2283d914ba312c0043ad27c5e671e7f`
+
+- **connector-reference / connector**: [Robotics J401 · fan sockets · p. 33](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=33) · online
+
+Use each fan socket’s own printed labels and orientation. Verify the fitted fan rating separately. The second table continues on page 34.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **connector-reference / connector**: [Robotics J401 · CAN0 and I2C · p. 38](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=38) · online
+
+Use the pictured connector faces to identify CAN0 on J4 and J5 and the two I2C sockets. The I2C table continues on page 39.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **connector-reference / connector**: [Robotics J401 · UART and CAN1 · p. 39](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_robotics_J401_datasheet.pdf#page=39) · online
+
+Match J8 to the UART net names in section 2.15 despite the I2C table caption. The three sockets below are CAN1.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
+
+- **schematic / board**: [Robotics J401 Carrier Board V1.0 schematic](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer%20Robotics%20J401_V1.0_SCH_250421.pdf) · online
+- **hardware-guide / board**: [Robotics J401 Carrier Board hardware guide](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/) · online
+
+Connector views for Robotics J401 Carrier Board. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
 
 ## Hardware Overview (Bottom)
 

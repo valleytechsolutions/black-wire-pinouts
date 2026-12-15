@@ -12,12 +12,27 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/xiao_nrf54lm20a_getting_started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_nrf54lm20a_getting_started/)
 
+- **schematic / board**: [XIAO nRF54LM20A schematic](https://files.seeedstudio.com/wiki/XIAO_nRF54LM20A/getting_start/RES/XIAO_nRF54LM20A_Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Standard XIAO edge contacts
+
+Only the named external connector is covered. Other connectors and internal signals are not included.
+
+Use the manufacturer diagram for orientation. Source labels are preserved; physical order is not inferred.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VBUS / VBUS | 5V Power Input/Output | Function: VBUS; Chip Pin: -; Standard edge contact only; no physical ordering inferred. |
+| GND / GND | Ground | Function: GND; Chip Pin: -; Standard edge contact only; no physical ordering inferred. |
+| 3V3 / 3V3 | 3.3V Power Output | Function: 3V3-OUT; Chip Pin: -; Standard edge contact only; no physical ordering inferred. |
+
+[Source evidence](https://wiki.seeedstudio.com/xiao_nrf54lm20a_getting_started/) · Pin Map ​ / XIAO Pin, Function, Chip Pin, Description · Transcribed from manufacturer table; independent electrical validation pending
 
 ## Pinout (Back)
 

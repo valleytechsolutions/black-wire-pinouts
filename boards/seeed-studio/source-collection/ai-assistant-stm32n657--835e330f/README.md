@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: AI Assistant (STM32N657) · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Match the connector callout to the two rows of seven positions. Use the SPI2, I2C and ground labels for this expansion port only.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-127efc76086a5f08cd)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ai_assistant_getting_started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/ai_assistant_getting_started/)
 
+- **connector-reference / connector**: [AI Assistant · expansion connector](https://files.seeedstudio.com/wiki/AI_Assistant_V1.1/img/STLC4.PNG) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the connector callout to the two rows of seven positions. Use the SPI2, I2C and ground labels for this expansion port only.
+
+STMicroelectronics artwork hosted by Seeed Studio. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `9f1dceddd77b34eececff81926b7a350552e5370a4736e5a8f0876b1f513d5a6`
+
+- **schematic / board**: [AI Assistant (STM32N657) V1.1 schematic](https://files.seeedstudio.com/wiki/AI_Assistant_V1.1/res/SCH_AI%20ASSISTANT_V1-1%20RELEASE_20250314.pdf) · online
+- **hardware-guide / board**: [AI Assistant (STM32N657) hardware guide](https://wiki.seeedstudio.com/ai_assistant_getting_started/) · online
+
+Match the connector callout to the two rows of seven positions. Use the SPI2, I2C and ground labels for this expansion port only.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/ai_assistant_getting_started/)
 
 ## Hardware Overview (Bottom)
 

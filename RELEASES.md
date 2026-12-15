@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Connector maps and board manuals / 2026.12.10
+
+This update adds connector diagrams to 363 existing listings. The 336 distinct physical pinout drawings include 229 original Black Wire sheets available offline and 107 drawings or manual pages at manufacturer sites. Some boards and maker parts share the same drawing. [Browse diagrams and revisions](docs/EXPANSION-2026.12.10.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## C5 recovery and header maps / 2026.12.9
 
 This update adds physical connector maps to 70 existing listings and introduces the GLYPH S3 Lucid and GLYPH S3 Motor Driver. The 76 distinct physical pinout drawings include 42 original Black Wire diagrams available offline and 34 drawings hosted by manufacturers. Find 34 FriendlyELEC header maps, 25 WeAct Studio models and Seeed Studio module and carrier connections. [Browse diagrams and revisions](docs/EXPANSION-2026.12.9.md) · [Read board pin sheets](docs/PIN-SHEETS.md)

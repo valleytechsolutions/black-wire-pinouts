@@ -12,8 +12,9 @@ Coverage: Partial pinout collected; full reference still needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_with_xiao_debug_mate/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_xiao_debug_mate/)
 
+- **schematic / board**: [XIAO Debug Mate V1.0 schematic](https://files.seeedstudio.com/wiki/xiao_debug_mate/res/Seeed_Studio_XIAO_Debug_Mate_V1.0_SCH_20250926.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

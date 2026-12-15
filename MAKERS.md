@@ -229,7 +229,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Display 1.14 For StickS3 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/accessory/display/Display_1.14_For_StickS3) |
 | Unit LCD | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Mini OLED | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit OLED | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit OLED | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg) |
 | Inky pHAT (4 Colour ePaper/E Ink®/EPD) | Pimoroni | manufacturer-family / Manufacturer documentation recorded | [Documentation](https://shop.pimoroni.com/products/inky-phat) |
 | 1.47 inch LCD SPI Display | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/1-47inch_lcd_spi_display/) |
 | 1.69 inch LCD SPI Display | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/1-69inch_lcd_spi_display/) |
@@ -395,10 +395,10 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit 8Encoder | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Button | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit ByteButton | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit ByteSwitch | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit ByteSwitch | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) |
 | Unit CardKB | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/cardkb) |
 | Unit CardKB v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/cardkb_1.1) |
-| Unit CardKB2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit CardKB2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg) |
 | Unit Dual Button | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Encoder | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit ExtEncoder | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -438,12 +438,12 @@ Search by product/controller code first; filter by interface, function, technolo
 | KY-053 Analog Digital Converter | Joy-IT | product-reference / Manufacturer documentation recorded | [Documentation](https://www.sensorkit.joy-it.net/en/sensors/ky-053) |
 | Base Bottom | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/base/core_bottom) |
 | Grove Converter | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit ADC | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit ADC | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg) |
 | Unit DAC | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit DAC2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit DAC2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg) |
 | Unit Hub | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit PaHub | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit PaHub v2.1 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit PaHub | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/6e37a906600e7998bfa371bb7711629044500b6575d24b72e082626457ef597c.svg) |
+| Unit PaHub v2.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg) |
 | Unit PbHub | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/pbhub) |
 | Breakout Garden Mini (I2C) | Pimoroni | manufacturer-family / Manufacturer documentation recorded | [Documentation](https://shop.pimoroni.com/products/breakout-garden-mini-i2c) |
 | 3D Gesture Tracking Shield for Raspberry Pi (MGC3130) | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/3D-Gesture-Tracking-Shield-for-Raspberry-Pi-MGC3130/) |
@@ -452,12 +452,12 @@ Search by product/controller code first; filter by interface, function, technolo
 | DS1307 RTC for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Pi_RTC-DS1307/) |
 | DS3231 High Accuracy RTC for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/High_Accuracy_Pi_RTC-DS3231/) |
 | Expansion Board Base for XIAO | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/) |
-| Grove - Base Shield for IOIO-OTG | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove - Mega Shield | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove - Protoshield | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove - Base Shield for IOIO-OTG | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove-Base_Shield_for_IOIO-OTG/img/Base_Shield_for_IOIO_Interface_Function.jpg) |
+| Grove - Mega Shield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove-Mega_Shield/img/Megashield001.jpg) |
+| Grove - Protoshield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove-Protoshield/img/Grove-Protoshield_Interface_1.jpg) |
 | Grove Base BoosterPack | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_BoosterPack/) |
 | Grove Base Cape for BeagleBone V2 | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove Base HAT | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Base HAT | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove_Base_HAT/img/Hardware_overview.jpg) |
 | Grove Base Hat for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/) |
 | Grove Base Hat for Raspberry Pi Zero | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/) |
 | Grove Base Kit for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/) |
@@ -542,7 +542,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Module CC1101 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module COMMU | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module COMX Cat1 | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module ExtPort For Core2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module ExtPort For Core2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) |
 | Module Fan v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module Gateway H2 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module GoPlus | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/goplus) |
@@ -567,20 +567,20 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit ASR | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Accel | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Angle | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit AudioPlayer | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit AudioPlayer | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/05acf085e9af752b9833d813256a3b149ea2ffddbfb941b2b247dde771b4bd85.svg) |
 | Unit BLDC Driver | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit C6L | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit CO2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit CO2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/336cfccb487b59ea73fd871c348d3b961c70933716d4ce59a5138b69346d550a.svg) |
 | Unit CO2L | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit CamS3 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Camera | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Cat1-CN | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Cat1-CN | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg) |
 | Unit Catch | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit ChainBus | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Color | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit DDS | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit ChainBus | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg) |
+| Unit Color | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/128f39a0efa258d7594fd26cac381dffaffbbad7ddb3f7a8112a45b59f990895.svg) |
+| Unit DDS | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/2a05c64ab1a78264d799a7ce9e6c01cb19ef9877aada2fdf241d5fa98a8747fd.svg) |
 | Unit DLight | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit DMX | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit DMX | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg) |
 | Unit ENV-III | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit EXT.IO | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Earth | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -592,7 +592,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit Gateway H2 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Gesture | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Glass | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Glass2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Glass2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg) |
 | Unit Grove to Grove | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit HEX | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Heart | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -600,15 +600,15 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit IR | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit KMeter-ISO | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Key | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Laser RX | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Laser RX | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg) |
 | Unit Light | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Limit | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Limit | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/e2360bb42e373619021b2142f980028d157c449be1828a24beb0cdfb55bd3bac.svg) |
 | Unit MIDI | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit MQ | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit MQ | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d92750f60c34a2dd581f8d09c89ef2c5d1806deebf87bda635dd64e35fcc0259.svg) |
 | Unit MQTT | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Mini BPS v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Mini CAN | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Mini PDM | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Mini PDM | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg) |
 | Unit Mini Proto | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Mini Scales | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Mini ToF-90° | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -620,23 +620,23 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit NeoHEX | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit OP180 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit OP90 | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit PIR | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit PIR | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg) |
 | Unit PoE CAM-W | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit PoE CAM-W v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Proto | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Proto Case | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Puzzle | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit QRCode | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit RCA | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit QRCode | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/59504935465048bed1bf93453724c278a8f0d334f6e91667b8d14ae968ecaf1a.svg) |
+| Unit RCA | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg) |
 | Unit RGB | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Reflective IR | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Reflective IR | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/3f6b9646973c9178e8a757ec12b9797c55cd3629ea7642646edfe935ffe3464e.svg) |
 | Unit Roller485 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit SSR | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Scales | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Scales | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/3be1bb40bd9358de3cac0c93191138e1f378c9a43e8b66345e7c552c0ef320f3.svg) |
 | Unit Scroll | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Step16 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit TMOS PIR | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit TimerPWR | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit TimerPWR | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/20e6e52a927763099b911d8a57f1a9385d92188a454d18b44dc4d439e738ad08.svg) |
 | Unit ToF | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit ToF4M | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Trace | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/trace) |
@@ -645,7 +645,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit Vibrator | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Watering | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Weight | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Weight-I2C | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Weight-I2C | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f497cd9c197385df68376976255fd03fe547f4ad8bca90714bb65840006d125b.svg) |
 | RAK19001 | RAKwireless | collection-reference / Source review pending | [Documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19001/datasheet/) |
 | RAK19003 | RAKwireless | collection-reference / Source review pending | [Documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19003/datasheet/) |
 | RAK19007 | RAKwireless | collection-reference / Source review pending | [Documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/) |
@@ -658,7 +658,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Grove Basic Kit for Raspberry Pi Pico | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove-Starter-Kit-for-Raspberry-Pi-Pico/) |
 | Grove Beginner Kit for Arduino | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Breakout for LinkIt Smart 7688 Duo | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove Cape for BeagleBone Series | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Cape for BeagleBone Series | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove_Cape_for_BeagleBone_Series/img/Grove_Cape_for_BeagleBone_Series.jpg) |
 | Grove Starter Kit for Azure Sphere MT3620 Development Kit | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Vision AI Module | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Vision AI Module V2 | Seeed Studio | collection-reference / Source review pending | Identification needed |
@@ -726,13 +726,13 @@ Search by product/controller code first; filter by interface, function, technolo
 | Module Servo | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/servo) |
 | Module Stepmotor | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/stepmotor) |
 | Module13.2 Stepmotor Driver v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Stepmotor%20Driver%20Module13.2%20v1.1) |
-| Unit 2Relay | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit 2Relay | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg) |
 | Unit 4Relay | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit 8Servos | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit 8Servos2-Chain | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit 8Servos2-I2C | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/Unit_8Servos2-I2C) |
 | Unit Buzzer | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Relay | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Relay | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg) |
 | A4988 Stepper Motor Driver Carrier | Pololu | product-reference / Manufacturer documentation recorded | [Documentation](https://www.pololu.com/product/1182) |
 | DRV8825 Stepper Motor Driver Carrier, High Current | Pololu | product-reference / Manufacturer documentation recorded | [Documentation](https://www.pololu.com/product/2133) |
 | LED Driver Board for XIAO | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/led_driver_board/) |
@@ -911,7 +911,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | KY-052 Pressure sensor / Temperature sensor (BMP280) | Joy-IT | product-reference / Manufacturer documentation recorded | [Documentation](https://www.sensorkit.joy-it.net/en/sensors/ky-052) |
 | KY-054 Phototransistor | Joy-IT | product-reference / Manufacturer documentation recorded | [Documentation](https://www.sensorkit.joy-it.net/en/sensors/ky-054) |
 | Unit Mini IMU-Pro | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit Thermal2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit Thermal2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/bed6fd4be6859b63086f149aa450a7596d2dc271b68e3bbeca804e0459e7b05e.svg) |
 | Unit Tube Pressure | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Ultrasonic | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Ultrasonic-I2C | M5Stack | collection-reference / Source review pending | Identification needed |

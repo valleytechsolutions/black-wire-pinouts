@@ -12,8 +12,9 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_Stalker_v2.3/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Stalker_v2.3/)
 
+- **schematic / board**: [Seeeduino Stalker V2.3 schematic](https://files.seeedstudio.com/wiki/Seeeduino_Stalker_v2.3/res/Stalker%20v2.3%20SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

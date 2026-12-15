@@ -10,7 +10,7 @@ Coverage: Manufacturer diagram available online. USB-C at top. The two header ro
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/tang/Tang-Nano-1K/Nano-1k.md)
 
@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `17df15173c760d22fd12c0afbcc81532bbe5ad77bdbdd
 
 - **hardware-guide / board**: [Tang Nano 1K hardware guide and specifications](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/tang/Tang-Nano-1K/Nano-1k.md) · online
 - **design-files / board**: [Tang Nano 1K specification files](https://dl.sipeed.com/shareURL/TANG/Nano%201K/1_Specification) · online
+- **datasheet / board**: [Sipeed Tang Nano 1K · datasheet v1.0](https://dl.sipeed.com/fileList/TANG/Nano%201K/1_Specification/Sipeed_Tang_nano_1K_Datasheet_EN_V1.0.pdf) · online
 
 USB-C at top. The two header rows distinguish FPGA banks, on-board functions and the BL702 pins grouped near the top right. Match GW1NZ-LV1 before using this sheet.
 

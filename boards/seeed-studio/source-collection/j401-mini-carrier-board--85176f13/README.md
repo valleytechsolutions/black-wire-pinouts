@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: J401-Mini Carrier Board · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Each socket shows pin 1 on the left. Follow the TXD and RXD net names. The direction column is ambiguous. Pin 4 on J47 is unused.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d6c8ce7a020faa7bcc)
 
@@ -12,13 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/)
 
 - **hardware-guide / board**: [reComputer Mini J30/40 datasheet · J401-Mini carrier section, pp. 5–29](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf) · online
+- **connector-reference / connector**: [Mini · J48 UART1 and J47 console · p. 23](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_mini_datasheet_V1.0.pdf#page=23) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Each socket shows pin 1 on the left. Follow the TXD and RXD net names. The direction column is ambiguous. Pin 4 on J47 is unused.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
+
+- **hardware-guide / board**: [J401-Mini Carrier Board hardware guide](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/) · online
+
+Each socket shows pin 1 on the left. Follow the TXD and RXD net names. The direction column is ambiguous. Pin 4 on J47 is unused.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/)
 
 ## Hardware Overview (Bottom)
 

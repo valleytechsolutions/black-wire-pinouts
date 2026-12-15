@@ -574,11 +574,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-c560ffe2964a48351a)
 
-[![Module ExtPort For Core2 / source reference](../../library/thumbs/2000b89ef22490cd65ad9d50a87c9c6b36b78c7f25b741aefa63c48d986cb38d.webp)](../../library/media/2000b89ef22490cd65ad9d50a87c9c6b36b78c7f25b741aefa63c48d986cb38d.png)
+[![Module ExtPort For Core2 / pinout image](../../library/maker-thumbs/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.webp)](../../library/maker-media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack M123 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Fan v1.1
 
@@ -946,11 +946,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-unit-ac-measure)
 
-[![Unit AC Measure / GPIO reference image](../../library/thumbs/3612904cfd942fd660e38df0d1ddac1c045734130c21155d243ba075e2fc2c39.webp)](../../library/media/3612904cfd942fd660e38df0d1ddac1c045734130c21155d243ba075e2fc2c39.png)
+[![Unit AC Measure / pinout image](../../library/maker-thumbs/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.webp)](../../library/maker-media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · M5Stack U164 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Accel
 
@@ -1030,11 +1030,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-5beb5c4cbdf08dc7a4)
 
-[![Unit AudioPlayer / source reference](../../library/thumbs/e88d02fb388f92133a41bf3b359628f4fce6b7c8fe394c7b7c115e91f05d7f76.webp)](../../library/media/e88d02fb388f92133a41bf3b359628f4fce6b7c8fe394c7b7c115e91f05d7f76.png)
+[![Unit AudioPlayer / pinout image](../../library/maker-thumbs/05acf085e9af752b9833d813256a3b149ea2ffddbfb941b2b247dde771b4bd85.webp)](../../library/maker-media/05acf085e9af752b9833d813256a3b149ea2ffddbfb941b2b247dde771b4bd85.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U197 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit BLDC Driver
 
@@ -1090,11 +1090,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-d282e51761a64c9876)
 
-[![Unit Cat1-CN / source reference](../../library/thumbs/d2f0189f2fe32c3d4e56ce2637784661887ebc161e7b6d0293c36e39e3caebed.webp)](../../library/media/d2f0189f2fe32c3d4e56ce2637784661887ebc161e7b6d0293c36e39e3caebed.png)
+[![Unit Cat1-CN / pinout image](../../library/maker-thumbs/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.webp)](../../library/maker-media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U204 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Catch
 
@@ -1114,11 +1114,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-676c051d840ed74fac)
 
-[![Unit ChainBus / source reference](../../library/thumbs/3412f5e7125ae7eb91cbba9b126b21aea4a65334ba96f25bf923a824192f2906.webp)](../../library/media/3412f5e7125ae7eb91cbba9b126b21aea4a65334ba96f25bf923a824192f2906.png)
+[![Unit ChainBus / pinout image](../../library/maker-thumbs/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.webp)](../../library/maker-media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U212 manual pp. 4, 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit CO2
 
@@ -1126,11 +1126,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-f2b5b135d118cd8838)
 
-[![Unit CO2 / source reference](../../library/thumbs/63652c3d0252415cfe2dfef7e8c5c957bde89302b44897239266858596199cef.webp)](../../library/media/63652c3d0252415cfe2dfef7e8c5c957bde89302b44897239266858596199cef.jpg)
+[![Unit CO2 / pinout image](../../library/maker-thumbs/336cfccb487b59ea73fd871c348d3b961c70933716d4ce59a5138b69346d550a.webp)](../../library/maker-media/336cfccb487b59ea73fd871c348d3b961c70933716d4ce59a5138b69346d550a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U103 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit CO2L
 
@@ -1150,11 +1150,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-9a0f004d0cc6c8536e)
 
-[![Unit Color / source reference](../../library/thumbs/4b627c79d949d31da660204f8ba4f6c8c986bfa8682667eff3217af9cb3b354d.webp)](../../library/media/4b627c79d949d31da660204f8ba4f6c8c986bfa8682667eff3217af9cb3b354d.jpg)
+[![Unit Color / pinout image](../../library/maker-thumbs/128f39a0efa258d7594fd26cac381dffaffbbad7ddb3f7a8112a45b59f990895.webp)](../../library/maker-media/128f39a0efa258d7594fd26cac381dffaffbbad7ddb3f7a8112a45b59f990895.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U009 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit DDS
 
@@ -1162,11 +1162,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4a314d8882fe8ac2fe)
 
-[![Unit DDS / source reference](../../library/thumbs/9371a9193e6fb8704621c2df12abbfb104ea388c3a1ba808529702f662f22337.webp)](../../library/media/9371a9193e6fb8704621c2df12abbfb104ea388c3a1ba808529702f662f22337.jpg)
+[![Unit DDS / pinout image](../../library/maker-thumbs/2a05c64ab1a78264d799a7ce9e6c01cb19ef9877aada2fdf241d5fa98a8747fd.webp)](../../library/maker-media/2a05c64ab1a78264d799a7ce9e6c01cb19ef9877aada2fdf241d5fa98a8747fd.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U105 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit DLight
 
@@ -1186,11 +1186,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-1c76a6c25ec80de5ed)
 
-[![Unit DMX / source reference](../../library/thumbs/72e687319738cb387c504e7545f5a32cf0d17efde7b4ceff175fcbe2fabcb755.webp)](../../library/media/72e687319738cb387c504e7545f5a32cf0d17efde7b4ceff175fcbe2fabcb755.jpg)
+[![Unit DMX / pinout image](../../library/maker-thumbs/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.webp)](../../library/maker-media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U183 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Earth
 
@@ -1330,11 +1330,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-3cae9c1bced8e16a80)
 
-[![Unit Glass2 / source reference](../../library/thumbs/af7533e74b36ff06704c9f16a40bcd76b796492e3d3802ad7a78f57eceb62a55.webp)](../../library/media/af7533e74b36ff06704c9f16a40bcd76b796492e3d3802ad7a78f57eceb62a55.png)
+[![Unit Glass2 / pinout image](../../library/maker-thumbs/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.webp)](../../library/maker-media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U158-B manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Grove to Grove
 
@@ -1426,11 +1426,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4a0ca9b6dca33a5d46)
 
-[![Unit Laser RX / source reference](../../library/thumbs/87cf777e0b52ed3831f71f07fb35192ba1a3867a63c765f041c3445cbd1fb9cf.webp)](../../library/media/87cf777e0b52ed3831f71f07fb35192ba1a3867a63c765f041c3445cbd1fb9cf.png)
+[![Unit Laser RX / pinout image](../../library/maker-thumbs/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.webp)](../../library/maker-media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U065 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Light
 
@@ -1450,11 +1450,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-2527d2ea1ad559d94d)
 
-[![Unit Limit / source reference](../../library/thumbs/7e8dd3f916b7eeb798c01df0110e3ad9d404b9e46fe07edaba466f675b231476.webp)](../../library/media/7e8dd3f916b7eeb798c01df0110e3ad9d404b9e46fe07edaba466f675b231476.jpg)
+[![Unit Limit / pinout image](../../library/maker-thumbs/e2360bb42e373619021b2142f980028d157c449be1828a24beb0cdfb55bd3bac.webp)](../../library/maker-media/e2360bb42e373619021b2142f980028d157c449be1828a24beb0cdfb55bd3bac.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U145 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit MIDI
 
@@ -1498,11 +1498,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-018e46d081f1e9de6a)
 
-[![Unit Mini PDM / source reference](../../library/thumbs/8e3fa006fc41a301446ea1605899e2504b37cc9531c6ae51630bac1ed2e73f97.webp)](../../library/media/8e3fa006fc41a301446ea1605899e2504b37cc9531c6ae51630bac1ed2e73f97.jpg)
+[![Unit Mini PDM / pinout image](../../library/maker-thumbs/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.webp)](../../library/maker-media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U089 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Mini Proto
 
@@ -1546,11 +1546,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-30f44e0d1f3cddc27a)
 
-[![Unit MQ / source reference](../../library/thumbs/6d7e44ec67a8de93b04705685229bbb5ceabfd5d3682d5110cfceb4c1bc5d304.webp)](../../library/media/6d7e44ec67a8de93b04705685229bbb5ceabfd5d3682d5110cfceb4c1bc5d304.png)
+[![Unit MQ / pinout image](../../library/maker-thumbs/d92750f60c34a2dd581f8d09c89ef2c5d1806deebf87bda635dd64e35fcc0259.webp)](../../library/maker-media/d92750f60c34a2dd581f8d09c89ef2c5d1806deebf87bda635dd64e35fcc0259.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U199 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit MQTT
 
@@ -1666,11 +1666,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-ab6064cda4c6d6cbe9)
 
-[![Unit PIR / source reference](../../library/thumbs/2e08d240d1840669c25fa9a141f639fada0b9f1b3aa09d596c4b32dc1729dc77.webp)](../../library/media/2e08d240d1840669c25fa9a141f639fada0b9f1b3aa09d596c4b32dc1729dc77.jpg)
+[![Unit PIR / pinout image](../../library/maker-thumbs/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.webp)](../../library/maker-media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U004 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit PoE CAM-W
 
@@ -1738,11 +1738,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-1ca67ec53bf2a3ce3a)
 
-[![Unit QRCode / source reference](../../library/thumbs/1fd125abe3fae7ec5b664f8a311634ce585d8f483afcf31780fecbfd8fcebfb1.webp)](../../library/media/1fd125abe3fae7ec5b664f8a311634ce585d8f483afcf31780fecbfd8fcebfb1.jpg)
+[![Unit QRCode / pinout image](../../library/maker-thumbs/59504935465048bed1bf93453724c278a8f0d334f6e91667b8d14ae968ecaf1a.webp)](../../library/maker-media/59504935465048bed1bf93453724c278a8f0d334f6e91667b8d14ae968ecaf1a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U173 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit RCA
 
@@ -1750,11 +1750,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-cfb551b6de8e6c1587)
 
-[![Unit RCA / source reference](../../library/thumbs/7510f1b2d070bf98848790badc41cb43a0d2ce4605fe75605ce19717962c5df5.webp)](../../library/media/7510f1b2d070bf98848790badc41cb43a0d2ce4605fe75605ce19717962c5df5.png)
+[![Unit RCA / pinout image](../../library/maker-thumbs/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.webp)](../../library/maker-media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Reflective IR
 
@@ -1762,11 +1762,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-3d09118d5e48953680)
 
-[![Unit Reflective IR / source reference](../../library/thumbs/209dd32dae1a4f5fc1f4e92ec80554bfdf87bf55f6e5a0ca6d326f1630145725.webp)](../../library/media/209dd32dae1a4f5fc1f4e92ec80554bfdf87bf55f6e5a0ca6d326f1630145725.jpg)
+[![Unit Reflective IR / pinout image](../../library/maker-thumbs/3f6b9646973c9178e8a757ec12b9797c55cd3629ea7642646edfe935ffe3464e.webp)](../../library/maker-media/3f6b9646973c9178e8a757ec12b9797c55cd3629ea7642646edfe935ffe3464e.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U175 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit RGB
 
@@ -1798,11 +1798,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-5b205f64cb5a1f17ef)
 
-[![Unit Scales / source reference](../../library/thumbs/88d15726550eb8b1219b7cdfa7a14521c329f68abdfc92ac55b899c379dfc130.webp)](../../library/media/88d15726550eb8b1219b7cdfa7a14521c329f68abdfc92ac55b899c379dfc130.png)
+[![Unit Scales / pinout image](../../library/maker-thumbs/3be1bb40bd9358de3cac0c93191138e1f378c9a43e8b66345e7c552c0ef320f3.webp)](../../library/maker-media/3be1bb40bd9358de3cac0c93191138e1f378c9a43e8b66345e7c552c0ef320f3.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U108 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Scroll
 
@@ -1846,11 +1846,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-d3430af2798820c2fa)
 
-[![Unit TimerPWR / source reference](../../library/thumbs/3f4cf1d13664fd0bbe15f4322e92f5e41e0f5a8bddf3f421c4cda831ae4e6f80.webp)](../../library/media/3f4cf1d13664fd0bbe15f4322e92f5e41e0f5a8bddf3f421c4cda831ae4e6f80.jpg)
+[![Unit TimerPWR / pinout image](../../library/maker-thumbs/20e6e52a927763099b911d8a57f1a9385d92188a454d18b44dc4d439e738ad08.webp)](../../library/maker-media/20e6e52a927763099b911d8a57f1a9385d92188a454d18b44dc4d439e738ad08.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U189 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit TMOS PIR
 
@@ -1966,11 +1966,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-3f04e1ad26e264e446)
 
-[![Unit Weight-I2C / source reference](../../library/thumbs/3102189890b4ce1e329fba40bb6535a67aa37a6206682e7bf3c1fb0f3dbfc23f.webp)](../../library/media/3102189890b4ce1e329fba40bb6535a67aa37a6206682e7bf3c1fb0f3dbfc23f.jpg)
+[![Unit Weight-I2C / pinout image](../../library/maker-thumbs/f497cd9c197385df68376976255fd03fe547f4ad8bca90714bb65840006d125b.webp)](../../library/maker-media/f497cd9c197385df68376976255fd03fe547f4ad8bca90714bb65840006d125b.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U180 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Wio-LR2021
 

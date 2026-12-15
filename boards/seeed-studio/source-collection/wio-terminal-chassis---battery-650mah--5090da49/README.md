@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Wio Terminal Chassis - Battery (650mAh) · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the 650 mAh chassis diagram with position 2 at upper left and position 1 at upper right. Check the mating side before reading down the rows.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-51eb849298243e37e1)
 
@@ -14,12 +14,25 @@ Device category: **Displays & HMI**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/)
 
+- **connector-reference / connector**: [Wio Terminal battery chassis · 40 contacts](https://files.seeedstudio.com/wiki/Wio-Terminal-Battery-Chassis/img/new-pin.png) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the 650 mAh chassis diagram with position 2 at upper left and position 1 at upper right. Check the mating side before reading down the rows.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `794907b18c15ef4815a27db7947ca568ab7981011407d9aaabd44862eb48608f`
+
+- **hardware-guide / board**: [Wio Terminal Chassis - Battery (650mAh) hardware guide](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/) · online
+
+Use the 650 mAh chassis diagram with position 2 at upper left and position 1 at upper right. Check the mating side before reading down the rows.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/)
 
 ## Battery (650mAh) - Hardware Overview
 

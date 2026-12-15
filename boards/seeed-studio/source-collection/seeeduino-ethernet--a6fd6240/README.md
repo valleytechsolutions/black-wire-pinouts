@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Seeeduino Ethernet · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Component view. Follow the digital and analog edge labels and the separate Grove UART and IIC contact groups.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d961153f752c60f409)
 
@@ -12,12 +12,26 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Seeeduino_Ethernet/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Ethernet/)
 
+- **connector-reference / connector**: [Seeeduino Ethernet · host and Grove pins](https://files.seeedstudio.com/wiki/Seeeduino_Ethernet/img/Seeeduino_ethernet-1.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Component view. Follow the digital and analog edge labels and the separate Grove UART and IIC contact groups.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `9fac522151381ea5ada04d3499ec245900b4721c12d6c580e70554af71126e88`
+
+- **schematic / board**: [Seeeduino Ethernet schematic](https://files.seeedstudio.com/wiki/Seeeduino_Ethernet/res/Seeeduino_Ethernet_.pdf) · online
+- **hardware-guide / board**: [Seeeduino Ethernet hardware guide](https://wiki.seeedstudio.com/Seeeduino_Ethernet/) · online
+
+Component view. Follow the digital and analog edge labels and the separate Grove UART and IIC contact groups.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Ethernet/)
 
 ## Hardware Overview
 

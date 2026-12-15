@@ -920,11 +920,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-65eb2a314dd301abcc)
 
-[![Unit 2Relay / source reference](../../library/thumbs/f80df2a33652551fbd762e3fee031206c69c3bad4044029406b73972f47b5b2e.webp)](../../library/media/f80df2a33652551fbd762e3fee031206c69c3bad4044029406b73972f47b5b2e.png)
+[![Unit 2Relay / pinout image](../../library/maker-thumbs/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.webp)](../../library/maker-media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U131 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit 4EncoderMotor Driver (U233)
 
@@ -1016,11 +1016,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-d68745531c69f4b7db)
 
-[![Unit Relay / source reference](../../library/thumbs/6cd191a82515b185efbc6ffe4588db860936b853f37f4bb5ac5280af2bc2fcc4.webp)](../../library/media/6cd191a82515b185efbc6ffe4588db860936b853f37f4bb5ac5280af2bc2fcc4.png)
+[![Unit Relay / pinout image](../../library/maker-thumbs/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.webp)](../../library/maker-media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U023 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## WS2812 addressable LED modules
 

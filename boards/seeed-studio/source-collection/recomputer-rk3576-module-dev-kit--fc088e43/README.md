@@ -12,8 +12,10 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://www.seeedstudio.com/reComputer-RK3576-Module-Dev-Kit-p-6952.html)
+[Manufacturer model documentation](https://www.seeedstudio.com/reComputer-RK3576-Module-Dev-Kit-p-6952.html)
 
+- **schematic / board**: [RK3576 module V1.0 schematic](https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576_module/reComputer_RK3576_Module_v1.0_260821_sch.pdf) · online
+- **schematic / board**: [RK3576 I/O board V1.0 schematic](https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576_module/reComputer_RK3576_IO_Board_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

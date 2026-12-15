@@ -400,11 +400,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-49a7e629a0418a8886)
 
-[![Unit ByteSwitch / source reference](../../library/thumbs/ee3e2cc03f7a9dd7c0600f4725e5214f14897f266e8f892b8bd42ee765e7c07d.webp)](../../library/media/ee3e2cc03f7a9dd7c0600f4725e5214f14897f266e8f892b8bd42ee765e7c07d.png)
+[![Unit ByteSwitch / pinout image](../../library/maker-thumbs/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.webp)](../../library/maker-media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit CardKB
 
@@ -436,11 +436,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-399179cf665cf2d916)
 
-[![Unit CardKB2 / source reference](../../library/thumbs/13739352e9fdb47e194847cec8767d9236fb57b5c02fd4df1d9f5c23ad805f62.webp)](../../library/media/13739352e9fdb47e194847cec8767d9236fb57b5c02fd4df1d9f5c23ad805f62.png)
+[![Unit CardKB2 / pinout image](../../library/maker-thumbs/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.webp)](../../library/maker-media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · M5Stack U215 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Dual Button
 

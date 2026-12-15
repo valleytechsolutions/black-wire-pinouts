@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: Grove Base HAT · verify PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Use the two-row color key over the 40-pin header on this HAT. Check the HAT model before applying the order to other Grove adapters.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-e3a347ef6612592656)
 
@@ -12,12 +12,25 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Grove_Base_HAT/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Grove_Base_HAT/)
 
+- **connector-reference / connector**: [Grove Base HAT · 40-pin header](https://files.seeedstudio.com/wiki/Grove_Base_HAT/img/Hardware_overview.jpg) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the two-row color key over the 40-pin header on this HAT. Check the HAT model before applying the order to other Grove adapters.
+
+Seeed Studio original. Manufacturer-hosted link only. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `e606d8afde234ac620515f8ff021c54e1f713f0f93c095cc691024fa3130b335`
+
+- **hardware-guide / board**: [Grove Base HAT hardware guide](https://files.seeedstudio.com/wiki/Grove_Base_HAT/res/Grove_Base_HAT.pdf) · online
+
+Use the two-row color key over the 40-pin header on this HAT. Check the HAT model before applying the order to other Grove adapters.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Grove_Base_HAT/)
 
 ## Hardware Overview
 
