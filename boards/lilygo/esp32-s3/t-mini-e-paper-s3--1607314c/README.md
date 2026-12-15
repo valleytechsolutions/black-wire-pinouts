@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/other/t-mini-e-paper-s3/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [SX1262 datasheet](https://wiki.lilygo.cc/datasheet/DS_SX1261_SX1262.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

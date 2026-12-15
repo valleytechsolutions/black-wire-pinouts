@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://learn.sparkfun.com/tutorials/hookup-guide-for-the-blackboard-artemis/all)
 
+- **datasheet / component**: [Apollo3 datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/9/0/9/Apollo3_Blue_MCU_Data_Sheet_v0_9_1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

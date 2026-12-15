@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.radxa.com/en/cubie/a7s/download) · online
 - **schematic / board**: [Cubie A7S schematic](https://dl.radxa.com/cubie/a7s/hw/radxa_cubie_a7s_schematic_v1.10.pdf) · [saved document](../../../../library/media/89bf60f0d08373fd7aa99329c7f66151a6097c5b7e3a15f71863448f0363500f.pdf)
+- **hardware-guide / board**: [Radxa Cubie A7S product brief](https://dl.radxa.com/cubie/a7s/docs/radxa_cubie_a7s_product_brief.pdf) · online
 
 Original board schematic saved. Physical GPIO connector pinout image and dedicated board datasheet still need review.
 

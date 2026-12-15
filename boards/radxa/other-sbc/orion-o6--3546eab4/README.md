@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.radxa.com/en/orion/o6)
 
+- **hardware-guide / board**: [Radxa Orion O6 product brief](https://dl.radxa.com/orion/o6/docs/radxa_orion_o6_product_brief.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

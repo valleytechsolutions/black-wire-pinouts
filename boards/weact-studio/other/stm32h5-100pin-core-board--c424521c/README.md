@@ -1,10 +1,10 @@
 # STM32H5 100Pin Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32H562VGT6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: 100-pin MCU board. USB down. Read the paired port labels against the corresponding header column. Keep separate from the shorter 64-pin MCU layout.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32h5-100pin-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32H5_100Pin_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H5_100Pin_CoreBoard/tree/e92d2abd8cf5f0c618cd4e1b0bb9060e6f693c6f)
 
+- **connector-reference / connector**: [STM32H5 100Pin Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H5_100Pin_CoreBoard/e92d2abd8cf5f0c618cd4e1b0bb9060e6f693c6f/Hardware/WeAct-STM32H5xxVxTxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+100-pin MCU board. USB down. Read the paired port labels against the corresponding header column. Keep separate from the shorter 64-pin MCU layout.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `4a0013b2d0d2cc195bf176b14dcce071a76dab312b0538ef40163349bf18363c`
+
+- **schematic / board**: [STM32H5 100Pin Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H5_100Pin_CoreBoard/e92d2abd8cf5f0c618cd4e1b0bb9060e6f693c6f/Hardware/WeAct-STM32H5xxVxTxCoreBoard_V10%20SchDoc.pdf) · online
+
+100-pin MCU board. USB down. Read the paired port labels against the corresponding header column. Keep separate from the shorter 64-pin MCU layout.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H5_100Pin_CoreBoard/tree/e92d2abd8cf5f0c618cd4e1b0bb9060e6f693c6f)
 
 ## Board silkscreen and component labels
 

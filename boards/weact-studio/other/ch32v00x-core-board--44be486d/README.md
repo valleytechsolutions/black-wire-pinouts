@@ -1,10 +1,10 @@
 # CH32V00x Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · CH32V006F8U6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB down. Shared CH32V00x layout with the CH32V003 board. Check the fitted chip and VCC selection. The four debug contacts sit above the chip.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-ch32v00x-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.CH32V00xCoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH32V00xCoreBoard/tree/acee982e694867dc344faf0ac90136dd94bfcaff)
 
+- **connector-reference / connector**: [CH32V00x Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32V00xCoreBoard/acee982e694867dc344faf0ac90136dd94bfcaff/Hardware/WeActStudio.CH32V00xFxUx_CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB down. Shared CH32V00x layout with the CH32V003 board. Check the fitted chip and VCC selection. The four debug contacts sit above the chip.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `6a4553682322dbcb1ebe4597e5a131047acd6084b34f38728e401f20ba016028`
+
+- **schematic / board**: [CH32V00x Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32V00xCoreBoard/acee982e694867dc344faf0ac90136dd94bfcaff/Hardware/WeActStudio.CH32V00xFxUx_CoreBoard_V10_SchDoc.pdf) · online
+
+USB down. Shared CH32V00x layout with the CH32V003 board. Check the fitted chip and VCC selection. The four debug contacts sit above the chip.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH32V00xCoreBoard/tree/acee982e694867dc344faf0ac90136dd94bfcaff)
 
 ## Board silkscreen and component labels
 

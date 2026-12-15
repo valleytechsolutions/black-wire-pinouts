@@ -25,6 +25,7 @@ SHA-256 of manufacturer original: `fdc5cfbe5d20d47ff2d0f09abc092758a842ee26ab1f7
 - **hardware-guide / board**: [SiRider S1 physical contact number and signal table](https://docs.radxa.com/en/sirider/s1/getting-started/interface-usage/pin-40) · online
 - **schematic / board**: [SiRider S1 v1.2 schematic, CON1 on PDF page 7](https://dl.radxa.com/sirider/s1/hw/RS125_V12_20240925.pdf#page=7) · online
 - **hardware-guide / board**: [Radxa introduction and numbered front/back interface views](https://docs.radxa.com/en/sirider/s1/getting-started/introduction) · online
+- **hardware-guide / board**: [Radxa SiRider S1 product brief](https://dl.radxa.com/sirider/s1/radxa_sirider_s1_product_brief.pdf) · online
 
 The v1.2 top assembly drawing locates CON1 next to H3 and marks contact endpoints. The 40-pin schematic diagram on page 7 and the hardware guide identify signals by physical contact. This is a connector locator with companion assignments.
 

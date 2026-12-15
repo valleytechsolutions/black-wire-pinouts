@@ -2,9 +2,9 @@
 
 **FriendlyELEC** · RK3528A
 
-Revision: Multiple source revisions; match each reference filename
+Revision: NanoPi Zero2 · model wiki, PCB revision unspecified
 
-Coverage: Supporting references collected; physical GPIO map still needed
+Coverage: Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=friendlyelec-nanopi-zero2)
 
@@ -14,18 +14,55 @@ Architecture: **ARM**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Original manufacturer hardware website](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2)
+[Manufacturer model documentation](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2)
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2) · online
 - **schematic / board**: [NanoPi_Zero2_2407_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/3/37/NanoPi_Zero2_2407_SCH.pdf) · online
 
-Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
+Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer specifications & hardware guide](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2)
+
+## GPIO · 8-pin header
+
+Only the 8-contact GPIO header. Each horizontal pair follows the connector numbers. Signal names retain the manufacturer’s multiplexed functions.
+
+Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| VCC5V0_SYS / 2 | Power rail |  |
+| UART2DBG_TX / 3 | Header signal |  |
+| VCC5V0_SYS / 4 | Power rail |  |
+| UART2DBG_RX / 5 | Header signal |  |
+| GND / 6 | Ground |  |
+| VCC_3V3 / 7 | Power rail |  |
+| GND / 8 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg) · GPIO · 8-pin header · header pin numbers · FriendlyELEC paired contact table and matching 8-position geometry on schematic PDF page 13 reviewed 2026-12-15. No bench test.
+
+## GPIO · 8-pin header
+
+**pinout image** · FriendlyELEC paired contact table and matching 8-position geometry on schematic PDF page 13 reviewed 2026-12-15. No bench test. · SVG
+
+[![NanoPi Zero2 reference preview](../../../../library/thumbs/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.webp)](../../../../library/media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg)
+
+[Open original reference](../../../../library/media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.. Source/manufacturer: FriendlyELEC.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg) · [Source 2](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Only the 8-contact GPIO header. Each horizontal pair follows the connector numbers. Signal names retain the manufacturer’s multiplexed functions.
+
+Image revision: NanoPi Zero2 · model wiki, PCB revision unspecified
+
+SHA-256: `b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61`
 
 ## NanoPi_Zero2_Layout.jpg
 

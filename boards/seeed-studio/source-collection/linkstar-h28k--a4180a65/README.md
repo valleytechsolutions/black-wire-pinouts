@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/H28K_Datasheet/)
 
+- **hardware-guide / board**: [LinkStar H28K • hardware overview](https://wiki.seeedstudio.com/H28K_Datasheet/) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

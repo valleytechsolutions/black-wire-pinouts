@@ -16,6 +16,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-Touch-AMOLED-1.8 Schematic diagram — schematic](https://files.waveshare.com/wiki/ESP32-S3-Touch-AMOLED-1.8/ESP32-S3-Touch-AMOLED-1.8.pdf) · [saved document](../../../../library/media/1a26267083a4d83665a9f1c73cf845dee6dda4f96dd03ff7f94bf2e60fc3c8ef.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [ES8311 datasheet](https://files.waveshare.com/wiki/common/ES8311.DS.pdf) · online
+- **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C.pdf) · online
+- **datasheet / component**: [SH8601 datasheet](https://files.waveshare.com/wiki/common/SH8601A0_DataSheet_Preliminary_V0.0_UCS_191107_1_.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

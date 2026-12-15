@@ -185,7 +185,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 0 | 6 |
+| M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 1 | 7 |
 | M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 2 | 7 |
 | Particle | [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
 | Seeed Studio | [SenseCAP M2 Multi-Platform Gateway](boards/seeed-studio/source-collection/sensecap-m2-multi-platform-gateway--1dfbbd2c/README.md) | Not recorded | 0 | 2 |

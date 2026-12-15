@@ -5915,6 +5915,19 @@
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32-C5/PandaByte/xC5/Pinout Images/xC5 - Board pinout - C5X-005.png"
   },
   {
+    "asset_id": "gpio-d3b5257d4acb21415030",
+    "board": "GLYPH C5",
+    "manufacturer": "PCBCupid",
+    "processor": "ESP32-C5",
+    "reference_type": "pinout image",
+    "review": "Checked all 28 contact labels against the front and rear board illustrations, manufacturer pin guide and Espressif Arduino variant definitions. Secondary badges for positions 2 and 18 conflict with the printed labels. No electrical tests.",
+    "file": "media/6c634e81d4e4bf37bcb6510b8153b274f6de9175f440136e5d42514570b337af.svg",
+    "sha256": "6c634e81d4e4bf37bcb6510b8153b274f6de9175f440136e5d42514570b337af",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6c634e81d4e4bf37bcb6510b8153b274f6de9175f440136e5d42514570b337af.svg | https://learn.pcbcupid.com/documentation/modules/glyph/glyph-c5/pinouts | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Underlying hardware documentation belongs to PCB Cupid.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "rak-002",
     "board": "RAK11200",
     "manufacturer": "RAKwireless",
@@ -7111,6 +7124,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-4527e824326ab1e4503b",
+    "board": "ESP32-C5-Touch-LCD-3.5",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-C5",
+    "reference_type": "pinout image",
+    "review": "Matched all 32 J3 contacts to the manufacturer’s 3.5-C rear label, assembly view, schematic and selector matrix. @jimgat’s observations apply to one camera and battery unit. PCB revision and limits remain unconfirmed. No new electrical tests.",
+    "file": "media/f9a8367980a06dceb8b275b760c9100585b6c5928cf63e9f377f74c912cce960.svg",
+    "sha256": "f9a8367980a06dceb8b275b760c9100585b6c5928cf63e9f377f74c912cce960",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f9a8367980a06dceb8b275b760c9100585b6c5928cf63e9f377f74c912cce960.svg | https://www.waveshare.com/esp32-c5-touch-lcd-3.5.htm | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Waveshare. The license covers this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "vendor-ed080af2b070aa4d4309",
     "board": "ESP32-C5-Touch-LCD-3.5",
     "manufacturer": "Waveshare",
@@ -7145,7 +7171,7 @@
     "review": "Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending.",
     "file": "media/b2140f11620022301fe3c92d5c003e6d6b9e1db9cb111cd54f892eeb7a840485.pdf",
     "sha256": "b2140f11620022301fe3c92d5c003e6d6b9e1db9cb111cd54f892eeb7a840485",
-    "source_urls": "https://github.com/waveshareteam/ESP32-C5-Touch-LCD-3.5/raw/main/schematic/ESP32-C5-Touch-LCD-3.5.pdf | https://docs.waveshare.com/ESP32-C5-Touch-LCD-3.5/Resources-And-Documents",
+    "source_urls": "https://raw.githubusercontent.com/waveshareteam/ESP32-C5-Touch-LCD-3.5/main/hardware/schematic/ESP32-C5-Touch-LCD-3.5.pdf | https://docs.waveshare.com/ESP32-C5-Touch-LCD-3.5/Resources-And-Documents",
     "rights_status": "Manufacturer artwork; reuse and print rights not established. Inclusion does not relicense the original.",
     "original_collection_paths": ""
   },
@@ -24284,10 +24310,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Wireless, LoRa & RF Modules/Wio-E5 mini/Wio-E5 mini - Hardware Overview.png"
   },
   {
+    "asset_id": "gpio-456712a368d1a26b4c35",
+    "board": "Wio-E5 STM32WLE5JC Module",
+    "manufacturer": "Seeed Studio",
+    "processor": "STM32WLE5JC",
+    "reference_type": "pinout image",
+    "review": "Pad numbering and signal names checked against Figures 2 and 11, Table 1 · PDF pp. 5, 6 and 13 on 2026-12-15. No electrical test.",
+    "file": "media/1898b8b6106973b4cdb86f6713e39d8acfe379235b541f6a9e1313ddd76bf7e5.svg",
+    "sha256": "1898b8b6106973b4cdb86f6713e39d8acfe379235b541f6a9e1313ddd76bf7e5",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1898b8b6106973b4cdb86f6713e39d8acfe379235b541f6a9e1313ddd76bf7e5.svg | https://wiki.seeedstudio.com/LoRa-E5_STM32WLE5JC_Module/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "srcm-234",
     "board": "Wio-E5 STM32WLE5JC Module",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "STM32WLE5JC",
     "reference_type": "GPIO reference image",
     "review": "Reviewed source",
     "file": "media/74a368b9bc8b7836d9d9aaed0b4be0b2e4d0d885b17d1e72ad60d4079911a763.jpg",
@@ -25262,7 +25301,7 @@
     "asset_id": "compact-repo-cbcca54ae7de",
     "board": "AT32F405 48Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "AT32F405CCT7",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/dab70b2800bf1dceacab256c36a0e14a3ded7978abd9eaea385e8a8ef4faa6e9.png",
@@ -25314,7 +25353,7 @@
     "asset_id": "compact-repo-961f8c2c1317",
     "board": "CH32V003 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "CH32V003F4U6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/0608e03174d8a0edacd76892f6361010a5721a859b6a95974f65be009cbcb331.png",
@@ -25327,7 +25366,7 @@
     "asset_id": "compact-repo-a2fe089f5cbc",
     "board": "CH32V00x Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "CH32V006F8U6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/d4fd1e32e802dd2cd69b5220511e7dd532cad42e78b0ad3ed06372e46ba4961f.png",
@@ -25340,7 +25379,7 @@
     "asset_id": "compact-repo-a8e2e1292707",
     "board": "CH32X035 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "CH32X035F8U6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/280cddcf8991575992eb7b2c60a7732a680721c45ef592623a5f5899a3ed2a34.png",
@@ -25353,7 +25392,7 @@
     "asset_id": "compact-repo-e8b6c350f341",
     "board": "CH552 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "CH552",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/10531c6abc7553e8bbfe50df9515798fb42a18fbc3eb1eeeb18f8341c2e45905.png",
@@ -25418,7 +25457,7 @@
     "asset_id": "compact-repo-e0bee73cd699",
     "board": "MiniSTM32H723",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H723VGT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/98ac04a30ae9e67f77515544ae64669a6fc1c9f33b06ab94d7665e760da74b6f.png",
@@ -25431,7 +25470,7 @@
     "asset_id": "compact-repo-0924e1b4fe0f",
     "board": "MSPM0G3507 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "MSPM0G3507SRHB",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/738e81fed510f3e95fe6e599998d71269d5c032a062788ab22f5dcfa0fedd59d.png",
@@ -25444,7 +25483,7 @@
     "asset_id": "compact-repo-905e4000feb9",
     "board": "RA4M1 64Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "RA4M1",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/e2caa85f670d9bde8b53dae5e73f94fba80ec44f21b59cd7bb8b197906f6f2d1.png",
@@ -25457,7 +25496,7 @@
     "asset_id": "compact-repo-932f0bea2d85",
     "board": "STM32C5 100Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32C552VET6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/fac5667e68f86cc7c36a64c9a8dd0505f57a65141c1dfb1fb9a2694f61520560.png",
@@ -25470,7 +25509,7 @@
     "asset_id": "compact-repo-b4a39b4562ef",
     "board": "STM32C5 48Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32C552CET6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/d6850a3df497007256467e4fb0f3cd7e968e2e905a4624b667a321f3c809bf12.png",
@@ -25483,7 +25522,7 @@
     "asset_id": "compact-repo-45a382445903",
     "board": "STM32F4 64Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32F405 / STM32F412 / STM32F446 / STM32F411",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/98e0a7e8f22c15c46724d3a12586feac5510902662102c8c4912fba53c6e3e2c.png",
@@ -25496,7 +25535,7 @@
     "asset_id": "compact-repo-d5feff9edf0f",
     "board": "STM32F4 64Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32F405 / STM32F412 / STM32F446 / STM32F411",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/fbe366271c294b623413275ab28a8543d60fd256a40c9b8e1de1092680540d5e.png",
@@ -25535,7 +25574,7 @@
     "asset_id": "compact-repo-ac2f14f5dbf8",
     "board": "STM32G0B1 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G0B1CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/fc4cf72ec11ed053771b78a58b105f47e4b271753c13daff9703406c41d57f1a.png",
@@ -25548,7 +25587,7 @@
     "asset_id": "compact-repo-7fcf418d94e6",
     "board": "STM32G0xxC0xx Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G030 / STM32G031 / STM32C011",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/fef366ec172dbe7e9e4f11462d842192f0e7925330f511d558b20c47a8fd2646.png",
@@ -25561,7 +25600,7 @@
     "asset_id": "compact-repo-2af480268590",
     "board": "STM32G4 100Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G473VET6 / STM32G491VET6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/e7b869b6c4e9c170c89c4464c851e51aabe18cfc22ba2c15f1fe03c9027a2d4c.png",
@@ -25574,7 +25613,7 @@
     "asset_id": "compact-repo-d343edb0f31c",
     "board": "STM32G431 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G431CBU6 / STM32G431CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/26330936cb62c7900dbcb90e529a033994b26fa2e60742cae08fff14c16cf96f.png",
@@ -25587,7 +25626,7 @@
     "asset_id": "compact-repo-4502b1b76366",
     "board": "STM32G431 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G431CBU6 / STM32G431CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/1000437917a794828e8f203b7357b0e3531533b7ee97bc017b093823d82df42d.png",
@@ -25600,7 +25639,7 @@
     "asset_id": "compact-repo-5be798538f51",
     "board": "STM32G431 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G431CBU6 / STM32G431CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/bfc3d389dd9f3a184260e0cd5ee4d96e519a41aecd87a1aed75e49376960f5ba.png",
@@ -25613,7 +25652,7 @@
     "asset_id": "compact-repo-7b872061dc39",
     "board": "STM32G431 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G431CBU6 / STM32G431CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/e6696029f394faf1a1d2443215bb1ae7ceb175ff8e8fa40228433b3089e74464.png",
@@ -25626,7 +25665,7 @@
     "asset_id": "compact-repo-000b4faf1e8b",
     "board": "STM32G474 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G474CEU6 / STM32G474CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/13f9f3f1335710323d531e4091607d13817b0444d329cdaa3a73e8ed0492d367.png",
@@ -25639,7 +25678,7 @@
     "asset_id": "compact-repo-e72dd86d7299",
     "board": "STM32G474 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G474CEU6 / STM32G474CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/0cca41bee01f4655b1ae831f18362188db7113cd3cedc7b2ab354b7b4cb5e721.png",
@@ -25652,7 +25691,7 @@
     "asset_id": "compact-repo-3e5a9fcae5c4",
     "board": "STM32G474 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G474CEU6 / STM32G474CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/7fefec6d05c247a31dc092566164b4cce782a1f911a2c39b3731472d660c57b3.png",
@@ -25665,7 +25704,7 @@
     "asset_id": "compact-repo-2f83389f22a5",
     "board": "STM32G474 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32G474CEU6 / STM32G474CBT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/11e2cb4801716b49af5ad0af8ef956d372229a35093e69966b219b7371a244ee.png",
@@ -25678,7 +25717,7 @@
     "asset_id": "compact-repo-037d409e8071",
     "board": "STM32H5 100Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H562VGT6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/81949008e8b1527500fe32d0827b9b5a4cbc1ac1a28e2f10f0db164b19e9fa15.png",
@@ -25691,7 +25730,7 @@
     "asset_id": "compact-repo-a7c664ea4dfd",
     "board": "STM32H5 64Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H562 / STM32H503",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/c4da7c588b35958ed048af15c61bf1b1fdcd2191a72e2307e506b0c1d633090c.png",
@@ -25704,7 +25743,7 @@
     "asset_id": "compact-repo-efe05d02dace",
     "board": "STM32H5 64Pin Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H562 / STM32H503",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/43e3d577f30648f247fbd5091e3679df46302428b998988a9838fd58342c3a0e.png",
@@ -25717,7 +25756,7 @@
     "asset_id": "compact-repo-6066f17f04a1",
     "board": "STM32H503 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H503CBU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/d9a0a06589b7bdff721edf367c23f2d43db5959319a89289067094e89f9ccf23.png",
@@ -25730,7 +25769,7 @@
     "asset_id": "compact-repo-8535fd409fc0",
     "board": "STM32H523 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H523CET6 / STM32H523CCU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/1f5e947539212616ada1e6f85e4e8615279c1c3fdcfc75efe159225854f4385a.png",
@@ -25743,7 +25782,7 @@
     "asset_id": "compact-repo-4bb75cd76a52",
     "board": "STM32H523 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H523CET6 / STM32H523CCU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/e7388fbd3c55d184a007e01730da1ef1242ac7289d159143ed6f4fd146bba9f5.png",
@@ -25756,7 +25795,7 @@
     "asset_id": "compact-repo-07de2a17fce8",
     "board": "STM32H7R3Zx Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32H7R3Z8J6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/622210f5ac3ff79937d90bec527c3aaf8c656e842cf84474cf3eaa33eaaf2b91.png",
@@ -25769,7 +25808,7 @@
     "asset_id": "compact-repo-9ad913e82147",
     "board": "STM32U585Cx Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32U585CIU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/2357d5915c67159dae6fcbe942acaf488a82449386bb9327f6f42b07e42c70bc.png",
@@ -25782,7 +25821,7 @@
     "asset_id": "compact-repo-f860aa37c955",
     "board": "STM32WB55 Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32WB55CGU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/f7739af625c95483a39c541a670e25128470c446dd3bc6a7dd0997bc055ca8c8.png",
@@ -25795,7 +25834,7 @@
     "asset_id": "compact-repo-064125cfdbc0",
     "board": "STM32WBA6xCx Core Board",
     "manufacturer": "WeAct Studio",
-    "processor": "",
+    "processor": "STM32WBA65CIU6",
     "reference_type": "board labeling image",
     "review": "Reviewed source",
     "file": "media/af79c69af605ea9528aa801d90176373aa73cc9d96f93b3fee972018e592ba27.png",
@@ -48038,7 +48077,7 @@
     "asset_id": "source-814c7ae4683557e2c8",
     "board": "Mini J501 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Orin (carrier)",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/c7880f6b7f72796f6fec33aa3097d63c47a0c7f753b0747fba0fab5fdeb5f594.png",
@@ -48051,7 +48090,7 @@
     "asset_id": "source-2e3dc90399c67c04be",
     "board": "Mini J501 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Orin (carrier)",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/82909e71baf9d55faf5eedd6da75714267a367f0ca05c9cfb2ad9cfa5e0ee81d.png",
@@ -48064,7 +48103,7 @@
     "asset_id": "source-ba7d25173a50019005",
     "board": "Mini J501 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Orin (carrier)",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/bdf79bde446bd891c58d11d34734f2891585b225c4a23e9b28f3b86a974450b2.png",
@@ -48077,7 +48116,7 @@
     "asset_id": "source-0f6b00deb5c9ac882a",
     "board": "Mini J501 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Orin (carrier)",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/742b909bcfea849c638d17f2150820d66c59e3ff1b60d846cd15cb695bf1938b.png",
@@ -50336,10 +50375,23 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-f712d54b647a0e486d06",
+    "board": "Wio-WM1110 Module",
+    "manufacturer": "Seeed Studio",
+    "processor": "nRF52840 / LR1110",
+    "reference_type": "pinout image",
+    "review": "Pad numbering and signal names checked against Figures 2 and 4, Table 1 · PDF pp. 7–10 and 14 on 2026-12-15. No electrical test.",
+    "file": "media/8c904c9880b83ff6f6efb92b0a338111246f20d12381782cbff2ba18ba175dc8.svg",
+    "sha256": "8c904c9880b83ff6f6efb92b0a338111246f20d12381782cbff2ba18ba175dc8",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8c904c9880b83ff6f6efb92b0a338111246f20d12381782cbff2ba18ba175dc8.svg | https://www.seeedstudio.com/Wio-WM1110-Module-LR1110-and-nRF52840-p-5676.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-efb9c09c1ac204fb02",
     "board": "Wio-WM1110 Module",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "nRF52840 / LR1110",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/9590db6928d25b4d436755a1b659e9f93a3bc2caeb42af0e4b69fd4d30ebbf43.jpg",
@@ -54418,6 +54470,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-d188c5d49685d29bd0be",
+    "board": "NanoPC-T2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 18 reviewed 2026-12-15. No bench test.",
+    "file": "media/4c6409b8b37927613c71d591ec579be2f58f47291213ebf33b1fe9d54fea815b.svg",
+    "sha256": "4c6409b8b37927613c71d591ec579be2f58f47291213ebf33b1fe9d54fea815b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4c6409b8b37927613c71d591ec579be2f58f47291213ebf33b1fe9d54fea815b.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-366bde471027767de310",
     "board": "NanoPC-T2",
     "manufacturer": "FriendlyELEC",
@@ -54428,6 +54493,19 @@
     "sha256": "f57804e33365da8fc39fc6349b4df22e9778dea2add25158d1b0a16e6357e88f",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/d/d4/NanoPC-T2-IF.png | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T2",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-b1e554d1648c4a52e04a",
+    "board": "NanoPC-T3",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P6818",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 18 reviewed 2026-12-15. No bench test.",
+    "file": "media/d45fb4708270af0ec7e4d9ce3186f792dd6a55b3f7019580ef01f3e5e710ba02.svg",
+    "sha256": "d45fb4708270af0ec7e4d9ce3186f792dd6a55b3f7019580ef01f3e5e710ba02",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d45fb4708270af0ec7e4d9ce3186f792dd6a55b3f7019580ef01f3e5e710ba02.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T3 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54444,6 +54522,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-11adbebe7334cff180d4",
+    "board": "NanoPC-T3 Plus",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P6818",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 21 reviewed 2026-12-15. No bench test.",
+    "file": "media/5d396191484e72f7420980e6eabb70e38f8d0d22979bb472ee917d477a4cf193.svg",
+    "sha256": "5d396191484e72f7420980e6eabb70e38f8d0d22979bb472ee917d477a4cf193",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5d396191484e72f7420980e6eabb70e38f8d0d22979bb472ee917d477a4cf193.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T3_Plus | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-4e98107b2925c5d6cce5",
     "board": "NanoPC-T3 Plus",
     "manufacturer": "FriendlyELEC",
@@ -54454,6 +54545,19 @@
     "sha256": "452d3bd7ec11bd85119788ed94dd7aa4e8f5209c0af054f372b49f2500a72d9b",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/e/ed/NanoPC-T3-Plus-layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T3_Plus",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-6a4c77229e39fdd52cc3",
+    "board": "NanoPC-T4",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 26 reviewed 2026-12-15. No bench test.",
+    "file": "media/e16de06275bc49cd3914c80e523e60f74baaea45222a6110ad2c8ae4b322437e.svg",
+    "sha256": "e16de06275bc49cd3914c80e523e60f74baaea45222a6110ad2c8ae4b322437e",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e16de06275bc49cd3914c80e523e60f74baaea45222a6110ad2c8ae4b322437e.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T4 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54470,6 +54574,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-28cf227e68143c2012ae",
+    "board": "NanoPi 2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 12 reviewed 2026-12-15. No bench test.",
+    "file": "media/867f30c8cfa787f7c8aeb78063402aea834d3258b51c491554386a663640a25c.svg",
+    "sha256": "867f30c8cfa787f7c8aeb78063402aea834d3258b51c491554386a663640a25c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/867f30c8cfa787f7c8aeb78063402aea834d3258b51c491554386a663640a25c.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-8e927a56bc36a382ac58",
     "board": "NanoPi 2",
     "manufacturer": "FriendlyELEC",
@@ -54480,6 +54597,19 @@
     "sha256": "a7f13ccf24be02dd38790fe4182f9e693b59075acfdaaa73cb72b0374c296ddc",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/4/4f/NanoPi-2-1507-IF.png | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_2",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-ff972e1e67c4afaf4483",
+    "board": "NanoPi 2 Fire",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 11 reviewed 2026-12-15. No bench test.",
+    "file": "media/de6e6e858d0c447254747549df02d631a17ebf8024df91387f75c730a9488f7d.svg",
+    "sha256": "de6e6e858d0c447254747549df02d631a17ebf8024df91387f75c730a9488f7d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/de6e6e858d0c447254747549df02d631a17ebf8024df91387f75c730a9488f7d.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_2_Fire | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54496,6 +54626,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-aefb2ac49d2d57905c4e",
+    "board": "NanoPi Fire2A",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 14 reviewed 2026-12-15. No bench test.",
+    "file": "media/5cce59a2a28300af96f8f2ce62053958a64d3290d7713d1ff352bd12244a27b9.svg",
+    "sha256": "5cce59a2a28300af96f8f2ce62053958a64d3290d7713d1ff352bd12244a27b9",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5cce59a2a28300af96f8f2ce62053958a64d3290d7713d1ff352bd12244a27b9.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Fire2A | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-1ae80f6e9ef6d989baf3",
     "board": "NanoPi Fire2A",
     "manufacturer": "FriendlyELEC",
@@ -54509,6 +54652,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-924f7ed75d41f2fa1787",
+    "board": "NanoPi Fire3",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P6818",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 14 reviewed 2026-12-15. No bench test.",
+    "file": "media/ce06f61f176e85d9748ede290d02491471dd9a1e30931cba80ea0f86bca72656.svg",
+    "sha256": "ce06f61f176e85d9748ede290d02491471dd9a1e30931cba80ea0f86bca72656",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ce06f61f176e85d9748ede290d02491471dd9a1e30931cba80ea0f86bca72656.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Fire3 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-39c1ca0bf853c1467174",
     "board": "NanoPi Fire3",
     "manufacturer": "FriendlyELEC",
@@ -54519,6 +54675,19 @@
     "sha256": "335fccc23097739d174c36d7b27112ee4b874f3322eaefc955915b91c643d7de",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/2/2e/NanoPi-Fire3-1709-IF.png | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Fire3",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-b48afeb196630ef643ea",
+    "board": "NanoPi S2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 13 reviewed 2026-12-15. No bench test.",
+    "file": "media/21996aa2cbbab4a092946524c9903a11af8fa6e9747940064b7e3220b14f7586.svg",
+    "sha256": "21996aa2cbbab4a092946524c9903a11af8fa6e9747940064b7e3220b14f7586",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/21996aa2cbbab4a092946524c9903a11af8fa6e9747940064b7e3220b14f7586.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_S2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54600,6 +54769,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-6c905635c04132e0ad22",
+    "board": "NanoPi K2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S905",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 13 reviewed 2026-12-15. No bench test.",
+    "file": "media/685548f7bbf202e31a6ecab819b5037f63d637537e4d1987e41b745922aa04e4.svg",
+    "sha256": "685548f7bbf202e31a6ecab819b5037f63d637537e4d1987e41b745922aa04e4",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/685548f7bbf202e31a6ecab819b5037f63d637537e4d1987e41b745922aa04e4.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_K2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-91339cdc3c091f1c081d",
     "board": "NanoPi K2",
     "manufacturer": "FriendlyELEC",
@@ -54610,6 +54792,19 @@
     "sha256": "cfbaa4d865d1eb785274bfef70f2832a50e5accde2672194e6b13ed3c5f09f2b",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/0/08/NanoPi-K2-IF-001.png | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_K2",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-b0a17098022c6eb9dfb2",
+    "board": "NanoPi M1",
+    "manufacturer": "FriendlyELEC",
+    "processor": "H3",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 11 reviewed 2026-12-15. No bench test.",
+    "file": "media/c78bb336a0d824217f63276bb5bbc5946ab6cbbd237c7bfbef30c5277480d3b8.svg",
+    "sha256": "c78bb336a0d824217f63276bb5bbc5946ab6cbbd237c7bfbef30c5277480d3b8",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c78bb336a0d824217f63276bb5bbc5946ab6cbbd237c7bfbef30c5277480d3b8.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54626,6 +54821,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-bef52afafe56a92a821d",
+    "board": "NanoPi M1 Plus",
+    "manufacturer": "FriendlyELEC",
+    "processor": "H3",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 11 reviewed 2026-12-15. No bench test.",
+    "file": "media/2cf5f60cc096441ae6eda75760bb0f2cc0965aeded19cd244be2164e27fd6cf1.svg",
+    "sha256": "2cf5f60cc096441ae6eda75760bb0f2cc0965aeded19cd244be2164e27fd6cf1",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2cf5f60cc096441ae6eda75760bb0f2cc0965aeded19cd244be2164e27fd6cf1.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1_Plus | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-dd612480310b5389919c",
     "board": "NanoPi M1 Plus",
     "manufacturer": "FriendlyELEC",
@@ -54636,6 +54844,19 @@
     "sha256": "40494e75a14d27d3fdd044406decb1e529d5881f5713fdd61e933c86d1089bde",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/9/9e/Layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1_Plus",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-d448c7c56ac7a6f39741",
+    "board": "NanoPi M2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 14 reviewed 2026-12-15. No bench test.",
+    "file": "media/999be0e3353461a2945fbf20cf7645a45ce86464b8a15ec101a5c37c22051cd0.svg",
+    "sha256": "999be0e3353461a2945fbf20cf7645a45ce86464b8a15ec101a5c37c22051cd0",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/999be0e3353461a2945fbf20cf7645a45ce86464b8a15ec101a5c37c22051cd0.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54665,6 +54886,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-bd7f16ac1896375acc4a",
+    "board": "NanoPi M2A",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P4418",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 15 reviewed 2026-12-15. No bench test.",
+    "file": "media/aa9a85cc5fae73cdf23b2e15485c5566d56b41c3817825a33117f9e2d11241ee.svg",
+    "sha256": "aa9a85cc5fae73cdf23b2e15485c5566d56b41c3817825a33117f9e2d11241ee",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aa9a85cc5fae73cdf23b2e15485c5566d56b41c3817825a33117f9e2d11241ee.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M2A | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-dbba2ab8d80571e6d1ac",
     "board": "NanoPi M2A",
     "manufacturer": "FriendlyELEC",
@@ -54675,6 +54909,19 @@
     "sha256": "c04fbd63d52ee427ae589fbf4902be59551b900fc5931db255b26f96cadb98f2",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/8/8e/NanoPi_M2A-2.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M2A",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-a1b5d5e78972dc301fb6",
+    "board": "NanoPi M3",
+    "manufacturer": "FriendlyELEC",
+    "processor": "S5P6818",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 15 reviewed 2026-12-15. No bench test.",
+    "file": "media/e5ddff9ddeecd85c49b7e82e41d956764c3cda58f5f17cc00604307cbb6546fa.svg",
+    "sha256": "e5ddff9ddeecd85c49b7e82e41d956764c3cda58f5f17cc00604307cbb6546fa",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e5ddff9ddeecd85c49b7e82e41d956764c3cda58f5f17cc00604307cbb6546fa.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M3 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54691,6 +54938,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-61888162705eee26595c",
+    "board": "NanoPi M4 4GB",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 21 reviewed 2026-12-15. No bench test.",
+    "file": "media/fb61038d0dde810deb03fc16d599158c2c22f530ae93ec35d7336704237f9e05.svg",
+    "sha256": "fb61038d0dde810deb03fc16d599158c2c22f530ae93ec35d7336704237f9e05",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb61038d0dde810deb03fc16d599158c2c22f530ae93ec35d7336704237f9e05.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-f28116b90344d4114cae",
     "board": "NanoPi M4 4GB",
     "manufacturer": "FriendlyELEC",
@@ -54701,6 +54961,19 @@
     "sha256": "80baf243acb9e7d1f22f8fe8e41b1b0116037eac4b1510a87d6e7422aba66579",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/0/00/NanoPi_M4-4GB-1807-IF-01.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-8dbff984424d9e41008e",
+    "board": "NanoPi M4 2GB",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 20 reviewed 2026-12-15. No bench test.",
+    "file": "media/88545b149d7939ba2d9a8e922f5522f7b1e0628407aa90b8aa4f2afd128cdf7f.svg",
+    "sha256": "88545b149d7939ba2d9a8e922f5522f7b1e0628407aa90b8aa4f2afd128cdf7f",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/88545b149d7939ba2d9a8e922f5522f7b1e0628407aa90b8aa4f2afd128cdf7f.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54717,6 +54990,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-331908029932d65e4d2b",
+    "board": "NanoPi M4V2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 21 reviewed 2026-12-15. No bench test.",
+    "file": "media/2a549e7d468d13766c3928d18d9709d82d27d5260989de41b20c441c24aca05c.svg",
+    "sha256": "2a549e7d468d13766c3928d18d9709d82d27d5260989de41b20c441c24aca05c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2a549e7d468d13766c3928d18d9709d82d27d5260989de41b20c441c24aca05c.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4V2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-247ab1a69bd06e588a09",
     "board": "NanoPi M4V2",
     "manufacturer": "FriendlyELEC",
@@ -54727,6 +55013,19 @@
     "sha256": "a90c9a411d24ff3ca3b3b77a8af8afc148a9337a7be605c3ed06b4d03881c27d",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/0/0f/NanoPi_M4V2_Layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4V2",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-e0e7bc2167749bb11b15",
+    "board": "NanoPi M4B",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 20 reviewed 2026-12-15. No bench test.",
+    "file": "media/a8051fa43c0ee317d4337555d22cafab1160211242dd886c919889d77ad84168.svg",
+    "sha256": "a8051fa43c0ee317d4337555d22cafab1160211242dd886c919889d77ad84168",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a8051fa43c0ee317d4337555d22cafab1160211242dd886c919889d77ad84168.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M4B | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54795,6 +55094,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-aa5bae62da33ae114de4",
+    "board": "NanoPi NEO2 Black",
+    "manufacturer": "FriendlyELEC",
+    "processor": "H5",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 10-position geometry on schematic PDF page 12 reviewed 2026-12-15. No bench test.",
+    "file": "media/72a5b89d8ecde6ef3428db9d83583495880cf621a0c5a980b4ee307ca807e908.svg",
+    "sha256": "72a5b89d8ecde6ef3428db9d83583495880cf621a0c5a980b4ee307ca807e908",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/72a5b89d8ecde6ef3428db9d83583495880cf621a0c5a980b4ee307ca807e908.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO2_Black | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-71b1ca94a5279c26b417",
     "board": "NanoPi NEO2 Black",
     "manufacturer": "FriendlyELEC",
@@ -54805,6 +55117,19 @@
     "sha256": "413b01adbea1fe0d3ca98cc5cf6c74cdc96f76da5ecbf6e4c9c71e69a857dd99",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/9/9c/NanoPi_NEO2_Black-layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO2_Black",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-2cea2c59347efdf3c34f",
+    "board": "NanoPi NEO3",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3328",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 26-position geometry on schematic PDF page 11 reviewed 2026-12-15. No bench test.",
+    "file": "media/f5c37fb8bfffa1e99c9f7b5f7e5275f479dc2c6d85ddfc2a5ba9f2a3d87d5ddc.svg",
+    "sha256": "f5c37fb8bfffa1e99c9f7b5f7e5275f479dc2c6d85ddfc2a5ba9f2a3d87d5ddc",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f5c37fb8bfffa1e99c9f7b5f7e5275f479dc2c6d85ddfc2a5ba9f2a3d87d5ddc.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO3 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -54977,6 +55302,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-d0af5f182f76880f2f74",
+    "board": "NanoPi R2C",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3328",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 10-position geometry on schematic PDF page 9 reviewed 2026-12-15. No bench test.",
+    "file": "media/e3c8056bc63756b054940218eff58491a3e6d8dd5e77f659dc4ff6cd1abd0290.svg",
+    "sha256": "e3c8056bc63756b054940218eff58491a3e6d8dd5e77f659dc4ff6cd1abd0290",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3c8056bc63756b054940218eff58491a3e6d8dd5e77f659dc4ff6cd1abd0290.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2C | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-2cfe58d20d96c802ce99",
     "board": "NanoPi R2C",
     "manufacturer": "FriendlyELEC",
@@ -55016,6 +55354,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-6710cfc9048628de90b9",
+    "board": "NanoPi R4S 1GB",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 10-position geometry on schematic PDF page 15 reviewed 2026-12-15. No bench test.",
+    "file": "media/60361480dee8cc367748947d8184c106c39a383e7e44b38982b5f317c9fdbc7d.svg",
+    "sha256": "60361480dee8cc367748947d8184c106c39a383e7e44b38982b5f317c9fdbc7d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/60361480dee8cc367748947d8184c106c39a383e7e44b38982b5f317c9fdbc7d.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-ea41c49d26525314755d",
     "board": "NanoPi R4S 1GB",
     "manufacturer": "FriendlyELEC",
@@ -55026,6 +55377,19 @@
     "sha256": "418add4b94520737bfc1123e6446efc1482b8f9a6994a340b3ef3ec6ea188eca",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/e/e4/NanoPi_R4S_Layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-479463653334f8154eb2",
+    "board": "NanoPi R4S 4GB",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 10-position geometry on schematic PDF page 16 reviewed 2026-12-15. No bench test.",
+    "file": "media/4702fc19ad590de41af106f6f5e5b64909aa4bd0dd1b34ba236bfa2af47dd174.svg",
+    "sha256": "4702fc19ad590de41af106f6f5e5b64909aa4bd0dd1b34ba236bfa2af47dd174",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4702fc19ad590de41af106f6f5e5b64909aa4bd0dd1b34ba236bfa2af47dd174.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -55094,6 +55458,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-50837544fa3ac009468e",
+    "board": "NanoPi R6C",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3588S",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 27 reviewed 2026-12-15. No bench test.",
+    "file": "media/4ec01c942c0ddaff6640c6a4794ea0005586928b48a8b8fc600d2919d17a396e.svg",
+    "sha256": "4ec01c942c0ddaff6640c6a4794ea0005586928b48a8b8fc600d2919d17a396e",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4ec01c942c0ddaff6640c6a4794ea0005586928b48a8b8fc600d2919d17a396e.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-6bf614f1ede428775064",
     "board": "NanoPi R6C",
     "manufacturer": "FriendlyELEC",
@@ -55120,6 +55497,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-e6f94084e4a861123ee8",
+    "board": "NanoPC-T6",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3588",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 10-position geometry on schematic PDF page 19 reviewed 2026-12-15. No bench test.",
+    "file": "media/4b19a7444fde0532e88490f858da8e6ddc15433d77eaa3232f45dd0122d96e3e.svg",
+    "sha256": "4b19a7444fde0532e88490f858da8e6ddc15433d77eaa3232f45dd0122d96e3e",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b19a7444fde0532e88490f858da8e6ddc15433d77eaa3232f45dd0122d96e3e.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-193c2ee0ae712b0934b3",
     "board": "NanoPC-T6",
     "manufacturer": "FriendlyELEC",
@@ -55130,6 +55520,19 @@
     "sha256": "f2825f012b2d441c03b68d79b48b34898f0e2aca0ed1e0f45513a9bd5d85429a",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/0/0b/NanoPC-T6_Layout-L.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-a293a61972539119f1a3",
+    "board": "NanoPi M6",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3588S",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 28 reviewed 2026-12-15. No bench test.",
+    "file": "media/06b5bc1a0867a009127306febe3dc7c388f731e96e2a676a513cd544a0cbac76.svg",
+    "sha256": "06b5bc1a0867a009127306febe3dc7c388f731e96e2a676a513cd544a0cbac76",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/06b5bc1a0867a009127306febe3dc7c388f731e96e2a676a513cd544a0cbac76.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M6 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -55159,6 +55562,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-969bb05d831b656ebf4a",
+    "board": "NanoPi Zero2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3528A",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 8-position geometry on schematic PDF page 13 reviewed 2026-12-15. No bench test.",
+    "file": "media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg",
+    "sha256": "b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3737b9198fd6a9ca233a1b4e0491faf475e7e34fee8348b692f96baba8d8a61.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Zero2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-cd6729688c8cfd5c316b",
     "board": "NanoPi Zero2",
     "manufacturer": "FriendlyELEC",
@@ -55185,6 +55601,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-91655e1a2e4a0fdba1c4",
+    "board": "NanoPi M5 LPDDR5",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3576",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 24 reviewed 2026-12-15. No bench test.",
+    "file": "media/d9608117ff27fd8059e4bd452fc3b7975bb69c53cf6bafd3b7415115e970f133.svg",
+    "sha256": "d9608117ff27fd8059e4bd452fc3b7975bb69c53cf6bafd3b7415115e970f133",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d9608117ff27fd8059e4bd452fc3b7975bb69c53cf6bafd3b7415115e970f133.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M5 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-fd7880768ec2836b32a6",
     "board": "NanoPi M5 LPDDR5",
     "manufacturer": "FriendlyELEC",
@@ -55195,6 +55624,19 @@
     "sha256": "0909d27d91901c087aedf1f004c06f58fe356af3a19d623f7243c068193105e5",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/7/74/Nanopi_m5_lp5_layout.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M5",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-e86c4a13140eb7dd0631",
+    "board": "NanoPi M5 LPDDR4X",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3576",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 24 reviewed 2026-12-15. No bench test.",
+    "file": "media/5e98a7d95a9ff8fee80751e3c9edb3f7e406f761d1e2071c80ae5c083ff72ad1.svg",
+    "sha256": "5e98a7d95a9ff8fee80751e3c9edb3f7e406f761d1e2071c80ae5c083ff72ad1",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5e98a7d95a9ff8fee80751e3c9edb3f7e406f761d1e2071c80ae5c083ff72ad1.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M5 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -55247,6 +55689,19 @@
     "sha256": "9c24de44f6260cbdd2802284c11f0ffc3b97d16e473ca3ad19c5f9c2788fd6f0",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/a/a1/NanoPC-T6_Plus_Layout-L.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6_Plus",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-8856649eef60b3a164cb",
+    "board": "NanoPi NEO3 Plus",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3528A",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 26-position geometry on schematic PDF page 16 reviewed 2026-12-15. No bench test.",
+    "file": "media/8ec965b31cd597d10048d21ce2c4d9d8b8ad918f283bbcdf99a6e887669977ac.svg",
+    "sha256": "8ec965b31cd597d10048d21ce2c4d9d8b8ad918f283bbcdf99a6e887669977ac",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ec965b31cd597d10048d21ce2c4d9d8b8ad918f283bbcdf99a6e887669977ac.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO3_Plus | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -55406,6 +55861,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-101ac15fa566a520a6ef",
+    "board": "NanoPi K1 Plus",
+    "manufacturer": "FriendlyELEC",
+    "processor": "H5",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 11 reviewed 2026-12-15. No bench test.",
+    "file": "media/0dc76620dc317325765df01bdf94c433285189787c6542f4e99a852e0f854912.svg",
+    "sha256": "0dc76620dc317325765df01bdf94c433285189787c6542f4e99a852e0f854912",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0dc76620dc317325765df01bdf94c433285189787c6542f4e99a852e0f854912.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_K1_Plus | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-1505ef530c02c8a64b19",
     "board": "NanoPi K1 Plus",
     "manufacturer": "FriendlyELEC",
@@ -55419,6 +55887,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-7ed7b6bf1d58bcbe67d3",
+    "board": "NanoPi NEO4",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3399",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 40-position geometry on schematic PDF page 19 reviewed 2026-12-15. No bench test.",
+    "file": "media/2e9820c0e2588ae60e622d43e9834df0fb4630479bd734ee836c704922fc3206.svg",
+    "sha256": "2e9820c0e2588ae60e622d43e9834df0fb4630479bd734ee836c704922fc3206",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e9820c0e2588ae60e622d43e9834df0fb4630479bd734ee836c704922fc3206.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO4 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "io26-722cd91014c9b8b66185",
     "board": "NanoPi NEO4",
     "manufacturer": "FriendlyELEC",
@@ -55429,6 +55910,19 @@
     "sha256": "6cc4dc6a002b35cf16fa0a5b75dcd1b40847a7b9627a1a7efa33fb81eaf7d472",
     "source_urls": "https://wiki.friendlyelec.com/wiki/images/5/50/NanoPi_NEO4-1808-IF-01.jpg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO4",
     "rights_status": "FriendlyELEC / original reference contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by the Black Wire editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-2037c70abaf21fe24687",
+    "board": "NanoPi M6V2",
+    "manufacturer": "FriendlyELEC",
+    "processor": "RK3588S",
+    "reference_type": "pinout image",
+    "review": "FriendlyELEC paired contact table and matching 30-position geometry on schematic PDF page 26 reviewed 2026-12-15. No bench test.",
+    "file": "media/2850511fcc9bf3016b4e55bb4e4ec0d6bbac2ab7e47c3c3dbce5d8713800d594.svg",
+    "sha256": "2850511fcc9bf3016b4e55bb4e4ec0d6bbac2ab7e47c3c3dbce5d8713800d594",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2850511fcc9bf3016b4e55bb4e4ec0d6bbac2ab7e47c3c3dbce5d8713800d594.svg | https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M6V2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from FriendlyELEC. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -55689,6 +56183,19 @@
     "sha256": "587853ee8493be2fc52b2cba347386febefe33fac51bb6b5a9a47f0067d6e213",
     "source_urls": "https://dl.espressif.com/AE/SCH_SCH_ESP-Mosaico_CoreBoard_V1_0_2026-08-18.pdf | https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/user_guide_v1.0.html",
     "rights_status": "Espressif / original contributors. Asset-specific redistribution and print rights have not been established. Original artwork is not relicensed by Black Wire's editorial license.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-eac20c9bf46d75c9316d",
+    "board": "ESP32-P4X-C5-Function-EV-Board",
+    "manufacturer": "Espressif",
+    "processor": "ESP32-P4 / ESP32-C5",
+    "reference_type": "pinout image",
+    "review": "J1 labels match the English and Chinese guide. Checked both headers against V2.0 schematic sheets 2, 3 and 5, PCB top legend and pad geometry. Connector scope only. No bench testing.",
+    "file": "media/38b50dbec216cc73052d6c4b6e3e514bcdc18ff8868192b84439e3a651da00e0.svg",
+    "sha256": "38b50dbec216cc73052d6c4b6e3e514bcdc18ff8868192b84439e3a651da00e0",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/38b50dbec216cc73052d6c4b6e3e514bcdc18ff8868192b84439e3a651da00e0.svg | https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-c5-function-ev-board/user_guide.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Espressif. The license covers this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -59033,6 +59540,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-1522b494a24c675ef238",
+    "board": "ToughC5",
+    "manufacturer": "M5Stack",
+    "processor": "ESP32-C5HR8",
+    "reference_type": "pinout image",
+    "review": "Verified 30 positions against the K162 bottom view and pin table dated December 1, 2026, the open-case photograph, and JP3 on schematic sheet 2. The drawing avoids unconfirmed ADC, DAC and UART controller labels. No electrical tests.",
+    "file": "media/a237e05beba21a69f88f9478901d55822b50048fa56cfb5ddfa6e749abf9e83b.svg",
+    "sha256": "a237e05beba21a69f88f9478901d55822b50048fa56cfb5ddfa6e749abf9e83b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a237e05beba21a69f88f9478901d55822b50048fa56cfb5ddfa6e749abf9e83b.svg | https://docs.m5stack.com/en/core/ToughC5 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "vendor-cd5151cda06383312eed",
     "board": "ToughC5",
     "manufacturer": "M5Stack",
@@ -59995,6 +60515,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-b4e2c2c52b5bed663cae",
+    "board": "WTDKP4C5-S1",
+    "manufacturer": "Wireless-Tag",
+    "processor": "ESP32-P4 / ESP32-C5",
+    "reference_type": "pinout image",
+    "review": "Checked the V1.1 connector tables against the 1V3 schematic, component photo and outline. J2 pin 4 follows the schematic and WT01P4C5-S1 core specification, correcting a duplicate GPIO1 description. Connector scope only. No bench testing.",
+    "file": "media/43d5bba5a50303a97463e201d2ddbfbbab30242895a152c558ee6a4627c70c35.svg",
+    "sha256": "43d5bba5a50303a97463e201d2ddbfbbab30242895a152c558ee6a4627c70c35",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/43d5bba5a50303a97463e201d2ddbfbbab30242895a152c558ee6a4627c70c35.svg | https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_features.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Wireless-Tag. The license covers this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "sweep6-6afaaa3f3149de85767c",
     "board": "WTDKP4C5-S1",
     "manufacturer": "Wireless-Tag",
@@ -60824,6 +61357,19 @@
     "sha256": "65458f88843ed2dd3a7a53728c74cd10cb430adb5a38aed4c32765bb664781d9",
     "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/65458f88843ed2dd3a7a53728c74cd10cb430adb5a38aed4c32765bb664781d9.svg | https://github.com/WeActStudio/WeActStudio.CANFDDevBoardV1_ESP32C5/tree/143842e3c12bba5c3fd9f02ceb5764410045baa5 | https://creativecommons.org/licenses/by/4.0/",
     "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from WeAct Studio. The license covers this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-0512aeb9dab73e70fb47",
+    "board": "WT99P4C5-S1",
+    "manufacturer": "Wireless-Tag",
+    "processor": "ESP32-P4 and ESP32-C5",
+    "reference_type": "pinout image",
+    "review": "Verified V1.5 connector tables against the 1V1 schematic, front legends, rear square pads and product photo. Check resistor R265 before assuming J5 pin 2 is powered. Connector scope only. No bench testing.",
+    "file": "media/0460da9a9d21d5fe80c6dea0658664e4d73d63f88a51dcbea203ac4a46409b3f.svg",
+    "sha256": "0460da9a9d21d5fe80c6dea0658664e4d73d63f88a51dcbea203ac4a46409b3f",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0460da9a9d21d5fe80c6dea0658664e4d73d63f88a51dcbea203ac4a46409b3f.svg | https://en.wireless-tag.com/product-item-66.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Wireless-Tag. The license covers this drawing only.",
     "original_collection_paths": ""
   },
   {

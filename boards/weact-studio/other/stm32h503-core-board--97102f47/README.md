@@ -1,10 +1,10 @@
 # STM32H503 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32H503CBU6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left and four debug contacts at right. Two rows of 20 positions each. This is the CBU6 board. The 64-pin H5 layout is different.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32h503-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32H503CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H503CoreBoard/tree/534a172bce4fe50d42dc439225e2da1db44e6e27)
 
+- **connector-reference / connector**: [STM32H503 Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H503CoreBoard/534a172bce4fe50d42dc439225e2da1db44e6e27/Hardware/WeAct-STM32H503Cx_CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left and four debug contacts at right. Two rows of 20 positions each. This is the CBU6 board. The 64-pin H5 layout is different.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ddb7a2b90821464d8274a8be47db340a6f364e966e5380ba8952aa0f9779a249`
+
+- **schematic / board**: [STM32H503 Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H503CoreBoard/534a172bce4fe50d42dc439225e2da1db44e6e27/Hardware/WeAct-STM32H503Cx_CoreBoard_V10%20SchDoc.pdf) · online
+
+USB at left and four debug contacts at right. Two rows of 20 positions each. This is the CBU6 board. The 64-pin H5 layout is different.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H503CoreBoard/tree/534a172bce4fe50d42dc439225e2da1db44e6e27)
 
 ## Board silkscreen and component labels
 

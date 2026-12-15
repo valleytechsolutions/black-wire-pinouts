@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **hardware-guide / board**: [Radxa Dragon Q6A product brief](https://dl.radxa.com/q6a/docs/radxa_dragon_q6a_product_brief.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

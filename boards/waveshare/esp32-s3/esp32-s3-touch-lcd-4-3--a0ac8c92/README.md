@@ -17,6 +17,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / recorded-source**: [Schematic](https://files.waveshare.com/wiki/ESP32-S3-Touch-LCD-4.3/manual/ESP32-S3-Touch-LCD-4.3-Sch.pdf) · [saved document](../../../../library/media/427952b0e2f3549c137329ae01bae2d89007dac10804c8a1f7e1deb6201f48fd.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-4.3) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [CH343 datasheet](https://files.waveshare.com/wiki/common/CH343DS1-en.pdf) · online
+- **datasheet / component**: [ESP32-S3-WROOM-1 datasheet](https://files.waveshare.com/wiki/common/Esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) · online
+- **datasheet / component**: [ST7262 datasheet](https://files.waveshare.com/wiki/common/ST7262.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

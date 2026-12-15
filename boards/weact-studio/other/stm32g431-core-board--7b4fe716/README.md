@@ -1,10 +1,10 @@
 # STM32G431 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32G431CBU6 / STM32G431CBT6
 
-Revision: Not identified
+Revision: V1.0 · QFN48 · Long / V1.0 · QFN48 · compact / V1.0 · QFP48 · Long / V1.0 · QFP48 · compact
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32g431-core-board)
 
@@ -12,12 +12,52 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32G431CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G431CoreBoard/tree/005af63f390b6c74aecebdf362efb4929ffe4e2b)
 
+- **connector-reference / connector**: [STM32G431 Core Board · V1.0 · QFN48 · Long · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFN48/WeAct-STM32G431CxUxCoreBoard_Long_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions. Long has one row per edge.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `37994a0bbb081bd81a57b95fcb0b9f2a785883866d32cb8cc740b04957e113b4`
+
+- **connector-reference / connector**: [STM32G431 Core Board · V1.0 · QFN48 · compact · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFN48/WeAct-STM32G431CxUxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
+
+USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions. Compact has two rows per edge.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `95f2ebe7fbef3d24eecc3f454991a0c91bb18e21c7caaef8de4fd1a172294158`
+
+- **connector-reference / connector**: [STM32G431 Core Board · V1.0 · QFP48 · Long · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFP48/WeAct-STM32G431CxTxCoreBoard_Long_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
+
+USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions. Long has one row per edge.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `db8fb1c49c86355223ce9adc3a63aa8d087eabb3b65ebcf84309b7f6ff066621`
+
+- **connector-reference / connector**: [STM32G431 Core Board · V1.0 · QFP48 · compact · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFP48/WeAct-STM32G431CxTxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
+
+USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions. Compact has two rows per edge.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0e6f3695a006d03b47300292c5ae6bbaf462122b35c63eae26aed4ddbcce2f94`
+
+- **schematic / board**: [STM32G431 Core Board · V1.0 · QFN48 · Long schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFN48/WeAct-STM32G431CxUxCoreBoard_Long_V10%20SchDoc.pdf) · online
+- **schematic / board**: [STM32G431 Core Board · V1.0 · QFN48 · compact schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFN48/WeAct-STM32G431CxUxCoreBoard_V10_SchDoc.pdf) · online
+- **schematic / board**: [STM32G431 Core Board · V1.0 · QFP48 · Long schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFP48/WeAct-STM32G431CxTxCoreBoard_Long_V10%20SchDoc.pdf) · online
+- **schematic / board**: [STM32G431 Core Board · V1.0 · QFP48 · compact schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G431CoreBoard/005af63f390b6c74aecebdf362efb4929ffe4e2b/Hardware/QFP48/WeAct-STM32G431CxTxCoreBoard_V10_SchDoc.pdf) · online
+
+USB at left and debug contacts at right. Select the exact package and board length. Some contacts marked NC on QFP versions carry GPIO on QFN versions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G431CoreBoard/tree/005af63f390b6c74aecebdf362efb4929ffe4e2b)
 
 ## Board silkscreen and component labels
 

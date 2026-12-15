@@ -25,6 +25,7 @@ SHA-256 of manufacturer original: `a711343d9a3b6257c462605a58491d7d0c48b420a447c
 - **connector-reference / board**: [X4 official 40-pin GPIO assignments](https://docs.radxa.com/en/x/x4/software/gpio) · online
 - **hardware-guide / board**: [X4 product brief and GPIO tables, PDF pages 8–9](https://dl.radxa.com/x/x4/radxa_x4_product_brief_Revision_1.1.pdf) · online
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
+- **hardware-guide / board**: [Radxa X4 product brief](https://dl.radxa.com/x/x4/radxa_x4_product_brief.pdf) · online
 
 Top/bottom board locator identifies the 40-pin header and onboard RP2040. For individual signal assignments, use the linked GPIO table for X4. Select v1.110 or before v1.110 on the GPIO page to match the PCB; the two headers have different pin assignments.
 

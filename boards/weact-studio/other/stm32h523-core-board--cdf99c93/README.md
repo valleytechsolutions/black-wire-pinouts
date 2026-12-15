@@ -1,10 +1,10 @@
 # STM32H523 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32H523CET6 / STM32H523CCU6
 
-Revision: Not identified
+Revision: V1.0 · CET6 / V1.0 · CCU6
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left and debug contacts at right. Select the package-specific drawing. Both layouts have two rows of 20 contacts.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32h523-core-board)
 
@@ -12,12 +12,34 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32H523CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H523CoreBoard/tree/99f46ea193ccc4526c354523f4d17c22be9d7e1e)
 
+- **connector-reference / connector**: [STM32H523 Core Board · V1.0 · CET6 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H523CoreBoard/99f46ea193ccc4526c354523f4d17c22be9d7e1e/Hardware/WeAct-STM32H523CxTxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left and debug contacts at right. Select the package-specific drawing. Both layouts have two rows of 20 contacts.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `133e8d9c2a77e387e93051d47ce2c667d7a5dbebd0f447d0b3a4b6fabbab7ce7`
+
+- **connector-reference / connector**: [STM32H523 Core Board · V1.0 · CCU6 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H523CoreBoard/99f46ea193ccc4526c354523f4d17c22be9d7e1e/Hardware/WeAct-STM32H523CxUxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
+
+USB at left and debug contacts at right. Select the package-specific drawing. Both layouts have two rows of 20 contacts.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ddb7a2b90821464d8274a8be47db340a6f364e966e5380ba8952aa0f9779a249`
+
+- **schematic / board**: [STM32H523 Core Board · V1.0 · CET6 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H523CoreBoard/99f46ea193ccc4526c354523f4d17c22be9d7e1e/Hardware/WeAct-STM32H523CxTx_CoreBoard_V10%20SchDoc.pdf) · online
+- **schematic / board**: [STM32H523 Core Board · V1.0 · CCU6 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32H523CoreBoard/99f46ea193ccc4526c354523f4d17c22be9d7e1e/Hardware/WeAct-STM32H523CxUx_CoreBoard_V10%20SchDoc.pdf) · online
+
+USB at left and debug contacts at right. Select the package-specific drawing. Both layouts have two rows of 20 contacts.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32H523CoreBoard/tree/99f46ea193ccc4526c354523f4d17c22be9d7e1e)
 
 ## Board silkscreen and component labels
 

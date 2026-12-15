@@ -1,10 +1,10 @@
 # CH32X035 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · CH32X035F8U6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left. Two horizontal rows of 12 contacts surround the processor. The four vertical debug contacts sit at right. Keep VBUS and VCC distinct.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-ch32x035-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.CH32X035CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH32X035CoreBoard/tree/747a0cf87828bcd93e494cb0c3d129d6841edfb2)
 
+- **connector-reference / connector**: [CH32X035 Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32X035CoreBoard/747a0cf87828bcd93e494cb0c3d129d6841edfb2/Hardware/WeAct-CH32X035_CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left. Two horizontal rows of 12 contacts surround the processor. The four vertical debug contacts sit at right. Keep VBUS and VCC distinct.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `9b17e413b4965d5d71299435451d1be699ad869b8688be8c237a3a442f9a536c`
+
+- **schematic / board**: [CH32X035 Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH32X035CoreBoard/747a0cf87828bcd93e494cb0c3d129d6841edfb2/Hardware/WeAct-CH32X035_CoreBoard_V10%20SchDoc.pdf) · online
+
+USB at left. Two horizontal rows of 12 contacts surround the processor. The four vertical debug contacts sit at right. Keep VBUS and VCC distinct.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH32X035CoreBoard/tree/747a0cf87828bcd93e494cb0c3d129d6841edfb2)
 
 ## Board silkscreen and component labels
 

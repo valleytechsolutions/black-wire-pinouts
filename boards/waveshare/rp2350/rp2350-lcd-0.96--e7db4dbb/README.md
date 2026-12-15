@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://www.waveshare.com/wiki/RP2350-LCD-0.96)
 
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
+- **datasheet / component**: [ST7735S datasheet](https://files.waveshare.com/wiki/common/ST7735S_V1.1_20111121.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

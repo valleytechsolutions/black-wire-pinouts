@@ -1,10 +1,10 @@
 # STM32WB55 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32WB55CGU6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: Antenna up and USB down. The two edge headers have different lengths. The four debug contacts form a separate horizontal row.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32wb55-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32WB55CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32WB55CoreBoard/tree/2b5cf8bf4df18b90cf39958a5ecb6b168d28711f)
 
+- **connector-reference / connector**: [STM32WB55 Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32WB55CoreBoard/2b5cf8bf4df18b90cf39958a5ecb6b168d28711f/Hardware/WeAct-STM32WB55CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Antenna up and USB down. The two edge headers have different lengths. The four debug contacts form a separate horizontal row.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `99983958e6d0bd5ea46a0007c27fa21c03c66598db4a7d628a95396d5a2ccfb2`
+
+- **schematic / board**: [STM32WB55 Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32WB55CoreBoard/2b5cf8bf4df18b90cf39958a5ecb6b168d28711f/Hardware/WeAct-STM32WB55CoreBoard_V10%20SchDoc.pdf) · online
+
+Antenna up and USB down. The two edge headers have different lengths. The four debug contacts form a separate horizontal row.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32WB55CoreBoard/tree/2b5cf8bf4df18b90cf39958a5ecb6b168d28711f)
 
 ## Board silkscreen and component labels
 

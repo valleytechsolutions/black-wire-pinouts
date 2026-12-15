@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [ESP32-S3-PhotoPainter Schematic](https://files.waveshare.com/wiki/ESP32-S3-PhotoPainter/ESP32-S3-PhotoPainter-Schematic.pdf) · [saved document](../../../../library/media/82472764688ed346dcb264a71b0260bb74de4efa6fc8843f8da0417e9f99c6ec.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-PhotoPainter) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [ES8311 datasheet](https://files.waveshare.com/wiki/common/ES8311.DS.pdf) · online
+- **datasheet / component**: [SHTC3 datasheet](https://files.waveshare.com/wiki/common/SHTC3_Datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

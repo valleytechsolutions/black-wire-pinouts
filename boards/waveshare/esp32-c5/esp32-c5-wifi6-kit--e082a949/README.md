@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [ESP32-C5-WIFI6-KIT-NXRX Schematic — schematic](https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf) · [saved document](../../../../library/media/70c71e53a50cfdb757bcb927708e68a3fbce8ff4477688313b2a8d3d4647838a.pdf)
 - **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 - **datasheet / component**: [Espressif ESP32-C5-WROOM-1 / 1U module datasheet · check PSRAM options](https://documentation.espressif.com/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf) · online
+- **datasheet / component**: [CH343 datasheet](https://files.waveshare.com/wiki/common/CH343DS1-en.pdf) · online
 
 The NXRX schematic labels the right header contact NC/GPIO15. On ESP32-C5-WROOM-1 modules with SPI PSRAM, this GPIO is reserved. Check the module suffix. The GPIO5 label on the image was not machine-confirmed.
 

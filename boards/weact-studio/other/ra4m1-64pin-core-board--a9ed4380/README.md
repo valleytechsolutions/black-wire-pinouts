@@ -1,10 +1,10 @@
 # RA4M1 64Pin Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · RA4M1
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB down. Numbers are Renesas port labels, for example 500 means P500. The inner and outer rows have separate labels. Verify the 3V3 and 5V supply selection.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-ra4m1-64pin-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.RA4M1_64Pin_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.RA4M1_64Pin_CoreBoard/tree/e2a98cd8087a280f33289c77c71d7f9eb4fbbc49)
 
+- **connector-reference / connector**: [RA4M1 64Pin Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.RA4M1_64Pin_CoreBoard/e2a98cd8087a280f33289c77c71d7f9eb4fbbc49/Hardware/WeAct-RA4M1_CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB down. Numbers are Renesas port labels, for example 500 means P500. The inner and outer rows have separate labels. Verify the 3V3 and 5V supply selection.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `62a27eb23ca478c2f921709eba41a25a16c80a69b775dd106bba5db0dc264623`
+
+- **schematic / board**: [RA4M1 64Pin Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.RA4M1_64Pin_CoreBoard/e2a98cd8087a280f33289c77c71d7f9eb4fbbc49/Hardware/WeAct-RA4M1_CoreBoard_V10%20SchDoc.pdf) · online
+
+USB down. Numbers are Renesas port labels, for example 500 means P500. The inner and outer rows have separate labels. Verify the 3V3 and 5V supply selection.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.RA4M1_64Pin_CoreBoard/tree/e2a98cd8087a280f33289c77c71d7f9eb4fbbc49)
 
 ## Board silkscreen and component labels
 

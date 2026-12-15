@@ -16,6 +16,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Schematic diagram — schematic](https://files.waveshare.com/wiki/ESP32-S3-LCD-1.3/ESP32S3_1.3inch.pdf) · [saved document](../../../../library/media/37e55cd676ff4ce70460c4c0895ae3c1ca6ecd16c76ac0322de4c001bf251a10.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [ST7789VW datasheet](https://files.waveshare.com/wiki/ESP32-S3-LCD-1.3/ST7789VW_ESP32S3.pdf) · online
+- **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C_datasheet_rev_0.9.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

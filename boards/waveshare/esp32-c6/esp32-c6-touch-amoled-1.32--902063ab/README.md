@@ -16,6 +16,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-C6-Touch-AMOLED-1.32 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-C6-Touch-AMOLED-1.32/ESP32-C6-Touch-AMOLED-1.32-Schematic.pdf) · [saved document](../../../../library/media/47d8228722e17e00e87175eb210603be9793d8b7392cdb90330f86e5d8894d9b.pdf)
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
+- **datasheet / component**: [CO5300 datasheet](https://files.waveshare.com/wiki/common/Co5300_Datasheet.pdf) · online
+- **datasheet / component**: [ES8311 datasheet](https://files.waveshare.com/wiki/common/ES8311.DS.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

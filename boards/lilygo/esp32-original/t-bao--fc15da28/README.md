@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/other/t-bao/)
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
+- **datasheet / component**: [OV2640 datasheet](https://wiki.lilygo.cc/datasheet/OV2640-DATASHEET.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

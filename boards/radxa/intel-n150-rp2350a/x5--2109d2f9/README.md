@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.radxa.com/en/x/x5/download) · online
 - **schematic / board**: [X5 schematic](https://dl.radxa.com/x/x5/docs/hw/radxa_x5_%20v1.20_schematic.pdf) · [saved document](../../../../library/media/b47ddb9532f9d2432a12cc81a314a87a5ddc777c4f7c802bdb6b51bc8847006f.pdf)
+- **hardware-guide / board**: [Radxa X5 product brief](https://dl.radxa.com/x/x5/docs/radxa_x5_product_brief.pdf) · online
 
 Original board schematic saved. Physical GPIO connector pinout image and dedicated board datasheet still need review.
 

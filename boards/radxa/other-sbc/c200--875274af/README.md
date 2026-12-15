@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **hardware-guide / board**: [Radxa C200 product brief](https://dl.radxa.com/c200/docs/radxa_c200_orin_developer_kit_product_brief_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

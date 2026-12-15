@@ -1,10 +1,10 @@
 # AT32F405 48Pin Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · AT32F405CCT7
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left. Read both 20-contact rows horizontally. The four contacts at right form a separate debug header.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-at32f405-48pin-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard/tree/2423b9b12d2b708957bde1acb83f225cfb0b879c)
 
+- **connector-reference / connector**: [AT32F405 48Pin Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard/2423b9b12d2b708957bde1acb83f225cfb0b879c/Hardware/WeAct-AT32F405CxTx_Coreboard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left. Read both 20-contact rows horizontally. The four contacts at right form a separate debug header.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `59f58ff13fd565e3e4244f234dfac2ef1594577a3a18c2e0c65d0cc97861ccab`
+
+- **schematic / board**: [AT32F405 48Pin Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard/2423b9b12d2b708957bde1acb83f225cfb0b879c/Hardware/WeAct-AT32F405CxTx_Coreboard_V10%20SchDoc.pdf) · online
+
+USB at left. Read both 20-contact rows horizontally. The four contacts at right form a separate debug header.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard/tree/2423b9b12d2b708957bde1acb83f225cfb0b879c)
 
 ## Board silkscreen and component labels
 

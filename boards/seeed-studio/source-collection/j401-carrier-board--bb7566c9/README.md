@@ -10,10 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/J401_carrierboard_Hardware_Interfaces_Usage/)
 
+- **hardware-guide / board**: [reComputer J4011 / J4012 · J401 carrier, pp. 4–23](https://files.seeedstudio.com/products/NVIDIA/reComputer-J401x-datasheet.pdf) · online
+- **datasheet / board**: [reComputer J401 carrier board datasheet](https://files.seeedstudio.com/wiki/reComputer-J4012/reComputer-J401-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

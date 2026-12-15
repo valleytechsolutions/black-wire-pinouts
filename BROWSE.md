@@ -460,7 +460,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-H2-DEVKITM-1](boards/espressif/esp32-h2/esp32-h2-devkitm-1--d3340ac4/README.md) | ESP32-H2 | 1 | 1 |
 | [ESP32-P4-EYE](boards/espressif/esp32-p4/esp32-p4-eye--1d4baccc/README.md) | ESP32-P4 | 1 | 1 |
 | [ESP32-P4-Function-EV-Board v1.5.2](boards/espressif/esp32-p4/esp32-p4-function-ev-board-v1-5-2--b34c2d3a/README.md) | ESP32-P4 | 2 | 0 |
-| [ESP32-P4X-C5-Function-EV-Board](boards/espressif/esp32-p4-esp32-c5/esp32-p4x-c5-function-ev-board--ccf4c166/README.md) | ESP32-P4 / ESP32-C5 | 3 | 0 |
+| [ESP32-P4X-C5-Function-EV-Board](boards/espressif/esp32-p4-esp32-c5/esp32-p4x-c5-function-ev-board--ccf4c166/README.md) | ESP32-P4 / ESP32-C5 | 4 | 1 |
 | [ESP32-P4X-EYE](boards/espressif/esp32-p4/esp32-p4x-eye--7ab5d580/README.md) | ESP32-P4 | 4 | 0 |
 | [ESP32-P4X-Function-EV-Board](boards/espressif/esp32-p4/esp32-p4x-function-ev-board--7d5c8a02/README.md) | ESP32-P4 | 2 | 0 |
 | [ESP32-PICO-DEVKITM-2](boards/espressif/esp32-original/esp32-pico-devkitm-2--a5aa0627/README.md) | ESP32 original | 1 | 1 |
@@ -525,66 +525,66 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CM3588 NAS Kit](boards/friendlyelec/expansion/cm3588-nas-kit--3f31aa8a/README.md) | Expansion | 1 | 0 |
 | [CM3588 Plus](boards/friendlyelec/compute-module/cm3588-plus--f643a22f/README.md) | RK3588 | 1 | 0 |
 | [NanoPC-T1](boards/friendlyelec/other-sbc/nanopc-t1--49a19207/README.md) | Exynos 4412 | 2 | 1 |
-| [NanoPC-T2](boards/friendlyelec/s5p4418/nanopc-t2--6662ef2a/README.md) | S5P4418 | 1 | 0 |
-| [NanoPC-T3](boards/friendlyelec/s5p6818/nanopc-t3--e395d8d9/README.md) | S5P6818 | 1 | 0 |
-| [NanoPC-T3 Plus](boards/friendlyelec/s5p6818/nanopc-t3-plus--14ee7cb7/README.md) | S5P6818 | 1 | 0 |
-| [NanoPC-T4](boards/friendlyelec/other-sbc/nanopc-t4--8f726361/README.md) | RK3399 | 1 | 0 |
-| [NanoPC-T6](boards/friendlyelec/other-sbc/nanopc-t6--39c71d91/README.md) | RK3588 | 1 | 0 |
+| [NanoPC-T2](boards/friendlyelec/s5p4418/nanopc-t2--6662ef2a/README.md) | S5P4418 | 2 | 1 |
+| [NanoPC-T3](boards/friendlyelec/s5p6818/nanopc-t3--e395d8d9/README.md) | S5P6818 | 2 | 1 |
+| [NanoPC-T3 Plus](boards/friendlyelec/s5p6818/nanopc-t3-plus--14ee7cb7/README.md) | S5P6818 | 2 | 1 |
+| [NanoPC-T4](boards/friendlyelec/other-sbc/nanopc-t4--8f726361/README.md) | RK3399 | 2 | 1 |
+| [NanoPC-T6](boards/friendlyelec/other-sbc/nanopc-t6--39c71d91/README.md) | RK3588 | 2 | 1 |
 | [NanoPC-T6 LTS](boards/friendlyelec/other-sbc/nanopc-t6-lts--029af4d4/README.md) | RK3588 | 1 | 0 |
 | [NanoPC-T6 Plus](boards/friendlyelec/other-sbc/nanopc-t6-plus--c0b8a7c6/README.md) | RK3588 | 1 | 0 |
-| [NanoPi 2](boards/friendlyelec/s5p4418/nanopi-2--d2396b81/README.md) | S5P4418 | 1 | 0 |
-| [NanoPi 2 Fire](boards/friendlyelec/s5p4418/nanopi-2-fire--c4d7e3f6/README.md) | S5P4418 | 1 | 0 |
+| [NanoPi 2](boards/friendlyelec/s5p4418/nanopi-2--d2396b81/README.md) | S5P4418 | 2 | 1 |
+| [NanoPi 2 Fire](boards/friendlyelec/s5p4418/nanopi-2-fire--c4d7e3f6/README.md) | S5P4418 | 2 | 1 |
 | [NanoPi A64](boards/friendlyelec/a64/nanopi-a64--444f26e1/README.md) | A64 | 1 | 0 |
 | [NanoPi Duo](boards/friendlyelec/h2/nanopi-duo--b426befa/README.md) | H2+ | 2 | 1 |
 | [NanoPi Duo2](boards/friendlyelec/h3/nanopi-duo2--06f27cf0/README.md) | H3 | 2 | 1 |
 | [NanoPi Duo2 IoT-Box](boards/friendlyelec/expansion/nanopi-duo2-iot-box--686872e0/README.md) | Expansion | 1 | 0 |
-| [NanoPi Fire2A](boards/friendlyelec/s5p4418/nanopi-fire2a--5a45be12/README.md) | S5P4418 | 1 | 0 |
-| [NanoPi Fire3](boards/friendlyelec/s5p6818/nanopi-fire3--c1c1c284/README.md) | S5P6818 | 1 | 0 |
-| [NanoPi K1 Plus](boards/friendlyelec/h5/nanopi-k1-plus--1c992695/README.md) | H5 | 1 | 0 |
-| [NanoPi K2](boards/friendlyelec/s905/nanopi-k2--9bd4ede4/README.md) | S905 | 1 | 0 |
-| [NanoPi M1](boards/friendlyelec/h3/nanopi-m1--e477028a/README.md) | H3 | 1 | 0 |
-| [NanoPi M1 Plus](boards/friendlyelec/h3/nanopi-m1-plus--29da746f/README.md) | H3 | 1 | 0 |
-| [NanoPi M2](boards/friendlyelec/s5p4418/nanopi-m2--90b15d4a/README.md) | S5P4418 | 2 | 0 |
-| [NanoPi M2A](boards/friendlyelec/s5p4418/nanopi-m2a--4f57cab6/README.md) | S5P4418 | 1 | 0 |
-| [NanoPi M3](boards/friendlyelec/s5p6818/nanopi-m3--8e635d62/README.md) | S5P6818 | 1 | 0 |
-| [NanoPi M4 2GB](boards/friendlyelec/other-sbc/nanopi-m4-2gb--31e788a2/README.md) | RK3399 | 1 | 0 |
-| [NanoPi M4 4GB](boards/friendlyelec/other-sbc/nanopi-m4-4gb--55d9f8a7/README.md) | RK3399 | 1 | 0 |
+| [NanoPi Fire2A](boards/friendlyelec/s5p4418/nanopi-fire2a--5a45be12/README.md) | S5P4418 | 2 | 1 |
+| [NanoPi Fire3](boards/friendlyelec/s5p6818/nanopi-fire3--c1c1c284/README.md) | S5P6818 | 2 | 1 |
+| [NanoPi K1 Plus](boards/friendlyelec/h5/nanopi-k1-plus--1c992695/README.md) | H5 | 2 | 1 |
+| [NanoPi K2](boards/friendlyelec/s905/nanopi-k2--9bd4ede4/README.md) | S905 | 2 | 1 |
+| [NanoPi M1](boards/friendlyelec/h3/nanopi-m1--e477028a/README.md) | H3 | 2 | 1 |
+| [NanoPi M1 Plus](boards/friendlyelec/h3/nanopi-m1-plus--29da746f/README.md) | H3 | 2 | 1 |
+| [NanoPi M2](boards/friendlyelec/s5p4418/nanopi-m2--90b15d4a/README.md) | S5P4418 | 3 | 1 |
+| [NanoPi M2A](boards/friendlyelec/s5p4418/nanopi-m2a--4f57cab6/README.md) | S5P4418 | 2 | 1 |
+| [NanoPi M3](boards/friendlyelec/s5p6818/nanopi-m3--8e635d62/README.md) | S5P6818 | 2 | 1 |
+| [NanoPi M4 2GB](boards/friendlyelec/other-sbc/nanopi-m4-2gb--31e788a2/README.md) | RK3399 | 2 | 1 |
+| [NanoPi M4 4GB](boards/friendlyelec/other-sbc/nanopi-m4-4gb--55d9f8a7/README.md) | RK3399 | 2 | 1 |
 | [NanoPi M4 SATA HAT](boards/friendlyelec/expansion/nanopi-m4-sata-hat--32bcc5ca/README.md) | Expansion | 1 | 0 |
-| [NanoPi M4B](boards/friendlyelec/other-sbc/nanopi-m4b--9696506a/README.md) | RK3399 | 1 | 0 |
-| [NanoPi M4V2](boards/friendlyelec/other-sbc/nanopi-m4v2--daad13ff/README.md) | RK3399 | 1 | 0 |
-| [NanoPi M5 LPDDR4X](boards/friendlyelec/other-sbc/nanopi-m5-lpddr4x--4db29512/README.md) | RK3576 | 1 | 0 |
-| [NanoPi M5 LPDDR5](boards/friendlyelec/other-sbc/nanopi-m5-lpddr5--a8430376/README.md) | RK3576 | 1 | 0 |
-| [NanoPi M6](boards/friendlyelec/other-sbc/nanopi-m6--1490d96e/README.md) | RK3588S | 1 | 0 |
-| [NanoPi M6V2](boards/friendlyelec/other-sbc/nanopi-m6v2--91ca8008/README.md) | RK3588S | 1 | 0 |
+| [NanoPi M4B](boards/friendlyelec/other-sbc/nanopi-m4b--9696506a/README.md) | RK3399 | 2 | 1 |
+| [NanoPi M4V2](boards/friendlyelec/other-sbc/nanopi-m4v2--daad13ff/README.md) | RK3399 | 2 | 1 |
+| [NanoPi M5 LPDDR4X](boards/friendlyelec/other-sbc/nanopi-m5-lpddr4x--4db29512/README.md) | RK3576 | 2 | 1 |
+| [NanoPi M5 LPDDR5](boards/friendlyelec/other-sbc/nanopi-m5-lpddr5--a8430376/README.md) | RK3576 | 2 | 1 |
+| [NanoPi M6](boards/friendlyelec/other-sbc/nanopi-m6--1490d96e/README.md) | RK3588S | 2 | 1 |
+| [NanoPi M6V2](boards/friendlyelec/other-sbc/nanopi-m6v2--91ca8008/README.md) | RK3588S | 2 | 1 |
 | [NanoPi NEO](boards/friendlyelec/h3/nanopi-neo--3201a0da/README.md) | H3 | 2 | 1 |
 | [NanoPi NEO Air](boards/friendlyelec/h3/nanopi-neo-air--63ace41b/README.md) | H3 | 2 | 1 |
 | [NanoPi NEO Core](boards/friendlyelec/h3/nanopi-neo-core--9dd5430d/README.md) | H3 | 2 | 1 |
 | [NanoPi NEO Core2](boards/friendlyelec/h5/nanopi-neo-core2--0279a49f/README.md) | H5 | 2 | 1 |
 | [NanoPi NEO Plus2](boards/friendlyelec/h5/nanopi-neo-plus2--5bdf1df9/README.md) | H5 | 2 | 1 |
 | [NanoPi NEO2](boards/friendlyelec/h5/nanopi-neo2--796f419c/README.md) | H5 | 2 | 1 |
-| [NanoPi NEO2 Black](boards/friendlyelec/h5/nanopi-neo2-black--74764604/README.md) | H5 | 1 | 0 |
-| [NanoPi NEO3](boards/friendlyelec/rk3328/nanopi-neo3--9eb2d80c/README.md) | RK3328 | 1 | 0 |
-| [NanoPi NEO3 Plus](boards/friendlyelec/rk3528a/nanopi-neo3-plus--6c1f771c/README.md) | RK3528A | 1 | 0 |
-| [NanoPi NEO4](boards/friendlyelec/other-sbc/nanopi-neo4--5801118e/README.md) | RK3399 | 1 | 0 |
+| [NanoPi NEO2 Black](boards/friendlyelec/h5/nanopi-neo2-black--74764604/README.md) | H5 | 2 | 1 |
+| [NanoPi NEO3](boards/friendlyelec/rk3328/nanopi-neo3--9eb2d80c/README.md) | RK3328 | 2 | 1 |
+| [NanoPi NEO3 Plus](boards/friendlyelec/rk3528a/nanopi-neo3-plus--6c1f771c/README.md) | RK3528A | 2 | 1 |
+| [NanoPi NEO4](boards/friendlyelec/other-sbc/nanopi-neo4--5801118e/README.md) | RK3399 | 2 | 1 |
 | [NanoPi R1](boards/friendlyelec/h3/nanopi-r1--5edba31d/README.md) | H3 | 1 | 0 |
 | [NanoPi R1S-H3](boards/friendlyelec/h3/nanopi-r1s-h3--f693b361/README.md) | H3 | 1 | 0 |
 | [NanoPi R1S-H5](boards/friendlyelec/h5/nanopi-r1s-h5--6a00778d/README.md) | H5 | 1 | 0 |
 | [NanoPi R28S](boards/friendlyelec/rk3528/nanopi-r28s--ca7a0897/README.md) | RK3528 | 1 | 0 |
-| [NanoPi R2C](boards/friendlyelec/rk3328/nanopi-r2c--b2d4083c/README.md) | RK3328 | 1 | 0 |
+| [NanoPi R2C](boards/friendlyelec/rk3328/nanopi-r2c--b2d4083c/README.md) | RK3328 | 2 | 1 |
 | [NanoPi R2C Plus](boards/friendlyelec/rk3328/nanopi-r2c-plus--3334a290/README.md) | RK3328 | 1 | 0 |
 | [NanoPi R2S](boards/friendlyelec/rk3328/nanopi-r2s--ab5a8b8a/README.md) | RK3328 | 1 | 0 |
 | [NanoPi R2S Plus](boards/friendlyelec/rk3328/nanopi-r2s-plus--d81c985f/README.md) | RK3328 | 1 | 0 |
 | [NanoPi R3S LTS](boards/friendlyelec/rk3566/nanopi-r3s-lts--5b2c0e72/README.md) | RK3566 | 1 | 0 |
-| [NanoPi R4S 1GB](boards/friendlyelec/rk3399/nanopi-r4s-1gb--cc86616c/README.md) | RK3399 | 1 | 0 |
-| [NanoPi R4S 4GB](boards/friendlyelec/rk3399/nanopi-r4s-4gb--9bc05ecf/README.md) | RK3399 | 1 | 0 |
+| [NanoPi R4S 1GB](boards/friendlyelec/rk3399/nanopi-r4s-1gb--cc86616c/README.md) | RK3399 | 2 | 1 |
+| [NanoPi R4S 4GB](boards/friendlyelec/rk3399/nanopi-r4s-4gb--9bc05ecf/README.md) | RK3399 | 2 | 1 |
 | [NanoPi R4SE](boards/friendlyelec/rk3399/nanopi-r4se--28a2b22c/README.md) | RK3399 | 1 | 0 |
 | [NanoPi R5C](boards/friendlyelec/other-sbc/nanopi-r5c--98b9e5a0/README.md) | RK3568B2 | 1 | 0 |
 | [NanoPi R5S](boards/friendlyelec/other-sbc/nanopi-r5s--8fc8a1b5/README.md) | RK3568B2 | 1 | 0 |
-| [NanoPi R6C](boards/friendlyelec/other-sbc/nanopi-r6c--caa1bea7/README.md) | RK3588S | 1 | 0 |
+| [NanoPi R6C](boards/friendlyelec/other-sbc/nanopi-r6c--caa1bea7/README.md) | RK3588S | 2 | 1 |
 | [NanoPi R6S](boards/friendlyelec/other-sbc/nanopi-r6s--be175b11/README.md) | RK3588S | 1 | 0 |
 | [NanoPi R76S](boards/friendlyelec/other-sbc/nanopi-r76s--3ce74597/README.md) | RK3576 | 2 | 0 |
-| [NanoPi S2](boards/friendlyelec/s5p4418/nanopi-s2--93a7aae1/README.md) | S5P4418 | 1 | 0 |
-| [NanoPi Zero2](boards/friendlyelec/rk3528a/nanopi-zero2--dddb6bb0/README.md) | RK3528A | 2 | 0 |
+| [NanoPi S2](boards/friendlyelec/s5p4418/nanopi-s2--93a7aae1/README.md) | S5P4418 | 2 | 1 |
+| [NanoPi Zero2](boards/friendlyelec/rk3528a/nanopi-zero2--dddb6bb0/README.md) | RK3528A | 3 | 1 |
 | [Smart210 / Smart4418 SDK 1305](boards/friendlyelec/expansion/smart210-smart4418-sdk-1305--76f6aa9d/README.md) | Expansion | 1 | 0 |
 | [Smart4418](boards/friendlyelec/s5p4418/smart4418--94fb7891/README.md) | S5P4418 | 1 | 0 |
 | [Smart4418/6818SDK V2](boards/friendlyelec/expansion/smart4418-6818sdk-v2--14ec2110/README.md) | Expansion | 1 | 0 |
@@ -1333,7 +1333,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Tail RS485](boards/m5stack/source-collection/tail-rs485--5b2c2e9e/README.md) | Source collection | 1 | 0 |
 | [TimerCamera-F](boards/m5stack/source-collection/timercamera-f--37a4e98a/README.md) | Source collection | 2 | 0 |
 | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Source collection | 2 | 0 |
-| [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 6 | 0 |
+| [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 7 | 1 |
 | [Unit 2Relay](boards/m5stack/source-collection/unit-2relay--4837c730/README.md) | Source collection | 2 | 0 |
 | [Unit 3.96](boards/m5stack/source-collection/unit-3.96--97462562/README.md) | Source collection | 2 | 0 |
 | [Unit 4Relay](boards/m5stack/source-collection/unit-4relay--d4fee14f/README.md) | Source collection | 3 | 1 |
@@ -1670,6 +1670,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [OrangeCrab r0.2](boards/orangecrab/lattice-ecp5-25f/orangecrab-r0-2--07a59297/README.md) | Lattice ECP5-25F | 0 | 0 |
 
+## PCBCupid
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [GLYPH C5](boards/pcbcupid/esp32-c5/glyph-c5--d416542b/README.md) | ESP32-C5 | 1 | 1 |
+| [GLYPH S3 Lucid](boards/pcbcupid/esp32-s3/glyph-s3-lucid--6bcc2285/README.md) | ESP32-S3 | 0 | 0 |
+| [GLYPH S3 Motor Driver](boards/pcbcupid/esp32-s3/glyph-s3-motor-driver--602b81ea/README.md) | ESP32-S3 | 0 | 0 |
+
 ## PINE64
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1737,9 +1745,11 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [Glyph Mini 2040](boards/pcbcupid/rp2040/glyph-mini-2040--f1250a25/README.md) | RP2040 | 0 | 0 |
 | [Pcbcupid GLYPH C3](boards/pcbcupid/esp32-c3/pcbcupid-glyph-c3--7ce3435b/README.md) | ESP32-C3 | 0 | 0 |
 | [Pcbcupid GLYPH C6](boards/pcbcupid/esp32-c6/pcbcupid-glyph-c6--5a14c554/README.md) | ESP32-C6 | 0 | 0 |
 | [Pcbcupid GLYPH H2](boards/pcbcupid/esp32-h2/pcbcupid-glyph-h2--1cd6ddb0/README.md) | ESP32-H2 | 0 | 0 |
+| [Pcbcupid GLYPH S3](boards/pcbcupid/esp32-s3/pcbcupid-glyph-s3--d79b4d08/README.md) | ESP32-S3 | 0 | 0 |
 
 ## Pimoroni
 
@@ -1900,17 +1910,26 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [NUCLEO-F030R8](boards/stmicroelectronics/stm32f030r8/nucleo-f030r8--04742117/README.md) | STM32F030R8 | 0 | 0 |
+| [NUCLEO-F031K6](boards/stmicroelectronics/other/nucleo-f031k6--d9306a6a/README.md) | Other | 0 | 0 |
+| [NUCLEO-F042K6](boards/stmicroelectronics/other/nucleo-f042k6--c2ea61bf/README.md) | Other | 0 | 0 |
 | [NUCLEO-F070RB](boards/stmicroelectronics/stm32f070rb/nucleo-f070rb--3a56c792/README.md) | STM32F070RB | 0 | 0 |
 | [NUCLEO-F072RB](boards/stmicroelectronics/stm32f072rb/nucleo-f072rb--17e73f09/README.md) | STM32F072RB | 0 | 0 |
 | [NUCLEO-F091RC](boards/stmicroelectronics/stm32f091rc/nucleo-f091rc--51e4f03d/README.md) | STM32F091RC | 0 | 0 |
 | [NUCLEO-F103RB](boards/stmicroelectronics/stm32f103rb/nucleo-f103rb--ca793a9e/README.md) | STM32F103RB | 0 | 0 |
+| [NUCLEO-F207ZG](boards/stmicroelectronics/other/nucleo-f207zg--1e98399b/README.md) | Other | 0 | 0 |
 | [NUCLEO-F302R8](boards/stmicroelectronics/stm32f302r8/nucleo-f302r8--3dcc7a28/README.md) | STM32F302R8 | 0 | 0 |
+| [NUCLEO-F303K8](boards/stmicroelectronics/other/nucleo-f303k8--f2bd0d31/README.md) | Other | 0 | 0 |
 | [NUCLEO-F303RE](boards/stmicroelectronics/stm32f303re/nucleo-f303re--3ecb8aa3/README.md) | STM32F303RE | 0 | 0 |
+| [NUCLEO-F303ZE](boards/stmicroelectronics/other/nucleo-f303ze--8863e91c/README.md) | Other | 0 | 0 |
 | [NUCLEO-F334R8](boards/stmicroelectronics/stm32f334r8/nucleo-f334r8--d5268aa8/README.md) | STM32F334R8 | 0 | 0 |
 | [NUCLEO-F401RE](boards/stmicroelectronics/stm32f401re/nucleo-f401re--29ecb48b/README.md) | STM32F401RE | 0 | 0 |
 | [NUCLEO-F410RB](boards/stmicroelectronics/stm32f410rb/nucleo-f410rb--abefa10f/README.md) | STM32F410RB | 0 | 0 |
 | [NUCLEO-F411RE](boards/stmicroelectronics/stm32f411re/nucleo-f411re--8fd295be/README.md) | STM32F411RE | 0 | 0 |
+| [NUCLEO-F429ZI](boards/stmicroelectronics/other/nucleo-f429zi--7bbdc96c/README.md) | Other | 0 | 0 |
 | [NUCLEO-F446RE](boards/stmicroelectronics/stm32f446re/nucleo-f446re--1582f84e/README.md) | STM32F446RE | 0 | 0 |
+| [NUCLEO-F446ZE](boards/stmicroelectronics/other/nucleo-f446ze--123ba684/README.md) | Other | 0 | 0 |
+| [NUCLEO-F746ZG](boards/stmicroelectronics/other/nucleo-f746zg--df9244fe/README.md) | Other | 0 | 0 |
+| [NUCLEO-F767ZI](boards/stmicroelectronics/other/nucleo-f767zi--3a92da93/README.md) | Other | 0 | 0 |
 | [NUCLEO-G070RB](boards/stmicroelectronics/stm32g070rb/nucleo-g070rb--70a24239/README.md) | STM32G070RB | 0 | 0 |
 | [NUCLEO-L010RB](boards/stmicroelectronics/stm32l010rb/nucleo-l010rb--16208d17/README.md) | STM32L010RB | 0 | 0 |
 | [NUCLEO-L053R8](boards/stmicroelectronics/stm32l053r8/nucleo-l053r8--0bd02b14/README.md) | STM32L053R8 | 0 | 0 |
@@ -1918,6 +1937,23 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [NUCLEO-L152RE](boards/stmicroelectronics/stm32l152re/nucleo-l152re--e4329c1c/README.md) | STM32L152RE | 0 | 0 |
 | [NUCLEO-L452RE](boards/stmicroelectronics/stm32l452re/nucleo-l452re--f39b3a4c/README.md) | STM32L452RE | 0 | 0 |
 | [NUCLEO-L476RG](boards/stmicroelectronics/stm32l476rg/nucleo-l476rg--4d900f8c/README.md) | STM32L476RG | 0 | 0 |
+| [STM32F072B-DISCO](boards/stmicroelectronics/other/stm32f072b-disco--0edbc225/README.md) | Other | 0 | 0 |
+| [STM32F0DISCOVERY](boards/stmicroelectronics/other/stm32f0discovery--435bb944/README.md) | Other | 0 | 0 |
+| [STM32F3DISCOVERY](boards/stmicroelectronics/other/stm32f3discovery--771269ba/README.md) | Other | 0 | 0 |
+| [STM32F401C-DISCO](boards/stmicroelectronics/other/stm32f401c-disco--53a49f15/README.md) | Other | 0 | 0 |
+| [STM32F411E-DISCO](boards/stmicroelectronics/other/stm32f411e-disco--6ef4b6e8/README.md) | Other | 0 | 0 |
+| [STM32F429I-DISCO](boards/stmicroelectronics/other/stm32f429i-disco--2d56893c/README.md) | Other | 0 | 0 |
+| [STM32F469I-DISCO](boards/stmicroelectronics/other/stm32f469i-disco--ace81182/README.md) | Other | 0 | 0 |
+| [STM32F4DISCOVERY](boards/stmicroelectronics/other/stm32f4discovery--70adc83a/README.md) | Other | 0 | 0 |
+| [STM32F746G-DISCO](boards/stmicroelectronics/other/stm32f746g-disco--b58faf9b/README.md) | Other | 0 | 0 |
+| [STM32L-DISCOVERY](boards/stmicroelectronics/other/stm32l-discovery--bd23e3ae/README.md) | Other | 0 | 0 |
+| [STM32L152C-DISCO](boards/stmicroelectronics/other/stm32l152c-disco--7dc1229d/README.md) | Other | 0 | 0 |
+| [STM32L476G-DISCO](boards/stmicroelectronics/other/stm32l476g-disco--bf317c57/README.md) | Other | 0 | 0 |
+| [STM32VLDISCOVERY](boards/stmicroelectronics/other/stm32vldiscovery--de293e46/README.md) | Other | 0 | 0 |
+| [STM8A-DISCOVERY](boards/stmicroelectronics/other/stm8a-discovery--cc5e8fcf/README.md) | Other | 0 | 0 |
+| [STM8L-DISCOVERY](boards/stmicroelectronics/other/stm8l-discovery--e69e582e/README.md) | Other | 0 | 0 |
+| [STM8S-DISCOVERY](boards/stmicroelectronics/other/stm8s-discovery--30a04ea4/README.md) | Other | 0 | 0 |
+| [STM8SVLDISCOVERY](boards/stmicroelectronics/other/stm8svldiscovery--1e4defea/README.md) | Other | 0 | 0 |
 
 ## Seeed Studio
 
@@ -2077,7 +2113,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LTE Cat 1 Pi HAT](boards/seeed-studio/expansion/lte-cat-1-pi-hat--21953f95/README.md) | Expansion | 4 | 0 |
 | [Mbed Shield](boards/seeed-studio/source-collection/mbed-shield--5774e7c4/README.md) | Source collection | 1 | 0 |
 | [Mini AI Computer T906](boards/seeed-studio/other-sbc/mini-ai-computer-t906--67b22e5b/README.md) | Other SBC | 9 | 1 |
-| [Mini J501 Carrier Board](boards/seeed-studio/source-collection/mini-j501-carrier-board--2e2fad09/README.md) | Source collection | 4 | 0 |
+| [Mini J501 Carrier Board](boards/seeed-studio/source-collection/mini-j501-carrier-board--2e2fad09/README.md) | NVIDIA Jetson AGX Orin (carrier) | 4 | 0 |
 | [mmWave Human Detection Sensor Kit (MR24HPC1)](boards/seeed-studio/source-collection/mmwave-human-detection-sensor-kit-mr24hpc1--7ff1f806/README.md) | Source collection | 1 | 0 |
 | [Motor Bridge Cape V1.0](boards/seeed-studio/source-collection/motor-bridge-cape-v1.0--936dabb0/README.md) | Source collection | 1 | 0 |
 | [Motor Shield](boards/seeed-studio/source-collection/motor-shield--8b7dee92/README.md) | Source collection | 1 | 0 |
@@ -2294,14 +2330,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Wio Tracker L2](boards/seeed-studio/source-collection/wio-tracker-l2--b40d6620/README.md) | Source collection | 3 | 0 |
 | [Wio-E5 Development Kit](boards/seeed-studio/other/wio-e5-development-kit--018647a2/README.md) | Other | 2 | 1 |
 | [Wio-E5 mini](boards/seeed-studio/other/wio-e5-mini--d358ada5/README.md) | Other | 2 | 1 |
-| [Wio-E5 STM32WLE5JC Module](boards/seeed-studio/other/wio-e5-stm32wle5jc-module--260fda58/README.md) | Other | 1 | 0 |
+| [Wio-E5 STM32WLE5JC Module](boards/seeed-studio/other/wio-e5-stm32wle5jc-module--260fda58/README.md) | STM32WLE5JC | 2 | 1 |
 | [Wio-LR1121](boards/seeed-studio/source-collection/wio-lr1121--62831365/README.md) | LR1121 | 4 | 0 |
 | [Wio-LR2021](boards/seeed-studio/expansion/wio-lr2021--d3ec5d5b/README.md) | Expansion | 2 | 2 |
 | [Wio-S3 Wireless Module](boards/seeed-studio/esp32-s3/wio-s3-wireless-module--68bbed34/README.md) | ESP32-S3 | 5 | 1 |
 | [Wio-SX1262](boards/seeed-studio/expansion/wio-sx1262--255d5042/README.md) | Expansion | 3 | 1 |
 | [Wio-SX1262-LF LoRaWAN module](boards/seeed-studio/stm32wle5jc/wio-sx1262-lf-lorawan-module--5c65a21d/README.md) | STM32WLE5JC | 3 | 0 |
 | [Wio-WM1110 Dev Kit](boards/seeed-studio/other/wio-wm1110-dev-kit--8ab43e0a/README.md) | Other | 5 | 3 |
-| [Wio-WM1110 Module](boards/seeed-studio/source-collection/wio-wm1110-module--084ff04f/README.md) | Source collection | 1 | 0 |
+| [Wio-WM1110 Module](boards/seeed-studio/source-collection/wio-wm1110-module--084ff04f/README.md) | nRF52840 / LR1110 | 2 | 1 |
 | [Wireless Gate Shield V1.0](boards/seeed-studio/source-collection/wireless-gate-shield-v1.0--6a61a00e/README.md) | Source collection | 1 | 0 |
 | [WM1302 LoRaWAN Gateway Module](boards/seeed-studio/expansion/wm1302-lorawan-gateway-module--f97514fb/README.md) | Expansion | 4 | 1 |
 | [WM1302 Pi HAT](boards/seeed-studio/expansion/wm1302-pi-hat--b76ad491/README.md) | Expansion | 3 | 1 |
@@ -2712,7 +2748,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-C5-Relay-1CH-U](boards/waveshare/esp32-c5/esp32-c5-relay-1ch-u--6c2a495b/README.md) | ESP32-C5 | 0 | 0 |
 | [ESP32-C5-Touch-LCD-1.69](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-1.69--01a0d0c0/README.md) | ESP32-C5 | 2 | 2 |
 | [ESP32-C5-Touch-LCD-2.8](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-2.8--c2a0ab2b/README.md) | ESP32-C5 | 3 | 2 |
-| [ESP32-C5-Touch-LCD-3.5](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-3-5--ea6f9bfd/README.md) | ESP32-C5 | 7 | 0 |
+| [ESP32-C5-Touch-LCD-3.5](boards/waveshare/esp32-c5/esp32-c5-touch-lcd-3-5--ea6f9bfd/README.md) | ESP32-C5 | 8 | 1 |
 | [ESP32-C5-WIFI6-KIT](boards/waveshare/esp32-c5/esp32-c5-wifi6-kit--e082a949/README.md) | ESP32-C5 | 4 | 3 |
 | [ESP32-C5-Zero](boards/waveshare/esp32-c5/esp32-c5-zero--aa5824f4/README.md) | ESP32-C5 | 2 | 2 |
 | [ESP32-C6 1.47inch Display Development Board](boards/waveshare/esp32-c6/esp32-c6-1-47inch-display-development-board--0a56bbd8/README.md) | ESP32-C6 | 3 | 1 |
@@ -2948,15 +2984,15 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
-| [AT32F405 48Pin Core Board](boards/weact-studio/other/at32f405-48pin-core-board--a5d92b04/README.md) | Other | 1 | 0 |
+| [AT32F405 48Pin Core Board](boards/weact-studio/other/at32f405-48pin-core-board--a5d92b04/README.md) | AT32F405CCT7 | 1 | 0 |
 | [ATMEGA328P Core Board](boards/weact-studio/other/atmega328p-core-board--e3492d83/README.md) | Other | 3 | 1 |
 | [CAN485DevBoardV1 ESP32](boards/weact-studio/esp32-original/can485devboardv1-esp32--7392cccc/README.md) | ESP32 original | 2 | 0 |
 | [CANFD DevBoard V1 ESP32-C5](boards/weact-studio/esp32-c5-wroom-1/canfd-devboard-v1-esp32-c5--576e5c9d/README.md) | ESP32-C5-WROOM-1 | 1 | 1 |
 | [CH32L103Cx Development Board (CH32L103C8T6)](boards/weact-studio/wch-ch32l103c8t6/ch32l103cx-development-board-ch32l103c8t6--7d2c5045/README.md) | WCH CH32L103C8T6 | 0 | 0 |
-| [CH32V003 Core Board](boards/weact-studio/other/ch32v003-core-board--0103cd42/README.md) | Other | 1 | 0 |
-| [CH32V00x Core Board](boards/weact-studio/other/ch32v00x-core-board--44be486d/README.md) | Other | 1 | 0 |
-| [CH32X035 Core Board](boards/weact-studio/other/ch32x035-core-board--d07e0cc0/README.md) | Other | 1 | 0 |
-| [CH552 Core Board](boards/weact-studio/other/ch552-core-board--cc7addb9/README.md) | Other | 1 | 0 |
+| [CH32V003 Core Board](boards/weact-studio/other/ch32v003-core-board--0103cd42/README.md) | CH32V003F4U6 | 1 | 0 |
+| [CH32V00x Core Board](boards/weact-studio/other/ch32v00x-core-board--44be486d/README.md) | CH32V006F8U6 | 1 | 0 |
+| [CH32X035 Core Board](boards/weact-studio/other/ch32x035-core-board--d07e0cc0/README.md) | CH32X035F8U6 | 1 | 0 |
+| [CH552 Core Board](boards/weact-studio/other/ch552-core-board--cc7addb9/README.md) | CH552 | 1 | 0 |
 | [ESP32 Core Board](boards/weact-studio/esp32-original/esp32-core-board--c87f47a3/README.md) | ESP32 original | 1 | 0 |
 | [ESP32-C5-A](boards/weact-studio/esp32-c5/esp32-c5-a--188f1371/README.md) | ESP32-C5 | 1 | 1 |
 | [ESP32-C6-A](boards/weact-studio/esp32-c6/esp32-c6-a--d441bee9/README.md) | ESP32-C6 | 0 | 0 |
@@ -2968,33 +3004,34 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32S3-B](boards/weact-studio/esp32-s3/esp32s3-b--410d4b80/README.md) | ESP32-S3 | 0 | 0 |
 | [ESP32S3-MINI](boards/weact-studio/esp32-s3/esp32s3-mini--405d5081/README.md) | ESP32-S3 | 0 | 0 |
 | [MiniSTM32F4x1 (v2.0+)](boards/weact-studio/other/ministm32f4x1-v2.0+--a2dffb6b/README.md) | Other | 4 | 2 |
-| [MiniSTM32H723](boards/weact-studio/other/ministm32h723--035fee73/README.md) | Other | 1 | 0 |
-| [MSPM0G3507 Core Board](boards/weact-studio/other/mspm0g3507-core-board--58899898/README.md) | Other | 1 | 0 |
-| [RA4M1 64Pin Core Board](boards/weact-studio/other/ra4m1-64pin-core-board--a9ed4380/README.md) | Other | 1 | 0 |
+| [MiniSTM32H723](boards/weact-studio/other/ministm32h723--035fee73/README.md) | STM32H723VGT6 | 1 | 0 |
+| [MiniSTM32H7xx](boards/weact-studio/stm32h750vbt6-stm32h743vit6/ministm32h7xx--e216185c/README.md) | STM32H750VBT6 / STM32H743VIT6 | 0 | 0 |
+| [MSPM0G3507 Core Board](boards/weact-studio/other/mspm0g3507-core-board--58899898/README.md) | MSPM0G3507SRHB | 1 | 0 |
+| [RA4M1 64Pin Core Board](boards/weact-studio/other/ra4m1-64pin-core-board--a9ed4380/README.md) | RA4M1 | 1 | 0 |
 | [RP2040 Core](boards/weact-studio/rp2040/rp2040-core--49d75543/README.md) | RP2040 | 2 | 2 |
 | [RP2350A Core v1.0](boards/weact-studio/rp2350/rp2350a-core-v1.0--b9a6013e/README.md) | RP2350 | 1 | 1 |
 | [RP2350A Core v2.0](boards/weact-studio/rp2350/rp2350a-core-v2.0--555e1d95/README.md) | RP2350 | 1 | 1 |
 | [RP2350B Core](boards/weact-studio/rp2350/rp2350b-core--df4be4bf/README.md) | RP2350 | 1 | 1 |
-| [STM32C5 100Pin Core Board](boards/weact-studio/other/stm32c5-100pin-core-board--2b698092/README.md) | Other | 1 | 0 |
-| [STM32C5 48Pin Core Board](boards/weact-studio/other/stm32c5-48pin-core-board--852295ec/README.md) | Other | 1 | 0 |
-| [STM32F4 64Pin Core Board](boards/weact-studio/other/stm32f4-64pin-core-board--55dfff79/README.md) | Other | 2 | 0 |
+| [STM32C5 100Pin Core Board](boards/weact-studio/other/stm32c5-100pin-core-board--2b698092/README.md) | STM32C552VET6 | 1 | 0 |
+| [STM32C5 48Pin Core Board](boards/weact-studio/other/stm32c5-48pin-core-board--852295ec/README.md) | STM32C552CET6 | 1 | 0 |
+| [STM32F4 64Pin Core Board](boards/weact-studio/other/stm32f4-64pin-core-board--55dfff79/README.md) | STM32F405 / STM32F412 / STM32F446 / STM32F411 | 2 | 0 |
 | [STM32F401CCU6 Black Pill](boards/weact-studio/other/stm32f401ccu6-black-pill--b03f81f1/README.md) | Other | 1 | 1 |
 | [STM32F411CEU6 Black Pill](boards/weact-studio/other/stm32f411ceu6-black-pill--b6d06789/README.md) | Other | 1 | 1 |
-| [STM32G0B1 Core Board](boards/weact-studio/other/stm32g0b1-core-board--8f0bd482/README.md) | Other | 1 | 0 |
-| [STM32G0xxC0xx Core Board](boards/weact-studio/other/stm32g0xxc0xx-core-board--02a6d458/README.md) | Other | 1 | 0 |
-| [STM32G4 100Pin Core Board](boards/weact-studio/other/stm32g4-100pin-core-board--39c2080d/README.md) | Other | 1 | 0 |
-| [STM32G431 Core Board](boards/weact-studio/other/stm32g431-core-board--7b4fe716/README.md) | Other | 4 | 0 |
+| [STM32G0B1 Core Board](boards/weact-studio/other/stm32g0b1-core-board--8f0bd482/README.md) | STM32G0B1CBT6 | 1 | 0 |
+| [STM32G0xxC0xx Core Board](boards/weact-studio/other/stm32g0xxc0xx-core-board--02a6d458/README.md) | STM32G030 / STM32G031 / STM32C011 | 1 | 0 |
+| [STM32G4 100Pin Core Board](boards/weact-studio/other/stm32g4-100pin-core-board--39c2080d/README.md) | STM32G473VET6 / STM32G491VET6 | 1 | 0 |
+| [STM32G431 Core Board](boards/weact-studio/other/stm32g431-core-board--7b4fe716/README.md) | STM32G431CBU6 / STM32G431CBT6 | 4 | 0 |
 | [STM32G473 Core Board](boards/weact-studio/stm32g473ceu6/stm32g473-core-board--852b7834/README.md) | STM32G473CEU6 | 0 | 0 |
 | [STM32G473 Core Board Long](boards/weact-studio/stm32g473ceu6/stm32g473-core-board-long--596bb7e5/README.md) | STM32G473CEU6 | 0 | 0 |
-| [STM32G474 Core Board](boards/weact-studio/other/stm32g474-core-board--acec21cd/README.md) | Other | 4 | 0 |
-| [STM32H5 100Pin Core Board](boards/weact-studio/other/stm32h5-100pin-core-board--c424521c/README.md) | Other | 1 | 0 |
-| [STM32H5 64Pin Core Board](boards/weact-studio/other/stm32h5-64pin-core-board--e678af2b/README.md) | Other | 2 | 0 |
-| [STM32H503 Core Board](boards/weact-studio/other/stm32h503-core-board--97102f47/README.md) | Other | 1 | 0 |
-| [STM32H523 Core Board](boards/weact-studio/other/stm32h523-core-board--cdf99c93/README.md) | Other | 2 | 0 |
-| [STM32H7R3Zx Core Board](boards/weact-studio/other/stm32h7r3zx-core-board--fc9d876a/README.md) | Other | 1 | 0 |
-| [STM32U585Cx Core Board](boards/weact-studio/other/stm32u585cx-core-board--221746f4/README.md) | Other | 1 | 0 |
-| [STM32WB55 Core Board](boards/weact-studio/other/stm32wb55-core-board--06c8c6f5/README.md) | Other | 1 | 0 |
-| [STM32WBA6xCx Core Board](boards/weact-studio/other/stm32wba6xcx-core-board--c70055c3/README.md) | Other | 1 | 0 |
+| [STM32G474 Core Board](boards/weact-studio/other/stm32g474-core-board--acec21cd/README.md) | STM32G474CEU6 / STM32G474CBT6 | 4 | 0 |
+| [STM32H5 100Pin Core Board](boards/weact-studio/other/stm32h5-100pin-core-board--c424521c/README.md) | STM32H562VGT6 | 1 | 0 |
+| [STM32H5 64Pin Core Board](boards/weact-studio/other/stm32h5-64pin-core-board--e678af2b/README.md) | STM32H562 / STM32H503 | 2 | 0 |
+| [STM32H503 Core Board](boards/weact-studio/other/stm32h503-core-board--97102f47/README.md) | STM32H503CBU6 | 1 | 0 |
+| [STM32H523 Core Board](boards/weact-studio/other/stm32h523-core-board--cdf99c93/README.md) | STM32H523CET6 / STM32H523CCU6 | 2 | 0 |
+| [STM32H7R3Zx Core Board](boards/weact-studio/other/stm32h7r3zx-core-board--fc9d876a/README.md) | STM32H7R3Z8J6 | 1 | 0 |
+| [STM32U585Cx Core Board](boards/weact-studio/other/stm32u585cx-core-board--221746f4/README.md) | STM32U585CIU6 | 1 | 0 |
+| [STM32WB55 Core Board](boards/weact-studio/other/stm32wb55-core-board--06c8c6f5/README.md) | STM32WB55CGU6 | 1 | 0 |
+| [STM32WBA6xCx Core Board](boards/weact-studio/other/stm32wba6xcx-core-board--c70055c3/README.md) | STM32WBA65CIU6 | 1 | 0 |
 | [WeAct Studio ESP32-C6 N4](boards/weact-studio/esp32-c6/weact-studio-esp32-c6-n4--01d18ef1/README.md) | ESP32-C6 | 0 | 0 |
 | [WeAct Studio ESP32-C6 N8](boards/weact-studio/esp32-c6/weact-studio-esp32-c6-n8--4473463b/README.md) | ESP32-C6 | 0 | 0 |
 
@@ -3072,8 +3109,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [WT99C262-SG3](boards/wireless-tag/esp32-c2-sx1262/wt99c262-sg3--7342625d/README.md) | ESP32-C2 / SX1262 | 0 | 0 |
 | [WT99C302-AI-S2](boards/wireless-tag/esp32-c3-and-ci1302/wt99c302-ai-s2--c8ea2a12/README.md) | ESP32-C3 and CI1302 | 0 | 0 |
 | [WT99P461-S1](boards/wireless-tag/esp32-p4-esp32-c61/wt99p461-s1--91d48fdd/README.md) | ESP32-P4 / ESP32-C61 | 2 | 0 |
-| [WT99P4C5-S1](boards/wireless-tag/esp32-p4-and-esp32-c5/wt99p4c5-s1--18b8b741/README.md) | ESP32-P4 and ESP32-C5 | 0 | 0 |
-| [WTDKP4C5-S1](boards/wireless-tag/esp32-p4-esp32-c5/wtdkp4c5-s1--b73f4f21/README.md) | ESP32-P4 / ESP32-C5 | 2 | 0 |
+| [WT99P4C5-S1](boards/wireless-tag/esp32-p4-and-esp32-c5/wt99p4c5-s1--18b8b741/README.md) | ESP32-P4 and ESP32-C5 | 1 | 1 |
+| [WTDKP4C5-S1](boards/wireless-tag/esp32-p4-esp32-c5/wtdkp4c5-s1--b73f4f21/README.md) | ESP32-P4 / ESP32-C5 | 3 | 1 |
 | [ZX3D50CEAIS](boards/wireless-tag/esp32-s3/zx3d50ceais--006d8eb0/README.md) | ESP32-S3 | 0 | 0 |
 | [ZXAIEC43A](boards/wireless-tag/esp32-c3/zxaiec43a--cf5fc309/README.md) | ESP32-C3 | 0 | 0 |
 

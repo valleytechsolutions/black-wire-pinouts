@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `c38c47c50354ac92d468be3541ddcb8556011ee57113d
 
 - **hardware-guide / board**: [Hardware interfaces and model-specific 40-pin GPIO table](https://docs.radxa.com/en/rock5/rock5b/hardware-design/hardware-interface) · online
 - **schematic / board**: [ROCK 5B V1.45 board schematic](https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock_5b_v1450_schematic.pdf) · online
+- **hardware-guide / board**: [Radxa ROCK 5B product brief](https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_product_brief_Revision_1.2.pdf) · online
 
 Top and underside connector locator marks the physical 40-pin header, PoE header, expansion ports and fan connection. Individual signal names are in the linked hardware guide, under ROCK 5B. Select the matching model and PCB revision.
 

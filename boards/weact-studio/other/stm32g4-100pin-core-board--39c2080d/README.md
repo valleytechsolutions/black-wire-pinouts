@@ -1,10 +1,10 @@
 # STM32G4 100Pin Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32G473VET6 / STM32G491VET6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: 100-pin MCU board. USB down. The long double-row headers use paired inner and outer labels. Keep separate from the G473 compact board.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32g4-100pin-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32G4_100Pin_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G4_100Pin_CoreBoard/tree/41c54e5db33d1485e8650fec9101d349d06f2b9f)
 
+- **connector-reference / connector**: [STM32G4 100Pin Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G4_100Pin_CoreBoard/41c54e5db33d1485e8650fec9101d349d06f2b9f/Hardware/WeAct-STM32G4xxVxTxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+100-pin MCU board. USB down. The long double-row headers use paired inner and outer labels. Keep separate from the G473 compact board.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `136d45855767c993b8fcbbbfc209ccf688b9b0cbc9ee43199a0ef14ffb3aee12`
+
+- **schematic / board**: [STM32G4 100Pin Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G4_100Pin_CoreBoard/41c54e5db33d1485e8650fec9101d349d06f2b9f/Hardware/WeAct-STM32G4xxVxTxCoreBoard_V10%20SchDoc.pdf) · online
+
+100-pin MCU board. USB down. The long double-row headers use paired inner and outer labels. Keep separate from the G473 compact board.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G4_100Pin_CoreBoard/tree/41c54e5db33d1485e8650fec9101d349d06f2b9f)
 
 ## Board silkscreen and component labels
 

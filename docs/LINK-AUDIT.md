@@ -2,7 +2,7 @@
 
 Bounded public GET requests. HTTP availability does not verify document identity, all pages, revisions or electrical correctness. Deferred endpoints were not requested after repeated host errors. Access restrictions are not proof of a broken link.
 
-5869 distinct endpoints are associated with 3862 of 4091 listings. Missing original-site documentation remains an explicit gap.
+6209 distinct endpoints are associated with 3914 of 4093 listings. Missing original-site documentation remains an explicit gap.
 
 | Result | Endpoints |
 |---|---:|
@@ -10,8 +10,8 @@ Bounded public GET requests. HTTP availability does not verify document identity
 | connection-error | 29 |
 | deferred-host-errors | 102 |
 | not-found | 14 |
-| reachable | 5588 |
-| server-error | 5 |
+| reachable | 5930 |
+| server-error | 3 |
 | unexpected-content | 9 |
 
 Dates and per-endpoint results are in [the audit data](../catalog/document-link-audit.json). The app shows each recorded availability result beside its document link. Saved documents remain available offline even when the publisher endpoint is unavailable.

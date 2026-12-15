@@ -1,10 +1,10 @@
 # STM32C5 100Pin Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32C552VET6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: 100-pin MCU version. USB down. Read each pair of labels against its inner and outer header column. Keep separate from the 48-pin MCU board.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32c5-100pin-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32C5_100Pin_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32C5_100Pin_CoreBoard/tree/2db862d015eeff54ddb766f7caa14e90dca5a754)
 
+- **connector-reference / connector**: [STM32C5 100Pin Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32C5_100Pin_CoreBoard/2db862d015eeff54ddb766f7caa14e90dca5a754/Hardware/WeAct-STM32C5xxVxTxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+100-pin MCU version. USB down. Read each pair of labels against its inner and outer header column. Keep separate from the 48-pin MCU board.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `ceae106e518f2d2a69af9cc4f8b7a79de8a7d61c7e800b72d341f278b3e7f9e7`
+
+- **schematic / board**: [STM32C5 100Pin Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32C5_100Pin_CoreBoard/2db862d015eeff54ddb766f7caa14e90dca5a754/Hardware/WeAct-STM32C5xxVxTxCoreBoard_V10%20SchDoc.pdf) · online
+
+100-pin MCU version. USB down. Read each pair of labels against its inner and outer header column. Keep separate from the 48-pin MCU board.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32C5_100Pin_CoreBoard/tree/2db862d015eeff54ddb766f7caa14e90dca5a754)
 
 ## Board silkscreen and component labels
 

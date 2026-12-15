@@ -1,10 +1,10 @@
 # STM32U585Cx Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32U585CIU6
 
-Revision: Not identified
+Revision: PCB revision unspecified
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left and debug contacts at right. Two rows of 20 positions. Confirm the board marking and boot button location.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32u585cx-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard/tree/94746ddc3c6f12ee7172ebee0e9cbdc9470fb7a3)
 
+- **connector-reference / connector**: [STM32U585Cx Core Board · PCB revision unspecified · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard/94746ddc3c6f12ee7172ebee0e9cbdc9470fb7a3/Hardware/WeActStudio.STM32U585Cx_CoreBoard%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left and debug contacts at right. Two rows of 20 positions. Confirm the board marking and boot button location.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fde1538271577b8a62968b3458c01fbc801758729ee0af7e968b1c02e3b5fffe`
+
+- **schematic / board**: [STM32U585Cx Core Board · PCB revision unspecified schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard/94746ddc3c6f12ee7172ebee0e9cbdc9470fb7a3/Hardware/WeActStudio.STM32U585Cx_CoreBoard%20SchDoc.pdf) · online
+
+USB at left and debug contacts at right. Two rows of 20 positions. Confirm the board marking and boot button location.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32U585Cx_CoreBoard/tree/94746ddc3c6f12ee7172ebee0e9cbdc9470fb7a3)
 
 ## Board silkscreen and component labels
 

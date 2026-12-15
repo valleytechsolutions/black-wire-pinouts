@@ -15,6 +15,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.83)
 
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
+- **datasheet / component**: [ES8311 datasheet](https://files.waveshare.com/wiki/common/ES8311.DS.pdf) · online
+- **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

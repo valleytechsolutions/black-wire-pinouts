@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **hardware-guide / board**: [Radxa Cubie A5E product brief](https://dl.radxa.com/cubie/a5e/radxa_cubie_a5e_product_brief.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

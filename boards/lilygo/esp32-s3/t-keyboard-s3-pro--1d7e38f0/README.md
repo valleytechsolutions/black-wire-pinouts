@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/other/t-keyboard-s3-pro/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [ESP32-S3-WROOM-1 datasheet](https://wiki.lilygo.cc/datasheet/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) · online
+- **datasheet / component**: [GC9107 datasheet](https://wiki.lilygo.cc/datasheet/GC9107_DataSheet_V1.2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

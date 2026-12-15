@@ -1,10 +1,10 @@
 # STM32G0B1 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32G0B1CBT6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB at left. Read the two horizontal rows to the separate vertical debug port at right. The left end also carries supply contacts.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32g0b1-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32G0B1CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G0B1CoreBoard/tree/4ace3f19935b92be8d7294063093923c6088fa52)
 
+- **connector-reference / connector**: [STM32G0B1 Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G0B1CoreBoard/4ace3f19935b92be8d7294063093923c6088fa52/Hardware/WeAct-STM32G0B1CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB at left. Read the two horizontal rows to the separate vertical debug port at right. The left end also carries supply contacts.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0e2983f88928a71b11e848c31abbcd93bf7402fdeddcb892a077ac07a9d8edcb`
+
+- **schematic / board**: [STM32G0B1 Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32G0B1CoreBoard/4ace3f19935b92be8d7294063093923c6088fa52/Hardware/WeAct-STM32G0B1CoreBoard%20SchDoc.pdf) · online
+
+USB at left. Read the two horizontal rows to the separate vertical debug port at right. The left end also carries supply contacts.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32G0B1CoreBoard/tree/4ace3f19935b92be8d7294063093923c6088fa52)
 
 ## Board silkscreen and component labels
 

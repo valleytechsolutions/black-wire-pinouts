@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **hardware-guide / board**: [Radxa TACO carrier product brief](https://dl.radxa.com/taco/rad-doc-0030_radxa_taco_product_brief__revision_1.2_g4dfad65.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

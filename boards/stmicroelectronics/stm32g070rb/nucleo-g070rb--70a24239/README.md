@@ -23,6 +23,7 @@ STMicroelectronics publisher-hosted original. Redistribution permission for this
 SHA-256 of manufacturer original: `1cf0c1b380c1d05a22ec2543c6b03c55200bae0c429c83662388e6a643b3079a`
 
 - **hardware-guide / board**: [UM2324 Rev 5 (MB1360) Nucleo-64 board user manual](https://www.st.com/resource/en/user_manual/dm00452640.pdf) · online
+- **hardware-guide / board**: [NUCLEO-G070RB • ST product data brief](https://www.st.com/resource/en/data_brief/nucleo-g070rb.pdf) · online
 
 NUCLEO-G070RB, UM2324 Rev 5 (MB1360), page 31, figure 15. The board drawing aligns the Arduino Uno and ST morpho header rows with the signal labels. Use the figure caption matching the PCB order code.
 

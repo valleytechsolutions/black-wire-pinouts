@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / recorded-source**: [Schematic](https://files.waveshare.com/wiki/RP2350-Touch-LCD-4/RP2350-Touch-LCD-4.pdf) · [saved document](../../../../library/media/53c26f5a41a513012da02e00d4de67a2408a75f13474008c53e4cfbe45564453.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/RP2350-Touch-LCD-4) · online
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
+- **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C_datasheet_rev_0.9.pdf) · online
+- **datasheet / component**: [ST7701S datasheet](https://files.waveshare.com/wiki/common/ST7701S_SPEC_V1.4.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

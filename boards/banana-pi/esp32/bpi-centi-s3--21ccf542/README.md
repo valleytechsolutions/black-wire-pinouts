@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `b0bcc9547dc661ad7899cb4cdf422f6e51115f72c4f17
 
 - **hardware-guide / board**: [Banana Pi hardware specifications and pin definitions](https://docs.banana-pi.org/en/BPI-Centi-S3/BananaPi_BPI-Centi-S3) · online
 - **schematic / board**: [Manufacturer board schematic](https://raw.githubusercontent.com/BPI-STEAM/BPI-Centi-S3-Doc/main/sch/BPI-Centi-S3-V0.2-SCH-20230317.pdf) · online
+- **datasheet / component**: [ESP32-S3 datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf) · online
 
 The two views locate the battery connector and four SH 1 mm headers on the rear, with their GND, 3V3 and numbered contacts, alongside display, encoder, and other onboard signals. Use the drawing to identify the individual headers.
 

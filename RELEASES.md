@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## C5 recovery and header maps / 2026.12.9
+
+This update adds physical connector maps to 70 existing listings and introduces the GLYPH S3 Lucid and GLYPH S3 Motor Driver. The 76 distinct physical pinout drawings include 42 original Black Wire diagrams available offline and 34 drawings hosted by manufacturers. Find 34 FriendlyELEC header maps, 25 WeAct Studio models and Seeed Studio module and carrier connections. [Browse diagrams and revisions](docs/EXPANSION-2026.12.9.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## ESP32-S31 and C5 pinouts / 2026.12.8
 
 This update adds 23 listings and revises 21 others across ten brands. The 44 distinct physical pinout drawings include 14 original Black Wire sheets available offline and 30 diagrams hosted by manufacturers. Browse WeAct Studio, ESP32-S31 and ESP32-C5 boards alongside 16 RAKwireless WisBlock modules. [Browse diagrams and revisions](docs/EXPANSION-2026.12.8.md) · [Read board pin sheets](docs/PIN-SHEETS.md)

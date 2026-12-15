@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/EL_Shield/)
 
+- **datasheet / component**: [MOC306xM / MOC316xM datasheet](https://files.seeedstudio.com/wiki/EL_Shield/res/MOC3063M.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

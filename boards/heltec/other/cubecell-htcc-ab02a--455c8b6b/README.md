@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **datasheet / board**: [CubeCell HTCC-AB02A • product specifications and pins](https://resource.heltec.cn/download/CubeCell/HTCC-AB02A/AB02A.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

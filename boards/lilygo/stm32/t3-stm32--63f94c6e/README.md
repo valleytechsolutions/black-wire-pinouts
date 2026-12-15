@@ -16,6 +16,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t3-series/t3-stm32/)
 
+- **datasheet / component**: [SX1262 datasheet](https://wiki.lilygo.cc/datasheet/DS_SX1261_SX1262.pdf) · online
+- **datasheet / component**: [SSD1315 datasheet](https://wiki.lilygo.cc/datasheet/SSD1315-15ec98b4.pdf) · online
+- **datasheet / component**: [STM32WL55 datasheet](https://wiki.lilygo.cc/datasheet/stm32wl55cc.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

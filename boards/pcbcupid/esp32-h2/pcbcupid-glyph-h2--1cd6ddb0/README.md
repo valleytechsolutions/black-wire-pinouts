@@ -12,7 +12,7 @@ Coverage: Physical pinout available from the maker online.
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Maker documentation](https://github.com/pcbcupid/pcbcupid-docs/blob/0ebd0efc51490c08c533fc852ce179288c53d66e/documentation/modules/glyph/glyph-esp32h2/pinouts-h2.mdx)
+[Manufacturer model documentation](https://learn.pcbcupid.com/documentation/modules/glyph/glyph-esp32h2/overview-glyph-h2)
 
 - **source / board**: [Tindie seller listing](https://www.tindie.com/products/pcbcupid/glyph-h2-zigbee-enabled-esp32h2-dev-board/) · online
 - **connector-reference / connector**: [GLYPH H2 physical header pinout](https://files.pcbcupid.com/Documentation/Boards/glyph_h2/PCBCUPID_GlyphH2_DEVKIT_Pinout_PNG.png) · online
@@ -24,6 +24,9 @@ PCB Cupid. CC BY-SA 4.0 is recorded for the separate CAD repository. Permission 
 SHA-256 of manufacturer original: `912f9c5a218efb49c8d995e4be138e1dc0d335c23b90a9008f0f936c844bfb41`
 
 - **datasheet / component**: [ESP32-H2 silicon datasheet](https://documentation.espressif.com/esp32-h2_datasheet_en.pdf) · online
+- **hardware-guide / board**: [GLYPH H2 board specifications](https://learn.pcbcupid.com/documentation/modules/glyph/glyph-esp32h2/overview-glyph-h2) · online
+- **hardware-guide / board**: [GLYPH H2 pin assignments](https://learn.pcbcupid.com/documentation/modules/glyph/glyph-esp32h2/pinouts-h2) · online
+- **schematic / board**: [PCB Cupid GLYPH H2 schematic · Rev V3 · Srinivasan M · CC BY-SA](https://files.pcbcupid.com/Documentation/Boards/glyph_h2/Glyph-H2-Schematic.pdf) · online
 
 Front view with USB-C at bottom. Physical contact 1 at top left, 12 at bottom left, 13 at bottom right and 28 at top right. Color-coded power, reset, GPIO and alternate-function callouts point to edge pads.
 

@@ -1,10 +1,10 @@
 # CH552 Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · CH552
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: USB pads at top and two buttons at bottom. The two-digit port labels use port and bit, for example 32 means P3.2.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-ch552-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.CH552CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH552CoreBoard/tree/9aab433207b89d1cf5fae4cf8d4142142a5fae00)
 
+- **connector-reference / connector**: [CH552 Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH552CoreBoard/9aab433207b89d1cf5fae4cf8d4142142a5fae00/HDK/WeAct-CH55xCoreBoard-V10%20Board%20Shape.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB pads at top and two buttons at bottom. The two-digit port labels use port and bit, for example 32 means P3.2.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `51c865c9a2974c2e40d7b1dba09099fa636e5a150661734f3a34b092d1c6d006`
+
+- **schematic / board**: [CH552 Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CH552CoreBoard/9aab433207b89d1cf5fae4cf8d4142142a5fae00/HDK/WeAct-CH55xCoreBoard-V10%20SchDoc.pdf) · online
+
+USB pads at top and two buttons at bottom. The two-digit port labels use port and bit, for example 32 means P3.2.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CH552CoreBoard/tree/9aab433207b89d1cf5fae4cf8d4142142a5fae00)
 
 ## Board silkscreen and component labels
 

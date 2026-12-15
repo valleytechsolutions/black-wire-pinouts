@@ -12,11 +12,12 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
+- **datasheet / board**: [WiFi LoRa 32 V2 • product specifications and pins](https://resource.heltec.cn/download/WiFi_LoRa_32/WiFi%20Lora32.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

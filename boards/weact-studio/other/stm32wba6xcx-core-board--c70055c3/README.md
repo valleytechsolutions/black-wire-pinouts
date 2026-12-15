@@ -1,10 +1,10 @@
 # STM32WBA6xCx Core Board
 
-**WeAct Studio** · Other
+**WeAct Studio** · STM32WBA65CIU6
 
-Revision: Not identified
+Revision: V1.0
 
-Coverage: Board labels only; pinout needed
+Coverage: WBA65CIU6 variant only. Antenna up and USB down. Match the paired side holes to the adjacent printed port labels. The four central debug contacts are separate.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-other-stm32wba6xcx-core-board)
 
@@ -12,12 +12,25 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.STM32WBA6xCxCoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32WBA6xCxCoreBoard/tree/4f5679810e2755009cab2a467e6383f2921f1472)
 
+- **connector-reference / connector**: [STM32WBA6xCx Core Board · V1.0 · dimensioned header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32WBA6xCxCoreBoard/4f5679810e2755009cab2a467e6383f2921f1472/Hardware/WeAct-STM32WBA65CxCoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+WBA65CIU6 variant only. Antenna up and USB down. Match the paired side holes to the adjacent printed port labels. The four central debug contacts are separate.
+
+WeAct Studio original drawing. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `fbfae571fbd22cc40655bb0ee5b1a26cabf8ed8257aaf462ec70ba8b8e422500`
+
+- **schematic / board**: [STM32WBA6xCx Core Board · V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.STM32WBA6xCxCoreBoard/4f5679810e2755009cab2a467e6383f2921f1472/Hardware/WeAct-STM32WBA65CxCoreBoard_V10%20SchDoc.pdf) · online
+
+WBA65CIU6 variant only. Antenna up and USB down. Match the paired side holes to the adjacent printed port labels. The four central debug contacts are separate.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.STM32WBA6xCxCoreBoard/tree/4f5679810e2755009cab2a467e6383f2921f1472)
 
 ## Board silkscreen and component labels
 

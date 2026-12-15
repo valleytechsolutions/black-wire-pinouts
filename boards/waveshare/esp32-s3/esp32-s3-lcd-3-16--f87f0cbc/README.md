@@ -18,6 +18,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [ESP32-S3-LCD-3.16 V2 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-LCD-3.16/ESP32-S3-LCD-3.16-Rev1.1.pdf) · [saved document](../../../../library/media/8e64a379000b8c5f63b87e68f3aafdadca951c60abe8769c3fed77b7ca6ad169.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-LCD-3.16) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C_datasheet_rev_0.9.pdf) · online
+- **datasheet / component**: [ST7701 datasheet](https://files.waveshare.com/wiki/common/ST7701S_SPEC_V1.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

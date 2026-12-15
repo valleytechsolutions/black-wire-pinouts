@@ -15,6 +15,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://www.waveshare.com/wiki/RP2040-Touch-LCD-1.28)
 
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
+- **datasheet / component**: [CST816S datasheet](https://files.waveshare.com/wiki/common/CST816S_Datasheet_EN.pdf) · online
+- **datasheet / component**: [GC9A01A datasheet](https://files.waveshare.com/wiki/common/GC9A01A.pdf) · online
+- **datasheet / component**: [QMI8658A datasheet](https://files.waveshare.com/wiki/common/QMI8658A_Datasheet_Rev_A.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
