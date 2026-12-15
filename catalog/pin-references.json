@@ -123,6 +123,57 @@
       ]
     }
   ],
+  "adafruit-as5600-6357": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower six-pin header. OUT depends on the sensor configuration.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/137/992/original/sensors_fab.png?1750938819",
+        "sha256": "b2e63bf6a329275582e55323270ad1c35e0e210c85061bdd1acc94fac27e712e",
+        "locator": "AS5600 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "OUT",
+          "purpose": "Angle output, analog or PWM",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
   "adafruit-drv2605l-2305-original": [
     {
       "connector": "Lower control header",
@@ -335,6 +386,132 @@
           "position": "Entry 6",
           "label": "ALERT",
           "purpose": "Alert, shared with TACH via jumper",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-ens160-5606": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower header only. In I2C mode SCK serves as SCL and SDI as SDA. SDO selects the I2C address. Adafruit documents SPI pins but its guide describes I2C library support.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/115/336/original/sensors_fab.png?1663951743",
+        "sha256": "155b2407039dfc4eed9e142e640378851632d81c50e63bd48baeed9bf6e13937",
+        "locator": "ENS160 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCK",
+          "purpose": "SPI clock or I2C SCL",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDO",
+          "purpose": "SPI data from board or I2C address select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SDI",
+          "purpose": "SPI data into board or I2C SDA",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "SPI chip select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "INT",
+          "purpose": "Interrupt output",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-ens161-6431": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower header only. In I2C mode SCK serves as SCL and SDI as SDA. SDO selects the I2C address. Adafruit documents SPI pins but its guide describes I2C library support.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/141/373/original/sensors_fab.png?1764602880",
+        "sha256": "0c04fefaf073c043c1f70df92250db2a8c377da849038a5ef645ad6940d2a63c",
+        "locator": "ENS161 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCK",
+          "purpose": "SPI clock or I2C SCL",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDO",
+          "purpose": "SPI data from board or I2C address select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SDI",
+          "purpose": "SPI data into board or I2C SDA",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "SPI chip select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "INT",
+          "purpose": "Interrupt output",
           "notes": "Read in the direction shown."
         }
       ]
@@ -559,6 +736,509 @@
           "position": "Entry 7",
           "label": "RX",
           "purpose": "GPIO16",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-max31856-3263": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, thermocouple terminal at the top. Read each listed row from left to right. Lower nine-pin header only. Entry numbers follow the picture, opposite the JP1 pad numbers.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/103/588/original/sensors_MAX31856_fab_print.png?1627310999",
+        "sha256": "829682c85b94295fcef481fe3c581278fdaaa0105ed1b0e1d81f9fbb337031b4",
+        "locator": "MAX31856 · Screw terminal · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCK",
+          "purpose": "SPI clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDO",
+          "purpose": "SPI data from board",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SDI",
+          "purpose": "SPI data into board",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "SPI chip select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "FLT",
+          "purpose": "Fault output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 9",
+          "label": "DRDY",
+          "purpose": "Data ready output",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-mma8451-2019": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower eight-pin header. I2 precedes I1 when read from left to right. JP1 pad numbers run in the opposite direction.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/018/511/original/sensors_mmafabprint.png?1406746599",
+        "sha256": "c97ddb599b223a2a513f182d1b17274c9df2d0cbe7ec686c25fccdc8fb3fb1f8",
+        "locator": "MMA8451 · Eight-pin header · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "I2",
+          "purpose": "Interrupt 2 output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "I1",
+          "purpose": "Interrupt 1 output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "A",
+          "purpose": "I2C address select",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-sen5x-5964": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, six-contact socket at the top. Read each listed row from left to right. Adapter board lower header only. The six-contact sensor cable has a separate pin order.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/129/969/original/adafruit_products_fab.png?1715603775",
+        "sha256": "0d42aa41d89cccd5479271d2eec0a1194ee9fb85b9a9d071bfe2a27e6fb0e70c",
+        "locator": "SEN5x · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "Vin",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-sen6x-6331": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, six-contact socket at the top. Read each listed row from left to right. Adapter board lower header only. The six-contact sensor cable has a separate pin order.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/137/040/original/sensors_fab.png?1747860265",
+        "sha256": "0df234b89a357b246c28fbc0d5a1870e0a04bc428df8fd05426e5fa7b1f59dbe",
+        "locator": "SEN6x · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3Vo",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-sgp40-4829": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower five-pin header only. The side sockets have a different contact layout.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/099/596/original/sensors_SGP40_fab_print.png?1613597171",
+        "sha256": "4d0453aacfd42c7a135d8157546420f814f7a14d8dd40b3b1feb48476cbe1bdc",
+        "locator": "SGP40 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP3. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3.3V",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-sgp41-6455": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Lower five-pin header only. The side sockets have a different contact layout.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/142/345/original/sensors_fab.png?1770918749",
+        "sha256": "937229aa1e3ec051102e1abea3c31399b8bceaa6bf3cf217f2d848dc0e8676f5",
+        "locator": "SGP41 · STEMMA QT · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP3. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3.3V",
+          "purpose": "Regulator output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SCL",
+          "purpose": "I2C clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SDA",
+          "purpose": "I2C data",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-simple-soil-moisture-6362": [
+    {
+      "connector": "Upper clip pads",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, sensing prongs pointing down. Read each listed row from left to right. Three large top pads only. The side connector is outside this map.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/138/220/original/sensors_fab.png?1751987255",
+        "sha256": "47125cdfc8ec768ec1391a3a9bde682dacb06d52aa1a552d47ec4e01f483f28f",
+        "locator": "Simple Soil Moisture Sensor · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for TP3 TP1 TP2. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "3V",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT",
+          "purpose": "Analog moisture signal output",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-tcrt1000-5913": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. The three solder pads along the lower edge use the order shown. Check cable orientation separately.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/129/124/original/sensors_fab.png?1712065739",
+        "sha256": "fbc89923ec271d08e87c7419cd7daa883fc55502136bf057477884de06bec9c5",
+        "locator": "TCRT1000 · STEMMA JST PH · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "SIG",
+          "purpose": "Reflected light signal output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "VIN",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    }
+  ],
+  "adafruit-tsc2046-5767": [
+    {
+      "connector": "Lower header",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Read the lower header and the separate upper pairs individually. The ribbon connector contacts are outside this map.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/123/055/original/sensors_fab.png?1690401040",
+        "sha256": "d47c8957a74bfa951c16c02213e34b98da5f9a5e0b185262de6469d25b036d1d",
+        "locator": "TSC2046 · Four-wire panel · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1, JP5, JP4. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "Vin",
+          "purpose": "Power input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 3",
+          "label": "SCK",
+          "purpose": "SPI clock",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 4",
+          "label": "MISO",
+          "purpose": "SPI data from board",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 5",
+          "label": "MOSI",
+          "purpose": "SPI data into board",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 6",
+          "label": "CS",
+          "purpose": "SPI chip select",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 7",
+          "label": "IRQ",
+          "purpose": "Touch interrupt output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 8",
+          "label": "BUSY",
+          "purpose": "Busy status output",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 9",
+          "label": "Vbat",
+          "purpose": "Voltage measurement input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 10",
+          "label": "AUX",
+          "purpose": "Auxiliary measurement input",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 11",
+          "label": "VRef",
+          "purpose": "ADC reference",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Upper left pads",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Read the lower header and the separate upper pairs individually. The ribbon connector contacts are outside this map.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/123/055/original/sensors_fab.png?1690401040",
+        "sha256": "d47c8957a74bfa951c16c02213e34b98da5f9a5e0b185262de6469d25b036d1d",
+        "locator": "TSC2046 · Four-wire panel · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1, JP5, JP4. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "Y-",
+          "purpose": "Y electrode, negative",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "X-",
+          "purpose": "X electrode, negative",
+          "notes": "Read in the direction shown."
+        }
+      ]
+    },
+    {
+      "connector": "Upper right pads",
+      "orientation": "Component side as shown, read left to right. Entry numbers indicate reading order.",
+      "scope": "Component side, board name upright. Read each listed row from left to right. Read the lower header and the separate upper pairs individually. The ribbon connector contacts are outside this map.",
+      "source": {
+        "url": "https://cdn-learn.adafruit.com/assets/assets/000/123/055/original/sensors_fab.png?1690401040",
+        "sha256": "d47c8957a74bfa951c16c02213e34b98da5f9a5e0b185262de6469d25b036d1d",
+        "locator": "TSC2046 · Four-wire panel · labeled PCB layout"
+      },
+      "review": "Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1, JP5, JP4. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "Y+",
+          "purpose": "Y electrode, positive",
+          "notes": "Read in the direction shown."
+        },
+        {
+          "position": "Entry 2",
+          "label": "X+",
+          "purpose": "X electrode, positive",
           "notes": "Read in the direction shown."
         }
       ]
@@ -16800,6 +17480,1103 @@
         }
       ],
       "review": "Source table transcribed; independent technical review pending"
+    }
+  ],
+  "pololu-2453-acs711kexlt-31ab-t": [
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with current contacts at left. The arrow marks the IP+ to IP− direction. The five-contact signal row on the right includes two ground contacts.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J4599.1200.jpg?6416eb3b92eac9b63d88b1c90462a045",
+        "sha256": "78044ca6c97040572f17b57c26b34d50c3e80537187729e6a99886f4aa32d1ee",
+        "locator": "ACS711KEXLT-31AB-T · Pololu 2453 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the manufacturer’s hardware description. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "OUT",
+          "purpose": "Analog output",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "VCC",
+          "purpose": "Supply",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-2475-gp2y0a60szlf": [
+    {
+      "connector": "Right edge",
+      "orientation": "Sensor front facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Front view with the four terminals at right. The same connector order appears on both sensor configurations. Confirm the 5V version independently of the header artwork.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a",
+        "sha256": "544d1bd01732f0edc2e2219676da095182669742a05d183fc07957bbee17ef4b",
+        "locator": "GP2Y0A60SZLF · Pololu 2475 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the manufacturer’s hardware description. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "EN",
+          "purpose": "Enable input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "OUT",
+          "purpose": "Analog output",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "VCC",
+          "purpose": "Supply",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-2477-gp2y0a60szlf": [
+    {
+      "connector": "Right edge",
+      "orientation": "Sensor front facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Front view with the four terminals at right. The same connector order appears on both sensor configurations. Confirm the 3V version independently of the header artwork.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a",
+        "sha256": "544d1bd01732f0edc2e2219676da095182669742a05d183fc07957bbee17ef4b",
+        "locator": "GP2Y0A60SZLF · Pololu 2477 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the manufacturer’s hardware description. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "EN",
+          "purpose": "Enable input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "OUT",
+          "purpose": "Analog output",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "VCC",
+          "purpose": "Supply",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-2489-vl6180x": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Sensor facing up, two mounting holes at right. GPIO0/CE appears between SCL and GPIO1. Read the manufacturer’s VDD note before connecting either supply contact.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J6786.1200.jpg?b64023d6f8b4b16894f49e99debbf8c9",
+        "sha256": "078f8447095f66e119791ae408e8ec58c2c6e3776640516d103d816b12424c86",
+        "locator": "VL6180X · Pololu 2489 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VDD",
+          "purpose": "Sensor supply rail. Check the manufacturer’s power options.",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SDA",
+          "purpose": "I²C data",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SCL",
+          "purpose": "I²C clock",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "GPIO0/CE",
+          "purpose": "GPIO0 and chip enable",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "GPIO1",
+          "purpose": "Sensor GPIO1",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-2490-vl53l0x": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Sensor facing up, two mounting holes at right. XSHUT appears between SCL and GPIO1. Read the manufacturer’s VDD note before connecting either supply contact.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J7226.1200.jpg?3489fa335a7cb10a1b78c158c1543192",
+        "sha256": "3b342bfbf9651e982417df82456cb785f76e06dbe0928d8b8770c1cca46b0efa",
+        "locator": "VL53L0X · Pololu 2490 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VDD",
+          "purpose": "Sensor supply rail. Check the manufacturer’s power options.",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "SDA",
+          "purpose": "I²C data",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "SCL",
+          "purpose": "I²C clock",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "XSHUT",
+          "purpose": "Shutdown input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "GPIO1",
+          "purpose": "Sensor GPIO1",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4035-drv8874": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81",
+        "sha256": "80dfa7bafaede6468d2722bba1bf827e0f85194375f8cf88882f877492e5654a",
+        "locator": "DRV8874 · Pololu 4035 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN/IN1",
+          "purpose": "Enable or control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH/IN2",
+          "purpose": "Phase or control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "PMODE",
+          "purpose": "Input control mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81",
+        "sha256": "80dfa7bafaede6468d2722bba1bf827e0f85194375f8cf88882f877492e5654a",
+        "locator": "DRV8874 · Pololu 4035 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IMODE",
+          "purpose": "Current regulation mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4036-drv8876": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7",
+        "sha256": "2e7602acf4e05530c252919abc5fdf776819e89c49203cb1b8a627ef1de9e85c",
+        "locator": "DRV8876 · Pololu 4036 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN/IN1",
+          "purpose": "Enable or control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH/IN2",
+          "purpose": "Phase or control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "PMODE",
+          "purpose": "Input control mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7",
+        "sha256": "2e7602acf4e05530c252919abc5fdf776819e89c49203cb1b8a627ef1de9e85c",
+        "locator": "DRV8876 · Pololu 4036 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IMODE",
+          "purpose": "Current regulation mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4037-drv8876": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the QFN package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb",
+        "sha256": "337b513bbd66d3fc0540bfe84f576694be4d108ed2a2725fb72eb28c162d9a26",
+        "locator": "DRV8876 · Pololu 4037 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN/IN1",
+          "purpose": "Enable or control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH/IN2",
+          "purpose": "Phase or control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "PMODE",
+          "purpose": "Input control mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the QFN package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb",
+        "sha256": "337b513bbd66d3fc0540bfe84f576694be4d108ed2a2725fb72eb28c162d9a26",
+        "locator": "DRV8876 · Pololu 4037 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IMODE",
+          "purpose": "Current regulation mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4038-drv8256e": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Phase and enable variant. The left row has EN and PH between GND and the fault output. Check the E suffix before using this map.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11387.1200.jpg?f6d636536852d28c5c2f1a8b71a1e60f",
+        "sha256": "5fb17d794de7e79ffb16ea6c46e7230e8bfaf4edc823bdf6f3a73c789a5a653e",
+        "locator": "DRV8256E · Pololu 4038 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN",
+          "purpose": "Enable input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH",
+          "purpose": "Phase input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Phase and enable variant. The left row has EN and PH between GND and the fault output. Check the E suffix before using this map.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11387.1200.jpg?f6d636536852d28c5c2f1a8b71a1e60f",
+        "sha256": "5fb17d794de7e79ffb16ea6c46e7230e8bfaf4edc823bdf6f3a73c789a5a653e",
+        "locator": "DRV8256E · Pololu 4038 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4039-drv8256p": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "PWM input variant. The left row has IN1 and IN2 between GND and the fault output. Check the P suffix before using this map.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11388.1200.jpg?5e983d9865104662a102527479859ade",
+        "sha256": "4d9001fd61aaada45ed23882120955c54e6725316fcf0265303fe9841dd27db4",
+        "locator": "DRV8256P · Pololu 4039 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "IN1",
+          "purpose": "Control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "IN2",
+          "purpose": "Control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "PWM input variant. The left row has IN1 and IN2 between GND and the fault output. Check the P suffix before using this map.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11388.1200.jpg?5e983d9865104662a102527479859ade",
+        "sha256": "4d9001fd61aaada45ed23882120955c54e6725316fcf0265303fe9841dd27db4",
+        "locator": "DRV8256P · Pololu 4039 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4733-mp6550": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side. The left edge puts IN2 above IN1 and the right edge puts OUT2 above OUT1. V3P3 at bottom right is a regulator output.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11875.1200.jpg?6d2649f4de8cd79dc3f44ef0f25b4094",
+        "sha256": "cc153ea5f16eb2ab8fd7ebf199aad6e609f47e15416db297cc2f1483a94655f4",
+        "locator": "MP6550 · Pololu 4733 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "IN2",
+          "purpose": "Control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "IN1",
+          "purpose": "Control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "VISEN",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side. The left edge puts IN2 above IN1 and the right edge puts OUT2 above OUT1. V3P3 at bottom right is a regulator output.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J11875.1200.jpg?6d2649f4de8cd79dc3f44ef0f25b4094",
+        "sha256": "cc153ea5f16eb2ab8fd7ebf199aad6e609f47e15416db297cc2f1483a94655f4",
+        "locator": "MP6550 · Pololu 4733 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "ISET",
+          "purpose": "Current sensing and limit setting",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "V3P3",
+          "purpose": "Regulator output, disabled by default",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4971-tb67h453fng": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322",
+        "sha256": "074d1b933dd95e291ffef556d529fcfae0688a2047c74aaf3f9791b9f04bd81d",
+        "locator": "TB67H453FNG · Pololu 4971 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN/IN1",
+          "purpose": "Enable or control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH/IN2",
+          "purpose": "Phase or control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "PMODE",
+          "purpose": "Input control mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the leaded package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322",
+        "sha256": "074d1b933dd95e291ffef556d529fcfae0688a2047c74aaf3f9791b9f04bd81d",
+        "locator": "TB67H453FNG · Pololu 4971 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IMODE",
+          "purpose": "Current regulation mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    }
+  ],
+  "pololu-4972-tb67h453ftg": [
+    {
+      "connector": "Left edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the QFN package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e",
+        "sha256": "bfaf1f7574c8488ad7639163576c307cf9104ae98f47f57993936555d1aa7c71",
+        "locator": "TB67H453FTG · Pololu 4972 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VM",
+          "purpose": "Motor supply rail on the driver side",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "EN/IN1",
+          "purpose": "Enable or control input 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "PH/IN2",
+          "purpose": "Phase or control input 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "PMODE",
+          "purpose": "Input control mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "SLEEP",
+          "purpose": "Active-low sleep control",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "VREF",
+          "purpose": "Current limit reference",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
+    },
+    {
+      "connector": "Right edge",
+      "orientation": "Component side facing you. Read top to bottom as pictured. Entries show reading order.",
+      "scope": "Component side with the driver centered. EN/IN1 and PH/IN2 occupy the left row. IMODE, the fault output and current sense are on the lower right. Match the QFN package in the picture.",
+      "source": {
+        "url": "https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e",
+        "sha256": "bfaf1f7574c8488ad7639163576c307cf9104ae98f47f57993936555d1aa7c71",
+        "locator": "TB67H453FTG · Pololu 4972 physical pinout"
+      },
+      "review": "Checked in the manufacturer view against the carrier pin description table. Hardware testing pending.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "VIN",
+          "purpose": "Board supply input",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 3",
+          "label": "OUT1",
+          "purpose": "Motor output 1",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 4",
+          "label": "OUT2",
+          "purpose": "Motor output 2",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 5",
+          "label": "IMODE",
+          "purpose": "Current regulation mode",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 6",
+          "label": "FAULT",
+          "purpose": "Active-low fault indication",
+          "notes": "Read from the top of the drawing."
+        },
+        {
+          "position": "Entry 7",
+          "label": "CS",
+          "purpose": "Analog current sense",
+          "notes": "Read from the top of the drawing."
+        }
+      ]
     }
   ],
   "rockbase-nmtech-nm-cyd-c5": [

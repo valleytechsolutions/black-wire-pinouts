@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**920 intake records**. 615 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**1015 intake records**. 710 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -178,6 +178,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | FireBeetle SX1276 LoRa 868MHz Wireless Transmission Module (TEL0125) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/62fba4cb025a892c98c6da64/wikien/6fcc9784700e917da7182bdfdff39917_0x0.png.webp) |
 | GPS + BDS BeiDou Dual Module (TEL0132) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/81e0d3cd9c9f49126df71207cd684afe_0x0.png.webp) |
 | A9G GSM/GPRS+GPS Module (TEL0134) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/2e0125c2434bcc54d249ee3b3df43ac5_0x0.png.webp) |
+| RAK13005 WisBlock LIN Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13005/datasheet/rak13005_pinout.svg) |
+| RAK13006 WisBlock CAN Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13006/datasheet/rak13006_pinout.png?fm=webp) |
+| RAK13010 WisBlock SDI-12 Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13010/datasheet/rak13010-pinout.jpg) |
 
 ## Compute modules
 
@@ -344,6 +347,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | ST7735 0.96" 160x80 Color Display Module (DFR0847) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/113180fa119bc74d9dc0e8e9dfead4bf_0x0.png.webp) |
 | Fermion: 1.8" 128x160 IPS TFT LCD Display Module (DFR0928) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/3341820e0057b7c2a26973e923f79520_0x0.Png.webp) |
 | T-Beam Shield Display V1.0 | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM-Shield-LCD.jpg?v=1695089940) |
+| RAK14014 WisBlock TFT LCD Display Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14014/datasheet/rak14014-pinout.png) |
+| RAK1921 WisBlock OLED Display | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1921/datasheet/rak1921-pin-definition.png) |
 
 ## FPGA
 
@@ -405,6 +410,10 @@ Search by product/controller code first; filter by interface, function, technolo
 | Modulino Knob | Arduino | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://docs.arduino.cc/hardware/modulino-knob/) |
 | Gravity: I2C RGB LED Button Module (DFR0991) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/231fbefa382bae91c8a4cdfee82fcb21_0x0.png.webp) |
 | T-Display Keyboard Module | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902) |
+| RAK14002 WisBlock Touch Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14002/datasheet/rak14002_pinout.svg) |
+| RAK14004 WisBlock Keypad Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14004/datasheet/rak14004_pinouts.svg) |
+| RAK14006 WisBlock Rotary Encoder Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14006/datasheet/rak14006_pinouts.svg) |
+| TSC2046 SPI Resistive Touch Screen Controller | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/123/055/original/sensors_fab.png?1690401040) |
 
 ## Interface & expansion
 
@@ -499,6 +508,11 @@ Search by product/controller code first; filter by interface, function, technolo
 | Terminal Block Shield for Arduino Mega (DFR0921) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/c72b78c46635bd455281ba9c205cc5ee_0x0.png.webp) |
 | T-FPGA Shield | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H631-T-FPGA-LILYGO_7.jpg?v=1681350401) |
 | T-Display TF Card Shield | LILYGO | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3TFCardShield.jpg?v=1675822187) |
+| RAK12023 WisBlock Soil Moisture Sensor Connector Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12023/datasheet/rak12023-pinout.svg) |
+| RAK13009 WisBlock QWIIC Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13009/datasheet/rak13009_pinout.svg) |
+| RAK16001 WisBlock ADC Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak16001/datasheet/rak16001_pinout.svg) |
+| RAK5801 WisBlock 4-20mA Interface Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5801/datasheet/rak5801_pinout.png?fm=webp) |
+| RAK5811 WisBlock 0-5V Interface Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5811/datasheet/rak5811-pinout.png?fm=webp) |
 
 ## Other modules
 
@@ -676,6 +690,10 @@ Search by product/controller code first; filter by interface, function, technolo
 | IDO-SOM5301-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20251208/c82b503dfc995a7b34774b814c7e6c35.pdf) |
 | IDO-SOM2708-S1 | Industio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://img03.71360.com/w3/4e1e0o/20260427/67cfd9ec3aeedce0e2512a4217f55d93.pdf) |
 | Fermion: SD3031 RTC Module (DFR0998) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/fdf611a040048132f5d79c56b56a8d59_0x0.png.webp) |
+| RAK12002 WisBlock RTC Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12002/datasheet/rak12002_pinouts.svg) |
+| RAK15001 WisBlock Flash Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak15001/datasheet/rak15001_pinout.svg) |
+| RAK15002 WisBlock Micro SD Card Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak15002/datasheet/rak15002_pinout.svg) |
+| RAK15004 WisBlock FRAM Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak15004/datasheet/rak15004-pinout.png) |
 
 ## Outputs & drivers
 
@@ -745,6 +763,34 @@ Search by product/controller code first; filter by interface, function, technolo
 | DRV2605L Haptic Motor Controller – Original | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/021/845/original/components_fabprint.png?1418853466) |
 | EMC2101 Fan Controller and Temperature Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/097/900/original/adafruit_products_image.png?1608093633) |
 | DRV8871 Brushed DC Motor Driver Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/033/666/original/adafruit_products_fapbirnt.png?1467833220) |
+| RAK13001 WisBlock Relay IO Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13001/datasheet/rak13001_pinout.svg) |
+| RAK13004 WisBlock PWM Expander Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13004/datasheet/rak13004_pinout.svg) |
+| RAK13007 WisBlock Relay Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13007/datasheet/rak13007-pinout.svg) |
+| RAK14001 WisBlock RGB LED Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14001/datasheet/rak14001-pinout.svg) |
+| RAK14012 WisBlock LED Matrix | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14012/datasheet/rak14012_pinout.svg) |
+| TB67S581FNG Stepper Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J13143.1200.jpg?63ccee7f6997c050fc7837a3733d33a0) |
+| TB67S579FTG Stepper Motor Driver Carrier - Full Breakout | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J14317.1200.jpg?5655cce1932df5da31e30c35e68214ac) |
+| TB67S249FTG Stepper Motor Driver Carrier - Full Breakout | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J8763.1200.jpg?762b6f298b116f8e664cfa6491bc34d3) |
+| AMIS-30543 Stepper Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J6381.1200.png?7f3cb8d3569f0e5e6b69d125187895de) |
+| TB67S128FTG Stepper Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J10453.1200.jpg?2df0b4a0c076c8896aff6faa22c7beb3) |
+| High-Power Stepper Motor Driver 36v4 | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J10565.1200.jpg?f1e8252e22ff6c01a90c3bcf50d69ba1) |
+| High-Power Stepper Motor Driver 36v8 | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J12996.1200.jpg?4b3d129e057f3719fe735f10347e8c05) |
+| DRV8263H Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J14079.1200.jpg?3eb862e4b8fa1aeb53dc9b8a1abf376b) |
+| MPQ6612A Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J14068.1200.jpg?75eaf994e9e17cba26e512ef447279dd) |
+| MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors) | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J14075.1200.jpg?9df315b9dfd151bb63ff3752814ea026) |
+| TB67H420FTG Dual/Single Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J8690.1200.jpg?24006ff6465fad5d3d7beb3e28a236f4) |
+| TB9051FTG Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J8711.1200.jpg?225d700d3fb779f587d67397af80eacf) |
+| DRV8256E Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11387.1200.jpg?f6d636536852d28c5c2f1a8b71a1e60f) |
+| DRV8256P Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11388.1200.jpg?5e983d9865104662a102527479859ade) |
+| MP6550 Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11875.1200.jpg?6d2649f4de8cd79dc3f44ef0f25b4094) |
+| Dual MAX14870 Motor Driver for Raspberry Pi | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J8604.1200.jpg?02d53441a5a4b535004d8a22bd9fcdba) |
+| DRV8835 Dual Motor Driver Kit for Raspberry Pi | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5736.1200.jpg?657c548d17640a33b483f65eaafe950c) |
+| TB67S279FTG Stepper Motor Driver Carrier - Full Breakout | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J8763.1200.jpg?762b6f298b116f8e664cfa6491bc34d3) |
+| DRV8874 Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81) |
+| DRV8876 Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7) |
+| DRV8876 (QFN) Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb) |
+| TB67H453FNG Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322) |
+| TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e) |
 
 ## Power & charging
 
@@ -790,6 +836,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | RYP2850 programmable power module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYP2850_DS.pdf) |
 | Pico-UPS-A | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-A/Pico-UPS-A-details-inter.jpg) |
 | Pico-UPS-B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-B/Pico-UPS-B-details-inter.jpg) |
+| TPS2113A Power Multiplexer Carrier with USB Micro-B Connector | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5496.1200.png?b845cb9ec814e1a3644c3eddff04ec5f) |
+| FPF1320 Power Multiplexer Carrier with USB Micro-B Connector | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5107.1200.png?bdd6ee245242a08b8e61e1dfb1e5fd34) |
 
 ## RFID & NFC
 
@@ -994,3 +1042,50 @@ Search by product/controller code first; filter by interface, function, technolo
 | Fermion: SHT31 Digital Temperature & Humidity Sensor (SEN0331) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/12744c1fd22487523bad257f94660938_0x0.jpg.webp) |
 | Fermion: SHT31-F Temperature and Humidity Sensor (SEN0332) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/9d96d00bff94b5d558a615f6d9d90d2f_0x0.jpg.webp) |
 | Fermion: SHT35 Temperature and Humidity Sensor (SEN0333) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/0338075c5e1214e479a6b9f3e0906e7f_0x0.jpg.webp) |
+| RAK12001 WisBlock Fingerprint Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12001/datasheet/rak12001_pinout.svg) |
+| RAK12003 WisBlock Infrared Temperature Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12003/datasheet/rak12003_pinout.png) |
+| RAK12004 WisBlock MQ2 Gas Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12004/datasheet/rak12004_pinout.png) |
+| RAK12005 WisBlock Rain Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12005/datasheet/rak12005_pinout.svg) |
+| RAK12006 WisBlock PIR Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12006/datasheet/rak12006_pinout.svg) |
+| RAK12007 WisBlock Ultrasonic Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12007/datasheet/rak12007-pinout.svg) |
+| RAK12009 WisBlock MQ3 Alcohol Gas Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12009/datasheet/sensor-pinout.svg) |
+| RAK12010 WisBlock Ambient Light Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12010/datasheet/rak12010_pinout.svg) |
+| RAK12011 WisBlock Barometer WT Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12011/datasheet/rak12011_pinout.png) |
+| RAK12012 WisBlock Heart Rate Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12012/datasheet/rak12012_pinout.svg) |
+| RAK12013 WisBlock Radar Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12013/datasheet/rak12013_pinout.svg) |
+| RAK12014 WisBlock ToF Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12014/datasheet/rak12014_pinout.svg) |
+| RAK12015 WisBlock Vibration Detection Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12015/datasheet/rak12015_pinout.svg) |
+| RAK12016 WisBlock Flex Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12016/datasheet/rak12016-pinout.svg) |
+| RAK12017 WisBlock IR Detection Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12017/datasheet/rak12017_pinouts.svg) |
+| RAK12018 WisBlock Code Scanner Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12018/datasheet/rak12018_pinouts.svg) |
+| RAK12019 WisBlock UV Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12019/datasheet/rak12019_pinouts.svg) |
+| RAK12021 WisBlock RGB Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12021/datasheet/rak12021_pinout.svg) |
+| RAK12022 WisBlock PT100 Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12022/datasheet/rak12022_pinout.png) |
+| RAK12025 WisBlock Gyroscope Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12025/datasheet/rak12025_pinouts.svg) |
+| RAK12500 WisBlock GNSS Location Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12500/datasheet/rak12500-sch1.png) |
+| RAK13011 WisBlock Magnetic Switch Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13011/datasheet/rak13011_pinout.png) |
+| RAK14008 WisBlock Gesture Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak14008/datasheet/rak14008_pinout.svg) |
+| RAK16000 WisBlock DC Current Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak16000/datasheet/rak16000_pinout.svg) |
+| RAK1901 WisBlock Temperature and Humidity Sensor | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1901/datasheet/rak1901_pinout.svg) |
+| RAK1902 WisBlock Barometer Pressure Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1902/datasheet/rak1902-pinout.png) |
+| RAK1903 WisBlock Ambient Light Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1903/datasheet/rak1903_pinout.svg) |
+| RAK1904 WisBlock 3-Axis Acceleration Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1904/datasheet/rak1904-pinout-diagram.png) |
+| RAK1905 WisBlock 9-Axis Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1905/datasheet/rak1905-pinout.png) |
+| RAK1906 WisBlock Environmental Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1906/datasheet/rak1906_pinout.svg) |
+| RAK1910 WisBlock GNSS Location Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak1910/datasheet/rak1910_pin.png) |
+| SGP41 Multi-Pixel Gas Sensor Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/142/345/original/sensors_fab.png?1770918749) |
+| SGP40 Air Quality Sensor Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/099/596/original/sensors_SGP40_fab_print.png?1613597171) |
+| ENS161 MOX Gas Sensor Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/141/373/original/sensors_fab.png?1764602880) |
+| ENS160 MOX Gas Sensor Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/115/336/original/sensors_fab.png?1663951743) |
+| Simple Soil Moisture Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/138/220/original/sensors_fab.png?1751987255) |
+| AS5600 Magnetic Angle Sensor | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/137/992/original/sensors_fab.png?1750938819) |
+| SEN6x Breakout for Sensirion SEN66 | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/137/040/original/sensors_fab.png?1747860265) |
+| SEN54 or SEN55 Adapter Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/129/969/original/adafruit_products_fab.png?1715603775) |
+| STEMMA Reflective Photo Interrupt Sensor – TCRT1000 | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/129/124/original/sensors_fab.png?1712065739) |
+| MAX31856 Universal Thermocouple Amplifier Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/103/588/original/sensors_MAX31856_fab_print.png?1627310999) |
+| MMA8451 Triple-Axis Accelerometer Breakout | Adafruit | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://cdn-learn.adafruit.com/assets/assets/000/018/511/original/sensors_mmafabprint.png?1406746599) |
+| ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J4599.1200.jpg?6416eb3b92eac9b63d88b1c90462a045) |
+| Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) |
+| Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) |
+| VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J6786.1200.jpg?b64023d6f8b4b16894f49e99debbf8c9) |
+| VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J7226.1200.jpg?3489fa335a7cb10a1b78c158c1543192) |

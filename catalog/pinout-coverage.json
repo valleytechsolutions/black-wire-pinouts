@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-14",
-  "listingCount": 3957,
+  "listingCount": 4068,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
@@ -8,16 +8,16 @@
       "pinout-source": 1244,
       "reference-only": 901,
       "missing": 558,
-      "linked-pinout": 262,
+      "linked-pinout": 278,
       "functions-only": 38,
       "linked-reference": 34
     },
     "maker": {
-      "pinout-source": 286,
+      "pinout-source": 295,
       "reference-only": 279,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 283,
+      "linked-pinout": 369,
       "linked-reference": 10
     }
   },
@@ -53777,6 +53777,310 @@
       ]
     },
     {
+      "id": "pycom-wipy2",
+      "name": "WiPy 2.0",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-wipy3",
+      "name": "WiPy 3.0",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-lopy",
+      "name": "LoPy",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-gpy",
+      "name": "GPy",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-sipy",
+      "name": "SiPy",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-fipy",
+      "name": "FiPy",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pycom-wipy-cc3200",
+      "name": "WiPy (CC3200)",
+      "brand": "Pycom",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pybv10",
+      "name": "MicroPython Pyboard v1.0",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pybv11",
+      "name": "MicroPython Pyboard v1.1",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pyblitev10",
+      "name": "MicroPython Pyboard Lite v1.0",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pyblitev10-ac",
+      "name": "MicroPython Pyboard Lite v1.0-AC",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pybd-sf2-w4f2",
+      "name": "MicroPython Pyboard D-series PYBD-SF2-W4F2",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-pybd-sf6-w4f2",
+      "name": "MicroPython Pyboard D-series PYBD-SF6-W4F2",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-wbus-dip28",
+      "name": "WBUS-DIP28",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "george-robotics-wbus-dip68",
+      "name": "WBUS-DIP68",
+      "brand": "George Robotics",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-3544-atmega32u4",
+      "name": "Romi 32U4 Control Board",
+      "brand": "Pololu",
+      "kind": "board",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 2,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
       "id": "maker-adafruit-ca3cc11716cc",
       "name": "Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono",
       "brand": "Adafruit",
@@ -70349,6 +70653,1793 @@
       "completeDeviceApproved": false,
       "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12001",
+      "name": "RAK12001 WisBlock Fingerprint Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12002",
+      "name": "RAK12002 WisBlock RTC Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12003",
+      "name": "RAK12003 WisBlock Infrared Temperature Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12004",
+      "name": "RAK12004 WisBlock MQ2 Gas Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12005",
+      "name": "RAK12005 WisBlock Rain Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12006",
+      "name": "RAK12006 WisBlock PIR Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12007",
+      "name": "RAK12007 WisBlock Ultrasonic Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12009",
+      "name": "RAK12009 WisBlock MQ3 Alcohol Gas Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12010",
+      "name": "RAK12010 WisBlock Ambient Light Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12011",
+      "name": "RAK12011 WisBlock Barometer WT Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12012",
+      "name": "RAK12012 WisBlock Heart Rate Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12013",
+      "name": "RAK12013 WisBlock Radar Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12014",
+      "name": "RAK12014 WisBlock ToF Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12015",
+      "name": "RAK12015 WisBlock Vibration Detection Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12016",
+      "name": "RAK12016 WisBlock Flex Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12017",
+      "name": "RAK12017 WisBlock IR Detection Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12018",
+      "name": "RAK12018 WisBlock Code Scanner Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12019",
+      "name": "RAK12019 WisBlock UV Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12021",
+      "name": "RAK12021 WisBlock RGB Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12022",
+      "name": "RAK12022 WisBlock PT100 Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12023",
+      "name": "RAK12023 WisBlock Soil Moisture Sensor Connector Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12025",
+      "name": "RAK12025 WisBlock Gyroscope Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12500",
+      "name": "RAK12500 WisBlock GNSS Location Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13001",
+      "name": "RAK13001 WisBlock Relay IO Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13004",
+      "name": "RAK13004 WisBlock PWM Expander Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13005",
+      "name": "RAK13005 WisBlock LIN Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13006",
+      "name": "RAK13006 WisBlock CAN Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13007",
+      "name": "RAK13007 WisBlock Relay Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13009",
+      "name": "RAK13009 WisBlock QWIIC Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13010",
+      "name": "RAK13010 WisBlock SDI-12 Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13011",
+      "name": "RAK13011 WisBlock Magnetic Switch Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14001",
+      "name": "RAK14001 WisBlock RGB LED Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14002",
+      "name": "RAK14002 WisBlock Touch Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14004",
+      "name": "RAK14004 WisBlock Keypad Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14006",
+      "name": "RAK14006 WisBlock Rotary Encoder Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14008",
+      "name": "RAK14008 WisBlock Gesture Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14012",
+      "name": "RAK14012 WisBlock LED Matrix",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak14014",
+      "name": "RAK14014 WisBlock TFT LCD Display Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak15001",
+      "name": "RAK15001 WisBlock Flash Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak15002",
+      "name": "RAK15002 WisBlock Micro SD Card Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak15004",
+      "name": "RAK15004 WisBlock FRAM Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak16000",
+      "name": "RAK16000 WisBlock DC Current Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak16001",
+      "name": "RAK16001 WisBlock ADC Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1901",
+      "name": "RAK1901 WisBlock Temperature and Humidity Sensor",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1902",
+      "name": "RAK1902 WisBlock Barometer Pressure Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1903",
+      "name": "RAK1903 WisBlock Ambient Light Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1904",
+      "name": "RAK1904 WisBlock 3-Axis Acceleration Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1905",
+      "name": "RAK1905 WisBlock 9-Axis Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1906",
+      "name": "RAK1906 WisBlock Environmental Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1910",
+      "name": "RAK1910 WisBlock GNSS Location Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak1921",
+      "name": "RAK1921 WisBlock OLED Display",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak5801",
+      "name": "RAK5801 WisBlock 4-20mA Interface Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak5811",
+      "name": "RAK5811 WisBlock 0-5V Interface Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-sgp41-6455",
+      "name": "SGP41 Multi-Pixel Gas Sensor Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-sgp40-4829",
+      "name": "SGP40 Air Quality Sensor Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-ens161-6431",
+      "name": "ENS161 MOX Gas Sensor Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-ens160-5606",
+      "name": "ENS160 MOX Gas Sensor Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-simple-soil-moisture-6362",
+      "name": "Simple Soil Moisture Sensor",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 3,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-as5600-6357",
+      "name": "AS5600 Magnetic Angle Sensor",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 6,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-sen6x-6331",
+      "name": "SEN6x Breakout for Sensirion SEN66",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-sen5x-5964",
+      "name": "SEN54 or SEN55 Adapter Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 4,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-tcrt1000-5913",
+      "name": "STEMMA Reflective Photo Interrupt Sensor – TCRT1000",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 3,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-tsc2046-5767",
+      "name": "TSC2046 SPI Resistive Touch Screen Controller",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
+      "functionSheetCount": 0,
+      "purposeRows": 15,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-max31856-3263",
+      "name": "MAX31856 Universal Thermocouple Amplifier Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 9,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "adafruit-mma8451-2019",
+      "name": "MMA8451 Triple-Axis Accelerometer Breakout",
+      "brand": "Adafruit",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2988-tb67s581fng",
+      "name": "TB67S581FNG Stepper Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-5249-tb67s579ftg",
+      "name": "TB67S579FTG Stepper Motor Driver Carrier - Full Breakout",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2973-tb67s249ftg",
+      "name": "TB67S249FTG Stepper Motor Driver Carrier - Full Breakout",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2970-amis-30543",
+      "name": "AMIS-30543 Stepper Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2998-tb67s128ftg",
+      "name": "TB67S128FTG Stepper Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-3730-drv8711",
+      "name": "High-Power Stepper Motor Driver 36v4",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-3731-drv8711",
+      "name": "High-Power Stepper Motor Driver 36v8",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-5238-drv8263h",
+      "name": "DRV8263H Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-5285-mpq6612a",
+      "name": "MPQ6612A Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-5286-mpq6612a",
+      "name": "MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors)",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2999-tb67h420ftg",
+      "name": "TB67H420FTG Dual/Single Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2997-tb9051ftg",
+      "name": "TB9051FTG Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4038-drv8256e",
+      "name": "DRV8256E Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 12,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4039-drv8256p",
+      "name": "DRV8256P Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 12,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4733-mp6550",
+      "name": "MP6550 Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 12,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-3758-max14870",
+      "name": "Dual MAX14870 Motor Driver for Raspberry Pi",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2753-drv8835",
+      "name": "DRV8835 Dual Motor Driver Kit for Raspberry Pi",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2453-acs711kexlt-31ab-t",
+      "name": "ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 5,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2475-gp2y0a60szlf",
+      "name": "Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 4,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2477-gp2y0a60szlf",
+      "name": "Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 4,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2489-vl6180x",
+      "name": "VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 7,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2490-vl53l0x",
+      "name": "VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 7,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2596-tps2113a",
+      "name": "TPS2113A Power Multiplexer Carrier with USB Micro-B Connector",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2594-fpf1320",
+      "name": "FPF1320 Power Multiplexer Carrier with USB Micro-B Connector",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-2974-tb67s279ftg",
+      "name": "TB67S279FTG Stepper Motor Driver Carrier - Full Breakout",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4035-drv8874",
+      "name": "DRV8874 Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4036-drv8876",
+      "name": "DRV8876 Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4037-drv8876",
+      "name": "DRV8876 (QFN) Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4971-tb67h453fng",
+      "name": "TB67H453FNG Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pololu-4972-tb67h453ftg",
+      "name": "TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier",
+      "brand": "Pololu",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]

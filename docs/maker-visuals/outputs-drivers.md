@@ -108,6 +108,16 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
 
+## AMIS-30543 Stepper Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2970-amis-30543)
+
+[AMIS-30543 · Pololu 2970 physical pinout](https://a.pololu-files.com/picture/0J6381.1200.png?7f3cb8d3569f0e5e6b69d125187895de) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## DRV2605L Haptic Motor Controller – Original
 
 Adafruit · Manufacturer documentation recorded
@@ -132,6 +142,36 @@ Adafruit · Manufacturer documentation recorded
 
 Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
+## DRV8256E Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4038-drv8256e)
+
+[DRV8256E · Pololu 4038 physical pinout](https://a.pololu-files.com/picture/0J11387.1200.jpg?f6d636536852d28c5c2f1a8b71a1e60f) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## DRV8256P Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4039-drv8256p)
+
+[DRV8256P · Pololu 4039 physical pinout](https://a.pololu-files.com/picture/0J11388.1200.jpg?5e983d9865104662a102527479859ade) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## DRV8263H Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-5238-drv8263h)
+
+[DRV8263H · Pololu 5238 physical pinout](https://a.pololu-files.com/picture/0J14079.1200.jpg?3eb862e4b8fa1aeb53dc9b8a1abf376b) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## DRV8825 Stepper Motor Driver Carrier, High Current
 
 Pololu · Manufacturer documentation recorded
@@ -144,6 +184,16 @@ Pololu · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## DRV8835 Dual Motor Driver Kit for Raspberry Pi
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2753-drv8835)
+
+[DRV8835 · Pololu 2753 physical pinout](https://a.pololu-files.com/picture/0J5736.1200.jpg?657c548d17640a33b483f65eaafe950c) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## DRV8871 Brushed DC Motor Driver Breakout
 
 Adafruit · Manufacturer documentation recorded
@@ -155,6 +205,46 @@ Adafruit · Manufacturer documentation recorded
 **pinout image** · Compared header order with Adafruit artwork and pin descriptions. Partial connector scope. Hardware testing pending.
 
 lady ada / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## DRV8874 Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4035-drv8874)
+
+[DRV8874 · Pololu 4035 physical pinout](https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## DRV8876 (QFN) Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4037-drv8876)
+
+[DRV8876 · Pololu 4037 physical pinout](https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## DRV8876 Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4036-drv8876)
+
+[DRV8876 · Pololu 4036 physical pinout](https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## Dual MAX14870 Motor Driver for Raspberry Pi
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-3758-max14870)
+
+[MAX14870 · Pololu 3758 physical pinout](https://a.pololu-files.com/picture/0J8604.1200.jpg?02d53441a5a4b535004d8a22bd9fcdba) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## EMC2101 Fan Controller and Temperature Sensor
 
@@ -239,6 +329,26 @@ M5Stack · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## High-Power Stepper Motor Driver 36v4
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-3730-drv8711)
+
+[DRV8711 · Pololu 3730 physical pinout](https://a.pololu-files.com/picture/0J10565.1200.jpg?f1e8252e22ff6c01a90c3bcf50d69ba1) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## High-Power Stepper Motor Driver 36v8
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-3731-drv8711)
+
+[DRV8711 · Pololu 3731 physical pinout](https://a.pololu-files.com/picture/0J12996.1200.jpg?4b3d129e057f3719fe735f10347e8c05) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## Inland 16-channel 12-bit PWM/ Servo Driver
 
@@ -584,6 +694,36 @@ Arduino · Manufacturer documentation recorded
 
 Arduino Documentation, CC BY-SA 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/). Original diagram by Arduino, reproduced unchanged. Documentation licence: https://github.com/arduino/docs-content/blob/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/LICENSE.md
 
+## MP6550 Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4733-mp6550)
+
+[MP6550 · Pololu 4733 physical pinout](https://a.pololu-files.com/picture/0J11875.1200.jpg?6d2649f4de8cd79dc3f44ef0f25b4094) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## MPQ6612A Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-5285-mpq6612a)
+
+[MPQ6612A · Pololu 5285 physical pinout](https://a.pololu-files.com/picture/0J14068.1200.jpg?75eaf994e9e17cba26e512ef447279dd) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors)
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-5286-mpq6612a)
+
+[MPQ6612A · Pololu 5286 physical pinout](https://a.pololu-files.com/picture/0J14075.1200.jpg?9df315b9dfd151bb63ff3752814ea026) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## Pico-Motor-Driver
 
 Waveshare · Manufacturer documentation recorded
@@ -614,6 +754,56 @@ Waveshare · Manufacturer documentation recorded
 
 Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
+## RAK13001 WisBlock Relay IO Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13001)
+
+[RAK13001 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13001/datasheet/rak13001_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13004 WisBlock PWM Expander Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13004)
+
+[RAK13004 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13004/datasheet/rak13004_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13007 WisBlock Relay Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13007)
+
+[RAK13007 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13007/datasheet/rak13007-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK14001 WisBlock RGB LED Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14001)
+
+[RAK14001 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14001/datasheet/rak14001-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK14012 WisBlock LED Matrix
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14012)
+
+[RAK14012 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14012/datasheet/rak14012_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## SPMOD Servo
 
 Sipeed · Manufacturer documentation recorded
@@ -623,6 +813,96 @@ Sipeed · Manufacturer documentation recorded
 [SPMOD Servo servo channel map](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_servo/sp_servo_pin.png) · manufacturer-hosted
 
 Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## TB67H420FTG Dual/Single Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2999-tb67h420ftg)
+
+[TB67H420FTG · Pololu 2999 physical pinout](https://a.pololu-files.com/picture/0J8690.1200.jpg?24006ff6465fad5d3d7beb3e28a236f4) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67H453FNG Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4971-tb67h453fng)
+
+[TB67H453FNG · Pololu 4971 physical pinout](https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4972-tb67h453ftg)
+
+[TB67H453FTG · Pololu 4972 physical pinout](https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67S128FTG Stepper Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2998-tb67s128ftg)
+
+[TB67S128FTG · Pololu 2998 physical pinout](https://a.pololu-files.com/picture/0J10453.1200.jpg?2df0b4a0c076c8896aff6faa22c7beb3) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67S249FTG Stepper Motor Driver Carrier - Full Breakout
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2973-tb67s249ftg)
+
+[TB67S249FTG · Pololu 2973 physical pinout](https://a.pololu-files.com/picture/0J8763.1200.jpg?762b6f298b116f8e664cfa6491bc34d3) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67S279FTG Stepper Motor Driver Carrier - Full Breakout
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2974-tb67s279ftg)
+
+[TB67S279FTG · Pololu 2974 physical pinout](https://a.pololu-files.com/picture/0J8763.1200.jpg?762b6f298b116f8e664cfa6491bc34d3) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67S579FTG Stepper Motor Driver Carrier - Full Breakout
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-5249-tb67s579ftg)
+
+[TB67S579FTG · Pololu 5249 physical pinout](https://a.pololu-files.com/picture/0J14317.1200.jpg?5655cce1932df5da31e30c35e68214ac) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB67S581FNG Stepper Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2988-tb67s581fng)
+
+[TB67S581FNG · Pololu 2988 physical pinout](https://a.pololu-files.com/picture/0J13143.1200.jpg?63ccee7f6997c050fc7837a3733d33a0) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## TB9051FTG Single Brushed DC Motor Driver Carrier
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2997-tb9051ftg)
+
+[TB9051FTG · Pololu 2997 physical pinout](https://a.pololu-files.com/picture/0J8711.1200.jpg?225d700d3fb779f587d67397af80eacf) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## Unit 2Relay
 

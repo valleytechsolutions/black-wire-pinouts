@@ -1424,6 +1424,26 @@ Adafruit · Manufacturer source references collected
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
 
+## RAK14014 WisBlock TFT LCD Display Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14014)
+
+[RAK14014 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14014/datasheet/rak14014-pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1921 WisBlock OLED Display
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1921)
+
+[RAK1921 OLED header](https://images.docs.rakwireless.com/wisblock/rak1921/datasheet/rak1921-pin-definition.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## RGB LCD Shield
 
 Adafruit · Manufacturer documentation recorded

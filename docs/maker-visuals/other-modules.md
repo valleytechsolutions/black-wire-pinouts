@@ -748,6 +748,46 @@ Waveshare · Source review pending
 
 Not established; source attribution retained
 
+## RAK12002 WisBlock RTC Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12002)
+
+[RAK12002 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12002/datasheet/rak12002_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK15001 WisBlock Flash Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak15001)
+
+[RAK15001 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak15001/datasheet/rak15001_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK15002 WisBlock Micro SD Card Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak15002)
+
+[RAK15002 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak15002/datasheet/rak15002_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK15004 WisBlock FRAM Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak15004)
+
+[RAK15004 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak15004/datasheet/rak15004-pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## RAK19001
 
 RAKwireless · Source review pending

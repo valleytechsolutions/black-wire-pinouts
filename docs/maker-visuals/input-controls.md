@@ -270,6 +270,36 @@ SparkFun · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## RAK14002 WisBlock Touch Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14002)
+
+[RAK14002 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14002/datasheet/rak14002_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK14004 WisBlock Keypad Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14004)
+
+[RAK14004 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14004/datasheet/rak14004_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK14006 WisBlock Rotary Encoder Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14006)
+
+[RAK14006 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14006/datasheet/rak14006_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## Rotary Trinkey
 
 Adafruit · Manufacturer source references collected
@@ -315,6 +345,18 @@ LILYGO · Manufacturer documentation recorded
 [T-Display Keyboard Module · Keypad matrix and TF card GPIO assignments for this add-on](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902) · manufacturer-hosted
 
 LILYGO manufacturer artwork. Permission to redistribute or print has not been established. Open the published original.
+
+## TSC2046 SPI Resistive Touch Screen Controller
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-tsc2046-5767)
+
+[![TSC2046 SPI Resistive Touch Screen Controller / pinout image](../../library/maker-thumbs/d47c8957a74bfa951c16c02213e34b98da5f9a5e0b185262de6469d25b036d1d.webp)](../../library/maker-media/d47c8957a74bfa951c16c02213e34b98da5f9a5e0b185262de6469d25b036d1d.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1, JP5, JP4. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## Unit 8Encoder
 

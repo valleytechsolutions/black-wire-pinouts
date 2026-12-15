@@ -596,6 +596,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [STM32F103C6T6 Blue Pill](boards/generic---manufacturer-unconfirmed/other/stm32f103c6t6-blue-pill--f1f40ce6/README.md) | Other | 1 | 1 |
 | [STM32F103C8T6 Blue Pill](boards/generic---manufacturer-unconfirmed/other/stm32f103c8t6-blue-pill--6a6785bc/README.md) | Other | 1 | 1 |
 
+## George Robotics
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [MicroPython Pyboard D-series PYBD-SF2-W4F2](boards/george-robotics/stm32f722/micropython-pyboard-d-series-pybd-sf2-w4f2--005adf28/README.md) | STM32F722 | 0 | 0 |
+| [MicroPython Pyboard D-series PYBD-SF6-W4F2](boards/george-robotics/stm32f767/micropython-pyboard-d-series-pybd-sf6-w4f2--ca41c8c8/README.md) | STM32F767 | 0 | 0 |
+| [MicroPython Pyboard Lite v1.0](boards/george-robotics/stm32f411re/micropython-pyboard-lite-v1-0--b1ea607e/README.md) | STM32F411RE | 0 | 0 |
+| [MicroPython Pyboard Lite v1.0-AC](boards/george-robotics/stm32f411re/micropython-pyboard-lite-v1-0-ac--c3d89ed4/README.md) | STM32F411RE | 0 | 0 |
+| [MicroPython Pyboard v1.0](boards/george-robotics/stm32f405rg/micropython-pyboard-v1-0--374be191/README.md) | STM32F405RG | 0 | 0 |
+| [MicroPython Pyboard v1.1](boards/george-robotics/stm32f405rg/micropython-pyboard-v1-1--9eea60b5/README.md) | STM32F405RG | 0 | 0 |
+| [WBUS-DIP28](boards/george-robotics/pyboard-d-series-carrier/wbus-dip28--d18256e2/README.md) | Pyboard D-series carrier | 0 | 0 |
+| [WBUS-DIP68](boards/george-robotics/pyboard-d-series-carrier/wbus-dip68--1de05a2f/README.md) | Pyboard D-series carrier | 0 | 0 |
+
 ## Guition
 
 | Board / device | Processor / family | References | Pinout images |
@@ -1739,6 +1752,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [A-Star 32U4 Micro](boards/pololu/atmega32u4/a-star-32u4-micro--7a69f36b/README.md) | ATmega32U4 | 0 | 0 |
 | [A-Star 32U4 Mini](boards/pololu/atmega32u4/a-star-32u4-mini--487dcd66/README.md) | ATmega32U4 | 0 | 0 |
 | [A-Star 32U4 Prime](boards/pololu/atmega32u4/a-star-32u4-prime--d5a63415/README.md) | ATmega32U4 | 0 | 0 |
+| [Romi 32U4 Control Board](boards/pololu/atmega32u4/romi-32u4-control-board--cf364da0/README.md) | ATmega32U4 | 0 | 0 |
+
+## Pycom
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [FiPy](boards/pycom/esp32/fipy--11158e91/README.md) | ESP32 | 0 | 0 |
+| [GPy](boards/pycom/esp32/gpy--6bcb4ca6/README.md) | ESP32 | 0 | 0 |
+| [LoPy](boards/pycom/esp32/lopy--722db50a/README.md) | ESP32 | 0 | 0 |
+| [SiPy](boards/pycom/esp32/sipy--b3edb016/README.md) | ESP32 | 0 | 0 |
+| [WiPy (CC3200)](boards/pycom/cc3200/wipy-cc3200--f6113e8d/README.md) | CC3200 | 0 | 0 |
+| [WiPy 2.0](boards/pycom/esp32/wipy-2-0--d09f7452/README.md) | ESP32 | 0 | 0 |
+| [WiPy 3.0](boards/pycom/esp32/wipy-3-0--5574a6ad/README.md) | ESP32 | 0 | 0 |
 
 ## QDtech
 

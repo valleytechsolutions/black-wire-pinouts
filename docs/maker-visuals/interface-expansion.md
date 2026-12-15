@@ -736,6 +736,56 @@ Waveshare · Manufacturer documentation recorded
 
 Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
+## RAK12023 WisBlock Soil Moisture Sensor Connector Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12023)
+
+[RAK12023 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12023/datasheet/rak12023-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13009 WisBlock QWIIC Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13009)
+
+[RAK13009 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13009/datasheet/rak13009_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK16001 WisBlock ADC Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak16001)
+
+[RAK16001 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak16001/datasheet/rak16001_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK5801 WisBlock 4-20mA Interface Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak5801)
+
+[RAK5801 8-position terminal block](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5801/datasheet/rak5801_pinout.png?fm=webp) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK5811 WisBlock 0-5V Interface Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak5811)
+
+[RAK5811 8-position terminal block](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5811/datasheet/rak5811-pinout.png?fm=webp) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## Raspberry Pi 4B GPIO Terminal Block HAT (DFR0918)
 
 DFRobot · Manufacturer documentation recorded

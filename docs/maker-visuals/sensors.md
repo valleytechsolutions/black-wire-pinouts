@@ -14,6 +14,16 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2453-acs711kexlt-31ab-t)
+
+[ACS711KEXLT-31AB-T · Pololu 2453 physical pinout](https://a.pololu-files.com/picture/0J4599.1200.jpg?6416eb3b92eac9b63d88b1c90462a045) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## Adafruit AHT20 Temperature & Humidity Sensor
 
 Adafruit · Manufacturer documentation recorded
@@ -348,6 +358,18 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## AS5600 Magnetic Angle Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-as5600-6357)
+
+[![AS5600 Magnetic Angle Sensor / pinout image](../../library/maker-thumbs/b2e63bf6a329275582e55323270ad1c35e0e210c85061bdd1acc94fac27e712e.webp)](../../library/maker-media/b2e63bf6a329275582e55323270ad1c35e0e210c85061bdd1acc94fac27e712e.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## B_LUX_V30B Ambient Light Sensor (SEN0390)
 
 DFRobot · Manufacturer documentation recorded
@@ -387,6 +409,26 @@ DFRobot · Manufacturer documentation recorded
 [SEN0623 C1001 serial and status pads](https://dfimg.dfrobot.com/5ea64bf6cf1d8c7738ad2881/wiki/4dca8a50b5a8a87f953c4d4a5ff854c6_0x0.png.webp) · manufacturer-hosted
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
+
+## Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2477-gp2y0a60szlf)
+
+[GP2Y0A60SZLF · Pololu 2477 physical pinout](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
+## Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2475-gp2y0a60szlf)
+
+[GP2Y0A60SZLF · Pololu 2475 physical pinout](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## CCS811 Air Quality Sensor
 
@@ -437,6 +479,30 @@ Generic / manufacturer unconfirmed · Identification needed
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-generic-dht11-and-dht22-breakout-variants)
 
 Matching image still needed.
+
+## ENS160 MOX Gas Sensor Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-ens160-5606)
+
+[![ENS160 MOX Gas Sensor Breakout / pinout image](../../library/maker-thumbs/155b2407039dfc4eed9e142e640378851632d81c50e63bd48baeed9bf6e13937.webp)](../../library/maker-media/155b2407039dfc4eed9e142e640378851632d81c50e63bd48baeed9bf6e13937.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## ENS161 MOX Gas Sensor Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-ens161-6431)
+
+[![ENS161 MOX Gas Sensor Breakout / pinout image](../../library/maker-thumbs/0c04fefaf073c043c1f70df92250db2a8c377da849038a5ef645ad6940d2a63c.webp)](../../library/maker-media/0c04fefaf073c043c1f70df92250db2a8c377da849038a5ef645ad6940d2a63c.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## Feather nRF52840 Sense
 
@@ -1556,6 +1622,16 @@ Sipeed · Manufacturer documentation recorded
 
 Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
 
+## MAX31856 Universal Thermocouple Amplifier Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-max31856-3263)
+
+[MAX31856 · Screw terminal · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/103/588/original/sensors_MAX31856_fab_print.png?1627310999) · manufacturer-hosted
+
+Kattni Rembor / Adafruit. No specific artwork license shown. Linked at source only.
+
 ## MCP9808 Precision I2C Temperature Sensor
 
 Adafruit · Manufacturer documentation recorded
@@ -1589,6 +1665,18 @@ Pololu · Manufacturer documentation recorded
 **pinout image** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## MMA8451 Triple-Axis Accelerometer Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-mma8451-2019)
+
+[![MMA8451 Triple-Axis Accelerometer Breakout / pinout image](../../library/maker-thumbs/c97ddb599b223a2a513f182d1b17274c9df2d0cbe7ec686c25fccdc8fb3fb1f8.webp)](../../library/maker-media/c97ddb599b223a2a513f182d1b17274c9df2d0cbe7ec686c25fccdc8fb3fb1f8.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.
+
+lady ada / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## mmWave Human Detection Sensor Kit (MR24HPC1)
 
@@ -1744,6 +1832,316 @@ Adafruit · Manufacturer source references collected
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
 
+## RAK12001 WisBlock Fingerprint Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12001)
+
+[RAK12001 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12001/datasheet/rak12001_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12003 WisBlock Infrared Temperature Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12003)
+
+[RAK12003 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12003/datasheet/rak12003_pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12004 WisBlock MQ2 Gas Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12004)
+
+[RAK12004 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12004/datasheet/rak12004_pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12005 WisBlock Rain Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12005)
+
+[RAK12005 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12005/datasheet/rak12005_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12006 WisBlock PIR Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12006)
+
+[RAK12006 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12006/datasheet/rak12006_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12007 WisBlock Ultrasonic Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12007)
+
+[RAK12007 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12007/datasheet/rak12007-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12009 WisBlock MQ3 Alcohol Gas Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12009)
+
+[RAK12009 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12009/datasheet/sensor-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12010 WisBlock Ambient Light Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12010)
+
+[RAK12010 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12010/datasheet/rak12010_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12011 WisBlock Barometer WT Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12011)
+
+[RAK12011 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12011/datasheet/rak12011_pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12012 WisBlock Heart Rate Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12012)
+
+[RAK12012 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12012/datasheet/rak12012_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12013 WisBlock Radar Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12013)
+
+[RAK12013 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12013/datasheet/rak12013_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12014 WisBlock ToF Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12014)
+
+[RAK12014 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12014/datasheet/rak12014_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12015 WisBlock Vibration Detection Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12015)
+
+[RAK12015 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12015/datasheet/rak12015_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12016 WisBlock Flex Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12016)
+
+[RAK12016 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12016/datasheet/rak12016-pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12017 WisBlock IR Detection Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12017)
+
+[RAK12017 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12017/datasheet/rak12017_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12018 WisBlock Code Scanner Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12018)
+
+[RAK12018 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12018/datasheet/rak12018_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12019 WisBlock UV Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12019)
+
+[RAK12019 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12019/datasheet/rak12019_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12021 WisBlock RGB Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12021)
+
+[RAK12021 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12021/datasheet/rak12021_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12022 WisBlock PT100 Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12022)
+
+[RAK12022 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12022/datasheet/rak12022_pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12025 WisBlock Gyroscope Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12025)
+
+[RAK12025 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12025/datasheet/rak12025_pinouts.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12500 WisBlock GNSS Location Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12500)
+
+[RAK12500 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12500/datasheet/rak12500-sch1.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13011 WisBlock Magnetic Switch Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13011)
+
+[RAK13011 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13011/datasheet/rak13011_pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK14008 WisBlock Gesture Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak14008)
+
+[RAK14008 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak14008/datasheet/rak14008_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK16000 WisBlock DC Current Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak16000)
+
+[RAK16000 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak16000/datasheet/rak16000_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1901 WisBlock Temperature and Humidity Sensor
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1901)
+
+[RAK1901 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1901/datasheet/rak1901_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1902 WisBlock Barometer Pressure Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1902)
+
+[RAK1902 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1902/datasheet/rak1902-pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1903 WisBlock Ambient Light Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1903)
+
+[RAK1903 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1903/datasheet/rak1903_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1904 WisBlock 3-Axis Acceleration Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1904)
+
+[RAK1904 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1904/datasheet/rak1904-pinout-diagram.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1905 WisBlock 9-Axis Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1905)
+
+[RAK1905 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1905/datasheet/rak1905-pinout.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1906 WisBlock Environmental Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1906)
+
+[RAK1906 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1906/datasheet/rak1906_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK1910 WisBlock GNSS Location Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak1910)
+
+[RAK1910 24-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak1910/datasheet/rak1910_pin.png) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## RS485 Laser Ranging Sensor (SEN0492)
 
 DFRobot · Manufacturer documentation recorded
@@ -1754,6 +2152,30 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## SEN54 or SEN55 Adapter Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sen5x-5964)
+
+[![SEN54 or SEN55 Adapter Breakout / pinout image](../../library/maker-thumbs/0d42aa41d89cccd5479271d2eec0a1194ee9fb85b9a9d071bfe2a27e6fb0e70c.webp)](../../library/maker-media/0d42aa41d89cccd5479271d2eec0a1194ee9fb85b9a9d071bfe2a27e6fb0e70c.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
+## SEN6x Breakout for Sensirion SEN66
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sen6x-6331)
+
+[![SEN6x Breakout for Sensirion SEN66 / pinout image](../../library/maker-thumbs/0df234b89a357b246c28fbc0d5a1870e0a04bc428df8fd05426e5fa7b1f59dbe.webp)](../../library/maker-media/0df234b89a357b246c28fbc0d5a1870e0a04bc428df8fd05426e5fa7b1f59dbe.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP1. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
+
 ## SenseCAP A1101 (LoRaWAN Vision AI Sensor)
 
 Seeed Studio · Source review pending
@@ -1761,6 +2183,26 @@ Seeed Studio · Source review pending
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-09dd14dad4781f80a9)
 
 Matching image still needed.
+
+## SGP40 Air Quality Sensor Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sgp40-4829)
+
+[SGP40 · STEMMA QT · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/099/596/original/sensors_SGP40_fab_print.png?1613597171) · manufacturer-hosted
+
+Kattni Rembor / Adafruit. No specific artwork license shown. Linked at source only.
+
+## SGP41 Multi-Pixel Gas Sensor Breakout
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sgp41-6455)
+
+[SGP41 · STEMMA QT · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/142/345/original/sensors_fab.png?1770918749) · manufacturer-hosted
+
+Liz Clark / Adafruit. CC BY-NC-SA 3.0. Linked at source only. https://creativecommons.org/licenses/by-nc-sa/3.0/
 
 ## SHT45 Trinkey
 
@@ -1773,6 +2215,18 @@ Adafruit · Manufacturer source references collected
 **pinout image** · Reviewed source
 
 Adafruit / original diagram contributors. Rights not established for this asset; attribution retained. Original artwork is not covered by Black Wire's editorial license.
+
+## Simple Soil Moisture Sensor
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-simple-soil-moisture-6362)
+
+[![Simple Soil Moisture Sensor / pinout image](../../library/maker-thumbs/47125cdfc8ec768ec1391a3a9bde682dacb06d52aa1a552d47ec4e01f483f28f.webp)](../../library/maker-media/47125cdfc8ec768ec1391a3a9bde682dacb06d52aa1a552d47ec4e01f483f28f.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for TP3 TP1 TP2. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## SPA06-003 Temperature and Pressure Sensor
 
@@ -1829,6 +2283,18 @@ Sipeed · Manufacturer documentation recorded
 [SPMOD Weather eight-pin header key](https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/assets/spmod/spmod_weather/back.png) · manufacturer-hosted
 
 Sipeed documentation. The repository includes an MIT license. Coverage of this particular illustration for redistribution and print has not been independently established. Original link only.
+
+## STEMMA Reflective Photo Interrupt Sensor – TCRT1000
+
+Adafruit · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-tcrt1000-5913)
+
+[![STEMMA Reflective Photo Interrupt Sensor – TCRT1000 / pinout image](../../library/maker-thumbs/fbc89923ec271d08e87c7419cd7daa883fc55502136bf057477884de06bec9c5.webp)](../../library/maker-media/fbc89923ec271d08e87c7419cd7daa883fc55502136bf057477884de06bec9c5.png)
+
+**pinout image** · Visually compared the contact labels with the Adafruit pin guide and the PCB design file. Checked the left-to-right order against the pad coordinates and signal nets for JP2. Hardware testing pending.
+
+Liz Clark / Adafruit, CC BY-SA 3.0. Original unchanged. Reduced preview under the same license. https://creativecommons.org/licenses/by-sa/3.0/
 
 ## STHS34PF80 IR Presence / Motion Sensor
 
@@ -2002,6 +2468,16 @@ Adafruit · Manufacturer documentation recorded
 
 Adafruit manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
 
+## VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2490-vl53l0x)
+
+[VL53L0X · Pololu 2490 physical pinout](https://a.pololu-files.com/picture/0J7226.1200.jpg?3489fa335a7cb10a1b78c158c1543192) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera
 
 Adafruit · Manufacturer documentation recorded
@@ -2011,6 +2487,16 @@ Adafruit · Manufacturer documentation recorded
 [VL53L5CX fabrication drawing and six-position breakout header](https://cdn-learn.adafruit.com/assets/assets/000/147/754/original/adafruit_products_fab.png?1795116174) · manufacturer-hosted
 
 Artwork specifically licensed CC BY-NC-SA 3.0. Source link for the public store guide.
+
+## VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2489-vl6180x)
+
+[VL6180X · Pololu 2489 physical pinout](https://a.pololu-files.com/picture/0J6786.1200.jpg?b64023d6f8b4b16894f49e99debbf8c9) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## VLS-H5 Underwater 360° Single-Line Scanning LiDAR (SEN0756)
 

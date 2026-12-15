@@ -738,6 +738,36 @@ DFRobot · Manufacturer documentation recorded
 
 DFRobot wiki artwork. Redistribution and print permissions have not been established. Link to the published original.
 
+## RAK13005 WisBlock LIN Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13005)
+
+[RAK13005 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak13005/datasheet/rak13005_pinout.svg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13006 WisBlock CAN Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13006)
+
+[RAK13006 40-pin WisConnector](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13006/datasheet/rak13006_pinout.png?fm=webp) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK13010 WisBlock SDI-12 Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13010)
+
+[RAK13010 40-pin WisConnector](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13010/datasheet/rak13010-pinout.jpg) · manufacturer-hosted
+
+RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
 ## RYB070I Bluetooth LE module
 
 REYAX · Manufacturer documentation recorded

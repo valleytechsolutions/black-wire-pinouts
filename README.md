@@ -16,7 +16,11 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.6**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.7**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Motor drivers, sensors and development boards / 2026.12.7
+
+This update adds 111 listings across five brands and 109 distinct physical pinout drawings. Browse 53 RAKwireless WisBlock modules, 31 Pololu boards and carriers, 12 Adafruit breakouts, eight George Robotics boards and seven Pycom boards. Nine Adafruit drawings are included for offline use. The other 100 drawings open at the source. [Browse diagrams and revisions](docs/EXPANSION-2026.12.7.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md)
 
 ## December 14 hardware pinouts / 2026.12.6
 

@@ -124,6 +124,16 @@ Waveshare · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## FPF1320 Power Multiplexer Carrier with USB Micro-B Connector
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2594-fpf1320)
+
+[FPF1320 · Pololu 2594 physical pinout](https://a.pololu-files.com/picture/0J5107.1200.png?bdd6ee245242a08b8e61e1dfb1e5fd34) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+
 ## Gravity: MAX17043 3.7V Lithium Battery Fuel Gauge Module (DFR0563)
 
 DFRobot · Manufacturer documentation recorded
@@ -405,6 +415,16 @@ DIY-Thermocam reference / OEM unconfirmed · Project identification; technical r
 **identification photo** · Source image inspected; technical review pending
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+
+## TPS2113A Power Multiplexer Carrier with USB Micro-B Connector
+
+Pololu · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2596-tps2113a)
+
+[TPS2113A · Pololu 2596 physical pinout](https://a.pololu-files.com/picture/0J5496.1200.png?b845cb9ec814e1a3644c3eddff04ec5f) · manufacturer-hosted
+
+Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
 
 ## UPS Module 3S
 

@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Motor drivers, sensors and development boards / 2026.12.7
+
+This update adds 111 listings across five brands and 109 distinct physical pinout drawings. Browse 53 RAKwireless WisBlock modules, 31 Pololu boards and carriers, 12 Adafruit breakouts, eight George Robotics boards and seven Pycom boards. Nine Adafruit drawings are included for offline use. The other 100 drawings open at the source. [Browse diagrams and revisions](docs/EXPANSION-2026.12.7.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md)
+
 ## December 14 hardware pinouts / 2026.12.6
 
 This update adds 114 listings and revises three across 11 brands. The 116 distinct physical pinout drawings cover boards, accessories and individual connectors. Five Adafruit layouts are available offline. Another 113 references open on their publishers’ sites, including a supporting locator for the Banana Pi M2 Zero. [Browse diagrams and revisions](docs/EXPANSION-2026.12.6.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md)
