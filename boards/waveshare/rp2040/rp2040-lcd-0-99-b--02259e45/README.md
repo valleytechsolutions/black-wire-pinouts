@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / recorded-source**: [Schematic](https://files.waveshare.com/wiki/RP2040-LCD-0.99-B/RP2040-LCD-0.99-B-sch.pdf) · [saved document](../../../../library/media/4fa6212c6055056f9f3ca30b9a851c2914431b55b77be139af07daf6390cfb76.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/RP2040-LCD-0.99-B) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

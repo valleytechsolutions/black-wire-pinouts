@@ -10,10 +10,11 @@ Coverage: Physical pinout source collected; scope and revision require confirmat
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/24243)
 
+- **datasheet / board**: [Thing Plus RA6M5 · SparkFun graphical datasheet](https://docs.sparkfun.com/SparkFun_Thing_Plus_RA6M5/assets/board_files/graphical_datasheet.pdf) · [saved document](../../../../library/media/319fd97445a03dd73a1e6c64dbef13bd4713847c47ce8f8ea1774cfd8bbf5a72.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

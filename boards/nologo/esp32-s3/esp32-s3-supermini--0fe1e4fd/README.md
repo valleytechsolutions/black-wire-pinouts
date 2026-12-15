@@ -12,8 +12,9 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer source (recorded link)](https://www.nologo.tech/product/esp32/esp32s3/esp32s3supermini/esp32S3SuperMini.html)
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

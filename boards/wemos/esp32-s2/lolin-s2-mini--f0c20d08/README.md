@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `c5f5fa1476ec8fbcc4f8cdcbce4796c9b76ec69f5bc8d
 
 - **hardware-guide / board**: [WEMOS specifications and pin diagram](https://www.wemos.cc/en/latest/s2/s2_mini.html) · online
 - **schematic / board**: [WEMOS V1.0.0 board schematic](https://www.wemos.cc/en/latest/_static/files/sch_s2_mini_v1.0.0.pdf) · online
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 USB-C at the bottom. Four header columns distinguish the inner and outer pad positions and mark GPIO numbers, EN, 3.3 V, ground and VBUS.
 

@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nano-33-ble-sense-rev2/)
 
+- **datasheet / board**: [Nano 33 BLE Sense Rev2 · ABX00069 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00069-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

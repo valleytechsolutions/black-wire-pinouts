@@ -12,10 +12,11 @@ Architecture: **AVR**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/12587)
 
+- **datasheet / board**: [Pro Micro 3.3V 8MHz · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/7/6/c/a/c/ProMicro8MHzv2.pdf) · [saved document](../../../../library/media/3f3701ba4db870be60af8e46cf61d69f8bd0c5d218969a7b5f2c419487e6c848.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

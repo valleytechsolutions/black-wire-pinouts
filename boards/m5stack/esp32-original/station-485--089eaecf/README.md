@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Station-485 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Station-485.pdf) · [saved document](../../../../library/media/1f132bc58e253f9ece457430e9cd6de91e47e46a395f9a2c814f795461ba7553.pdf)
 - **schematic / board**: [Station-485 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/521/Sch_M5Station_v1.3.pdf) · [saved document](../../../../library/media/40d96965c6db10fead266fce7e20ff7cf3c8b683a10ed74becd9d6a64a38a10a.pdf)
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

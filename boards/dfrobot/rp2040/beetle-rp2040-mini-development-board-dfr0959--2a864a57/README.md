@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr0959/) · online
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/21123/DFR0959_beetle-pr2040-development-board_schematics_v1.pdf) · [saved document](../../../../library/media/cbade48667e6acee53d960fd2fce43b901966dffc1af214eaee700bf7bfd27de.pdf)
 - **component-datasheet / component**: [Component datasheet (not a board datasheet)](https://dfimg.dfrobot.com/wiki/21123/DFR0959_beetle-pr2040-development-board_datasheet_v1.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
 

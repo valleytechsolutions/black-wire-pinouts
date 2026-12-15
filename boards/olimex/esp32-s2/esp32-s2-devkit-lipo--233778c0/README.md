@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ae94f5722cf06053982df3c662081599f6bbe3ffa770c
 
 - **hardware-guide / board**: [Olimex user manual](https://raw.githubusercontent.com/OLIMEX/ESP32-S2-DevKit-LiPo/main/DOCS/ESP32-S2-DevKit-LiPo-user-manual.pdf) · online
 - **schematic / board**: [Olimex board schematic](https://github.com/OLIMEX/ESP32-S2-DevKit-LiPo/blob/main/HARDWARE/ESP32-S2-DevKit-Lipo-Rev.B1/ESP32-S2-DevKit-Lipo_Rev_B1.pdf) · online
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 Board photograph with labeled J2/J3 signals in the lower-left Extensions panel of the Rev B1 schematic.
 

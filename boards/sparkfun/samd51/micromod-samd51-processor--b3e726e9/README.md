@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/16791)
 
+- **datasheet / board**: [MicroMod SAMD51 Processor · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/1/2/0/7/MicroModSAMD51ProcessorBoarda.pdf) · [saved document](../../../../library/media/51f4ef10dfd0f6121437808961bb451cd59172a0812d53465c4cfbc5966c905e.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

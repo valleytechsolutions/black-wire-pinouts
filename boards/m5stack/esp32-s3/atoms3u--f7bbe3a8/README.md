@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/AtomS3U)
 
 - **schematic / board**: [AtomS3U Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/477/Sch_AtomS3U_v1.0.pdf) · [saved document](../../../../library/media/c3cab868cf249cd5f7901d318a9469a2e8e27066de86be9eb3b106f11c1728d0.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

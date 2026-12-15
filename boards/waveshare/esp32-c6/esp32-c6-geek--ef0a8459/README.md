@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [ESP32-C6-GEEK Schematic](https://files.waveshare.com/wiki/ESP32-C6-GEEK/ESP32-C6-GEEK.pdf) · [saved document](../../../../library/media/4f401c962966059db487387748edee10ac1c3272ae57e1f85bafa7213eedb022.pdf)
 - **schematic / board**: [ESP32-C6-GEEK_V2 Schematic](https://files.waveshare.com/wiki/ESP32-C6-GEEK/ESP32-C6-GEEK_V2.pdf) · [saved document](../../../../library/media/40418a6cea646ca5da325612c2273835e2f5b8f8cbbbef3c597549540cf0b417.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-C6-GEEK) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -4,7 +4,7 @@
 
 ESP32-C5 · Revision Multiple source/revision records; see individual assets
 
-Transcribed 2026-10-03 · Review **double-entry**
+Transcribed 2026-12-15 · Review **reviewed**
 
 Use these labels to search the connector views below. **Order** follows the transcript. Confirm physical numbering, orientation and revision against the drawing before wiring.
 
@@ -47,7 +47,7 @@ Use these labels to search the connector views below. **Order** follows the tran
 | 8 | GPIO8 | PAD\_COMP0 |
 | 9 | GPIO9 | PAD\_COMP1 |
 | 10 | GPIO10 | FSPICS0 |
-| 11 | GPIO15 | N/15 |
+| 11 | GPIO15 | N/15 · J3 pin 6 unavailable with SPI PSRAM including N8R8 |
 | 12 | GPIO23 |  |
 | 13 | GPIO24 |  |
 | 14 | GPIO12 | RX · U0RXD |
@@ -97,7 +97,7 @@ This view can repeat a connector or show another revision. Check its source sepa
 | 8 | GPIO5 | MTDO · LP\_GPIO5 · LP\_UART\_TXD · ADC1\_CH4 · FSPIWP |
 | 9 | GPIO4 | MTCK · LP\_GPIO4 · LP\_UART\_RXD · ADC1\_CH3 · FSPIHD |
 | 10 | GPIO27 |  |
-| 11 | GPIO15 | N/15 |
+| 11 | GPIO15 | N/15 · J3 pin 6 unavailable with SPI PSRAM including N8R8 |
 | 12 | GPIO23 |  |
 | 13 | GPIO24 |  |
 | 14 | GPIO12 | RX0 · U0RXD |

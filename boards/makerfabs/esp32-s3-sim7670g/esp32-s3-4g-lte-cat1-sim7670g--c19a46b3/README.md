@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `abded2cc0b60db656a97123ec1efce3af6d6b3f59a33e
 
 - **hardware-guide / board**: [ESP32-S3 4G LTE CAT1 SIM7670G hardware guide](https://wiki.makerfabs.com/ESP32S3%204G%20LTE%20CAT1%20SIM7670G.html) · online
 - **design-files / board**: [Makerfabs model repository](https://github.com/Makerfabs/ESP32-S3-4G-LTE-CAT1-SIM7670G/tree/main) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Read the right-hand view with the SD socket above the SIM slot. The left header includes SDA/IO17 and SCL/IO18. TXD and RXD are on the right. Match the SIM7670G silkscreen before using this map.
 

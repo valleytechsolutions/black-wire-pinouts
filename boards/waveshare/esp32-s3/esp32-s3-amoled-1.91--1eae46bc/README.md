@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-AMOLED-1.91/Resources-And-Documents)
 
 - **schematic / board**: [ESP32-S3-AMOLED-1.91 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-AMOLED-1.91/ESP32-S3-AMOLED-1.91.pdf) · [saved document](../../../../library/media/5a43ca6ce13cb69713b771da2e0d235b8a004efac1014e1dd6ee32e35ed0c003.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

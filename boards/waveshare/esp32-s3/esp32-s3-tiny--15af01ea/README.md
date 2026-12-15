@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-Tiny Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-Tiny/ESP32-S3-Tiny-Sch.pdf) · [saved document](../../../../library/media/7a1069dc3c1f966f6bcea56c25272cb8ad3a7f992c46a194e6a1fdfe5b503b14.pdf)
 - **schematic / board**: [ESP32-S3-Tiny Adapter Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-Tiny/Tiny-Adapter.pdf) · [saved document](../../../../library/media/05bab7dddf85759c838841c4a9cee4942cbe7509d431ba85e4119d06a05aa96c.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

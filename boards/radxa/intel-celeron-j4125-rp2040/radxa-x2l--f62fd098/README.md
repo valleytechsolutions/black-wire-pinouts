@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `4186a0b4d243801c747b68b916ffc1f4c6655cda3b418
 
 - **connector-reference / board**: [X2L official 40-pin GPIO assignments](https://docs.radxa.com/en/x/x2l/software-development/gpio) · online
 - **hardware-guide / board**: [X2L product brief and GPIO tables, PDF pages 8–9](https://dl.radxa.com/x/x2l/radxa_x2l_product_brief.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Top/bottom board locator identifies the 40-pin header and onboard RP2040. For individual signal assignments, use the linked GPIO table for X2L. Use the X2L-specific numbering and the product brief for orientation.
 

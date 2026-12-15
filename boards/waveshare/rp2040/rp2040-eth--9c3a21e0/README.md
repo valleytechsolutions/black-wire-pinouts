@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Schematic — schematic](https://files.waveshare.com/upload/2/20/RP2040-ETH-SchDoc.pdf) · [saved document](../../../../library/media/bfb6e78ede14ba1e3f93a37ac56042dca986841e26ccec457cb4c4b055d3fe6d.pdf)
 - **schematic / board**: [Raspberry Pi Pico Schematic — schematic](https://files.waveshare.com/upload/e/ed/RPI-PICO-R3-PUBLIC-SCHEMATIC.pdf) · [saved document](../../../../library/media/e953cefe8fea17870a45cd1937706e19b9689b2d75a1d3432783cf017b002300.pdf)
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

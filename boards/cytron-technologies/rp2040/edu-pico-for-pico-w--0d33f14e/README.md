@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `e7469684cd800e47f01e9643cea7c695e3cb1fdbee862
 
 - **datasheet / board**: [Cytron carrier board datasheet](https://docs.google.com/document/d/1iemgnd4dOW59l3svl5YFJ4y4MHd7im2AK-1F9EsAH2Y/edit) · online
 - **datasheet / board**: [EDU PICO carrier layout and connector tables](https://docs.google.com/document/d/1iemgnd4dOW59l3svl5YFJ4y4MHd7im2AK-1F9EsAH2Y/export?format=pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 The carrier illustration on PDF page 5 locates the GPIO breakout, Grove, servo and motor connectors. The following tables identify their signals. The host Pico drawing later in the document covers the plug-in board.
 

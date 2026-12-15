@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/13664)
 
+- **datasheet / board**: [SAMD21 Mini Breakout · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/c/5/9/e/f/SamD21MiniV1.pdf) · [saved document](../../../../library/media/73039c5510d8fccf5fe530683f179f6ff9259827f2c8061c52c1545bee3e7c98.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

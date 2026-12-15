@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/Cardputer_v1.1)
 
 - **hardware-guide / board**: [M5Stack hardware and signal tables](https://docs.m5stack.com/en/core/Cardputer_v1.1) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. Includes separate LCD, microSD, microphone, speaker, IR, battery and keyboard assignments.
 

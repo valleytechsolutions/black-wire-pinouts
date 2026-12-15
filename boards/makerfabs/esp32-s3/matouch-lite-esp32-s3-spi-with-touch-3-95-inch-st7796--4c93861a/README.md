@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `91356debe85d9db2fa7c84f53ab07521b36a739d7759b
 
 - **hardware-guide / board**: [MaTouch Lite ESP32-S3 SPI with Touch 3.95-inch ST7796 hardware guide](https://wiki.makerfabs.com/MaTouch%20Lite%20ESP32_S3%20SPI%20with%20Touch%203.95%20ST7796.html) · online
 - **design-files / board**: [Makerfabs model repository](https://github.com/Makerfabs/Matouch_Lite_ESP32-S3-SPI-IPS-with-Touch-3.95-ST7796) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Rear view with USB connectors below the display. The upper left socket carries GPIO4 and GPIO5. The lower socket carries GPIO6 and GPIO7. Each socket also shows 3V3 and GND.
 

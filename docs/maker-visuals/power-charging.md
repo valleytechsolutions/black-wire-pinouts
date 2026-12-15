@@ -322,6 +322,26 @@ Pololu · Manufacturer documentation recorded
 
 Manufacturer artwork; reproduction rights not established; not cleared for the printed book
 
+## RAK19002 WisBlock Boost Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak19002)
+
+[RAK19002 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak19002/datasheet/rak19002_pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK19006 WisBlock Wireless Charge Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak19006)
+
+[RAK19006 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak19006/datasheet/rak19006-pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
 ## RYP2850 programmable power module
 
 REYAX · Manufacturer documentation recorded

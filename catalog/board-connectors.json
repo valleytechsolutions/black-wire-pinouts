@@ -31136,12 +31136,12 @@
   {
    "recordId": "arduino-esp32-nano-esp32",
    "method": "image-transcription",
-   "review": "double-entry",
-   "transcribed": "2026-10-03",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
-     "file": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
-     "sha256": "95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df"
+     "file": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
+     "sha256": "2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e"
     },
     {
      "file": "media/5f61a89bf8bb015af6c4ef19a3d8a59c2dea2538400962180d0cb7d05ab21ced.png",
@@ -31153,7 +31153,7 @@
      "id": "left-header",
      "name": "Left header",
      "rows": 1,
-     "image": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
+     "image": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
      "pins": [
       {
        "position": 1,
@@ -31213,18 +31213,32 @@
       },
       {
        "position": 8,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO11",
+       "functions": [
+        "~D21",
+        "A4",
+        "ADC2_CH0",
+        "SDA"
+       ]
       },
       {
        "position": 9,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO12",
+       "functions": [
+        "~D22",
+        "A5",
+        "ADC2_CH1",
+        "SCL"
+       ]
       },
       {
        "position": 10,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO13",
+       "functions": [
+        "~D23",
+        "A6",
+        "ADC2_CH2"
+       ]
       },
       {
        "position": 11,
@@ -31263,20 +31277,22 @@
      "id": "right-header",
      "name": "Right header",
      "rows": 1,
-     "image": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
+     "image": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
      "pins": [
       {
        "position": 1,
        "label": "GPIO47",
        "functions": [
-        "~D12"
+        "~D12",
+        "CIPO"
        ]
       },
       {
        "position": 2,
        "label": "GPIO38",
        "functions": [
-        "~D11"
+        "~D11",
+        "COPI"
        ]
       },
       {
@@ -31323,18 +31339,24 @@
       },
       {
        "position": 9,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO7",
+       "functions": [
+        "~D4"
+       ]
       },
       {
        "position": 10,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO6",
+       "functions": [
+        "~D3"
+       ]
       },
       {
        "position": 11,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO5",
+       "functions": [
+        "~D2"
+       ]
       },
       {
        "position": 12,
@@ -31348,13 +31370,19 @@
       },
       {
        "position": 14,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO44",
+       "functions": [
+        "~D0/RX0",
+        "RX0"
+       ]
       },
       {
        "position": 15,
-       "label": "Busy",
-       "functions": []
+       "label": "GPIO43",
+       "functions": [
+        "~D1/TX0",
+        "TX0"
+       ]
       }
      ]
     },
@@ -31451,13 +31479,230 @@
    "alternatives": [
     {
      "image": {
+      "file": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
+      "sha256": "95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df"
+     },
+     "connectors": [
+      {
+       "id": "left-header-img1",
+       "name": "Left header (Alvik)",
+       "rows": 1,
+       "image": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
+       "pins": [
+        {
+         "position": 1,
+         "label": "GPIO48",
+         "functions": [
+          "~D13",
+          "SCK"
+         ]
+        },
+        {
+         "position": 2,
+         "label": "3V3",
+         "functions": []
+        },
+        {
+         "position": 3,
+         "label": "GPIO46",
+         "functions": [
+          "B0"
+         ]
+        },
+        {
+         "position": 4,
+         "label": "GPIO1",
+         "functions": [
+          "~D17",
+          "A0",
+          "ADC1_CH0"
+         ]
+        },
+        {
+         "position": 5,
+         "label": "GPIO2",
+         "functions": [
+          "~D18",
+          "A1",
+          "ADC1_CH1"
+         ]
+        },
+        {
+         "position": 6,
+         "label": "GPIO3",
+         "functions": [
+          "~D19",
+          "A2",
+          "ADC1_CH2"
+         ]
+        },
+        {
+         "position": 7,
+         "label": "GPIO4",
+         "functions": [
+          "~D20",
+          "A3",
+          "ADC1_CH3"
+         ]
+        },
+        {
+         "position": 8,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 9,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 10,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 11,
+         "label": "GPIO14",
+         "functions": [
+          "~D24",
+          "A7",
+          "ADC2_CH3"
+         ]
+        },
+        {
+         "position": 12,
+         "label": "VUSB",
+         "functions": []
+        },
+        {
+         "position": 13,
+         "label": "GPIO0",
+         "functions": [
+          "B1"
+         ]
+        },
+        {
+         "position": 14,
+         "label": "GND",
+         "functions": []
+        },
+        {
+         "position": 15,
+         "label": "VIN",
+         "functions": []
+        }
+       ]
+      },
+      {
+       "id": "right-header-img1",
+       "name": "Right header (Alvik)",
+       "rows": 1,
+       "image": "media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png",
+       "pins": [
+        {
+         "position": 1,
+         "label": "GPIO47",
+         "functions": [
+          "~D12"
+         ]
+        },
+        {
+         "position": 2,
+         "label": "GPIO38",
+         "functions": [
+          "~D11"
+         ]
+        },
+        {
+         "position": 3,
+         "label": "GPIO21",
+         "functions": [
+          "~D10"
+         ]
+        },
+        {
+         "position": 4,
+         "label": "GPIO18",
+         "functions": [
+          "~D9"
+         ]
+        },
+        {
+         "position": 5,
+         "label": "GPIO17",
+         "functions": [
+          "~D8"
+         ]
+        },
+        {
+         "position": 6,
+         "label": "GPIO10",
+         "functions": [
+          "~D7"
+         ]
+        },
+        {
+         "position": 7,
+         "label": "GPIO9",
+         "functions": [
+          "~D6"
+         ]
+        },
+        {
+         "position": 8,
+         "label": "GPIO8",
+         "functions": [
+          "~D5"
+         ]
+        },
+        {
+         "position": 9,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 10,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 11,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 12,
+         "label": "GND",
+         "functions": []
+        },
+        {
+         "position": 13,
+         "label": "RESET",
+         "functions": []
+        },
+        {
+         "position": 14,
+         "label": "Busy",
+         "functions": []
+        },
+        {
+         "position": 15,
+         "label": "Busy",
+         "functions": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "image": {
       "file": "media/aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0.png",
       "sha256": "aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0"
      },
      "connectors": [
       {
        "id": "left-header-img2",
-       "name": "Left header",
+       "name": "Left header (Alvik)",
        "rows": 1,
        "image": "media/aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0.png",
        "pins": [
@@ -31564,7 +31809,7 @@
       },
       {
        "id": "right-header-img2",
-       "name": "Right header",
+       "name": "Right header (Alvik)",
        "rows": 1,
        "image": "media/aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0.png",
        "pins": [
@@ -32138,251 +32383,6 @@
          "functions": [
           "TX1",
           "43"
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "image": {
-      "file": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
-      "sha256": "2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e"
-     },
-     "connectors": [
-      {
-       "id": "left-header-img5",
-       "name": "Left header",
-       "rows": 1,
-       "image": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
-       "pins": [
-        {
-         "position": 1,
-         "label": "GPIO48",
-         "functions": [
-          "~D13",
-          "SCK"
-         ]
-        },
-        {
-         "position": 2,
-         "label": "3V3",
-         "functions": []
-        },
-        {
-         "position": 3,
-         "label": "GPIO46",
-         "functions": [
-          "B0"
-         ]
-        },
-        {
-         "position": 4,
-         "label": "GPIO1",
-         "functions": [
-          "~D17",
-          "A0",
-          "ADC1_CH0"
-         ]
-        },
-        {
-         "position": 5,
-         "label": "GPIO2",
-         "functions": [
-          "~D18",
-          "A1",
-          "ADC1_CH1"
-         ]
-        },
-        {
-         "position": 6,
-         "label": "GPIO3",
-         "functions": [
-          "~D19",
-          "A2",
-          "ADC1_CH2"
-         ]
-        },
-        {
-         "position": 7,
-         "label": "GPIO4",
-         "functions": [
-          "~D20",
-          "A3",
-          "ADC1_CH3"
-         ]
-        },
-        {
-         "position": 8,
-         "label": "GPIO11",
-         "functions": [
-          "~D21",
-          "A4",
-          "ADC2_CH0",
-          "SDA"
-         ]
-        },
-        {
-         "position": 9,
-         "label": "GPIO12",
-         "functions": [
-          "~D22",
-          "A5",
-          "ADC2_CH1",
-          "SCL"
-         ]
-        },
-        {
-         "position": 10,
-         "label": "GPIO13",
-         "functions": [
-          "~D23",
-          "A6",
-          "ADC2_CH2"
-         ]
-        },
-        {
-         "position": 11,
-         "label": "GPIO14",
-         "functions": [
-          "~D24",
-          "A7",
-          "ADC2_CH3"
-         ]
-        },
-        {
-         "position": 12,
-         "label": "VUSB",
-         "functions": []
-        },
-        {
-         "position": 13,
-         "label": "GPIO0",
-         "functions": [
-          "B1"
-         ]
-        },
-        {
-         "position": 14,
-         "label": "GND",
-         "functions": []
-        },
-        {
-         "position": 15,
-         "label": "VIN",
-         "functions": []
-        }
-       ]
-      },
-      {
-       "id": "right-header-img5",
-       "name": "Right header",
-       "rows": 1,
-       "image": "media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png",
-       "pins": [
-        {
-         "position": 1,
-         "label": "GPIO47",
-         "functions": [
-          "~D12",
-          "CIPO"
-         ]
-        },
-        {
-         "position": 2,
-         "label": "GPIO38",
-         "functions": [
-          "~D11",
-          "COPI"
-         ]
-        },
-        {
-         "position": 3,
-         "label": "GPIO21",
-         "functions": [
-          "~D10"
-         ]
-        },
-        {
-         "position": 4,
-         "label": "GPIO18",
-         "functions": [
-          "~D9"
-         ]
-        },
-        {
-         "position": 5,
-         "label": "GPIO17",
-         "functions": [
-          "~D8"
-         ]
-        },
-        {
-         "position": 6,
-         "label": "GPIO10",
-         "functions": [
-          "~D7"
-         ]
-        },
-        {
-         "position": 7,
-         "label": "GPIO9",
-         "functions": [
-          "~D6"
-         ]
-        },
-        {
-         "position": 8,
-         "label": "GPIO8",
-         "functions": [
-          "~D5"
-         ]
-        },
-        {
-         "position": 9,
-         "label": "GPIO7",
-         "functions": [
-          "~D4"
-         ]
-        },
-        {
-         "position": 10,
-         "label": "GPIO6",
-         "functions": [
-          "~D3"
-         ]
-        },
-        {
-         "position": 11,
-         "label": "GPIO5",
-         "functions": [
-          "~D2"
-         ]
-        },
-        {
-         "position": 12,
-         "label": "GND",
-         "functions": []
-        },
-        {
-         "position": 13,
-         "label": "RESET",
-         "functions": []
-        },
-        {
-         "position": 14,
-         "label": "GPIO44",
-         "functions": [
-          "~D0/RX0",
-          "RX0"
-         ]
-        },
-        {
-         "position": 15,
-         "label": "GPIO43",
-         "functions": [
-          "~D1/TX0",
-          "TX0"
          ]
         }
        ]
@@ -85660,8 +85660,8 @@
   {
    "recordId": "espressif-esp32-esp32-c5-devkitc-1",
    "method": "image-transcription",
-   "review": "double-entry",
-   "transcribed": "2026-10-03",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
      "file": "media/c36a71d029cd438c67f5e6bfcf6653a4c49115f1f1d855ed2aa7357c0e481383.png",
@@ -85868,7 +85868,8 @@
        "position": 11,
        "label": "GPIO15",
        "functions": [
-        "N/15"
+        "N/15",
+        "J3 pin 6 unavailable with SPI PSRAM including N8R8"
        ]
       },
       {
@@ -86116,7 +86117,8 @@
          "position": 11,
          "label": "GPIO15",
          "functions": [
-          "N/15"
+          "N/15",
+          "J3 pin 6 unavailable with SPI PSRAM including N8R8"
          ]
         },
         {
@@ -86159,8 +86161,8 @@
   {
    "recordId": "espressif-esp32-esp32-c5-devkitc-1-v1-1",
    "method": "image-transcription",
-   "review": "single-entry",
-   "transcribed": "2026-10-04",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
      "file": "media/c36a71d029cd438c67f5e6bfcf6653a4c49115f1f1d855ed2aa7357c0e481383.png",
@@ -86396,7 +86398,8 @@
        "position": 11,
        "label": "GPIO15",
        "functions": [
-        "N/15"
+        "N/15",
+        "J3 pin 6 unavailable with SPI PSRAM including N8R8"
        ]
       },
       {
@@ -86443,8 +86446,8 @@
   {
    "recordId": "espressif-esp32-esp32-c5-devkitc-1-v1-2",
    "method": "image-transcription",
-   "review": "ocr-checked",
-   "transcribed": "2026-10-04",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
      "file": "media/70967c5a07c43d472512cf498fb99dcde90cf8c5f11bc1d3bd2c6e584938ee06.png",
@@ -86685,7 +86688,8 @@
        "position": 11,
        "label": "GPIO15",
        "functions": [
-        "N/15"
+        "N/15",
+        "J3 pin 6 unavailable with SPI PSRAM including N8R8"
        ]
       },
       {
@@ -86727,9 +86731,6 @@
       }
      ]
     }
-   ],
-   "caveats": [
-    "Not machine-confirmed: GPIO26"
    ]
   },
   {
@@ -172579,8 +172580,8 @@
   {
    "recordId": "waveshare-esp32-esp32-c5-wifi6-kit",
    "method": "image-transcription",
-   "review": "ocr-checked",
-   "transcribed": "2026-10-04",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
      "file": "media/f7f6b138e2393b566ec32cab8f64f783644ee140495e451b939f738542f60d13.jpg",
@@ -172819,7 +172820,8 @@
        "position": 11,
        "label": "GPIO15",
        "functions": [
-        "N/15"
+        "N/15",
+        "Unavailable with SPI PSRAM. Check the module suffix."
        ]
       },
       {
@@ -173100,7 +173102,8 @@
          "position": 11,
          "label": "GPIO15",
          "functions": [
-          "N/15"
+          "N/15",
+          "Unavailable with SPI PSRAM. Check the module suffix."
          ]
         },
         {
@@ -173381,7 +173384,8 @@
          "position": 11,
          "label": "GPIO15",
          "functions": [
-          "N/15"
+          "N/15",
+          "Unavailable with SPI PSRAM. Check the module suffix."
          ]
         },
         {
@@ -173425,9 +173429,6 @@
       }
      ]
     }
-   ],
-   "caveats": [
-    "Not machine-confirmed: GPIO5"
    ]
   },
   {
@@ -223640,8 +223641,8 @@
   {
    "recordId": "weact-studio-esp32-esp32-c5-a",
    "method": "image-transcription",
-   "review": "double-entry",
-   "transcribed": "2026-10-03",
+   "review": "reviewed",
+   "transcribed": "2026-12-15",
    "images": [
     {
      "file": "media/e3126a81b18cd178d7e848486181ab0cb9cee86ef4ff51538dc2d5730000fe52.png",
@@ -223853,7 +223854,8 @@
        "position": 11,
        "label": "N/15",
        "functions": [
-        "GPIO15"
+        "GPIO15",
+        "Unavailable with SPI PSRAM. Check the module suffix."
        ]
       },
       {

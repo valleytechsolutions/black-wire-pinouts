@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/14713)
 
+- **datasheet / board**: [Thing Plus SAMD51 · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/9/6/1/c/b/SAMD51_Thing_Plus_graphical_datasheet_v01-02.pdf) · [saved document](../../../../library/media/24329e4e934c66f85b43d97e042c2ecd215cce036ea80c99f4cd7a50d2b55104.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

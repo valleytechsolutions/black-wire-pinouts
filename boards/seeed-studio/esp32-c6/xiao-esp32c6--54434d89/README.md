@@ -16,10 +16,36 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / recorded-source**: [XIAO ESP32-C6 Schematic](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/XIAO_ESP32_C6_v1.0_SCH_260114.pdf) · [saved document](../../../../library/media/510f3f917bcded1201ca5c63374409183457c1ef83a836988517d6802180dad7.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Standard XIAO edge contacts
+
+Only the named external connector is covered. Other connectors and internal signals are not included.
+
+Use the manufacturer diagram for orientation. Source labels are preserved; physical order is not inferred.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V / 5V | Power Input/Output | Function: VBUS; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| GND / GND | GND | Function: ; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| 3V3 / 3V3 | Power Output | Function: 3V3_OUT; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D0 / D0 | GPIO, ADC | Function: Analog; Chip Pin: GPIO0; Alternate Functions: LP_GPIO0; Standard edge contact only; no physical ordering inferred. |
+| D1 / D1 | GPIO, ADC | Function: Analog; Chip Pin: GPIO1; Alternate Functions: LP_GPIO1; Standard edge contact only; no physical ordering inferred. |
+| D2 / D2 | GPIO, ADC | Function: Analog; Chip Pin: GPIO2; Alternate Functions: LP_GPIO2; Standard edge contact only; no physical ordering inferred. |
+| D3 / D3 | GPIO | Function: Digital; Chip Pin: GPIO21; Alternate Functions: SDIO_DATA1; Standard edge contact only; no physical ordering inferred. |
+| D4 / D4 | GPIO, I2C Data | Function: SDA; Chip Pin: GPIO22; Alternate Functions: SDIO_DATA2; Standard edge contact only; no physical ordering inferred. |
+| D5 / D5 | GPIO, I2C Clock | Function: SCL; Chip Pin: GPIO23; Alternate Functions: SDIO_DATA3; Standard edge contact only; no physical ordering inferred. |
+| D6 / D6 | GPIO, UART Transmit | Function: TX; Chip Pin: GPIO16; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D7 / D7 | GPIO, UART Receive | Function: RX; Chip Pin: GPIO17; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D8 / D8 | GPIO, SPI Clock | Function: SCK; Chip Pin: GPIO19; Alternate Functions: SPI_CLK; Standard edge contact only; no physical ordering inferred. |
+| D9 / D9 | GPIO, SPI Data | Function: MISO; Chip Pin: GPIO20; Alternate Functions: SPI_MISO; Standard edge contact only; no physical ordering inferred. |
+| D10 / D10 | GPIO, SPI Data | Function: MOSI; Chip Pin: GPIO18; Alternate Functions: SPI_MOSI; Standard edge contact only; no physical ordering inferred. |
+
+[Source evidence](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/) · Pin Map ​ / XIAO Pin, Function, Chip Pin, Alternate Functions, Description · Transcribed from manufacturer table; independent electrical validation pending
 
 ## Pinout (Back)
 

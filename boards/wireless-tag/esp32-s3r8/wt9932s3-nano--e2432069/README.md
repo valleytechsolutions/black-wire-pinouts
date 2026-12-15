@@ -22,6 +22,7 @@ Wireless-Tag manufacturer wiki footer reserves rights. No redistribution grant f
 
 SHA-256 of manufacturer original: `4ed94a9c82b51cd3132d506c7b9f1688e6665fd015f223ffb011cd13ed00f391`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Top/component view with USB-C up. The two 15-position rows align the board’s Arduino analog/digital labels with ESP GPIOs and SPI, I²C and UART functions, plus 3V3, VBUS, VIN, GND and reset. The Wi-Fi board’s drawing is specific to this model.
 

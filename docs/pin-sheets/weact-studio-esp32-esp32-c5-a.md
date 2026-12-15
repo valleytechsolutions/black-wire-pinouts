@@ -2,9 +2,9 @@
 
 # WeAct Studio · ESP32-C5-A
 
-ESP32-C5 · Revision Not identified
+ESP32-C5 · Revision ESP32-C5-A · PCB revision unspecified
 
-Transcribed 2026-10-03 · Review **double-entry**
+Transcribed 2026-12-15 · Review **reviewed**
 
 Use these labels to search the connector views below. **Order** follows the transcript. Confirm physical numbering, orientation and revision against the drawing before wiring.
 
@@ -47,7 +47,7 @@ Use these labels to search the connector views below. **Order** follows the tran
 | 8 | 5 | MTDO · LP\_GPIO5 · LP\_UART\_TXD · ADC1\_CH4 · FSPIWP |
 | 9 | 4 | MTCK · LP\_GPIO4 · LP\_UART\_RXD · ADC1\_CH3 · FSPIHD |
 | 10 | 27 |  |
-| 11 | N/15 | GPIO15 |
+| 11 | N/15 | GPIO15 · Unavailable with SPI PSRAM. Check the module suffix. |
 | 12 | 23 |  |
 | 13 | 24 |  |
 | 14 | RX0 | U0RXD · GPIO12 |

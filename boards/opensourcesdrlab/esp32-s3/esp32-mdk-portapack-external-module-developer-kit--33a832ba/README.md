@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer / project documentation](https://github.com/portapack-mayhem/mayhem-mdk)
 
 - **product-page / board**: [ESP32-MDK original product](https://opensourcesdrlab.com/products/esp32-mdk) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. The 12-pin diagram is the host H4M connector shown in the MDK project, not an all-pad ESP32-MDK pinout or a verified H4M Pro connector map. MDK GPIO in/out schematics and PCB labels identify the expansion separately.
 

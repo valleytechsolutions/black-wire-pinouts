@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp-vocat/user_guide_v1.2.html) · online
 - **schematic / board**: [Manufacturer schematic](https://dl.espressif.com/AE/esp-dev-kits/ESP-VoCat_SCH_V1_2.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Rear view, with USB-C above the four magnetic contacts. The annotated contact order is 5 V, IO4 (U1RXD), IO5 (U1TXD), GND. Covers this external connector only. Check the mainboard silkscreen before connecting: the UART assignments differ between V1.0 and V1.2. Controller module: ESP32-S3-WROOM-1-N16R16VA. Manufacturer hardware guide and schematic available; separate board datasheet unconfirmed.
 

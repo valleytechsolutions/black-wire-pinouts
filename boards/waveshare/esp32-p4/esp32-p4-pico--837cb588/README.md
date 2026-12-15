@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-P4-Pico)
 
 - **schematic / board**: [ESP32-P4-Pico Schematic diagram — schematic](https://files.waveshare.com/wiki/ESP32-P4-Pico/ESP32-P4-Pico-datasheet.pdf) · [saved document](../../../../library/media/5b09b7a09b31500b96373c66acc39289d875da6f90a267fca0c199cd0a0e840b.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

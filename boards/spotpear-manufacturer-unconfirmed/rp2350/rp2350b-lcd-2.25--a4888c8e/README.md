@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 Original manufacturer website still needs identification.
 
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

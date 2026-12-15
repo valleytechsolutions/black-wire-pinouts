@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Olimex user manual](https://raw.githubusercontent.com/OLIMEX/ESP32-C6-DevKit-Lipo/main/DOCUMENTS/ESP32-C6-DevKit-Lipo-user-manual.pdf) · online
 - **schematic / board**: [Olimex board schematic](https://github.com/OLIMEX/ESP32-C6-DevKit-Lipo/blob/main/HARDWARE/ESP32-C6-DevKit-Lipo.Rev.B/ESP32-C6-DevKit-Lipo_Rev_B.pdf) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 EXT1 and EXT2 headers aligned to the illustrated board.
 

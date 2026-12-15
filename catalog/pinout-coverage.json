@@ -1,15 +1,15 @@
 {
-  "checked": "2026-12-14",
-  "listingCount": 4068,
+  "checked": "2026-12-15",
+  "listingCount": 4091,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1244,
-      "reference-only": 901,
-      "missing": 558,
-      "linked-pinout": 278,
-      "functions-only": 38,
+      "pinout-source": 1258,
+      "reference-only": 895,
+      "missing": 549,
+      "linked-pinout": 285,
+      "functions-only": 37,
       "linked-reference": 34
     },
     "maker": {
@@ -17,7 +17,7 @@
       "reference-only": 279,
       "functions-only": 40,
       "missing": 22,
-      "linked-pinout": 369,
+      "linked-pinout": 387,
       "linked-reference": 10
     }
   },
@@ -2717,15 +2717,14 @@
       "name": "ESP32-C5-DevKitC-1-N8R8",
       "brand": "Espressif",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -3597,15 +3596,14 @@
       "name": "ESP32-S31-FUNCTION-COREBOARD-1",
       "brand": "Espressif",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -3615,15 +3613,14 @@
       "name": "ESP32-S31-KORVO-1",
       "brand": "Espressif",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -8524,15 +8521,14 @@
       "name": "NULA Dual ESP32-C5",
       "brand": "Soldered",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 26,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -8576,15 +8572,14 @@
       "name": "Thing Plus ESP32-C5",
       "brand": "SparkFun",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 28,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -9586,15 +9581,14 @@
       "name": "ESP32-C5-LCD-2.73",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12251,15 +12245,16 @@
       "name": "CAN485DevBoardV1 ESP32",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "reference-only",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 2,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 18,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12269,15 +12264,16 @@
       "name": "ESP32 Core Board",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "reference-only",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 2,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12287,11 +12283,12 @@
       "name": "ESP32-C5-A",
       "brand": "WeAct Studio",
       "kind": "board",
+      "linkedPhysicalCount": 1,
       "status": "pinout-source",
       "physicalCount": 1,
-      "functionTableCount": 0,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
       "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
@@ -12304,15 +12301,16 @@
       "name": "ESP32-C6-A",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12322,11 +12320,12 @@
       "name": "ESP32C3 Core Board",
       "brand": "WeAct Studio",
       "kind": "board",
+      "linkedPhysicalCount": 1,
       "status": "pinout-source",
       "physicalCount": 1,
-      "functionTableCount": 0,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 24,
       "completeDeviceApproved": false,
       "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
@@ -12339,15 +12338,16 @@
       "name": "ESP32C6-MINI",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12357,15 +12357,16 @@
       "name": "ESP32H2-A",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12375,11 +12376,12 @@
       "name": "ESP32S3-A",
       "brand": "WeAct Studio",
       "kind": "board",
+      "linkedPhysicalCount": 1,
       "status": "pinout-source",
       "physicalCount": 1,
-      "functionTableCount": 0,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 44,
       "completeDeviceApproved": false,
       "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
@@ -12392,15 +12394,16 @@
       "name": "ESP32S3-B",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 44,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12410,15 +12413,16 @@
       "name": "ESP32S3-MINI",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12428,15 +12432,16 @@
       "name": "WeAct Studio ESP32-C6 N4",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12446,15 +12451,16 @@
       "name": "WeAct Studio ESP32-C6 N8",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "missing",
+      "status": "linked-pinout",
       "physicalCount": 0,
-      "functionTableCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
-        "Physical connector map",
+        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -45552,18 +45558,17 @@
     },
     {
       "id": "espressif-esp-mosaico",
-      "name": "ESP-Mosaico",
+      "name": "ESP-Mosaico V1.0",
       "brand": "Espressif",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 2,
       "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -49379,16 +49384,15 @@
       "name": "CANFD DevBoard V1 ESP32-C5",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 2,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 18,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -51664,16 +51668,15 @@
       "name": "ESP32-S31-A Core Board",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 56,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -54076,6 +54079,91 @@
       "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
         "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "espressif-esp-mosaico-v1-2",
+      "name": "ESP-Mosaico V1.2",
+      "brand": "Espressif",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 40,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "viewe-plcm-ues31s043h800v480c-u",
+      "name": "PLCM-UES31S043H800V480C-U",
+      "brand": "VIEWE",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 6,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "muselab-esp32-nanoesp32-c5",
+      "name": "nanoESP32-C5",
+      "brand": "MuseLab",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 30,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "lifex-esp32-c5-tux-mini-v03",
+      "name": "ESP32-C5 Tux Dev Board",
+      "brand": "Lifex",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 19,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "nicemcu-c5-2-8ips-v1-0",
+      "name": "NiceMCU-C5-2.8IPS",
+      "brand": "NiceMCU",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
+      "functionSheetCount": 0,
+      "purposeRows": 7,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72436,6 +72524,348 @@
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "weact-studio-usb2canfd-v2",
+      "name": "USB2CANFD V2",
+      "brand": "WeAct Studio",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 3,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "weact-studio-quad-uart-usb-bridge-ch9114f",
+      "name": "Quad UART USB Bridge CH9114F",
+      "brand": "WeAct Studio",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12027",
+      "name": "RAK12027 WisBlock Earthquake Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12028",
+      "name": "RAK12028 WisBlock T-Beam-Fork Connector Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12029",
+      "name": "RAK12029 WisBlock Inductive Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12031",
+      "name": "RAK12031 WisBlock T-Beam-Fork Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12033",
+      "name": "RAK12033 WisBlock 6-Axis Accelerometer Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12034",
+      "name": "RAK12034 WisBlock 9-Axis Accelerometer Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12037",
+      "name": "RAK12037 WisBlock CO2 Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12047",
+      "name": "RAK12047 WisBlock VOC Sensor Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak12052",
+      "name": "RAK12052 WisBlock Thermal IR Array Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13101",
+      "name": "RAK13101 WisBlock GSM/GPRS Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak13300",
+      "name": "RAK13300 WisBlock LPWAN Wireless Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak17000",
+      "name": "RAK17000 WisBlock Motor Control Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak18001",
+      "name": "RAK18001 WisBlock Buzzer Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak18040",
+      "name": "RAK18040 WisBlock Audio Analog Microphone to I2S Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak19002",
+      "name": "RAK19002 WisBlock Boost Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted physical diagram available online.",
+      "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "rakwireless-rak19006",
+      "name": "RAK19006 WisBlock Wireless Charge Module",
+      "brand": "RAKwireless",
+      "kind": "maker",
+      "status": "linked-pinout",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
       "completeDeviceApproved": false,
       "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [

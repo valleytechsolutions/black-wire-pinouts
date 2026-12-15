@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `b2a2bce90442214c084fc0d3af9b52d8692c525345cf4
 
 - **hardware-guide / board**: [Deneyap Kart G detailed pin functions](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/docs/DYG_Detayl%C4%B1Pin%C3%96zellikleriTablosu.pdf) · online
 - **schematic / board**: [Deneyap Kart G schematic](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/docs/DYG_Sematik.pdf) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 The front-view drawing shows the numbered perimeter contacts and the alternate functions identified for Deneyap Kart G. The board name in the figure distinguishes this model from similarly named Deneyap revisions.
 

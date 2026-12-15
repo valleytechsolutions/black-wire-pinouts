@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Olimex user manual](https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/main/DOCUMENTS/ESP32-H2-DevKit-Lipo-user-manual.pdf) · online
 - **schematic / board**: [Olimex board schematic](https://github.com/OLIMEX/ESP32-H2-DevKit-Lipo/blob/main/HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/ESP32-H2-DevKit-LiPo_Rev_A.pdf) · online
+- **datasheet / component**: [ESP32-H2 silicon datasheet](https://documentation.espressif.com/esp32-h2_datasheet_en.pdf) · online
 
 J2 and J3 expansion headers aligned to the illustrated board.
 

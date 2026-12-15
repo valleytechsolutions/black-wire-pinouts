@@ -23,6 +23,7 @@ Wireless-Tag manufacturer artwork. The model documentation provides no verified 
 SHA-256 of manufacturer original: `e9cafa7aa4d9c7b5720bde157bd4fe12008c071980428395f59854c990997825`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/77q677/20251126/c5c6e567e3cdee1447c4ca11e8e5cea6.pdf) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Front view with USB at the bottom. The central rows apply to both models and the C2/C3 columns identify exceptions. The eighth left-side contact is ground on C2 and IO19 (USB D+) on C3. The C2 and C3 UART lines use different GPIOs. Pages 7–8 explain jumper and serial-interface variants. Use the column for the actual processor.
 

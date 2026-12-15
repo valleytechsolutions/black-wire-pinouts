@@ -27,6 +27,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 SHA-256 of manufacturer original: `cf3a325294eafa14e24139b8ab6c9339e8e9caa56ba492eee336cdbe73180521`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/77q677/20241031/3ca1933989bf85721c52afd22037ac87.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The seven debug contacts at right are labelled from ground at the top to 5 V at the square lower pad. The two-column sub-board key accompanies the adjacent physical connector. Tables 1 and 2 give the numbered signals.
 

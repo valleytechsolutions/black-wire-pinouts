@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **specifications / board**: [Manufacturer module specifications](https://unexpectedmaker.com/dev-boards.php#tinypico-nano) · online
 - **specifications / board**: [Manufacturer-operated TinyPICO Nano V4 listing](https://www.lectronz.com/products/tinypico-nano-4) · online
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 Current manufacturer comparison page explicitly links this V4 pin-reference image and the V4 product. Manufacturer seller states V4 replaces discontinued Ignion antenna with new 3D antenna/RF network and uses 1 mm PCB, previously 0.8 mm. Exact launch date not established. Existing catalog has the Nano family without any visual asset; preserve distinction from earlier revisions.
 

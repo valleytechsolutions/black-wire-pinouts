@@ -23,6 +23,7 @@ Cytron Technologies Sdn Bhd. All rights reserved as stated in the original. Link
 SHA-256 of manufacturer original: `c2250ad7ff3925433d84e31faa91fe09ed8fc745432c8358abed366d2a462c76`
 
 - **datasheet / board**: [Cytron Maker Nano RP2040 board datasheet (DigiKey copy)](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6147/MAKER-NANO-RP2040.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Figure 3 on PDF page 4 shows the component side with micro-USB at left. The two headers, both four-pin Maker Ports and the GPIO connections for the LEDs, buzzer and button are labeled. DigiKey hosts the Cytron-authored datasheet.
 

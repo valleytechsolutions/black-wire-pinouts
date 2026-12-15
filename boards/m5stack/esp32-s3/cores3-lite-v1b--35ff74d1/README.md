@@ -23,6 +23,7 @@ M5Stack manufacturer artwork. Permission to redistribute or print has not been e
 SHA-256 of manufacturer original: `9c95d6d83e2f5a7ec74ed1b01f864e7addec058b7c58e2ce68aea0fdc980d215`
 
 - **hardware-guide / board**: [CoreS3-Lite V1B product specifications](https://shop.m5stack.com/products/m5stack-cores3-lite-esp32s3-iot-dev-kit-v1b) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Rear M5-Bus signal key and Port A labels. The V1B release removes the BMM150. Use the V1B PinMap in the documentation to check individual contacts.
 

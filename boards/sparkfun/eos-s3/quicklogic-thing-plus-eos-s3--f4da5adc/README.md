@@ -10,10 +10,11 @@ Coverage: Physical pinout source collected; scope and revision require confirmat
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/17273)
 
+- **datasheet / board**: [QuickLogic Thing Plus EOS S3 · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/1/7/9/1/QuickLogic_Thing_Plus_EOS_S3_v1a.pdf) · [saved document](../../../../library/media/d463d6103483b01c84705b5473ea0a7ad666b2cc9581e111fd1c421dc9930b8c.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

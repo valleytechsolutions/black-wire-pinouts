@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nicla-sense-me/)
 
+- **hardware-guide / board**: [Nicla Sense ME · ABX00050 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00050-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-CAM-OVxxxx V1 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-CAM-OVxxxx/ESP32-S3-CAM-XXXX-schematic.pdf) · [saved document](../../../../library/media/fab4de042457257753cd919b1bd57753308ec81edd0e8e993b127c24125fa4de.pdf)
 - **schematic / board**: [ESP32-S3-CAM-OVxxxx V1.1 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-CAM-OVxxxx/ESP32-S3-CAM-OVxxxx_Rev1.1.pdf) · [saved document](../../../../library/media/0dff4feb161de492762f161c1172b362b342f9243a068842c9f712883d35edbc.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **specifications / board**: [Manufacturer board specifications](https://unexpectedmaker.com/dev-boards.php#tinyc6d) · online
 - **schematic / board**: [Manufacturer board schematic](https://raw.githubusercontent.com/UnexpectedMaker/um-series-d/59ec71985f461859e041932c7409b49421002314/schematics/schematic-tinyc6-p1.pdf) · [saved document](../../../../library/media/1af481279db18f0a015a3c5a94d2eb45e229a70795877142fe63ecfcb1a3576a.pdf)
 - **hardware-guide / board**: [Manufacturer Series[D] hardware repository](https://github.com/UnexpectedMaker/um-series-d/tree/59ec71985f461859e041932c7409b49421002314) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 Distinct Series[D] model with switched onboard/u.FL antenna and fuel gauge, not the older non-D board. Current manufacturer pinout and specifications verified; exact public launch date not established. Source commit 59ec71985f461859e041932c7409b49421002314. Map includes edge pins and internal peripherals; electrical/all-connector completeness not independently approved.
 

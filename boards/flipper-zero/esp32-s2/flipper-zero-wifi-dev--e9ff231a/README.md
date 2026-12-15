@@ -23,6 +23,7 @@ Publisher retains its artwork. The public guide links to the original reference;
 SHA-256 of manufacturer original: `7301eccd063f699aa8d6fce957ecb16ddb111388c8fcd18259849e1e8ab413b6`
 
 - **hardware-guide / board**: [Official Flipper Wi-Fi Developer Board hardware and pinout](https://developer.flipper.net/flipperzero/doxygen/dev_board.html) · online
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 The board drawing with USB-C below the ESP32 module labels the external header rows, center breakouts, ground, power and debug signals. Its legend distinguishes module GPIO and host pins. Use this only for the Flipper Devices Wi-Fi Developer Board.
 

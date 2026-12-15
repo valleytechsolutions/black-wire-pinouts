@@ -10,10 +10,11 @@ Coverage: Board labels only; pinout needed
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.rakwireless.com/product-categories/wisduo/rak3172-evaluation-board/datasheet/)
 
+- **datasheet / board**: [RAK3172 STM32 LoRaWAN Evaluation Board Datasheet](https://docs.rakwireless.com/product-categories/wisduo/rak3172-evaluation-board/datasheet/) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

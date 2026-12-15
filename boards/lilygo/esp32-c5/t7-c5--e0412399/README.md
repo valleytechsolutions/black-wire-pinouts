@@ -12,8 +12,11 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t7-series/t7-c5/)
+[Manufacturer model documentation](https://wiki.lilygo.cc/products/t7-series/t7-c5/)
 
+- **hardware-guide / board**: [T7-C5 specifications and pin map](https://wiki.lilygo.cc/products/t7-series/t7-c5/) · online
+- **schematic / board**: [T7-C5 schematic](https://raw.githubusercontent.com/Xinyuan-LilyGO/T7-C5/fbab1a3b8b676dfcc7b1535d514755206602370c/Hardware/T7-C5.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

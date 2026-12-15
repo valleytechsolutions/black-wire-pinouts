@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.soldered.com/nula-max-rp2350/hardware/)
 
 - **source / board**: [Manufacturer background and documentation](https://soldered.com/pages/about) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Separate diagrams for female connectors on solder pads and header pin holes. Manufacturer dates the Mini, Max and DeepSleep family introduction to 2025. Exact model release date unknown.
 

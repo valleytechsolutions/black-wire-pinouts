@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.soldered.com/nula-mini-esp32-c6/hardware/)
 
 - **source / board**: [Manufacturer background and documentation](https://soldered.com/pages/about) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 Header GPIO and alternate functions, power and battery connector. Manufacturer dates the Mini, Max and DeepSleep family introduction to 2025. Exact model release date unknown.
 

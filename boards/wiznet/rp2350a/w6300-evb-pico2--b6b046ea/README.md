@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.wiznet.io/Product/Chip/Ethernet/W6300/w6300-evb-pico2) · online
 - **schematic / board**: [W6300-EVB-Pico2 schematic](https://raw.githubusercontent.com/Wiznet/Hardware-Files-of-WIZnet/e3f0b08d2916cb961c0d723c476b693202c6fe79/02_iEthernet/W6300/W6300-EVB-Pico2_V100/Schematic/SCH-W6300-EVB-Pico2.pdf) · [saved document](../../../../library/media/1b68f7ca92e8b460b4b49a60aec0e59e66083fe944a6f6a6180977fed4710171.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Manufacturer Pin-out v1.0 section states that the pinout image is coming soon as of 2026-10-20. Schematic provided; physical connector map remains missing. Product photograph was not imported as a pinout.
 

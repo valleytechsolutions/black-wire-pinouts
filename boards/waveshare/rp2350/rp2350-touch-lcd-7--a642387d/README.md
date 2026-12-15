@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / recorded-source**: [Schematic](https://files.waveshare.com/wiki/RP2350-Touch-LCD-7/RP2350-Touch-LCD-7.pdf) · [saved document](../../../../library/media/34143fe7145b04363782544fb947ad0fb897926d22b27a83b2399cdca28ec1e8.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/RP2350-Touch-LCD-7) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

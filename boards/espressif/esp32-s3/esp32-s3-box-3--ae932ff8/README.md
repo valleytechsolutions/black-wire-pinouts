@@ -33,6 +33,7 @@ SHA-256 of manufacturer original: `eee7f71b9fde152af09c050c197a87ba1fc8b2a26b430
 - **hardware-guide / board**: [ESP32-S3-BOX-3 kit and expansion hardware overview](https://github.com/espressif/esp-box/blob/aae1b7a6d193d968cf53e42f291a60c4ca1c622c/docs/hardware_overview/esp32_s3_box_3/hardware_overview_for_box_3.md) · online
 - **schematic / board**: [Espressif BOX-3-DOCK V1.0 schematic](https://raw.githubusercontent.com/espressif/esp-box/aae1b7a6d193d968cf53e42f291a60c4ca1c622c/hardware/SCH_ESP32-S3-BOX-3_V1.0/SCH_ESP32-S3-BOX-3-DOCK_V1.0_20230629.pdf) · online
 - **schematic / board**: [Espressif BOX-3-BREAD V1.0 schematic](https://raw.githubusercontent.com/espressif/esp-box/aae1b7a6d193d968cf53e42f291a60c4ca1c622c/hardware/SCH_ESP32-S3-BOX-3_V1.0/SCH_ESP32-S3-BOX-3-BREAD_V1.0_20230629.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The BOX-3-DOCK drawing identifies both double-row Pmod connectors, their GPIO functions, USB signals and the supply and ground contacts. It applies to the dock accessory. The T-shaped BOX-3-BREAD drawing identifies each position on both breadboard rows. It shows the expansion connector at the top and marks UART, USB, 3.3 V output and 5 V input.
 

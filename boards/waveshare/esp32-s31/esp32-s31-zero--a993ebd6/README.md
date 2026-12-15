@@ -15,6 +15,10 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer model documentation](https://www.waveshare.com/product/esp32-s31-zero.htm)
 
 - **product-page / board**: [Waveshare ESP32-S31-Zero manufacturer product and specifications](https://www.waveshare.com/product/esp32-s31-zero.htm) · online
+- **hardware-guide / board**: [ESP32-S31-Zero hardware guide](https://docs.waveshare.com/ESP32-S31-Zero) · online
+- **hardware-guide / board**: [ESP32-S31-Zero technical resources](https://docs.waveshare.com/ESP32-S31-Zero/Resources-And-Documents) · online
+- **schematic / board**: [ESP32-S31-Zero schematic](https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Zero/main/hardware/schematic/ESP32-S31-Zero-schematic.pdf) · online
+- **datasheet / component**: [Espressif ESP32-S31 chip datasheet](https://documentation.espressif.com/esp32-s31_datasheet_en.pdf) · online
 
 Fresh manufacturer documentation: both supplied pinout assets report HTTP Last-Modified 2026-11-02. This is asset metadata, not a verified launch date. Physical board header map visually inspected on 2026-11-03; separate expansion reference shows exact orientation of the 40-pin board-to-board connector. The product-linked manual https://docs.waveshare.com/ESP32-S31-Zero returned HTTP 404 during review; no exact-board schematic/datasheet available from the fetched page. Do not mark complete documentation or electrically tested. Manufacturer artwork rights are not established.
 

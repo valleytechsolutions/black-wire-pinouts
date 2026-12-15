@@ -23,6 +23,7 @@ Publisher-hosted reference. Redistribution permission for this artwork has not b
 SHA-256 of manufacturer original: `096c585ec87c0fe1473ffb110fdccd39ca5ca508f08bf26f842d99fdbc365c45`
 
 - **datasheet / board**: [Pico 2 official board datasheet (release 5)](https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008299-DS-3-pico-2-datasheet.pdf) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico 2. The original datasheet contains mechanical dimensions, schematics and board-level specifications. Official shared one-page diagram explicitly identifies its applicability to non-wireless Pico 1 and Pico 2. Compare the separate Pico 2 W drawing for wireless boards.
 

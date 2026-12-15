@@ -12,10 +12,11 @@ Architecture: **AVR**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/18158)
 
+- **datasheet / board**: [RedBoard Plus · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/1/7/5/8/RedBoard_Plus_Graphical_Datasheet_v1a.pdf) · [saved document](../../../../library/media/fd6c905d92b3fcfadae95c8eb9410c63cee916ae9b71dd83762f406b6332348e.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

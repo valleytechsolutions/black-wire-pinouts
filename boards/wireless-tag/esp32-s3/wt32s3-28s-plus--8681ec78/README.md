@@ -27,6 +27,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 SHA-256 of manufacturer original: `ec050bc4c76e668914c7f6ace1e2939b07e6749869242e07e867868a5bc0410a`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/77q677/20241031/92337064a8f1f821a64668a0b8fc6550.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Locates RS485, external IO, debug and display connectors. The socket callouts do not indicate individual power or GPIO contact order.
 

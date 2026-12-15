@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / recorded-source**: [Stamp-S3A Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf) · [saved document](../../../../library/media/2f9610aecc5a5d2ee51b33c75df31cf90c7639d2997e7a2bb147ba8d46b46966.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Capsule_v1.1) · online
 - **hardware-guide / board**: [Capsule v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Capsule_v1.1.pdf) · [saved document](../../../../library/media/b2a01ca9df4791cd6c6518c14cbfee16683714c18b54d017d4d9ef37b40b0fd3.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

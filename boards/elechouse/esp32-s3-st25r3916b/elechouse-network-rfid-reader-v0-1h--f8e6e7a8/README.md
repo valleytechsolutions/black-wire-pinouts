@@ -23,6 +23,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 - **product-page / board**: [Exact product specifications and downloads](https://www.elechouse.com/product/network-rfid-reader-v01h/) · online
 - **datasheet / board**: [Product Overview PDF](https://www.elechouse.com/docs/network-rfid-reader-v01h/downloads/ELECHOUSE_Network_RFID_Reader_V0_1H_Product_Overview_EN.pdf) · [saved document](../../../../library/media/6fda5f114529f5e7d7bc7a84b1aaa4320bab22ade0d3793b42b68006ad93257f.pdf)
 - **schematic / board**: [Mainboard Schematic PDF](https://www.elechouse.com/docs/network-rfid-reader-v01h/downloads/ELECHOUSE_Network_RFID_Reader_Mainboard_SCH.pdf) · [saved document](../../../../library/media/b36402c4feafc09d716baebfffc668db202908f900a54e510b4bfda4b102a559.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Source identity and visual type reviewed; electrical limits and pin assignments have not been independently bench-verified. Match the exact PCB, connector orientation and interface mode. V0.1H is a development kit. 12 V, PoE, LF 125 kHz and production Wiegand/ABA conditioning are roadmap items, not V0.1H capabilities. The saved guide provides GPIO functions but not a complete physical connector orientation map.
 

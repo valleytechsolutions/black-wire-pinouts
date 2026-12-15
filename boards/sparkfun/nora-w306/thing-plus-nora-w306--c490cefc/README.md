@@ -10,10 +10,11 @@ Coverage: Physical pinout source collected; scope and revision require confirmat
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/21637)
 
+- **datasheet / board**: [Thing Plus NORA-W306 · SparkFun graphical datasheet](https://docs.sparkfun.com/SparkFun_Thing_Plus_NORA-W306/assets/img/SparkFun_Thing_Plus_NORA-W306_u-blox.pdf) · [saved document](../../../../library/media/4cd9324c85acb610c64c217ee6828c25435354f60fde3aff8ceb441fda43cb00.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

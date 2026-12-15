@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `1005607df7ee5ce7542618aeb00d5e1fb84fbf23a3227
 
 - **hardware-guide / board**: [Deneyap Kart 1A detailed pin functions](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/docs/DY1A_Detayl%C4%B1Pin%C3%96zellikleriTablosu.pdf) · online
 - **schematic / board**: [Deneyap Kart 1A schematic](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/docs/DY1A_Sematik.pdf) · online
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 The front-view drawing shows the numbered perimeter contacts and the alternate functions identified for Deneyap Kart 1A. The board name in the figure distinguishes this model from similarly named Deneyap revisions.
 

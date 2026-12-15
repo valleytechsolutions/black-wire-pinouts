@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Olimex user manual](https://raw.githubusercontent.com/OLIMEX/ESP32-C3-DevKit-Lipo/main/DOCS/ESP32-C3-Devkit-Lipo-user-manual-revision-C.pdf) · online
 - **schematic / board**: [Olimex board schematic](https://github.com/OLIMEX/ESP32-C3-DevKit-Lipo/blob/main/HARDWARE/ESP32-C3-DevKit-Lipo_Rev_C/ESP32-C3-DevKit-Lipo_Rev_C.pdf) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 EXT1 and EXT2 headers aligned to the illustrated board. The UEXT connector has a separate detail below the board.
 

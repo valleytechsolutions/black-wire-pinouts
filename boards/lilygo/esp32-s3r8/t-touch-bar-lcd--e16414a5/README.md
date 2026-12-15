@@ -23,6 +23,7 @@ LILYGO manufacturer artwork. Permission to redistribute or print has not been es
 SHA-256 of manufacturer original: `19df3df866e699552c1a0f5b99c527ff8199dd4f9452730fe994b7244beda0a3`
 
 - **hardware-guide / board**: [T-Touch Bar LCD manufacturer repository](https://github.com/Xinyuan-LilyGO/T-Touch_Bar) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Display and touch assignments with bottom header labels. Use the LCD version only.
 

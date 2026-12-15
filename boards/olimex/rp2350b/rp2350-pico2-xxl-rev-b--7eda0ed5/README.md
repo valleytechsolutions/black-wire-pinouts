@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://github.com/OLIMEX/RP2350-PICO2-XXL)
 
 - **source / board**: [Manufacturer background and documentation](https://olimex.wordpress.com/2024/11/28/pico2-xl-and-pico2-xxl-are-open-source-hardware-boards-with-rp2350b-and-offering-48-gpios-available-2-16mb-flash-0-8mb-psram-sd-card-usb-c-and-2a-3-3v-power-supply/) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 The manufacturer identifies both the XXL model and revision B in the drawing. Olimex introduced the XL and XXL on November 28, 2024. The drawing specifies XXL Rev B.
 

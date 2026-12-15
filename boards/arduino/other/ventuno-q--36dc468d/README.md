@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / recorded-source**: [Pinout (PDF)](https://docs.arduino.cc/resources/pinouts/ABX00181-full-pinout.pdf) · [saved document](../../../../library/media/243cc8166778bca7ec4865dcb58aa471b76012f4d88ac2c6ec9dbe71c7c6823d.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.arduino.cc/hardware/ventuno-q/) · online
+- **hardware-guide / board**: [VENTUNO Q · ABX00181 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00181-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

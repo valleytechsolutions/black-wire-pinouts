@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.soldered.com/nula-deepsleep-esp32-s3/hardware-details/)
 
 - **source / board**: [Manufacturer background and documentation](https://soldered.com/pages/about) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 GPIO lines, communication functions, control pins and power connections. Manufacturer dates the Mini, Max and DeepSleep family introduction to 2025. Exact model release date unknown.
 

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ff09ede0a22a8e811ffabf18ad58e0433384ced14a1de
 
 - **hardware-guide / board**: [WEMOS specifications and pin diagram](https://www.wemos.cc/en/latest/s3/s3_mini.html) · online
 - **schematic / board**: [WEMOS V1.0.0 board schematic](https://www.wemos.cc/en/latest/_static/files/sch_s3_mini_v1.0.0.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 USB-C at the bottom. The paired rows on each side label GPIOs, including SPI, UART and I²C alternatives, plus EN, ground, 3.3 V and VBUS.
 

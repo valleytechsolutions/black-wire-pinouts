@@ -65,7 +65,8 @@ def main():
             lines.extend(['## '+ref['connector'],'',ref['scope'],'',ref.get('orientation',''),'', '| Board label / source position | Purpose | Connection notes |','|---|---|---|'])
             def cell(value):return str(value).replace('|','&#124;').replace(chr(10),' ')
             for pin in ref['pins']:lines.append('| '+ ' | '.join(cell(x) for x in [pin['label']+(' / '+str(pin['position']) if pin.get('position') else ''),pin['purpose'],pin.get('notes','')])+' |')
-            lines.extend(['',f"[Source evidence]({ref['source']['url']}) · {ref['source'].get('locator','')} · {ref['review']}",''])
+            evidence = [f"[Source evidence]({ref['source']['url']})", ref['source'].get('locator'), ref.get('review') or 'Review status unrecorded. Verify against the source before wiring.']
+            lines.extend(['',' · '.join(filter(None, evidence)),''])
         for a in b['assets']:
             lines.extend([f"## {a['label']}",'',f"**{a['type']}** · {a['review']} · {a['extension'].upper()}",''])
             if a.get('thumb'):lines.extend([f"[![{b['name']} reference preview]({prefix}library/{a['thumb']})]({prefix}library/{a['file']})",''])

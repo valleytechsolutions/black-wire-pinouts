@@ -23,6 +23,7 @@ Copyright 2017 Shenzhen Ai-Thinker Technology Co., Ltd. All rights reserved. Lin
 SHA-256 of manufacturer original: `ef542f5b1ea7e0697b71a13a7eb0449328e91f70ee197bb68d857f625c961555`
 
 - **datasheet / board**: [Ai-Thinker ESP32-CAM V1.0 product specification (Hadex copy)](https://www.hadex.cz/spec/m432c.pdf) · online
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 Page 1 of the Ai-Thinker V1.0 board specification shows both eight-contact rows with the antenna at the top. The drawing labels the 5V, 3V3 and VCC pads separately. Page 3 lists internal camera/SD signals. Hadex hosts this original manufacturer document.
 

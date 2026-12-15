@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.waveshare.com/ESP32-H2-Zero/Resources-And-Documents)
 
 - **schematic / board**: [ESP32-H2-Zero Schematic Diagram — schematic](https://files.waveshare.com/wiki/ESP32-H2-Zero/ESP32-H2-Zero-Schematic.pdf) · [saved document](../../../../library/media/37a40ab59def84c34e55fb01911f0b31aba5adbd9f3c76fadc2702b2294da6db.pdf)
+- **datasheet / component**: [ESP32-H2 silicon datasheet](https://documentation.espressif.com/esp32-h2_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

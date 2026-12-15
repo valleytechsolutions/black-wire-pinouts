@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-Touch-AMOLED-1.64 V1.1 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-Touch-AMOLED-1.64/ESP32-S3-Touch-AMOLED-1.64-Rev1.1.pdf) · [saved document](../../../../library/media/70345ca6e1b5385bcc362fa74ac8692a735648b8a4afa3377e2cc8599a03c14b.pdf)
 - **schematic / board**: [ESP32-S3-Touch-AMOLED-1.64 V1 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-Touch-AMOLED-1.64/ESP32-S3-Touch-AMOLED-1.64-schematic.pdf) · [saved document](../../../../library/media/6cb2714b094efd5157a62681b82386b830d9ecc3c339bfdbe4c642768b0b8749.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.rakwireless.com/product-categories/wisduo/rak4600-module/datasheet/)
 
+- **datasheet / board**: [RAK4600 WisDuo LPWAN+BLE Module Datasheet](https://docs.rakwireless.com/product-categories/wisduo/rak4600-module/datasheet/) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

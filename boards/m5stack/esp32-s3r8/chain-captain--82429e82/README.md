@@ -27,6 +27,7 @@ M5Stack manufacturer artwork. The publication terms and product documentation do
 SHA-256 of manufacturer original: `f4ff391ec51602d5fcb29359316dd9f2e3f44e256f6e24bbf5b66acc0acb2353`
 
 - **schematic / board**: [Manufacturer schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1295/Chain_Captain_V0.6_SCH_PDF_20261104.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Straight-on view of the actual keyed female header and its one-to-one contact labels, left to right from GND/5VOUT through G13–G8, G43/G44, G0, EN, 3V3, BAT and 5VIN. Scope is the 15-way Ext.Port. Manufacturer table agrees.
 

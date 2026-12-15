@@ -4,8 +4,8 @@ Every catalog listing has an explicit datasheet, original-website and visual sta
 
 | Listings | Board datasheet | Hardware manual | Visual reference | Recorded manufacturer link | Checked model page |
 |---|---:|---:|---:|---:|---:|
-| board: 3053 | 118 | 848 | 2484 | 2570 | 1007 |
-| maker: 1015 | 160 | 337 | 989 | 939 | 495 |
+| board: 3058 | 211 | 881 | 2499 | 2583 | 1040 |
+| maker: 1033 | 180 | 377 | 1007 | 997 | 553 |
 
 A missing datasheet status means the exact board datasheet has not been classified and recorded here; it does not prove the manufacturer never published one. New hardware manuals and schematics are linked separately. Links marked recorded have not all been revisited. Saved source documents are available offline; external links require internet access.
 

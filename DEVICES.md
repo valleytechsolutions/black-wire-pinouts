@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**418 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**422 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -213,7 +213,9 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 
 | Manufacturer | Device | Processor | Pinout images | References |
 |---|---|---|---:|---:|
-| Espressif | [ESP-Mosaico](boards/espressif/esp32-s31/esp-mosaico--dce037ad/README.md) | ESP32-S31 | 0 | 5 |
+| DFRobot | [ESP32-S3R8 1.85-inch Round Display Board / DFR1221](boards/dfrobot/esp32-s3/esp32-s3r8-1-85-inch-round-display-board-dfr1221--29fa2acf/README.md) | ESP32-S3 | 0 | 0 |
+| Espressif | [ESP-Mosaico V1.0](boards/espressif/esp32-s31/esp-mosaico--dce037ad/README.md) | ESP32-S31 | 1 | 6 |
+| Espressif | [ESP-Mosaico V1.2](boards/espressif/esp32-s31/esp-mosaico-v1-2--35fc6c8f/README.md) | ESP32-S31 | 1 | 1 |
 | Guition | [ESP32-1732S019](boards/guition/esp32/esp32-1732s019--ed7bb088/README.md) | ESP32 | 1 | 2 |
 | Guition | [ESP32-2424S012](boards/guition/esp32/esp32-2424s012--c9897e00/README.md) | ESP32 | 0 | 2 |
 | Guition | [ESP32-2432S024](boards/guition/esp32/esp32-2432s024--18f43edc/README.md) | ESP32 | 0 | 2 |
@@ -266,6 +268,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atomic Display Base](boards/m5stack/source-collection/atomic-display-base--20fcd7cc/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [CoreMatrix](boards/m5stack/esp32-c61hr8/corematrix--c2a82694/README.md) | ESP32-C61HR8 | 0 | 0 |
 | M5Stack | [M5Stack Tab5 IoT Development Kit](boards/m5stack/esp32-p4/m5stack-tab5-iot-development-kit--afd4122f/README.md) | ESP32-P4 | 1 | 2 |
+| NiceMCU | [NiceMCU-C5-2.8IPS](boards/nicemcu/esp32-c5/nicemcu-c5-2-8ips--44014115/README.md) | ESP32-C5 | 1 | 1 |
 | Pimoroni | [Interstate 75 W (RP2350)](boards/pimoroni/rp2350a-rm2/interstate-75-w-rp2350--faf1a2fb/README.md) | RP2350A / RM2 | 0 | 0 |
 | QDtech | [E32R28T ESP32-32E 2.8-inch resistive display](boards/qdtech/esp32-wroom-32e/e32r28t-esp32-32e-2-8-inch-resistive-display--3576badc/README.md) | ESP32-WROOM-32E | 0 | 4 |
 | QDtech | [E32R35T ESP32-32E 3.5-inch resistive display](boards/qdtech/esp32-wroom-32e/e32r35t-esp32-32e-3-5-inch-resistive-display--f0304b2d/README.md) | ESP32-WROOM-32E | 0 | 4 |
@@ -310,6 +313,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Sunton | [ESP32-2432S028R](boards/sunton/esp32/esp32-2432s028r--c76387e5/README.md) | ESP32 | 3 | 8 |
 | Sunton | [ESP32-2432S032C-I](boards/sunton/esp32/esp32-2432s032c-i--f56511ce/README.md) | ESP32 | 0 | 1 |
 | Sunton | [ESP32-3248S035R](boards/sunton/esp32/esp32-3248s035r--0706e456/README.md) | ESP32 | 1 | 2 |
+| VIEWE | [PLCM-UES31S043H800V480C-U](boards/viewe/esp32-s31/plcm-ues31s043h800v480c-u--b5016851/README.md) | ESP32-S31 | 1 | 1 |
 | Waveshare | [ESP32-S3-Touch-RLCD-4.2B](boards/waveshare/esp32-s3-wroom-1-n16r8/esp32-s3-touch-rlcd-4-2b--e8fc9734/README.md) | ESP32-S3-WROOM-1-N16R8 | 0 | 0 |
 | Waveshare | [ESP32-S31-Touch-LCD-4.3C](boards/waveshare/esp32-s31/esp32-s31-touch-lcd-4-3c--679d14fe/README.md) | ESP32-S31 | 0 | 0 |
 | Wireless-Tag | [IDO-SMLCD72-V1-2EC](boards/wireless-tag/sigmastar-ssd201-ssd202/ido-smlcd72-v1-2ec--962668d5/README.md) | SigmaStar SSD201/SSD202 | 0 | 0 |

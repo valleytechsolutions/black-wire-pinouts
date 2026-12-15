@@ -16,7 +16,11 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.7**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.8**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## ESP32-S31 and C5 pinouts / 2026.12.8
+
+This update adds 23 listings and revises 21 others across ten brands. The 44 distinct physical pinout drawings include 14 original Black Wire sheets available offline and 30 diagrams hosted by manufacturers. Browse WeAct Studio, ESP32-S31 and ESP32-C5 boards alongside 16 RAKwireless WisBlock modules. [Browse diagrams and revisions](docs/EXPANSION-2026.12.8.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
 
 ## Motor drivers, sensors and development boards / 2026.12.7
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / recorded-source**: [ESP32-P4-WIFI6-Touch-LCD-4B Schematic](https://files.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-4B/ESP32-P4-WIFI6-Touch-LCD-4B.pdf) · [saved document](../../../../library/media/24b9b96d06256dfc613d9a555ae34cb4290b119a3830ac40a07846f81b1e70a1.pdf)
 - **schematic / recorded-source**: [86 Panel Bottom Board Schematic](https://files.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-4B/86_Panel_Bottom_Board.pdf) · [saved document](../../../../library/media/167957dbba2b13f782cbf8319dc491a0228d0f509d35a6a28152035afb08a44f.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-P4-86-Panel-ETH-2RO) · online
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -12,10 +12,11 @@ Architecture: **Xtensa**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/13794)
 
+- **datasheet / board**: [Blynk Board ESP8266 · SparkFun graphical datasheet](https://cdn.sparkfun.com/datasheets/Wireless/WiFi/BlynkBoardV1.pdf) · [saved document](../../../../library/media/2199def4684a6b59cedb3b99bc4596341b2d641097dd13d0f54a1ee8537942ad.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -22,6 +22,7 @@ LILYGO manufacturer artwork. Permission to redistribute or print has not been es
 
 SHA-256 of manufacturer original: `c72841e2c65a242c99daa65fedb523199072932304eb6ae1b6b98bc446b91ff6`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Display and touch assignments with bottom header labels. Use the AMOLED version only.
 

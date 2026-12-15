@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer product documentation](https://wiki.dfrobot.com/dfr1117/)
 
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr1117/) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
 

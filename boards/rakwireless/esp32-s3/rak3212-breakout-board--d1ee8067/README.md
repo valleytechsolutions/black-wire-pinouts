@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Original manufacturer / project documentation](https://docs.rakwireless.com/product-categories/wisduo/rak3212-breakout-board/datasheet/)
 
 - **datasheet / board**: [RAK3212 breakout board manufacturer HTML datasheet](https://docs.rakwireless.com/product-categories/wisduo/rak3212-breakout-board/datasheet/) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. Core-module castellations, WisConnector numbers and base-board GPIO labels use different numbering. The core-module table must not be used as a physical base-board map.
 

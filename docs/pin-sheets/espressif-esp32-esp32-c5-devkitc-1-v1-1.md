@@ -4,7 +4,7 @@
 
 ESP32-C5 · Revision Source filename: esp32-c5-devkitc-1-pin-layout\_v1.1.png
 
-Transcribed 2026-10-04 · Review **single-entry**
+Transcribed 2026-12-15 · Review **reviewed**
 
 Use these labels to search the connector views below. **Order** follows the transcript. Confirm physical numbering, orientation and revision against the drawing before wiring.
 
@@ -47,7 +47,7 @@ Use these labels to search the connector views below. **Order** follows the tran
 | 8 | GPIO8 | 8 · PAD\_COMP0 |
 | 9 | GPIO9 | 9 · PAD\_COMP1 |
 | 10 | GPIO10 | 10 · FSPICS0 |
-| 11 | GPIO15 | N/15 |
+| 11 | GPIO15 | N/15 · J3 pin 6 unavailable with SPI PSRAM including N8R8 |
 | 12 | GPIO23 | 23 |
 | 13 | GPIO24 | 24 |
 | 14 | GPIO12 | RX · U0RXD |

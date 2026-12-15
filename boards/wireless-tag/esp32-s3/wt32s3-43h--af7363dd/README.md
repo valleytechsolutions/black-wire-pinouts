@@ -26,6 +26,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 
 SHA-256 of manufacturer original: `1b318fed6bccbb334d8678f30b89ec7ea728cc269629e3db198578bf4257b7e0`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Rear view shows the individually labelled external power, RS485, CAN and UART contacts at left. The upper-middle two-row header aligns to the printed 5 V, ground, IO and 3.3 V labels. Only populated or explicitly labelled positions are covered.
 

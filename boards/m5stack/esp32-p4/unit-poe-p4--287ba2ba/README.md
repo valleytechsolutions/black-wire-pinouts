@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Unit PoE-P4 HAT Expansion Interface Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1217/SCH_StickPoE_SCH_Hat_V0.2_20250801_2026_02_02_17_16_35.pdf) · [saved document](../../../../library/media/ad513ecaf80b025a34b7c718bb29a475fcd3ac4064f705b77093c90155db314e.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/unit/Unit_PoE-P4) · online
 - **hardware-guide / board**: [Unit PoE-P4 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_PoE-P4.pdf) · [saved document](../../../../library/media/c28aa82eb3957ea3bfe3fcc929567fe89e8197846eca2be2b3c22b5d6d59254b.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 HY2.0-4P cable colors and signal labels for PORT.CUSTOM only. Match the marked port. Host GPIO numbers depend on the controller.
 

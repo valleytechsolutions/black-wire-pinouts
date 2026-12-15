@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr1063/) · online
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/19429/DFR1063_romeo-control-board_schematics_V1.0.pdf) · [saved document](../../../../library/media/5a2cb4db39ba4d1538994d8d63b479e2a31d925d2899337b380261daba6b30ef.pdf)
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
 

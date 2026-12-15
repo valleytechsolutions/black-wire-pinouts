@@ -23,6 +23,7 @@ M5Stack manufacturer artwork. Permission to redistribute or print has not been e
 SHA-256 of manufacturer original: `59815f3c1f2406873a959bca316039312a450830776cf391579b1e1685a514e9`
 
 - **hardware-guide / board**: [AtomS3R AI Chatbot Kit V1B product specifications](https://shop.m5stack.com/products/atoms3r-ai-chatbot-kit-8mb-psram-v1b) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 AtomS3R V1B rear GPIO and Port A labels. The controller is shown detached from the Voice Base. This revision removes the BMM150.
 

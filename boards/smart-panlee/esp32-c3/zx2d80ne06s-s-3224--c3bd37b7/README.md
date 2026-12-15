@@ -26,6 +26,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 
 SHA-256 of manufacturer original: `53c90f388169503477dcdbba6ddb5ef6664e5efbdb032881ff0c4113666229b0`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 The bottom debug row and the side extension connector show contact-level markings. The speaker connector is polarity marked.
 

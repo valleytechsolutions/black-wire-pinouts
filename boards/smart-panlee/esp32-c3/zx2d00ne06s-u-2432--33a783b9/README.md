@@ -26,6 +26,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 
 SHA-256 of manufacturer original: `601e11466723a59017224cb8bbb343450117b6e7c7a22a64f0657c270085ac53`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Rear view aligns the edge debug and extension contacts with the PCB legends.
 

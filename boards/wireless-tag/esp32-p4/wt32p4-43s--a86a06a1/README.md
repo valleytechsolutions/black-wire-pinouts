@@ -27,6 +27,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 SHA-256 of manufacturer original: `d9067166edaeb6091a20555164473bfdd59a463b212e9aa880194d1cd2246da6`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/77q677/20250113/130383dbbb74a92daa3772ccfef4b45d.pdf) · online
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 Manufacturer rear drawing places a two-column pin legend directly under the expansion contacts at the right edge. The numbered expansion key is on PDF page 3. Camera, LCD and network location labels alone do not provide every contact.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware guide](https://wiki.seeedstudio.com/xiao_robot_kit_getting_started/) · online
 - **schematic / board**: [Manufacturer schematic](https://files.seeedstudio.com/wiki/xiao_gadgets_xiao_robot_kit/Getting_Started/Resources/XIAO_Robot_Board_V1_0_SCH_261111.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The XIAO Robot Kit contains this controller. The diagram identifies the external interfaces and their connector contacts on the V1.0 board. The hardware guide maps D-number silkscreen aliases to ESP32-S3 GPIOs. Dedicated board datasheet not identified. Board specification table and V1.0 schematic available.
 

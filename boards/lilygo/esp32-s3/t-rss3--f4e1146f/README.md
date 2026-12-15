@@ -22,6 +22,7 @@ LILYGO manufacturer artwork. Permission to redistribute or print has not been es
 
 SHA-256 of manufacturer original: `653d79d0e05573597cf94a4feeec5bed57f9bec6e3aaab2ba84cfd49e8806e67`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Serial interface signals and expansion header. Verify the RS485 and RS232 labels on the hardware.
 

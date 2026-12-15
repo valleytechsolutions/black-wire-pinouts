@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/13231)
 
+- **datasheet / board**: [ESP8266 Thing · SparkFun graphical datasheet](https://cdn.sparkfun.com/datasheets/Wireless/WiFi/ESP8266ThingV1.pdf) · [saved document](../../../../library/media/1565dae8a8e70af22a1155f2110272706cc72a0d3f8ff0630d0f956e9db546d5.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

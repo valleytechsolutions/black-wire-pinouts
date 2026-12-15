@@ -27,6 +27,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 SHA-256 of manufacturer original: `74002a185ce79902a00e469018dc90dc3173a8c5a622612fb57829a08c9ed577`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/4e1e0o/20240731/54310a5c40c845f85493b1b5c2385a0f.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Locates the touch controller, flex connector and RF antenna. The illustration omits individual contact order.
 

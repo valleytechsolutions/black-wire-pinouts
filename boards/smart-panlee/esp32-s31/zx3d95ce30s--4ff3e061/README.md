@@ -27,6 +27,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 SHA-256 of manufacturer original: `836baefdf19da0bc4318ab31abed86f1381585e056dd4b10424c9d2ff1ec4e70`
 
 - **hardware-guide / board**: [Manufacturer hardware manual](https://img03.71360.com/w3/4e1e0o/20261123/66236220adfb63837aef559ede835087.pdf) · online
+- **datasheet / component**: [Espressif ESP32-S31 chip datasheet](https://documentation.espressif.com/esp32-s31_datasheet_en.pdf) · online
 
 The four rear terminals are individually identified by arrows for RS485 B, RS485 A, ground and supply. Confirm the baseboard configuration before wiring.
 

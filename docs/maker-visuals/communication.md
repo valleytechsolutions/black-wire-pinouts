@@ -768,6 +768,26 @@ RAKwireless · Manufacturer documentation recorded
 
 RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
 
+## RAK13101 WisBlock GSM/GPRS Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13101)
+
+[RAK13101 · 40-position WisConnector](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13101/datasheet/pin_definition.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK13300 WisBlock LPWAN Wireless Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak13300)
+
+[RAK13300 · 40-position WisConnector](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13300/datasheet/rak13300_pinouts.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
 ## RYB070I Bluetooth LE module
 
 REYAX · Manufacturer documentation recorded
@@ -1263,6 +1283,16 @@ M5Stack · Source review pending
 **pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
 
 Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+
+## USB2CANFD V2
+
+WeAct Studio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=weact-studio-usb2canfd-v2)
+
+[USB2CANFD V2 · J2 CAN terminal map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.USB2CANFDV2/ae272fe0c190338f9f7c0316fb6c1189215545a5/Hardware/WeAct-USB2CANFDV2_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=2) · manufacturer-hosted
+
+WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
 
 ## Wi-Fi HaLow Module for XIAO
 

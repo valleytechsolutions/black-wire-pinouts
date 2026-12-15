@@ -10,10 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/sparkfun-pro-micro-rp2040.html)
 
+- **datasheet / board**: [Pro Micro RP2040 · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/e/2/7/6/b/ProMicroRP2040_Graphical_Datasheet.pdf) · [saved document](../../../../library/media/7e7379b4a5b7ec8ff561a642390932efaa55c3e494a9ddce754382646278cd78.pdf)
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

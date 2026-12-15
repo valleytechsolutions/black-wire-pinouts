@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer hardware documentation](https://learn.adafruit.com/adafruit-fruit-jam/pinout)
 
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://learn.adafruit.com/adafruit-fruit-jam/pinout) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

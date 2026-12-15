@@ -27,6 +27,8 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 SHA-256 of manufacturer original: `85d5daf8a3839a3e1b8c7cfc7518d1321d7362d5815c5dd8c5a2a7f4a9782c73`
 
 - **hardware-guide / board**: [Manufacturer hardware manual](https://img03.71360.com/w3/4e1e0o/20260918/fdf06126567e0d2e6db63892d066b829.pdf) · online
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 The rear-board artwork shows the expansion header and two-column power, ground and signal key alongside the contacts. The manufacturer also provides numbered interface tables.
 

@@ -320,6 +320,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [DFRduino Nano Microcontroller Board / DFR0010](boards/dfrobot/atmega328p/dfrduino-nano-microcontroller-board-dfr0010--79efa4ae/README.md) | ATmega328P | 1 | 0 |
 | [Dreamer Nano V4.1 (Arduino Leonardo Compatible) / DFR0213](boards/dfrobot/atmega32u4/dreamer-nano-v4-1-arduino-leonardo-compatible-dfr0213--814af9f1/README.md) | ATmega32U4 | 3 | 1 |
 | [EDGE101 4G CAT1 Programmable Controller (DFR1283)](boards/dfrobot/esp32/edge101-4g-cat1-programmable-controller-dfr1283--31dc88e9/README.md) | ESP32 | 0 | 0 |
+| [ESP32-S3R8 1.85-inch Round Display Board / DFR1221](boards/dfrobot/esp32-s3/esp32-s3r8-1-85-inch-round-display-board-dfr1221--29fa2acf/README.md) | ESP32-S3 | 0 | 0 |
 | [FireBeetle 2 ESP32-C5 Development Kit / DFR1236](boards/dfrobot/esp32-c5/firebeetle-2-esp32-c5-development-kit-dfr1236--2e39873f/README.md) | ESP32-C5 | 3 | 1 |
 | [FireBeetle 2 ESP32-C5 IoT Development Board / DFR1222](boards/dfrobot/esp32-c5/firebeetle-2-esp32-c5-dfr1222--df490bf5/README.md) | ESP32-C5 | 2 | 1 |
 | [FireBeetle 2 ESP32-C5-U(N4) IO Development Kit / DFR1284](boards/dfrobot/esp32-c5/firebeetle-2-esp32-c5-u-n4-io-development-kit-dfr1284--7b2669c5/README.md) | ESP32-C5 | 2 | 1 |
@@ -387,6 +388,10 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CrowPanel Advance 4.3-HMI ESP32 AI Display](boards/elecrow/esp32-s3/crowpanel-advance-4.3-hmi-esp32-ai-display--58eb3139/README.md) | ESP32-S3 | 1 | 1 |
 | [CrowPanel Advance 5.0-HMI ESP32 AI Display](boards/elecrow/esp32-s3/crowpanel-advance-5.0-hmi-esp32-ai-display--3aab3f49/README.md) | ESP32-S3 | 1 | 1 |
 | [CrowPanel Advance 7.0-HMI ESP32 AI Display](boards/elecrow/esp32-s3/crowpanel-advance-7.0-hmi-esp32-ai-display--b5d4a14b/README.md) | ESP32-S3 | 1 | 1 |
+| [CrowPanel Advanced ESP32-P4 10.1-inch](boards/elecrow/esp32-p4/crowpanel-advanced-esp32-p4-10-1-inch--3c99b03e/README.md) | ESP32-P4 | 0 | 0 |
+| [CrowPanel Advanced ESP32-P4 5-inch](boards/elecrow/esp32-p4/crowpanel-advanced-esp32-p4-5-inch--86547331/README.md) | ESP32-P4 | 0 | 0 |
+| [CrowPanel Advanced ESP32-P4 7-inch](boards/elecrow/esp32-p4/crowpanel-advanced-esp32-p4-7-inch--7f93b912/README.md) | ESP32-P4 | 0 | 0 |
+| [CrowPanel Advanced ESP32-P4 9-inch](boards/elecrow/esp32-p4/crowpanel-advanced-esp32-p4-9-inch--1286a1e6/README.md) | ESP32-P4 | 0 | 0 |
 | [CrowPanel ESP32 1.28-inch Round Display](boards/elecrow/esp32/crowpanel-esp32-1.28-inch-round-display--e518e145/README.md) | ESP32 | 1 | 0 |
 | [CrowPanel ESP32 E-Paper HMI 5.79-inch Display](boards/elecrow/esp32-s3/crowpanel-esp32-e-paper-hmi-5.79-inch-display--1b1093e1/README.md) | ESP32-S3 | 1 | 0 |
 | [CrowPanel ESP32 HMI 2.4-inch Display](boards/elecrow/esp32-original/crowpanel-esp32-hmi-2.4-inch-display--d469c72e/README.md) | ESP32 original | 1 | 1 |
@@ -432,7 +437,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
-| [ESP-Mosaico](boards/espressif/esp32-s31/esp-mosaico--dce037ad/README.md) | ESP32-S31 | 5 | 0 |
+| [ESP-Mosaico V1.0](boards/espressif/esp32-s31/esp-mosaico--dce037ad/README.md) | ESP32-S31 | 6 | 1 |
+| [ESP-Mosaico V1.2](boards/espressif/esp32-s31/esp-mosaico-v1-2--35fc6c8f/README.md) | ESP32-S31 | 1 | 1 |
 | [ESP-VoCat V1.0](boards/espressif/esp32-s3/esp-vocat-v1-0--e933bb56/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP-VoCat V1.2](boards/espressif/esp32-s3/esp-vocat-v1-2--6a0c25a2/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP32-C3-DEVKIT-RUST-2](boards/espressif/esp32-c3/esp32-c3-devkit-rust-2--800cb564/README.md) | ESP32-C3 | 1 | 1 |
@@ -441,6 +447,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-C5-DEVKITC-1](boards/espressif/esp32-c5/esp32-c5-devkitc-1--eead5621/README.md) | ESP32-C5 | 2 | 2 |
 | [ESP32-C5-DEVKITC-1 v1.1](boards/espressif/esp32-c5/esp32-c5-devkitc-1-v1.1--c091b18d/README.md) | ESP32-C5 | 1 | 1 |
 | [ESP32-C5-DEVKITC-1 v1.2](boards/espressif/esp32-c5/esp32-c5-devkitc-1-v1.2--dbfad99e/README.md) | ESP32-C5 | 1 | 1 |
+| [ESP32-C5-DevKitC-1-N8R8](boards/espressif/esp32-c5/esp32-c5-devkitc-1-n8r8--beb6df33/README.md) | ESP32-C5 | 1 | 1 |
 | [ESP32-C6-DEVKITC-1](boards/espressif/esp32-c6/esp32-c6-devkitc-1--935a7638/README.md) | ESP32-C6 | 2 | 2 |
 | [ESP32-C6-DevKitC-1-N8](boards/espressif/esp32-c6/esp32-c6-devkitc-1-n8--3e804d74/README.md) | ESP32-C6 | 1 | 1 |
 | [ESP32-C6-DEVKITM-1](boards/espressif/esp32-c6/esp32-c6-devkitm-1--5536a394/README.md) | ESP32-C6 | 1 | 1 |
@@ -467,11 +474,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S3-DEVKITC-1](boards/espressif/esp32-s3/esp32-s3-devkitc-1--f9f281b3/README.md) | ESP32-S3 | 3 | 3 |
 | [ESP32-S3-DEVKITC-1 v1.1](boards/espressif/esp32-s3/esp32-s3-devkitc-1-v1.1--0192e025/README.md) | ESP32-S3 | 1 | 1 |
 | [ESP32-S3-DEVKITM-1](boards/espressif/esp32-s3/esp32-s3-devkitm-1--063c9071/README.md) | ESP32-S3 | 1 | 1 |
-| [ESP32-S31-FUNCTION-COREBOARD-1](boards/espressif/esp32-s31/esp32-s31-function-coreboard-1--5633a6f0/README.md) | ESP32-S31 | 2 | 0 |
-| [ESP32-S31-KORVO-1](boards/espressif/esp32-s31/esp32-s31-korvo-1--fab61159/README.md) | ESP32-S31 | 1 | 0 |
+| [ESP32-S31-FUNCTION-COREBOARD-1](boards/espressif/esp32-s31/esp32-s31-function-coreboard-1--5633a6f0/README.md) | ESP32-S31 | 3 | 1 |
+| [ESP32-S31-KORVO-1](boards/espressif/esp32-s31/esp32-s31-korvo-1--fab61159/README.md) | ESP32-S31 | 2 | 1 |
 | [ESP8684-DEVKITC-02](boards/espressif/esp32-c2/esp8684-devkitc-02--3b22d100/README.md) | ESP32-C2 | 1 | 1 |
 | [ESP8684-DEVKITM-1](boards/espressif/esp32-c2/esp8684-devkitm-1--3628517b/README.md) | ESP32-C2 | 2 | 2 |
 | [ESP8684-DEVKITM-1 v1.1](boards/espressif/esp32-c2/esp8684-devkitm-1-v1.1--d145323a/README.md) | ESP32-C2 | 1 | 1 |
+| [Saola 1 w/WROOM](boards/espressif/esp32-s2/saola-1-w-wroom--c424e152/README.md) | ESP32-S2 | 0 | 0 |
 
 ## Fablab Barcelona
 
@@ -943,6 +951,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Renegade Elite (ROC-RK3399-PC)](boards/libre-computer/rockchip-rk3399/renegade-elite-roc-rk3399-pc--99ebb7a9/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Tartiflette (AML-S905D-PC)](boards/libre-computer/amlogic-s905d/tartiflette-aml-s905d-pc--723509b3/README.md) | Amlogic S905D | 0 | 0 |
 | [Tritium (ALL-H3-CC)](boards/libre-computer/allwinner-h3-h5/tritium-all-h3-cc--3cd9ad19/README.md) | Allwinner H3 / H5 | 0 | 0 |
+
+## Lifex
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [ESP32-C5 Tux Dev Board](boards/lifex/esp32-c5/esp32-c5-tux-dev-board--210b809d/README.md) | ESP32-C5 | 1 | 1 |
 
 ## Longan Labs
 
@@ -1520,6 +1534,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [nanoCH32V203 Development Board](boards/muselab/ch32v203/nanoch32v203-development-board--f905002d/README.md) | CH32V203 | 0 | 0 |
+| [nanoESP32-C5](boards/muselab/esp32-c5/nanoesp32-c5--c1223ef4/README.md) | ESP32-C5 | 1 | 1 |
 
 ## NHB Systems
 
@@ -1545,6 +1560,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [NiceMCU-C3F V1.0](boards/nicemcu/esp32-c3/nicemcu-c3f-v1-0--134aed49/README.md) | ESP32-C3 | 0 | 0 |
+| [NiceMCU-C5-2.8IPS](boards/nicemcu/esp32-c5/nicemcu-c5-2-8ips--44014115/README.md) | ESP32-C5 | 1 | 1 |
 
 ## NodeMCU
 
@@ -2457,6 +2473,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [NULA DeepSleep ESP32-S3](boards/soldered/esp32-s3/nula-deepsleep-esp32-s3--0dc87d05/README.md) | ESP32-S3 | 1 | 1 |
+| [NULA Dual ESP32-C5](boards/soldered/esp32-c5/nula-dual-esp32-c5--1115352d/README.md) | ESP32-C5 | 1 | 1 |
 | [NULA Ethernet W55RP20](boards/soldered/wiznet-w55rp20-rp2040-and-w5500/nula-ethernet-w55rp20--5ed6b4d3/README.md) | WIZnet W55RP20 (RP2040 and W5500) | 1 | 1 |
 | [NULA Max RP2350](boards/soldered/rp2350b/nula-max-rp2350--62182d92/README.md) | RP2350B | 1 | 1 |
 | [NULA Mini ESP32-C6](boards/soldered/esp32-c6/nula-mini-esp32-c6--1bbdaa45/README.md) | ESP32-C6 | 1 | 1 |
@@ -2518,7 +2535,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [SAMD21 Mini Breakout](boards/sparkfun/samd21g18/samd21-mini-breakout--0fdfe5a0/README.md) | SAMD21G18 | 2 | 1 |
 | [Thing Plus - RP2040](boards/sparkfun/rp2040/thing-plus-rp2040--5bf34a91/README.md) | RP2040 | 3 | 0 |
 | [Thing Plus - RP2350](boards/sparkfun/rp2350/thing-plus-rp2350--3a0d3e7e/README.md) | RP2350 | 1 | 0 |
-| [Thing Plus ESP32-C5](boards/sparkfun/esp32-c5/thing-plus-esp32-c5--2e1621b2/README.md) | ESP32-C5 | 1 | 0 |
+| [Thing Plus ESP32-C5](boards/sparkfun/esp32-c5/thing-plus-esp32-c5--2e1621b2/README.md) | ESP32-C5 | 2 | 1 |
 | [Thing Plus ESP32-C6](boards/sparkfun/esp32-c6/thing-plus-esp32-c6--711d7dff/README.md) | ESP32-C6 | 1 | 1 |
 | [Thing Plus ESP32-S3](boards/sparkfun/esp32-s3/thing-plus-esp32-s3--00c7135d/README.md) | ESP32-S3 | 2 | 2 |
 | [Thing Plus NORA-W306](boards/sparkfun/nora-w306/thing-plus-nora-w306--c490cefc/README.md) | NORA-W306 | 2 | 1 |
@@ -2646,6 +2663,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [YD-ESP32-S3](boards/vcc-gnd-studio/esp32-s3/yd-esp32-s3--06a1539a/README.md) | ESP32-S3 | 2 | 1 |
 
+## VIEWE
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [PLCM-UES31S043H800V480C-U](boards/viewe/esp32-s31/plcm-ues31s043h800v480c-u--b5016851/README.md) | ESP32-S31 | 1 | 1 |
+
 ## WIZnet
 
 | Board / device | Processor / family | References | Pinout images |
@@ -2683,7 +2706,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-C3-LCD-1.47](boards/waveshare/esp32-c3/esp32-c3-lcd-1.47--c333e97e/README.md) | ESP32-C3 | 2 | 2 |
 | [ESP32-C3-Zero](boards/waveshare/esp32-c3/esp32-c3-zero--90c5417a/README.md) | ESP32-C3 | 3 | 3 |
 | [ESP32-C5-LCD-1.47](boards/waveshare/esp32-c5/esp32-c5-lcd-1.47--59510a8f/README.md) | ESP32-C5 | 1 | 1 |
-| [ESP32-C5-LCD-2.73](boards/waveshare/esp32-c5/esp32-c5-lcd-2-73--9ff94a97/README.md) | ESP32-C5 | 1 | 0 |
+| [ESP32-C5-LCD-2.73](boards/waveshare/esp32-c5/esp32-c5-lcd-2-73--9ff94a97/README.md) | ESP32-C5 | 2 | 1 |
 | [ESP32-C5-MINI-KIT](boards/waveshare/esp32-c5/esp32-c5-mini-kit--a980d2b9/README.md) | ESP32-C5 | 4 | 2 |
 | [ESP32-C5-Pico](boards/waveshare/esp32-c5/esp32-c5-pico--277b134c/README.md) | ESP32-C5 | 4 | 2 |
 | [ESP32-C5-Relay-1CH-U](boards/waveshare/esp32-c5/esp32-c5-relay-1ch-u--6c2a495b/README.md) | ESP32-C5 | 0 | 0 |
@@ -2928,7 +2951,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [AT32F405 48Pin Core Board](boards/weact-studio/other/at32f405-48pin-core-board--a5d92b04/README.md) | Other | 1 | 0 |
 | [ATMEGA328P Core Board](boards/weact-studio/other/atmega328p-core-board--e3492d83/README.md) | Other | 3 | 1 |
 | [CAN485DevBoardV1 ESP32](boards/weact-studio/esp32-original/can485devboardv1-esp32--7392cccc/README.md) | ESP32 original | 2 | 0 |
-| [CANFD DevBoard V1 ESP32-C5](boards/weact-studio/esp32-c5-wroom-1/canfd-devboard-v1-esp32-c5--576e5c9d/README.md) | ESP32-C5-WROOM-1 | 0 | 0 |
+| [CANFD DevBoard V1 ESP32-C5](boards/weact-studio/esp32-c5-wroom-1/canfd-devboard-v1-esp32-c5--576e5c9d/README.md) | ESP32-C5-WROOM-1 | 1 | 1 |
 | [CH32L103Cx Development Board (CH32L103C8T6)](boards/weact-studio/wch-ch32l103c8t6/ch32l103cx-development-board-ch32l103c8t6--7d2c5045/README.md) | WCH CH32L103C8T6 | 0 | 0 |
 | [CH32V003 Core Board](boards/weact-studio/other/ch32v003-core-board--0103cd42/README.md) | Other | 1 | 0 |
 | [CH32V00x Core Board](boards/weact-studio/other/ch32v00x-core-board--44be486d/README.md) | Other | 1 | 0 |
@@ -2936,9 +2959,14 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [CH552 Core Board](boards/weact-studio/other/ch552-core-board--cc7addb9/README.md) | Other | 1 | 0 |
 | [ESP32 Core Board](boards/weact-studio/esp32-original/esp32-core-board--c87f47a3/README.md) | ESP32 original | 1 | 0 |
 | [ESP32-C5-A](boards/weact-studio/esp32-c5/esp32-c5-a--188f1371/README.md) | ESP32-C5 | 1 | 1 |
-| [ESP32-S31-A Core Board](boards/weact-studio/esp32-s31/esp32-s31-a-core-board--40f5764b/README.md) | ESP32-S31 | 0 | 0 |
+| [ESP32-C6-A](boards/weact-studio/esp32-c6/esp32-c6-a--d441bee9/README.md) | ESP32-C6 | 0 | 0 |
+| [ESP32-S31-A Core Board](boards/weact-studio/esp32-s31/esp32-s31-a-core-board--40f5764b/README.md) | ESP32-S31 | 1 | 1 |
 | [ESP32C3 Core Board](boards/weact-studio/esp32-c3/esp32c3-core-board--0afab7f9/README.md) | ESP32-C3 | 2 | 1 |
+| [ESP32C6-MINI](boards/weact-studio/esp32-c6/esp32c6-mini--b07e1944/README.md) | ESP32-C6 | 0 | 0 |
+| [ESP32H2-A](boards/weact-studio/esp32-h2/esp32h2-a--76b2a7b7/README.md) | ESP32-H2 | 0 | 0 |
 | [ESP32S3-A](boards/weact-studio/esp32-s3/esp32s3-a--7ede9b91/README.md) | ESP32-S3 | 1 | 1 |
+| [ESP32S3-B](boards/weact-studio/esp32-s3/esp32s3-b--410d4b80/README.md) | ESP32-S3 | 0 | 0 |
+| [ESP32S3-MINI](boards/weact-studio/esp32-s3/esp32s3-mini--405d5081/README.md) | ESP32-S3 | 0 | 0 |
 | [MiniSTM32F4x1 (v2.0+)](boards/weact-studio/other/ministm32f4x1-v2.0+--a2dffb6b/README.md) | Other | 4 | 2 |
 | [MiniSTM32H723](boards/weact-studio/other/ministm32h723--035fee73/README.md) | Other | 1 | 0 |
 | [MSPM0G3507 Core Board](boards/weact-studio/other/mspm0g3507-core-board--58899898/README.md) | Other | 1 | 0 |
@@ -2967,6 +2995,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [STM32U585Cx Core Board](boards/weact-studio/other/stm32u585cx-core-board--221746f4/README.md) | Other | 1 | 0 |
 | [STM32WB55 Core Board](boards/weact-studio/other/stm32wb55-core-board--06c8c6f5/README.md) | Other | 1 | 0 |
 | [STM32WBA6xCx Core Board](boards/weact-studio/other/stm32wba6xcx-core-board--c70055c3/README.md) | Other | 1 | 0 |
+| [WeAct Studio ESP32-C6 N4](boards/weact-studio/esp32-c6/weact-studio-esp32-c6-n4--01d18ef1/README.md) | ESP32-C6 | 0 | 0 |
+| [WeAct Studio ESP32-C6 N8](boards/weact-studio/esp32-c6/weact-studio-esp32-c6-n8--4473463b/README.md) | ESP32-C6 | 0 | 0 |
 
 ## Wee Noise Makers
 

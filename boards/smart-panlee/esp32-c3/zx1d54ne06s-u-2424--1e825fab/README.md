@@ -26,6 +26,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 
 SHA-256 of manufacturer original: `09b3d8a41aa9b5aa715d83122637902c031738b36769f90656168d427893192b`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Locates DEBUG, extension GPIO, LCD and USB connectors. Use the manufacturer tables for the signal list. Individual edge contacts are not labeled in the drawing.
 

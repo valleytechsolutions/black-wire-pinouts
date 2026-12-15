@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [RP2350-Touch-ePaper-1.54 Schematic Diagram](https://files.waveshare.com/wiki/RP2350-Touch-ePaper-1.54/RP2350-Touch-ePaper-1.54.pdf) · [saved document](../../../../library/media/e38dc13b862eb813c502baa5edd9487925ea0086cb478598e359ca33e70065ed.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/RP2350-Touch-ePaper-1.54) · online
 - **schematic / board**: [Pico 2 Schematic — schematic](https://files.waveshare.com/wiki/common/Pico-2-schematic.pdf) · [saved document](../../../../library/media/66093b01f7b4cb3cfdd35cf0c4419c2630495f585e584bacbdfafa8676b937e6.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

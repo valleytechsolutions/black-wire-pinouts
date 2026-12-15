@@ -12,10 +12,11 @@ Architecture: **Xtensa**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/16781)
 
+- **datasheet / board**: [MicroMod ESP32 Processor · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/1/2/0/8/MicroModESP32ProcessorBoard_a.pdf) · [saved document](../../../../library/media/3f189de7607d5faa7f9aa8e4ebf4186124e2adca2548af549809a477fb04b6bb.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

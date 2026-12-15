@@ -28,6 +28,7 @@ SHA-256 of manufacturer original: `39075a1bc998354b729b980c1276a74f036ba53b0ecbe
 
 - **source / board**: [Manufacturer background and documentation](https://lilygo.cc/products/t-beam-1w2.json) · online
 - **source / board**: [Manufacturer background and documentation](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The combined 1W1 and 1W2 diagram identifies the 1W2 LR2021 radio, GPS and TF-card GPIO assignments. The expansion header has no pin-by-pin callouts. Manufacturer store listing published 2026-11-23 (store publication date).
 

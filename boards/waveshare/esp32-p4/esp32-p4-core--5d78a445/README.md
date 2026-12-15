@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://docs.waveshare.com/ESP32-P4-Core) · online
 - **schematic / board**: [ESP32-P4-Core Schematic](https://docs.waveshare.com/assets/files/ESP32-P4-Core-Schematic-a722ef3b60d90d46f8fe6ada1aad1cbe.pdf) · [saved document](../../../../library/media/f89010e5c0a0f6df394fcace91743469f3de3bfc6fd46243edecd460ae12748a.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 Original physical module pin map and schematic. This is a castellated circuit-board module, not a chip-package map.
 

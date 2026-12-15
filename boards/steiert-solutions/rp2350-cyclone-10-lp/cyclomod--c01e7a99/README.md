@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer hardware documentation](https://github.com/gsteiert/cyclomod)
 
 - **design-files / board**: [Creator hardware design repository](https://github.com/gsteiert/cyclomod) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Creator campaign is gathering interest. The published block diagram and board photograph are supporting references. A physical MicroMod pinout image and board datasheet still need collection; do not substitute a generic MicroMod pinout.
 

@@ -23,6 +23,7 @@ LILYGO manufacturer artwork. Permission to redistribute or print has not been es
 SHA-256 of manufacturer original: `05d4029e69ec2c90790a4e26b88a98261f656cb55e1aabe38666fa3937728bc2`
 
 - **hardware-guide / board**: [T-FPGA V1.0 manufacturer repository](https://github.com/Xinyuan-LilyGO/T-FPGA) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Expansion and power interface labels on the host board. Only the shown interfaces are mapped.
 

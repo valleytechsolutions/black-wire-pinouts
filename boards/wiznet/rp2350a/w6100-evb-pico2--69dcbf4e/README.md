@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.wiznet.io/Product/Chip/Ethernet/W6100/w6100-evb-pico2) · online
 - **schematic / board**: [W6100-EVB-Pico2 schematic](https://raw.githubusercontent.com/Wiznet/Hardware-Files-of-WIZnet/e3f0b08d2916cb961c0d723c476b693202c6fe79/02_iEthernet/W6100/W6100-EVB-Pico2_V100/Schematic/SCH-W6100-EVB-PICO2-V100.pdf) · [saved document](../../../../library/media/658dc27cc09f6b78f2eabeeb2da9e6b8ea9882fe96e39e9c82b34d0d75b635be.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Manufacturer physical pinout and schematic, with Ethernet controller connections identified.
 

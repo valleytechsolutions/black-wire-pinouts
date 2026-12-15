@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [AtomS3R-CAM ext board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/ext_board_schematic.pdf) · [saved document](../../../../library/media/9184bdbfa402b57fd0d5a83bfa8b606650c2aebac61988e751272a42aa472ae0.pdf)
 - **schematic / board**: [AtomS3R-CAM main board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/main_board_schematic.pdf) · [saved document](../../../../library/media/62aec2833f60b30cf1b5c3e6a37e2e19792c83b501fac58ed94febca8303bc65.pdf)
 - **hardware-guide / board**: [AtomS3R-CAM — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/AtomS3R-CAM.pdf) · [saved document](../../../../library/media/913eb0e09f9629671d219907cfeacd339cafa9fb8d8b7f011c41c3bf6a629272.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

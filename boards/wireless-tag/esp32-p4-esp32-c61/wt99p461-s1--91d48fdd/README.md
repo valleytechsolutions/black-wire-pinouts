@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://wiki.wireless-tag.com/docs/en/WT99P461-S1/board_resources.html) · online
 - **schematic / board**: [WT99P461-S1 Schematic](https://res.8ms.xyz/wiki_assets/WT99P461-S1/WT99P461-S1-SCH_V1.0.pdf) · [saved document](../../../../library/media/1d90524751e6d91b4c873a2155635dbc9e88cdec7f400fe930b5782610e9758d.pdf)
 - **hardware-guide / board**: [WT99P461-S1 User Guide](https://res.8ms.xyz/wiki_assets/WT99P461-S1/WT99P461-S1_UserGuide_v1.0.pdf) · [saved document](../../../../library/media/b79346e9d86f1ec1b2c70a3ebff57034c31303822ba09607dd8882bebcccf2da.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
+- **datasheet / component**: [ESP32-C61 silicon datasheet](https://documentation.espressif.com/esp32-c61_datasheet_en.pdf) · online
 
 Manufacturer board manual and schematic saved. These are earlier omissions, not claimed October launches. Separate verified physical pinout image remains missing; some manuals are Chinese-language originals.
 

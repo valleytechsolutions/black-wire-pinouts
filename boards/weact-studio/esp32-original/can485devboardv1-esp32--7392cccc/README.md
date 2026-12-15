@@ -2,9 +2,9 @@
 
 **WeAct Studio** · ESP32 original
 
-Revision: Multiple source/revision records; see individual assets
+Revision: PCB V1.0 and V1.1 · J5 on V1.1 only
 
-Coverage: Board labels only; pinout needed
+Coverage: The two drawings show the reverse side in opposite orientations. Use the USB connector as the landmark. Only V1.1 has the J5 GPIO ribbon connector. See page 2 for the contact 1 mark.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-can485devboardv1-esp32)
 
@@ -12,12 +12,65 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc)
 
+- **connector-reference / connector**: [CAN485 V1.1 · RS485, CAN and power terminals](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/Hardware/WeAct-CAN485DevBoardV1_ESP32_V1.1%20BoardShape%20%E5%A4%96%E5%BD%A2.pdf#page=3) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Back view, USB left. Read the RS485 and CAN blocks on the right. The VIN label in the GPIO key refers to the voltage sense circuit.
+
+WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `727ab213c5d16fa98a2aede06f07c5b84d362b4855ce6cb37bfa61ec6e53f912`
+
+- **connector-reference / connector**: [CAN485 V1.0 · RS485, CAN and power terminals](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/Hardware/legacy%20version/WeAct-CAN485DevBoardV1_ESP32_V1.0%20BoardShape%20%E5%A4%96%E5%BD%A2.pdf#page=3) · online
+
+Back view, USB right. Read the RS485 and CAN blocks on the left. The VIN label in the GPIO key refers to the voltage sense circuit.
+
+WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `e0e355ae47c70e4561c429555f0ea60e33664d35acd385d9e0e9790eaad8ecaf`
+
+- **schematic / board**: [CAN485 V1.1 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/Hardware/WeAct-CAN485DevBoardV1_ESP32_V1.1%20SchDoc.pdf) · online
+- **schematic / board**: [CAN485 V1.0 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/Hardware/legacy%20version/WeAct-CAN485DevBoardV1_ESP32_V1.0%20SchDoc.pdf) · online
+- **hardware-guide / board**: [WeAct CAN485 board pin definitions](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/README.md) · online
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
+
+The two drawings show the reverse side in opposite orientations. Use the USB connector as the landmark. Only V1.1 has the J5 GPIO ribbon connector. See page 2 for the contact 1 mark.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc)
+
+## J5 · V1.1 only
+
+V1.1 ribbon connector. V1.0 has no J5.
+
+Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| 3V3 / 2 | 3V3 rail | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO37 / 3 | GPIO37 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO38 / 4 | GPIO38 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO39 / 5 | GPIO39 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO34 / 6 | GPIO34 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO35 / 7 | GPIO35 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO32 / 8 | GPIO32 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO33 / 9 | GPIO33 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO25 / 10 | GPIO25 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO12 / 11 | GPIO12 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO5 / 12 | GPIO5 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO23 / 13 | GPIO23 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO19 / 14 | GPIO19 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO16 / 15 | GPIO16 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| IO18 / 16 | GPIO18 | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| 5V / 17 | 5V rail | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+| GND / 18 | Ground | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
+
+[Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/README.md) · Pinout / FPC-18Pin-0.5mm Connector · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
 
 ## Board silkscreen and component labels
 

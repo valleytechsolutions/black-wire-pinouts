@@ -12,10 +12,11 @@ Architecture: **AVR**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/13614)
 
+- **datasheet / board**: [Qduino Mini · SparkFun graphical datasheet](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/QduinoMiniV1.pdf) · [saved document](../../../../library/media/220194e43683d46d285e3837eeffaf9e8855c2d2d4aba4145dc36abaa2352421.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

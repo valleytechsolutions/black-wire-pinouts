@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer / project documentation](https://www.elecrow.com/wiki/LR1262_Node_Board_LoRaWan_Node_Module_for_Long_Range_Communication.html)
 
 - **hardware-guide / board**: [Manufacturer specifications and interface documentation](https://www.elecrow.com/wiki/LR1262_Node_Board_LoRaWan_Node_Module_for_Long_Range_Communication.html) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. Module pin numbers do not establish carrier-header numbering. Follow the exact module or carrier schematic. GPIO-group labels and pin tables are explicitly separate from full physical maps.
 

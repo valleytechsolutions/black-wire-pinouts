@@ -2,9 +2,9 @@
 
 **WeAct Studio** · ESP32-C3
 
-Revision: Not identified
+Revision: ESP32C3 Core Board V1.0
 
-Coverage: Pinout image collected
+Coverage: USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32c3-core-board)
 
@@ -12,12 +12,72 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://github.com/WeActStudio/WeActStudio.ESP32C3CoreBoard)
+[Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/tree/957546eca41e4e312f231b69cf42512b97bba3e5)
 
+- **connector-reference / connector**: [ESP32C3 Core Board · physical header map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=2) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.
+
+WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
+
+SHA-256 of manufacturer original: `0c48b834f658d93d88c11ac781003f3aa02718560acf686d8d8ad4b0679baa60`
+
+- **schematic / board**: [ESP32C3 Core Board · header schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10_SchDoc.pdf) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
+
+USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://github.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/tree/957546eca41e4e312f231b69cf42512b97bba3e5)
+
+## P1 · left
+
+USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.
+
+Component side, antenna up and USB down. Count from the top of each header.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| IO0 / 1 | GPIO0 | From top. |
+| IO1 / 2 | GPIO1 | From top. |
+| IO2 / 3 | GPIO2 | From top. |
+| IO3 / 4 | GPIO3 | From top. |
+| IO4 / 5 | GPIO4 | From top. |
+| IO5 / 6 | GPIO5 | From top. |
+| IO6 / 7 | GPIO6 | From top. |
+| IO7 / 8 | GPIO7 | From top. |
+| 5V / 9 | 5V rail | From top. |
+| VB / 10 | VBAT net | From top. |
+| G / 11 | Ground | From top. |
+| G / 12 | Ground | From top. |
+
+[Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10_SchDoc.pdf) · Page 1 · P1 · left · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## P2 · right
+
+USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.
+
+Component side, antenna up and USB down. Count from the top of each header.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| TX0 / 1 | UART0 transmit | From top. |
+| RX0 / 2 | UART0 receive | From top. |
+| IO19 / 3 | GPIO19 | From top. |
+| IO18 / 4 | GPIO18 | From top. |
+| IO10 / 5 | GPIO10 | From top. |
+| IO9 / 6 | GPIO9 | From top. |
+| IO8 / 7 | GPIO8 | From top. |
+| EN / 8 | Enable / reset | From top. |
+| 3V3 / 9 | 3V3 rail | From top. |
+| 3V3 / 10 | 3V3 rail | From top. |
+| G / 11 | Ground | From top. |
+| G / 12 | Ground | From top. |
+
+[Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10_SchDoc.pdf) · Page 1 · P2 · right · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
 
 ## Pinout - Renzo Mischianti
 

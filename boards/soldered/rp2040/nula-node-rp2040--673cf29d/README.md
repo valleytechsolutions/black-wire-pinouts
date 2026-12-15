@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs2.soldered.com/products/soldered-nula-node-rp2040/hardware)
 
 - **source / board**: [Manufacturer background and documentation](https://soldered.com/products/nula-node) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Both 15-pin headers, GPIO alternate functions, SWD and power connections. SKU 333409 has unsoldered headers and SKU 333410 has soldered headers. Manufacturer product listing and pinout available. Store marked coming soon on the review date; shipping and launch date unconfirmed.
 

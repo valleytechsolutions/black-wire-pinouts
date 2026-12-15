@@ -12,8 +12,11 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://www.olimex.com/Products/IoT/ESP32-C5/ESP32-C5-DevKit-Lipo/open-source-hardware)
+[Manufacturer model documentation](https://www.olimex.com/Products/IoT/ESP32-C5/ESP32-C5-DevKit-Lipo/open-source-hardware)
 
+- **hardware-guide / board**: [ESP32-C5-DevKit-Lipo user manual](https://raw.githubusercontent.com/OLIMEX/ESP32-C5-DevKit-Lipo/main/DOCUMENTS/ESP32-C5-DevKit-Lipo-user-manual.pdf) · online
+- **schematic / board**: [ESP32-C5-DevKit-Lipo Rev A schematic](https://raw.githubusercontent.com/OLIMEX/ESP32-C5-DevKit-Lipo/main/HARDWARE/ESP32-C5-DevKit-Lipo-Rev.A/ESP32-C5-DevKit-Lipo_Rev_A.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

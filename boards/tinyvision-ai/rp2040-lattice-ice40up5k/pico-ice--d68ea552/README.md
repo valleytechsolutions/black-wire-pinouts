@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `9b26e6fde6e64df1f3346a989125a0ab1281615cbc7e5
 
 - **hardware-guide / board**: [pico-ice connector reference and pin functions](https://github.com/tinyvision-ai-inc/pico-ice/blob/00e13360969d01fbb9663e4ea17f723c1a8e8400/Docs/pinout.md) · online
 - **schematic / board**: [pico-ice Rev3 schematic](https://raw.githubusercontent.com/tinyvision-ai-inc/pico-ice/00e13360969d01fbb9663e4ea17f723c1a8e8400/Board/Rev3/pico-ice.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 USB at bottom. The diagram separates the inner and outer rows on each side, identifies the RP2040 and iCE40 connections and marks four Pmod groups. The linked schematic covers Rev3. The diagram does not specify a revision.
 

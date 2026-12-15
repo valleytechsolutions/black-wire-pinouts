@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `87bf3ca988487d5d2a63f86fe2f50fd6042bc83faaa7f
 
 - **hardware-guide / board**: [Deneyap Kart v2 detailed pin functions](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/docs/DYDKv2_Detayl%C4%B1Pin%C3%96zellikleriTablosu.pdf) · online
 - **schematic / board**: [Deneyap Kart v2 schematic](https://raw.githubusercontent.com/deneyapkart/deneyapkart-arduino-core/6a78c75e04321bfa77a10ee807fb480cbcdbf1ab/DK_v2_schematic.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The front-view drawing shows the numbered perimeter contacts and the alternate functions identified for Deneyap Kart v2. The board name in the figure distinguishes this model from similarly named Deneyap revisions.
 

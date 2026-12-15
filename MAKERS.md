@@ -4,7 +4,7 @@ Pin-connected maker displays, sensors, inputs and modules. Ongoing source intake
 
 Records include products, families, generic discovery tasks and linked existing references; counts are not unique products or complete pinouts.
 
-**1015 intake records**. 710 manufacturer documentation records. No new complete physical pinout approvals in this intake.
+**1033 intake records**. 728 manufacturer documentation records. No new complete physical pinout approvals in this intake.
 
 [Search the interactive guide](https://valleytech-black-wire-guide.pages.dev/?tab=makers) · [Expansion roadmap](docs/MAKER_ROADMAP.md) · [Coverage backlog](catalog/maker-research-backlog.json)
 
@@ -22,6 +22,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | RYA8000 2.4 GHz audio module | REYAX | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://reyax.com/upload/products_download/download_file/RYA8000_EN.pdf) |
 | Pico-Audio | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-Audio/Pico-Audio-details-inter-old.jpg) |
 | MAX98357A I2S Digital Amplifier Module (DFR0954) | DFRobot | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://dfimg.dfrobot.com/nobody/wiki/647332db075b9fc8e9d56ad6e86107ef_0x0.png.webp) |
+| RAK18001 WisBlock Buzzer Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak18001/datasheet/rak18001-pinouts.png) |
+| RAK18040 WisBlock Audio Analog Microphone to I2S Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak18040/datasheet/rak18040-pinout.png) |
 
 ## Communication
 
@@ -181,6 +183,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | RAK13005 WisBlock LIN Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak13005/datasheet/rak13005_pinout.svg) |
 | RAK13006 WisBlock CAN Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13006/datasheet/rak13006_pinout.png?fm=webp) |
 | RAK13010 WisBlock SDI-12 Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13010/datasheet/rak13010-pinout.jpg) |
+| USB2CANFD V2 | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.USB2CANFDV2/ae272fe0c190338f9f7c0316fb6c1189215545a5/Hardware/WeAct-USB2CANFDV2_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf) |
+| RAK13101 WisBlock GSM/GPRS Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13101/datasheet/pin_definition.svg) |
+| RAK13300 WisBlock LPWAN Wireless Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak13300/datasheet/rak13300_pinouts.svg) |
 
 ## Compute modules
 
@@ -513,6 +518,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | RAK16001 WisBlock ADC Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak16001/datasheet/rak16001_pinout.svg) |
 | RAK5801 WisBlock 4-20mA Interface Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5801/datasheet/rak5801_pinout.png?fm=webp) |
 | RAK5811 WisBlock 0-5V Interface Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://res.rakwireless.com/ext/images.docs.rakwireless.com/wisblock/rak5811/datasheet/rak5811-pinout.png?fm=webp) |
+| Quad UART USB Bridge CH9114F | WeAct Studio | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://raw.githubusercontent.com/WeActStudio/WeActStudio.QuadUARTUSBBridge_CH9114F/e271071bb71ab72bd865de9778615941c477205f/Images/1.png) |
+| RAK12028 WisBlock T-Beam-Fork Connector Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12028/datasheet/rak12028_pinout.svg) |
 
 ## Other modules
 
@@ -791,6 +798,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | DRV8876 (QFN) Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb) |
 | TB67H453FNG Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322) |
 | TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e) |
+| RAK17000 WisBlock Motor Control Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak17000/datasheet/rak17000-pinout.svg) |
 
 ## Power & charging
 
@@ -838,6 +846,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Pico-UPS-B | Waveshare | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/img/devkit/accBoard/Pico-UPS-B/Pico-UPS-B-details-inter.jpg) |
 | TPS2113A Power Multiplexer Carrier with USB Micro-B Connector | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5496.1200.png?b845cb9ec814e1a3644c3eddff04ec5f) |
 | FPF1320 Power Multiplexer Carrier with USB Micro-B Connector | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5107.1200.png?bdd6ee245242a08b8e61e1dfb1e5fd34) |
+| RAK19002 WisBlock Boost Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak19002/datasheet/rak19002_pinout.svg) |
+| RAK19006 WisBlock Wireless Charge Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak19006/datasheet/rak19006-pinout.svg) |
 
 ## RFID & NFC
 
@@ -1089,3 +1099,11 @@ Search by product/controller code first; filter by interface, function, technolo
 | Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) |
 | VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J6786.1200.jpg?b64023d6f8b4b16894f49e99debbf8c9) |
 | VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max | Pololu | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://a.pololu-files.com/picture/0J7226.1200.jpg?3489fa335a7cb10a1b78c158c1543192) |
+| RAK12027 WisBlock Earthquake Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12027/datasheet/rak12027-pinout.png) |
+| RAK12029 WisBlock Inductive Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12029/datasheet/rak12029_pinouts.svg) |
+| RAK12031 WisBlock T-Beam-Fork Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12031/datasheet/rak12031-pinouts.svg) |
+| RAK12033 WisBlock 6-Axis Accelerometer Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12033/datasheet/rak12033-pinout.svg) |
+| RAK12034 WisBlock 9-Axis Accelerometer Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12034/datasheet/rak12034-pinout.svg) |
+| RAK12037 WisBlock CO2 Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12037/datasheet/rak12037-pinout.jpg) |
+| RAK12047 WisBlock VOC Sensor Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12047/datasheet/rak12047-pinout.svg) |
+| RAK12052 WisBlock Thermal IR Array Module | RAKwireless | manufacturer-model / Manufacturer documentation recorded | [Documentation](https://images.docs.rakwireless.com/wisblock/rak12052/datasheet/rak12052_pinout.png) |

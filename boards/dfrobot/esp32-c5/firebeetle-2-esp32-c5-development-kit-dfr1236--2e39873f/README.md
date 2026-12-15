@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr1236/) · online
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/20184/DFR1236_firebeetle-2-esp32-c5-kit_schematics_V1.0.pdf) · [saved document](../../../../library/media/f0098cf558e2c2bfae532f342af06e1a547332e00caaa749768eb975041645f1.pdf)
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring. The manufacturer reuses the base C5 header map. It does not document every connector on an expansion kit or establish identical antenna hardware.
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [RP2040-Tiny Adapter V1.1 Schematic — schematic](https://files.waveshare.com/upload/3/35/RP2040-Tiny-Adapter_V1.1-SCH.pdf) · [saved document](../../../../library/media/72f6872c757fa3d6f4d1e6fe1683b966ab1078bea3521eeb7dd242d9b8f02536.pdf)
 - **schematic / board**: [RP2040-Tiny Schematic — schematic](https://files.waveshare.com/upload/7/7a/RP2040-Tiny_Schematic.pdf) · [saved document](../../../../library/media/00c562cfefcb797b061a5c2323573c5ba838671a01aaac410637600196f75abc.pdf)
 - **schematic / board**: [V1.1 Schematic — schematic](https://files.waveshare.com/upload/7/7f/RP2040-Tiny_V1.1_SCH.pdf) · [saved document](../../../../library/media/09636cbcb719a6bad7f72997882d8558494cac4a6cce000b648478cd6aeb15b2.pdf)
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

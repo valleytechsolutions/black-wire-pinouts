@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/M5StampS3%20PIN2.54)
 
 - **hardware-guide / board**: [Stamp-S3 PIN2.54 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Stamp-S3_PIN2.54.pdf) · [saved document](../../../../library/media/2a29364fd664f8d245dfaedb0e3350d94aecd2fb0fa7bed3494de96f0c367328.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

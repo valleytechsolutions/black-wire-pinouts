@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://docs.waveshare.com/ESP32-S3-LR1121-OLED-1.54) · online
 - **schematic / board**: [ESP32-S3-LR1121-OLED-1.54 schematic](https://raw.githubusercontent.com/waveshareteam/esp32-s3-lr1121-oled-1.54/de469df0b7157b0b02bd9048d8e80b7abc07f5dc/hardware/schematics/esp32-s3-lr1121-oled-1_54_schematics.pdf) · [saved document](../../../../library/media/6d351a8893c71686602c1b53ddbcee1ea32d2ea7760d35855ae09bf03664eb19.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

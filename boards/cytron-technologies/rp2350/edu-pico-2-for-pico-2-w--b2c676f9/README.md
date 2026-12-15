@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ee62f63d47592659071fa92e155b44a03336c3fb26457
 
 - **datasheet / board**: [Cytron carrier board datasheet](https://docs.google.com/document/d/1MpiwBaHugE8Au8W1_zWklM0rggzUp_p5pUbw7hFCxv0/edit) · online
 - **datasheet / board**: [EDU PICO V2 carrier layout and connector tables](https://docs.google.com/document/d/1MpiwBaHugE8Au8W1_zWklM0rggzUp_p5pUbw7hFCxv0/export?format=pdf) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 The carrier illustration on PDF page 5 locates the GPIO breakout, Grove, servo and motor connectors. The following tables identify their signals. The host Pico drawing later in the document covers the plug-in board.
 

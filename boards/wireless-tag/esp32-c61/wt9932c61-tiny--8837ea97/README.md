@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.wireless-tag.com/docs/en/WT9932C61-TINY/board_features.html)
 
+- **datasheet / component**: [ESP32-C61 silicon datasheet](https://documentation.espressif.com/esp32-c61_datasheet_en.pdf) · online
 
 Antenna up and USB-C down, front view. Both 15-position edge headers are labeled. The left row starts IO1/IO2/IO3 and includes IO23/IO22. The right row includes IO25–IO28. J2 position 11 is TXD from the CH343 bridge (ESP RXD0), and position 12 is RXD from the bridge (ESP TXD0). The wiki table reverses the bridge-direction descriptions. The manufacturer schematic traces J2-11 to U2 TXD and J2-12 to U2 RXD. Use the January 2026 schematic in the revised user guide for the V1.1 diagram. The archived October 2025 V1.0 schematic shows a different GPIO map.
 

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `16dd9839b9986a051c5d4de2ce28e93fae10aa17a3a29
 
 - **hardware-guide / board**: [PICO-Cam-A hardware guide](https://www.waveshare.com/wiki/PICO-Cam-A) · online
 - **schematic / board**: [PICO-Cam-A schematic](https://files.waveshare.com/wiki/PICO-Cam-A/PICO-Cam-A.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 USB-C at the top and camera below. The two nine-contact rows identify GPIO and analog inputs on the HM01B0 camera board.
 

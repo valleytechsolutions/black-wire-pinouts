@@ -12,8 +12,11 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-dongle-series/t-dongle-c5/)
+[Manufacturer model documentation](https://wiki.lilygo.cc/products/t-dongle-series/t-dongle-c5/)
 
+- **hardware-guide / board**: [T-Dongle-C5 specifications and pin map](https://wiki.lilygo.cc/products/t-dongle-series/t-dongle-c5/) · online
+- **schematic / board**: [T-Dongle-C5 V1.1 schematic](https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Dongle-C5/0fe7367959509af38b45bd1b81471018932df625/hardware/T-Dongle-C5%20V1.1.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

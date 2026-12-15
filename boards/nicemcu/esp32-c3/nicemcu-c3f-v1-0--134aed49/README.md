@@ -23,6 +23,7 @@ Geekstory-marked drawing in the flyfuntech2022 seller gallery for the SPARKLEIOT
 SHA-256 of manufacturer original: `e75d4eae50d83b7cd53027e4065731be458eb3ccbd250e58fec05ba87323712b`
 
 - **hardware-guide / board**: [SPARKLEIOT NiceMCU-C3F product information](https://sparkleiot.com/en/products/nicemcu-c3f) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Antenna at the top and Micro-USB at the bottom. The drawing maps both 15-contact rows, marks the flash-connected contacts, distinguishes D0+ from D0, and labels USB D− and D+. The rear PCB photograph in the same gallery identifies NiceMCU-C3F_V1.0.
 

@@ -28,6 +28,11 @@ SHA-256 of manufacturer original: `0602709ae88dfa7048a0bdf2b3584b67a20bd5a906015
 
 - **source / board**: [Manufacturer background and documentation](https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C/Firmware-Flashing/) · online
 - **source / board**: [Manufacturer background and documentation](https://github.com/waveshareteam/ESP32-S31-Touch-LCD-4.3C) · online
+- **hardware-guide / board**: [ESP32-S31-Touch-LCD-4.3C hardware guide](https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C) · online
+- **hardware-guide / board**: [ESP32-S31-Touch-LCD-4.3C technical resources](https://docs.waveshare.com/ESP32-S31-Touch-LCD-4.3C/Resources-And-Documents) · online
+- **schematic / board**: [ESP32-S31-Touch-LCD-4.3C schematic](https://raw.githubusercontent.com/waveshareteam/ESP32-S31-Touch-LCD-4.3C/main/hardware/schematic/ESP32-S31-Touch-LCD-4.3C-Schematics.pdf) · online
+- **datasheet / component**: [Espressif ESP32-S31-WROOM-3 / 3U module datasheet](https://documentation.espressif.com/esp32-s31-wroom-3_wroom-3u_datasheet_en.pdf) · online
+- **datasheet / component**: [Espressif ESP32-S31 chip datasheet](https://documentation.espressif.com/esp32-s31_datasheet_en.pdf) · online
 
 The rear-view board drawing maps the 16-position H4 terminal to power, I2C, CAN, RS485 and GPIO48 through GPIO53. The manufacturer also lists H4 and J3 pin numbers. GPIO48 through GPIO53 use native 3.3 V logic. The S3 version has different connections. Exact hardware launch date unknown. Manufacturer documentation names factory firmware dated 2026-10-30.
 

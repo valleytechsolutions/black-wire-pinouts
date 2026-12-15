@@ -22,6 +22,7 @@ tinyVision.ai documentation. Redistribution and print permissions are unconfirme
 
 SHA-256 of manufacturer original: `01b50a080dafaff5d5795ba66965bc82998ab60f386b4a10f5fc7065e5367b14`
 
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 USB at bottom. The outer and inner rows separate RP2350B and iCE40 connections. Shaded groups show Pmod positions. The 22-contact HSTX connector has its own diagram below.
 

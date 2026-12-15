@@ -12,10 +12,12 @@ Device category: **Controllers & instruments**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nesso-n1/)
 
+- **datasheet / board**: [Nesso N1 · TPX00227 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/TPX00227-datasheet.pdf) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

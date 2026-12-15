@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/uno-rev3/)
 
+- **hardware-guide / board**: [Arduino UNO R3 · A000066 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/A000066-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

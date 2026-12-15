@@ -27,6 +27,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 SHA-256 of manufacturer original: `bec93aab44fed97ecaffd89e7a50e1c337a86000adc1756bc28e708fcb28ab16`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://img03.71360.com/w3/4e1e0o/20240731/95a936349e79e15c4a3e47363dac0d26.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Rear view locates the debug, RS485 and external IO connectors. Individual pin order is in the following interface tables.
 

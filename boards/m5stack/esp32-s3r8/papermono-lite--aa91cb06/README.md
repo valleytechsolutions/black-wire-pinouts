@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [PaperMono-Lite Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1268/PaperMono-Lite_PRJ_V0.6.2_20260522.pdf) · [saved document](../../../../library/media/e27b138e9104d3550531c9a9757ddc3d14941a546acc698ba7df4f40cd37095e.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/PaperMono-Lite) · online
 - **hardware-guide / board**: [PaperMono-Lite — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/PaperMono-Lite.pdf) · [saved document](../../../../library/media/27b041a4cc840ab870d490c6eb48a1d43bc29e9943f72225612c165346789f87.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [DinMeter Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/500/DIN_Meter_v1.0.pdf) · [saved document](../../../../library/media/03ec335396e4f527119f89f697fca9887505dc1b28077871b2fb361ba6e4c070.pdf)
 - **hardware-guide / board**: [DinMeter — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/DinMeter.pdf) · [saved document](../../../../library/media/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

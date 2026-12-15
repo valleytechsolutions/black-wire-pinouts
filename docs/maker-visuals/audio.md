@@ -56,6 +56,26 @@ Waveshare · Manufacturer documentation recorded
 
 Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
+## RAK18001 WisBlock Buzzer Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak18001)
+
+[RAK18001 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak18001/datasheet/rak18001-pinouts.png) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK18040 WisBlock Audio Analog Microphone to I2S Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak18040)
+
+[RAK18040 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak18040/datasheet/rak18040-pinout.png) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
 ## RYA8000 2.4 GHz audio module
 
 REYAX · Manufacturer documentation recorded

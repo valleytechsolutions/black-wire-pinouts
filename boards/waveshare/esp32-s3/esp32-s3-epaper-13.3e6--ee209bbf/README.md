@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-ePaper-13.3E6/Resources-And-Documents)
 
 - **schematic / board**: [ESP32-S3-ePaper-13.3E6 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-ePaper-13.3E6/ESP32-S3-ePaper-Driver-Board.pdf) · [saved document](../../../../library/media/4d5962d9b617bcf90653feb2a974bd66241a5bc27c2ee62951c226a7f9cb4f4d.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

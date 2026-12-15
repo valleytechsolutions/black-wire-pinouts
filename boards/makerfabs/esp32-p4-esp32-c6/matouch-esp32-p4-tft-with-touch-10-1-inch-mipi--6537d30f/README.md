@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ec876b41d28e6f8b2d8030afd53e265724208ede35bf0
 
 - **hardware-guide / board**: [MaTouch ESP32-P4 TFT with Touch 10.1-inch MIPI hardware guide](https://wiki.makerfabs.com/MaTouch%20ESP32_P4%20TFT%20with%20Touch%2010.1%20MIPI.html) · online
 - **design-files / board**: [Makerfabs model repository](https://github.com/Makerfabs/Matouch_ESP32-P4_TFT_with_Touch_10_1) · online
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 The rear view has the Ethernet port below the main board and two blocks of GPIO labels on the right. IO45 and IO27 start the upper block. The lower block begins with 3V3 and IO7. Match the colored outlines before counting.
 

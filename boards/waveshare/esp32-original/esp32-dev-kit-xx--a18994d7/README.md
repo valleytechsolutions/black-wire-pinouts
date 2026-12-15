@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://www.waveshare.com/esp32-dev-kit-wroxx.htm)
 
 - **schematic / board**: [ESP32-DEV-KIT-XX Schematic Diagram](https://files.waveshare.com/wiki/ESP32-DEV-KIT-XX/ESP32-DEV-KIT-XX.pdf) · [saved document](../../../../library/media/865e9cf4ddc53b39fa5737631ee949951d4eca1c4d6ac2b169556918380e75cc.pdf)
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

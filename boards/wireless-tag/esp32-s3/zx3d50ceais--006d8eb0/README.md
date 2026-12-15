@@ -26,6 +26,7 @@ Wireless-Tag manufacturer artwork. The model documentation provides no verified 
 
 SHA-256 of manufacturer original: `b313e0cfbc1d804155dd307ac4a3c91dc1a5185c6b5bd90122465eac35eed330`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Front view of the board marked ZX3D50CEAIS-V10. Each contact of the right-hand J3 is labeled. Six rows run from G19/G02 at the top to 3V3/5V at the bottom. Page 9 gives the numbered 12-position expansion table.
 

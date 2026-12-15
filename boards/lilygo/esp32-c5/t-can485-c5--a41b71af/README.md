@@ -28,6 +28,7 @@ SHA-256 of manufacturer original: `786be108c1fd22628b21c03576ffd7a9b5ab71458f445
 
 - **source / board**: [Manufacturer background and documentation](https://lilygo.cc/products/t-can485-c5.json) · online
 - **source / board**: [Manufacturer background and documentation](https://github.com/Xinyuan-LilyGO/T-CAN485-C5) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 The board-oriented diagram labels the digital and analog inputs, CAN, RS485, Qwiic and onboard peripherals. Confirm terminal polarity against the board silkscreen. Manufacturer store listing published 2026-11-17 (store publication date).
 

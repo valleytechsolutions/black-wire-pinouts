@@ -36,6 +36,7 @@ SHA-256 of manufacturer original: `8422c36ebdd9789db64901177c2e26378997f64bef17c
 
 - **source / board**: [Manufacturer background and documentation](https://blog.flipper.net/flipper-one-we-need-your-help/) · online
 - **source / board**: [Manufacturer background and documentation](https://github.com/flipperdevices/flipperone-docs/blob/5c84c1b10cdda67c16d3674e4055aec8a181a9a6/docs/general/Tech-Specs.md) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 The external GPIO header and the debug connector have separate layouts. These drawings describe the development hardware. Flipper publicly introduced the project on May 21, 2026. Hardware specifications are still under development.
 

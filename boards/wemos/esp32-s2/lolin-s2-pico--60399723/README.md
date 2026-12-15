@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `034ee760533755693a6404fb2753e00f05dc7f00554ac
 
 - **hardware-guide / board**: [WEMOS specifications and pin diagram](https://www.wemos.cc/en/latest/s2/s2_pico.html) · online
 - **schematic / board**: [WEMOS V1.0.0 board schematic](https://www.wemos.cc/en/latest/_static/files/sch_s2_pico_v1.0.0.pdf) · online
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 USB-C at the bottom. The diagram identifies the GPIO, ADC, DAC and SPI contacts, the side I²C socket, reset and OLED reset.
 

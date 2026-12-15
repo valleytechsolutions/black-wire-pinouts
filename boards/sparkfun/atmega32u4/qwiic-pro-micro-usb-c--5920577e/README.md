@@ -12,10 +12,11 @@ Architecture: **AVR**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/15795)
 
+- **datasheet / board**: [Qwiic Pro Micro USB-C · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/1/1/1/4/QwiicProMicroUSB-C.pdf) · [saved document](../../../../library/media/2cb6d45ba0a40f2bb07ee333c5445079f0b52432c8616dfb16fb645d09afcf91.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

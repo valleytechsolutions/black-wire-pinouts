@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer documentation](https://github.com/01Space/RP2040-0.42LCD)
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://github.com/01Space/RP2040-0.42LCD) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Older hardware newly added to this collection, not a claimed October 2026 launch. Original source labels are preserved. Match the pictured PCB before wiring.
 

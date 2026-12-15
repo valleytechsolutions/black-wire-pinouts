@@ -10,10 +10,11 @@ Coverage: Physical pinout source collected; scope and revision require confirmat
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/19957)
 
+- **datasheet / board**: [AzureWave Thing Plus AW-CU488 · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/5/f/8/4/3/SparkFun_AzureWave_Thing_Plus-AW-CU488_v10b1.pdf) · [saved document](../../../../library/media/ad0f6db7dc7204c03f388fbcb448903d5d50fddeeddce65faf6f1514e46658bd.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

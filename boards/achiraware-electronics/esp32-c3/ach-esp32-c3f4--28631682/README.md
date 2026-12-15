@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Maker documentation](https://github.com/AchirawareElectronics/ACH-ESP32-C3F4/blob/896f0b14adc55f37948202223b40cde451b830b4/README.md)
 
 - **source / board**: [Tindie seller listing](https://www.tindie.com/products/achiraware/ach-esp32-c3f4-esp32-c3-risc-v-mini-dev-board-4m/) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Front view, USB-C at bottom. Two rows of 9 castellated pads, numbered GPIO and power/ground callouts. A separate four-position AchiWire I2C legend identifies connector order.
 

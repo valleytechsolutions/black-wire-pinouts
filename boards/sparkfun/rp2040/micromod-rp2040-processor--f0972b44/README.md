@@ -12,10 +12,12 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/17720)
 
+- **datasheet / board**: [MicroMod RP2040 Processor · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/1/6/f/a/2/MicroMod_General_Pinout_v10_Graphical_Datasheet.pdf) · [saved document](../../../../library/media/a7d13c39a34fea8e3d9f78d9bf8d4f744b06b19359431b3c131294f04e372980.pdf)
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

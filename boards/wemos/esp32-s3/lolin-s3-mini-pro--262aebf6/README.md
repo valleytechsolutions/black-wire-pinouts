@@ -32,6 +32,7 @@ SHA-256 of manufacturer original: `258b0f3f94f4343d5a067bfec743c50c6529fac2ed804
 
 - **hardware-guide / board**: [WEMOS specifications and pin diagram](https://www.wemos.cc/en/latest/s3/s3_mini_pro.html) · online
 - **schematic / board**: [WEMOS V1.0.0 board schematic](https://www.wemos.cc/en/latest/_static/files/sch_s3_mini_pro_v1.0.0.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Display side, three buttons at the bottom. This map labels both header rows, SPI, I²C, UART, RGB control and power contacts. Component side, USB-C at the bottom. This reverse view labels both headers, the IMU, IR output and the four-contact I²C socket.
 

@@ -10,10 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.rakwireless.com/product-categories/wisduo/rak11300-module/datasheet/)
 
+- **datasheet / board**: [RAK11300 WisDuo LPWAN Module Datasheet](https://docs.rakwireless.com/product-categories/wisduo/rak11300-module/datasheet/) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

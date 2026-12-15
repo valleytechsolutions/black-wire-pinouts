@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-C6-LCD-2.73 Schematic Diagram](https://github.com/waveshareteam/ESP32-C6-LCD-2.73/raw/main/hardware/ESP32-C6-LCD-2.73.pdf) · [saved document](../../../../library/media/7e8d2864323e59802c7f860d5b22cea6ddbbe590db8d3d5240fd7ff80c2a133a.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-C6-LCD-2.73/Resources-And-Documents) · online
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -4,13 +4,13 @@
 
 ESP32-S3 · Revision Not identified
 
-Transcribed 2026-10-03 · Review **double-entry**
+Transcribed 2026-12-15 · Review **reviewed**
 
 Use these labels to search the connector views below. **Order** follows the transcript. Confirm physical numbering, orientation and revision against the drawing before wiring.
 
 ## Left header
 
-[Open source drawing](../../library/media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/ESP_Pinout_Alvik.png)
+[Open source drawing](../../library/media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/nano/boards/nano-esp32/downloads/ABX00083-full-pinout.pdf)
 
 | Order | Signal | Other labels and functions |
 | ---: | --- | --- |
@@ -21,9 +21,9 @@ Use these labels to search the connector views below. **Order** follows the tran
 | 5 | GPIO2 | \~D18 · A1 · ADC1\_CH1 |
 | 6 | GPIO3 | \~D19 · A2 · ADC1\_CH2 |
 | 7 | GPIO4 | \~D20 · A3 · ADC1\_CH3 |
-| 8 | Busy |  |
-| 9 | Busy |  |
-| 10 | Busy |  |
+| 8 | GPIO11 | \~D21 · A4 · ADC2\_CH0 · SDA |
+| 9 | GPIO12 | \~D22 · A5 · ADC2\_CH1 · SCL |
+| 10 | GPIO13 | \~D23 · A6 · ADC2\_CH2 |
 | 11 | GPIO14 | \~D24 · A7 · ADC2\_CH3 |
 | 12 | VUSB |  |
 | 13 | GPIO0 | B1 |
@@ -32,25 +32,25 @@ Use these labels to search the connector views below. **Order** follows the tran
 
 ## Right header
 
-[Open source drawing](../../library/media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/ESP_Pinout_Alvik.png)
+[Open source drawing](../../library/media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/nano/boards/nano-esp32/downloads/ABX00083-full-pinout.pdf)
 
 | Order | Signal | Other labels and functions |
 | ---: | --- | --- |
-| 1 | GPIO47 | \~D12 |
-| 2 | GPIO38 | \~D11 |
+| 1 | GPIO47 | \~D12 · CIPO |
+| 2 | GPIO38 | \~D11 · COPI |
 | 3 | GPIO21 | \~D10 |
 | 4 | GPIO18 | \~D9 |
 | 5 | GPIO17 | \~D8 |
 | 6 | GPIO10 | \~D7 |
 | 7 | GPIO9 | \~D6 |
 | 8 | GPIO8 | \~D5 |
-| 9 | Busy |  |
-| 10 | Busy |  |
-| 11 | Busy |  |
+| 9 | GPIO7 | \~D4 |
+| 10 | GPIO6 | \~D3 |
+| 11 | GPIO5 | \~D2 |
 | 12 | GND |  |
 | 13 | RESET |  |
-| 14 | Busy |  |
-| 15 | Busy |  |
+| 14 | GPIO44 | \~D0/RX0 · RX0 |
+| 15 | GPIO43 | \~D1/TX0 · TX0 |
 
 ## USB test pads (bottom view)
 
@@ -83,7 +83,55 @@ Use these labels to search the connector views below. **Order** follows the tran
 
 This view can repeat a connector or show another revision. Check its source separately.
 
-### Left header
+### Left header (Alvik)
+
+[Open source drawing](../../library/media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/ESP_Pinout_Alvik.png)
+
+| Order | Signal | Other labels and functions |
+| ---: | --- | --- |
+| 1 | GPIO48 | \~D13 · SCK |
+| 2 | 3V3 |  |
+| 3 | GPIO46 | B0 |
+| 4 | GPIO1 | \~D17 · A0 · ADC1\_CH0 |
+| 5 | GPIO2 | \~D18 · A1 · ADC1\_CH1 |
+| 6 | GPIO3 | \~D19 · A2 · ADC1\_CH2 |
+| 7 | GPIO4 | \~D20 · A3 · ADC1\_CH3 |
+| 8 | Busy |  |
+| 9 | Busy |  |
+| 10 | Busy |  |
+| 11 | GPIO14 | \~D24 · A7 · ADC2\_CH3 |
+| 12 | VUSB |  |
+| 13 | GPIO0 | B1 |
+| 14 | GND |  |
+| 15 | VIN |  |
+
+### Right header (Alvik)
+
+[Open source drawing](../../library/media/95cf4115bf8a1b8d2c55f4ed67a7b31538460b3d1407cda9422d539c9ed0c5df.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/ESP_Pinout_Alvik.png)
+
+| Order | Signal | Other labels and functions |
+| ---: | --- | --- |
+| 1 | GPIO47 | \~D12 |
+| 2 | GPIO38 | \~D11 |
+| 3 | GPIO21 | \~D10 |
+| 4 | GPIO18 | \~D9 |
+| 5 | GPIO17 | \~D8 |
+| 6 | GPIO10 | \~D7 |
+| 7 | GPIO9 | \~D6 |
+| 8 | GPIO8 | \~D5 |
+| 9 | Busy |  |
+| 10 | Busy |  |
+| 11 | Busy |  |
+| 12 | GND |  |
+| 13 | RESET |  |
+| 14 | Busy |  |
+| 15 | Busy |  |
+
+## Alternate view 2
+
+This view can repeat a connector or show another revision. Check its source separately.
+
+### Left header (Alvik)
 
 [Open source drawing](../../library/media/aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/esp-pinout.png)
 
@@ -105,7 +153,7 @@ This view can repeat a connector or show another revision. Check its source sepa
 | 14 | Unlabeled |  |
 | 15 | VIN |  |
 
-### Right header
+### Right header (Alvik)
 
 [Open source drawing](../../library/media/aa6bacf9290e5bf6056975f016f1e1206c13b72040eac4351b9d3276c5a11de0.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/edu/solution-and-kits/alvik/tutorials/user-manual/assets/esp-pinout.png)
 
@@ -127,7 +175,7 @@ This view can repeat a connector or show another revision. Check its source sepa
 | 14 | D0 | RX0 · 44 |
 | 15 | D1 | TX1 · 43 |
 
-## Alternate view 2
+## Alternate view 3
 
 This view can repeat a connector or show another revision. Check its source separately.
 
@@ -175,7 +223,7 @@ This view can repeat a connector or show another revision. Check its source sepa
 | 14 | GPIO44 | \~D0/RX0 · RX0 |
 | 15 | GPIO43 | \~D1/TX0 · TX0 |
 
-## Alternate view 3
+## Alternate view 4
 
 This view can repeat a connector or show another revision. Check its source separately.
 
@@ -222,54 +270,6 @@ This view can repeat a connector or show another revision. Check its source sepa
 | 13 | RST |  |
 | 14 | D0 | RX0 · 44 |
 | 15 | D1 | TX1 · 43 |
-
-## Alternate view 4
-
-This view can repeat a connector or show another revision. Check its source separately.
-
-### Left header
-
-[Open source drawing](../../library/media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/nano/boards/nano-esp32/downloads/ABX00083-full-pinout.pdf)
-
-| Order | Signal | Other labels and functions |
-| ---: | --- | --- |
-| 1 | GPIO48 | \~D13 · SCK |
-| 2 | 3V3 |  |
-| 3 | GPIO46 | B0 |
-| 4 | GPIO1 | \~D17 · A0 · ADC1\_CH0 |
-| 5 | GPIO2 | \~D18 · A1 · ADC1\_CH1 |
-| 6 | GPIO3 | \~D19 · A2 · ADC1\_CH2 |
-| 7 | GPIO4 | \~D20 · A3 · ADC1\_CH3 |
-| 8 | GPIO11 | \~D21 · A4 · ADC2\_CH0 · SDA |
-| 9 | GPIO12 | \~D22 · A5 · ADC2\_CH1 · SCL |
-| 10 | GPIO13 | \~D23 · A6 · ADC2\_CH2 |
-| 11 | GPIO14 | \~D24 · A7 · ADC2\_CH3 |
-| 12 | VUSB |  |
-| 13 | GPIO0 | B1 |
-| 14 | GND |  |
-| 15 | VIN |  |
-
-### Right header
-
-[Open source drawing](../../library/media/2ddd48af081b6528d7bb0954435d0c2635a6f8cf5813023a13f7a9191d0bfc9e.png) · [Original source](https://raw.githubusercontent.com/arduino/docs-content/dab66ecbd6ad52cd742da6c19c5b6330a7f2caae/content/hardware/nano/boards/nano-esp32/downloads/ABX00083-full-pinout.pdf)
-
-| Order | Signal | Other labels and functions |
-| ---: | --- | --- |
-| 1 | GPIO47 | \~D12 · CIPO |
-| 2 | GPIO38 | \~D11 · COPI |
-| 3 | GPIO21 | \~D10 |
-| 4 | GPIO18 | \~D9 |
-| 5 | GPIO17 | \~D8 |
-| 6 | GPIO10 | \~D7 |
-| 7 | GPIO9 | \~D6 |
-| 8 | GPIO8 | \~D5 |
-| 9 | GPIO7 | \~D4 |
-| 10 | GPIO6 | \~D3 |
-| 11 | GPIO5 | \~D2 |
-| 12 | GND |  |
-| 13 | RESET |  |
-| 14 | GPIO44 | \~D0/RX0 · RX0 |
-| 15 | GPIO43 | \~D1/TX0 · TX0 |
 
 ## Alternate view 5
 

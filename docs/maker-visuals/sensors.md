@@ -2032,6 +2032,86 @@ RAKwireless · Manufacturer documentation recorded
 
 RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
 
+## RAK12027 WisBlock Earthquake Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12027)
+
+[RAK12027 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12027/datasheet/rak12027-pinout.png) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12029 WisBlock Inductive Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12029)
+
+[RAK12029 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12029/datasheet/rak12029_pinouts.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12031 WisBlock T-Beam-Fork Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12031)
+
+[RAK12031 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12031/datasheet/rak12031-pinouts.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12033 WisBlock 6-Axis Accelerometer Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12033)
+
+[RAK12033 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12033/datasheet/rak12033-pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12034 WisBlock 9-Axis Accelerometer Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12034)
+
+[RAK12034 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12034/datasheet/rak12034-pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12037 WisBlock CO2 Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12037)
+
+[RAK12037 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12037/datasheet/rak12037-pinout.jpg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12047 WisBlock VOC Sensor Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12047)
+
+[RAK12047 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12047/datasheet/rak12047-pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
+## RAK12052 WisBlock Thermal IR Array Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12052)
+
+[RAK12052 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12052/datasheet/rak12052_pinout.png) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
 ## RAK12500 WisBlock GNSS Location Module
 
 RAKwireless · Manufacturer documentation recorded

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ecbb55d0704bbbba5564cfb04aca5213613b18a6a6c7c
 
 - **hardware-guide / board**: [Banana Pi hardware specifications and pin definitions](https://docs.banana-pi.org/en/BPI-PicoW-S3/BananaPi_BPI-PicoW-S3) · online
 - **schematic / board**: [Manufacturer board schematic](https://raw.githubusercontent.com/BPI-STEAM/BPI-PicoW-Doc/main/sch/BPI-PicoW-V0.4.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 USB-C is at the top. Both 20-position rows distinguish Pico-style GP labels from ESP32-S3 GPIO numbers, including analog, touch and power contacts. Check the V0.4 drawing for this Espressif design.
 

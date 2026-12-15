@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/15423)
 
+- **datasheet / board**: [Qwiic Micro SAMD21 · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/9/1/7/Qwiic_Micro_Graphical_Datasheet_V1a.pdf) · [saved document](../../../../library/media/3484ff69a779f2899522b7654d26732b8d0a2739c9dd5446a8d334a96e55816f.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

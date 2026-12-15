@@ -16,6 +16,7 @@ Board datasheet: **recorded**. Visual reference: **still needed**.
 
 - **schematic / board**: [Schematic diagram](https://resource.heltec.cn/download/Wireless_Paper/Wireless_Paper_V0.4_Schematic_Diagram.pdf) · [saved document](../../../../library/media/282d9ed38a76e2f1b27711e003f744492a307a178319a7e957110fd0aee2e730.pdf)
 - **datasheet / board**: [Wireless Paper datasheet](https://resource.heltec.cn/download/Wireless_Paper/Wireless-Paper.pdf) · [saved document](../../../../library/media/1de3f7a5343d17b62dbcbce715109e545347abf0c11ac433fd00dcc7f4b8c6dd.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. Use this exact model and revision. HT-N5262M, T114, T096 and enclosed Mesh Node T1 are separate products. Datasheet tables and schematics are supporting references, not interchangeable physical pinouts.
 

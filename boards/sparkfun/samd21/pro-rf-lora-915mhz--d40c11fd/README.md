@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/15836)
 
+- **datasheet / board**: [Pro RF LoRa 915MHz · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/8/1/0/SamProRFv11.pdf) · [saved document](../../../../library/media/19a60ccff76ec936e4199a88d91f8fc2ae24a00957988a957bd2600c6ffd0ee1.pdf)
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

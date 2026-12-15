@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `cce9056d87ece642831f9388baa29b08e5cbd65033aeb
 
 - **hardware-guide / board**: [MaTouch 1.9-inch TFT Breakout hardware guide](https://wiki.makerfabs.com/MaTouch_1.9_inch_TFT_Breakout.html) · online
 - **design-files / board**: [Makerfabs model repository](https://github.com/Makerfabs/MaTouch-1.9inch-TFT-Breakout/) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 With the display facing you and USB-C down, UART0 and the touch controller signals are on the left. The right row includes IO1 through IO3, IO10 through IO13 and VBAT. Use the breakout version with two rows of twelve contacts.
 

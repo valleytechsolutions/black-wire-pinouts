@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://docs.lattepanda.com/content/sigma2_edition/specification/) · online
 - **hardware-guide / board**: [Internal connector orientation and signal definitions](https://docs.lattepanda.com/content/sigma2_edition/io_playability_internal/) · online
 - **hardware-guide / board**: [PCH GPIO electrical behavior](https://docs.lattepanda.com/content/sigma2_edition/processor_gpio/) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Ten original connector/switch diagrams. They are connector references, not a complete board overview. GPIO logic is 3.3V; PCH pins use pull-ups/level shifting. Power headers and fan rails are not GPIO. A dedicated board PDF datasheet was not found.
 

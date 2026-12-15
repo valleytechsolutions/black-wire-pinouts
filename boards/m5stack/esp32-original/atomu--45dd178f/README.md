@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/ATOM%20U)
 
 - **hardware-guide / board**: [AtomU — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/AtomU.pdf) · [saved document](../../../../library/media/374728fd1b3c02bf3df94d91e63425056877f7a6fb8e1cf09ab55ae9b4b95dba.pdf)
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

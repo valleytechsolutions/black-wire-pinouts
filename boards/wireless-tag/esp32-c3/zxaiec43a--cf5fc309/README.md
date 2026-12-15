@@ -22,6 +22,7 @@ Wireless-Tag manufacturer artwork. The model documentation provides no verified 
 
 SHA-256 of manufacturer original: `76f66739d0e7d19767a7ef194ad4af841f89b7e21dbb5bbbd2b43ed923305695`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 The exact-board view identifies J1 speaker, J2 microphone, J3 debug, J4 USB and J7 key/LED connections. Pin-number lists begin on page 8. The component drawing omits pin 1 and individual pad callouts.
 

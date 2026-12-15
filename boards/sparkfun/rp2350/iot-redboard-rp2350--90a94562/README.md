@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.sparkfun.com/SparkFun_IoT_RedBoard-RP2350/) · online
 - **schematic / board**: [IoT RedBoard RP2350 schematic](https://raw.githubusercontent.com/sparkfun/SparkFun_IoT_RedBoard-RP2350/46926c417395f6b195cc8077b2b0012884b60475/docs/assets/board_files/SparkFun_IoT_RedBoard-RP2350.pdf) · [saved document](../../../../library/media/6026adf49cab56f38c03189591777accc9ab8804d6ffa49eacf811064aac5014.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Manufacturer board schematic and specifications recorded. A physical pinout diagram has not yet been verified; supporting documentation must not be mistaken for a complete connector map.
 

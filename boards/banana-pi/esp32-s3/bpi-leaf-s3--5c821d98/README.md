@@ -23,6 +23,7 @@ Publisher retains its artwork. The public guide links to the original reference;
 SHA-256 of manufacturer original: `878000c965e1ec42985e2e5a78302bd6ca01e0302e4b4ed6e311ec58dbf86a8b`
 
 - **hardware-guide / board**: [Banana Pi hardware specifications and pin definitions](https://docs.banana-pi.org/en/BPI-Leaf-S3/BananaPi_BPI-Leaf-S3) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Component side, antenna at the top and USB-C at the bottom. The two pin rows are annotated with alternate UART, SPI, analog and touch functions. The illustration is for the Leaf layout.
 

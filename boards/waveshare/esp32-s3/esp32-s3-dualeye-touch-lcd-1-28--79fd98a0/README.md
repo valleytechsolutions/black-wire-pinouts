@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [ESP32-S3-DualEye-Touch-LCD-1.28 Schematic diagram](https://files.waveshare.com/wiki/ESP32-S3-DualEye-Touch-LCD-1.28/ESP32-S3-DualEye-Touch-LCD-1.28.pdf) · [saved document](../../../../library/media/80c204c02e174b921bb9a5926fb6e8ff893f9cd05c5ee03ebf6b07ff76467ab6.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.waveshare.com/wiki/ESP32-S3-DualEye-Touch-LCD-1.28) · online
 - **schematic / board**: [ESP32-S3-DualEye-Touch-LCD-1.28 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-DualEye-Touch-LCD-1.28/ESP32-S3-DualEye-LCD-1.28-Schematic.pdf) · [saved document](../../../../library/media/a5bbdc79c2ce9faea029a55b23b06940a4d9f61c5768bdc37c4433ef95e64912.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

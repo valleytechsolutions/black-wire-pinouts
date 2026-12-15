@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / recorded-source**: [Schematics](https://docs.arduino.cc/resources/schematics/ABX00162-schematics.pdf) · [saved document](../../../../library/media/59a22a0e966fc8b2a851bcbc36f9ba4f4e9b44eaa53d7f2f32f9fe4990eba3bd.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.arduino.cc/hardware/uno-q/) · online
+- **hardware-guide / board**: [Arduino UNO Q · ABX00162 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

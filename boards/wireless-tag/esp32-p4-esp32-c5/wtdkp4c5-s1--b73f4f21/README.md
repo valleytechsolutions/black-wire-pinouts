@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://wiki.wireless-tag.com/docs/en/WTDKP4C5-S1/board_resources.html) · online
 - **hardware-guide / board**: [2. WTDKP4C5-S1 User Guide](https://res.8ms.xyz/wiki_assets/WTDKP4C5-S1/WTDKP4C5-S1_%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97_V1.1.pdf) · [saved document](../../../../library/media/901e7a14d5fb0f75c5b42e49f325fd4d1ef592d4c03de9ac03a9797a76cf32ca.pdf)
 - **schematic / board**: [3. WTDKP4C5-S1 Schematic](https://res.8ms.xyz/wiki_assets/WTDKP4C5-S1/WTDKP4C5-S1-1V3_SCH_V1.1.pdf) · [saved document](../../../../library/media/3453057d8817e2389128f7ea66e19d61a3beae1a68b068a227d3f6bfa65e4c31.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
 Manufacturer board manual and schematic saved. These are earlier omissions, not claimed October launches. Separate verified physical pinout image remains missing; some manuals are Chinese-language originals.
 

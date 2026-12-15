@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://docs.waveshare.com/ESP32-S3-LR1121-ePaper-2.9) · online
 - **schematic / board**: [ESP32-S3-LR1121-ePaper-2.9 Schematic](https://raw.githubusercontent.com/waveshareteam/ESP32-S3-LR1121-ePaper-2.9/main/hardware/schematics/ESP32-S3-LR1121-ePaper-2.9-XF-Schematics.pdf) · [saved document](../../../../library/media/b72b0235e1cdfca69938748e05f84bdeaec17a41f571de7017410e99dbf68972.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Original physical map covers onboard signals and the 14-pin expansion connector. HF/LF RF variants share the source; match antenna band, PCB revision and battery polarity.
 

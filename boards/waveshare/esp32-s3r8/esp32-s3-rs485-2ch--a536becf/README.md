@@ -34,6 +34,7 @@ Waveshare manufacturer artwork. The product page carries the Waveshare copyright
 
 SHA-256 of manufacturer original: `a15845d15b954ab1b7acfbee776812b16ec144edd46c138ae34fb75a1998bb91`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Board-side two-column 20-pin header map, oriented by the board photo. Shows rails, UART, USB D+/D− and GPIOs. A separate table gives the GPIOs used by each RS485 channel. End views and an upright enclosure map locate the power pair, two RS485 channel pairs marked B−/A+, and the SH1.0 contact legend. The SMA belongs to the external antenna option.
 

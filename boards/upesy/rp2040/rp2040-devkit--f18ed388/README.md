@@ -31,6 +31,7 @@ uPesy original. The guide links to the publisher. Redistribution and print right
 SHA-256 of manufacturer original: `5fe1015fcba94a4d3e10292dad62300a338b9c5f97bb93e7c74e400986cb9f0a`
 
 - **hardware-guide / board**: [uPesy board specifications and pinouts](https://www.upesy.com/blogs/tutorials/upesy-rp2040-devkit-board-documentation-version-latest) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 USB-C at the bottom. The full map identifies GPIO0 through GPIO29, PWM channels, serial functions and SWD across the top. The simplified drawing highlights default bus assignments.
 

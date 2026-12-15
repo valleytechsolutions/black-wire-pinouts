@@ -26,6 +26,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 
 SHA-256 of manufacturer original: `ba03734dfae90cc6bafb096edafa256d5b7d4e383689a8c2c0185a817cc52a64`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Rear debug contacts are individually marked power, TXD, RXD, EN, IO9 and ground. The drawing also locates the expansion and speaker contacts.
 

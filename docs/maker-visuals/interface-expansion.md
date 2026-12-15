@@ -736,6 +736,16 @@ Waveshare · Manufacturer documentation recorded
 
 Waveshare artwork. Link to the original only. Redistribution permission has not been established.
 
+## Quad UART USB Bridge CH9114F
+
+WeAct Studio · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=weact-studio-quad-uart-usb-bridge-ch9114f)
+
+[CH9114F Quad UART · channels and side headers](https://raw.githubusercontent.com/WeActStudio/WeActStudio.QuadUARTUSBBridge_CH9114F/e271071bb71ab72bd865de9778615941c477205f/Images/1.png) · manufacturer-hosted
+
+WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
+
 ## RAK12023 WisBlock Soil Moisture Sensor Connector Module
 
 RAKwireless · Manufacturer documentation recorded
@@ -745,6 +755,16 @@ RAKwireless · Manufacturer documentation recorded
 [RAK12023 40-pin WisConnector](https://images.docs.rakwireless.com/wisblock/rak12023/datasheet/rak12023-pinout.svg) · manufacturer-hosted
 
 RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
+
+## RAK12028 WisBlock T-Beam-Fork Connector Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak12028)
+
+[RAK12028 · 24-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak12028/datasheet/rak12028_pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
 
 ## RAK13009 WisBlock QWIIC Module
 

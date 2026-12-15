@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Model specifications and hardware reference](https://wiki.dfrobot.com/dfr1188/) · online
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/21113/DFR1188_beetle-rp2350_schematics_V1.0.pdf) · [saved document](../../../../library/media/90a31cf6f80b37e017d0bf06c83caec69100c828aef69504a9d7b4157d347bae.pdf)
 - **component-datasheet / component**: [Component datasheet (not a board datasheet)](https://dfimg.dfrobot.com/wiki/21113/DFR1188_beetle-rp2350_datasheet_V1.0.pdf) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
 

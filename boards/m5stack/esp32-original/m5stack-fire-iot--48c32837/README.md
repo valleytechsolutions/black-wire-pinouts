@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [M5Core Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/480/M5-Core-Schematic_20171206.pdf) · [saved document](../../../../library/media/eee2755593110b6e7ce508b02a5af48b64e236b34ad0e150214cb6eee588271b.pdf)
 - **hardware-guide / board**: [Fire v2.6 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Fire_v2.6.pdf) · [saved document](../../../../library/media/4b2d75ade65f90fe3948c52745e9808bd9a398142941714ed9b5410ef1f534ff.pdf)
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

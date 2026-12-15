@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Stamp-AddOn C6 For P4 Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/SCH_C6_Add-on_Stamp-P4_2026_03_16_15_10_59.pdf) · [saved document](../../../../library/media/bcb1e4156259fe2f648c7eabda1870552fdbcb1e46b02461b6e6337d05033ef8.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/stamp/Stamp-AddOn_C6_For_P4) · online
 - **hardware-guide / board**: [Stamp-AddOn C6 For P4 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamp/Stamp-AddOn_C6_For_P4.pdf) · [saved document](../../../../library/media/27eb3d07829209a58deddc5dd496947bf36659e2cc94a857a31f207769e9d152.pdf)
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

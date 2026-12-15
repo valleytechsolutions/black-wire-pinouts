@@ -4,11 +4,9 @@
 
 ESP32-C5 · Revision Source filename: esp32-c5-devkitc-1-pin-layout\_v1.2.png
 
-Transcribed 2026-10-04 · Review **ocr-checked**
+Transcribed 2026-12-15 · Review **reviewed**
 
 Use these labels to search the connector views below. **Order** follows the transcript. Confirm physical numbering, orientation and revision against the drawing before wiring.
-
-> Not machine-confirmed: GPIO26
 
 ## Left header
 
@@ -49,7 +47,7 @@ Use these labels to search the connector views below. **Order** follows the tran
 | 8 | GPIO5 | 5 · MTDO · LP\_GPIO5 · LP\_UART\_TXD · ADC1\_CH4 · FSPIWP |
 | 9 | GPIO4 | 4 · MTCK · LP\_GPIO4 · LP\_UART\_RXD · ADC1\_CH3 · FSPIHD |
 | 10 | GPIO27 | 27 |
-| 11 | GPIO15 | N/15 |
+| 11 | GPIO15 | N/15 · J3 pin 6 unavailable with SPI PSRAM including N8R8 |
 | 12 | GPIO23 | 23 |
 | 13 | GPIO24 | 24 |
 | 14 | GPIO12 | RX0 · U0RXD |

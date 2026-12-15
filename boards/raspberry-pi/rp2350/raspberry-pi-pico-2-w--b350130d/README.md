@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://pip.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w)
 
 - **datasheet / board**: [Pico 2 W official board datasheet (release 3)](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico 2 W. The original datasheet contains mechanical dimensions, schematics and board-level specifications.
 

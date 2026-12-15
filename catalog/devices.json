@@ -5019,6 +5019,51 @@
       ],
       "source": "https://docs.m5stack.com/en/core/Cardputer_v1.1",
       "note": "Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. Includes separate LCD, microSD, microphone, speaker, IR, battery and keyboard assignments."
+    },
+    {
+      "boardId": "espressif-esp-mosaico",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "tags": [],
+      "note": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use shared onboard I2C. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped.",
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/user_guide_v1.0.html",
+      "checked": "2026-12-15"
+    },
+    {
+      "boardId": "espressif-esp-mosaico-v1-2",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-12-15",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/user_guide.html",
+      "note": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use external I2C1. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped."
+    },
+    {
+      "boardId": "viewe-plcm-ues31s043h800v480c-u",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-12-15",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://www.displaywiki.com/products/esp32-s31-4.3inch-800x480-touch-uart-display-hmi/",
+      "note": "Component side facing you, USB ports at the bottom. CN3 is the green six-way terminal at right. Pin 6 is at the top. Only CN3 is mapped. The H1 header image and the published 2 × 10 specification disagree. Confirm the exact PCB before using H1."
+    },
+    {
+      "boardId": "nicemcu-c5-2-8ips-v1-0",
+      "category": "Displays & HMI",
+      "phase": "documented",
+      "checked": "2026-12-15",
+      "tags": [
+        "GPIO",
+        "Displays & HMI"
+      ],
+      "source": "https://github.com/NiceMCU-01/NiceMCU-C5-2.8IPS",
+      "note": "Rear component side, USB-C sockets down. Read the left I/O and upper-right I2C contacts from top to bottom. Only the two labeled sockets are covered. The GPIO15 socket is intentionally excluded. The photographed module is N16R8. The schematic also contains an N4 label. Confirm the fitted module."
     }
   ],
   "watchlist": [

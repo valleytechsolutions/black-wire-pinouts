@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-RLCD-4.2/Resources-And-Documents)
 
 - **schematic / board**: [ESP32-S3-RLCD-4.2 Schematic — schematic](https://files.waveshare.com/wiki/ESP32-S3-RLCD-4.2/ESP32-S3-RLCD-4.2-schematic.pdf) · [saved document](../../../../library/media/63e679d106253ac6ce8c4eaa69610f34f879660f372953f15e259fc2a7dac1aa.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

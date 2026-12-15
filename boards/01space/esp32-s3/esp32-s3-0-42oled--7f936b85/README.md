@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://github.com/01Space/ESP32-S3-0.42OLED) · online
 - **schematic / board**: [ESP32-S3-0.42OLED schematic](https://raw.githubusercontent.com/01Space/ESP32-S3-0.42OLED/bd90e21a2364a209f841e87382db9719bf8139ff/Schematic/ESP32-S3-0.42OLED_Schematic.pdf) · [saved document](../../../../library/media/49948668e08995c36e007f327bf725dffe826251b11aa3a26fc56bfab4ce8283.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Older hardware newly added to this collection, not a claimed October 2026 launch. Original source labels are preserved. Match the pictured PCB before wiring.
 

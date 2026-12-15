@@ -23,6 +23,7 @@ PCB Cupid. CC BY-SA 4.0 is recorded for the separate CAD repository. Permission 
 
 SHA-256 of manufacturer original: `5fa89a8e6b888a6781498f3499145547bd0762788f9cd5e953b46143c001f688`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Front view with USB-C at bottom. Physical contact 1 at top left, 12 at bottom left, 13 at bottom right and 28 at top right. Color-coded power, reset, GPIO and alternate-function callouts point to edge pads.
 

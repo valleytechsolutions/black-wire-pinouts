@@ -23,6 +23,7 @@ DatanoiseTV publishes this image as a GitHub attachment. Permission to redistrib
 
 SHA-256 of manufacturer original: `f585d2bca5ff7f9786f48e8532ca94c51ca04301754a753f96e180d0819bdf2a`
 
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 48-pin RP2040 PicoADK. The maker labels the alternate-function chart v1.1. The vector drawing has no revision marking.
 

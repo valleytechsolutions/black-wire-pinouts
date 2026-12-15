@@ -27,6 +27,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 SHA-256 of manufacturer original: `1cdd9c9d05c73ca9aeb26d916a82f480a664f1dda5cd2e40961e176aee9e2cf9`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://doc.panel-tag.com/_static/espboard/ESP32S3/ZX4D30NE01S-UR-4827.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The six debug pads on the left edge of the rear artwork have individual signal labels. Follow the interface tables for the numbering.
 

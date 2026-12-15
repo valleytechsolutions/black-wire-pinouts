@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/uno-mini-limited-edition/)
 
+- **datasheet / board**: [UNO Mini Limited Edition · ABX00062 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00062-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

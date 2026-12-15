@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Stamp C6LoRa Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1223/S012-SCH_Sch_M5_C6_Lora_v0.2.3_2025_12_02_19_14_35.pdf) · [saved document](../../../../library/media/2dafe92c5090a01aa948c1ce88b17d1237421d09701c1e0a15a122bd9d844d35.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Stamp_C6LoRa) · online
 - **hardware-guide / board**: [Stamp C6LoRa — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Stamp_C6LoRa.pdf) · [saved document](../../../../library/media/e3bddd1cdb2ea26f454cd17350eb1b14dcdf932d43a17cd772027a00aa894039.pdf)
+- **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

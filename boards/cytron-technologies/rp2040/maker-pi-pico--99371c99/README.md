@@ -22,6 +22,7 @@ Cytron Technologies original. Redistribution and print permissions are unconfirm
 
 SHA-256 of manufacturer original: `4748bb24a4b647f066edde67771b0e7704c4fc273272932c924562887c79b1eb`
 
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Orient the Pico USB socket at the top. The six Grove ports show pin numbers and alternate signal functions. Separate callouts identify microSD, ESP-01, the RGB LED, buttons, audio and buzzer.
 

@@ -804,6 +804,16 @@ RAKwireless · Manufacturer documentation recorded
 
 RAKwireless original drawing. Redistribution and print rights unconfirmed. Open the manufacturer’s source.
 
+## RAK17000 WisBlock Motor Control Module
+
+RAKwireless · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=rakwireless-rak17000)
+
+[RAK17000 · 40-position WisConnector](https://images.docs.rakwireless.com/wisblock/rak17000/datasheet/rak17000-pinout.svg) · manufacturer-hosted
+
+RAKwireless artwork. View at the manufacturer. Redistribution permission unconfirmed.
+
 ## SPMOD Servo
 
 Sipeed · Manufacturer documentation recorded

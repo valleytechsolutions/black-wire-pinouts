@@ -22,6 +22,7 @@ LILYGO manufacturer artwork. Permission to redistribute or print has not been es
 
 SHA-256 of manufacturer original: `62a0b7965b3b9c3e9af9e85e664ca4ddebadb1465c787df1cd649a497821ae5a`
 
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Serial and I2C connector pads on both PCB faces.
 

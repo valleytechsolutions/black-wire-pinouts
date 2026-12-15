@@ -22,6 +22,7 @@ Wireless-Tag manufacturer artwork. The model documentation provides no verified 
 
 SHA-256 of manufacturer original: `1886b4f0ffb7594fca703076e9c80b3045903463f89352924e128bea466624b5`
 
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Inspect the right-hand rear view with the Ethernet socket downward. Both 19-contact rows show GPIO, UART, USB D−/D+, supply rails, PoE and NC. The separate rear product photograph and V1.1 schematic agree. The rear contact labeled IO18 is GPIO18 (3.3 V logic). The affiliated guide’s page 12 table erroneously also calls it a 5 V input. Do not apply 5 V to IO18. Page 13 traces J6-12 through EXT_IO0 to S3_IO18.
 

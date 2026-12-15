@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://wiki.wireless-tag.com/docs/en/WT9932C3-TINY/board_features.html)
 
 - **schematic / board**: [Manufacturer schematic](https://raw.githubusercontent.com/wireless-tag-com/WT9932Cx-TINY/2f68486807b030f193155c4ef884ba486aad9424/hardware/WT9932C3-TINY/WT9932C3-TINY_SCH_V1.0.pdf) · online
+- **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
 
 Antenna up and USB-C down, front view. Both 15-position edge headers are labeled. The left row includes IO18 and IO19 before its two 3.3 V contacts. J2 position 11 is TXD from the CH343 bridge (ESP RXD0), and position 12 is RXD from the bridge (ESP TXD0). The wiki table reverses the bridge-direction descriptions. The manufacturer schematic traces J2-11 to U2 TXD and J2-12 to U2 RXD.
 

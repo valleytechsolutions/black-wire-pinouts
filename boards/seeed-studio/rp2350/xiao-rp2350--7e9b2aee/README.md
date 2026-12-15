@@ -16,10 +16,36 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [XIAO RP2350 Schematic](https://files.seeedstudio.com/wiki/XIAO-RP2350/res/Seeed-Studio-XIAO-RP2350-v1.0.pdf) · [saved document](../../../../library/media/bd1c16ac32eb65bc1c389afbfea3ee90e321ba4b7e1804a6505d646774490bdd.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_rp2350_arduino/) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Standard XIAO edge contacts
+
+Only the named external connector is covered. Other connectors and internal signals are not included.
+
+Use the manufacturer diagram for orientation. Source labels are preserved; physical order is not inferred.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V / 5V | Power Input/Output | Function: VBUS; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| GND / GND | GND | Function: ; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| 3V3 / 3V3 | Power Output | Function: 3V3_OUT; Chip Pin: ; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D0 / D0 | GPIO, ADC | Function: Analog; Chip Pin: GPIO26; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D1 / D1 | GPIO, ADC | Function: Analog; Chip Pin: GPIO27; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D2 / D2 | GPIO, ADC | Function: Analog; Chip Pin: GPIO28; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D3 / D3 | GPIO, SPI | Function: SPI0_CSn; Chip Pin: GPIO5; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D4 / D4 | GPIO, I2C Data | Function: SDA1; Chip Pin: GPIO6; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D5 / D5 | GPIO, I2C Clock | Function: SCL1; Chip Pin: GPIO7; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D6 / D6 | GPIO, UART Transmit | Function: TX0; Chip Pin: GPIO0; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D7 / D7 | GPIO, UART Receive | Function: RX0; Chip Pin: GPIO1; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D8 / D8 | GPIO, SPI Clock | Function: SPI0_SCK; Chip Pin: GPIO2; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D9 / D9 | GPIO, SPI Data | Function: SPI0_MISO; Chip Pin: GPIO4; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+| D10 / D10 | GPIO, SPI Data | Function: SPI0_MOSI; Chip Pin: GPIO3; Alternate Functions: ; Standard edge contact only; no physical ordering inferred. |
+
+[Source evidence](https://wiki.seeedstudio.com/xiao_rp2350_arduino/) · Pin Map ​ / XIAO Pin, Function, Chip Pin, Alternate Functions, Description · Transcribed from manufacturer table; independent electrical validation pending
 
 ## Pinout (Back)
 

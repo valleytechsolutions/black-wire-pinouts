@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.m5stack.com/en/core/PaperDIY_Complete_Kit) · online
 - **schematic / board**: [PaperDIY schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1288/K159-B_PaperDIY_sche.pdf) · [saved document](../../../../library/media/d3dbc90ac64058a16e9a4426e8924b8f9a51dabac255f450bb91a478af2c6760.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 K159 assembly and K159-B complete kits share the PaperDIY controller references linked by the manufacturer. Maps cover external FPC SPI/I2S and e-paper connector. PY_G labels belong to the PMIC, not ESP32 GPIO. The e-paper connector includes generated display supply rails; it is not a general-purpose GPIO header.
 

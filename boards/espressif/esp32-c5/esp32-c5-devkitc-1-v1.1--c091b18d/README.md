@@ -4,7 +4,7 @@
 
 Revision: Source filename: esp32-c5-devkitc-1-pin-layout_v1.1.png
 
-Coverage: Pinout image collected
+Coverage: On the right header, GPIO15 (sixth contact down from the antenna) is unavailable on modules with SPI PSRAM, including N8R8. Check the board revision and PSRAM before wiring. J3 pin 6 serves SPICS1 when SPI PSRAM is present.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=espressif-esp32-esp32-c5-devkitc-1-v1-1)
 
@@ -12,10 +12,14 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c5/esp32-c5-devkitc-1/user_guide_v1.1.html)
 
+- **hardware-guide / board**: [DevKitC-1 v1.1 • see J3 footnote 4](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c5/esp32-c5-devkitc-1/user_guide_v1.1.html) · online
+- **schematic / board**: [DevKitC-1 v1.1 schematic](https://dl.espressif.com/dl/schematics/SCH_ESP32-C5-DevkitC-1_V1.1_20240621.pdf) · online
+- **design-files / board**: [DevKitC-1 v1.1 PCB layout](https://dl.espressif.com/dl/schematics/PCB_ESP32-C5-DevKitC-1_V1.1_20240621.pdf) · online
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+On the right header, GPIO15 (sixth contact down from the antenna) is unavailable on modules with SPI PSRAM, including N8R8. Check the board revision and PSRAM before wiring. J3 pin 6 serves SPICS1 when SPI PSRAM is present.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

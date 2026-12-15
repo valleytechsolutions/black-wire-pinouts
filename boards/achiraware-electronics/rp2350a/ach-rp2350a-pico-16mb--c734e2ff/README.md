@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Maker documentation](https://github.com/AchirawareElectronics/ACH-RP2350A-PICO-16MB/blob/c5575ff6772a21fa8a49bf0994bdba50cf8aa413/README.md)
 
 - **source / board**: [Tindie seller listing](https://www.tindie.com/products/achiraware/ach-rp2350a-pico-16mb-raspberry-pi-rp2350a-board/) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Forty castellated pads and a separate four-contact AchiWire connector.
 

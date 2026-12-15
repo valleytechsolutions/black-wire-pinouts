@@ -27,6 +27,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 SHA-256 of manufacturer original: `16313ddb2cfd06baa17b96b8aa43353819f1940dc71881416289441561968c5c`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://doc.panel-tag.com/_static/espboard/ESP32S3/ZX3D50CE02S-USRC-4832/ZX3D50CE02S-USRC-4832.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The drawing marks pin 1 on the connectors and locates them on the rear PCB. Follow the individual numbered interface tables. Confirm the 02S revision before using this view.
 

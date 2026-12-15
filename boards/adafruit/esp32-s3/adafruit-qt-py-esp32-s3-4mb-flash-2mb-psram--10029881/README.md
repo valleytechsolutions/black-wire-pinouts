@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `d390d33df170d44290ed189fd83e810f26a4081530593
 
 - **design-files / board**: [CircuitPython variant pin definitions](https://raw.githubusercontent.com/adafruit/circuitpython/main/ports/espressif/boards/adafruit_qtpy_esp32s3_4mbflash_2mbpsram/pins.c) · online
 - **hardware-guide / board**: [Manufacturer hardware guide](https://learn.adafruit.com/adafruit-qt-py-esp32-s3/pinouts) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5700. The STEMMA QT bus uses separate I2C pins.
 

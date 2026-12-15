@@ -31,6 +31,7 @@ Link only. Seller documentation credits LeBan. No redistribution license for the
 
 SHA-256 of manufacturer original: `0f2c29ef688173d97a46fdf38bf43296ca80a4ed0443f3e74963d70f4b9261df`
 
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 Use the separately labeled v1 or v2 map for the PCB marking. The SPI header assignments and button GPIO differ.
 

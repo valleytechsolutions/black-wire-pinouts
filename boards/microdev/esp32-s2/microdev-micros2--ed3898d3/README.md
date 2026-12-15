@@ -23,6 +23,7 @@ Publisher-hosted reference. Redistribution permission for this artwork has not b
 SHA-256 of manufacturer original: `f3ba05a327ea82736799019b453242bc66e2c133000bf37249a6019a05924aa9`
 
 - **hardware-guide / board**: [Creator specifications and hardware wiki](https://github.com/microdev1/microS2/wiki) · online
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 Two aligned views distinguish the front and rear rows of pads. Includes ports, peripheral functions, special pins and Qwiic. Specific to the ESP32-S2 model.
 

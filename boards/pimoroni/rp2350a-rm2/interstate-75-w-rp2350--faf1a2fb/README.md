@@ -27,6 +27,7 @@ Pimoroni manufacturer artwork. Redistribution permission for this PDF was not lo
 SHA-256 of manufacturer original: `3a282413a16992a75a2ed42f0348235f12af8853d8806e6d1fdf983b908ef1b0`
 
 - **schematic / board**: [Manufacturer board schematic](https://cdn.shopify.com/s/files/1/0174/1800/files/Pimoroni_Interstate_75_RP2350_Schematic.pdf?v=1734542569) · online
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 The printable diagram maps the HUB75 header, bottom-edge expansion pads, Qw/ST connector, debug pins, buttons and RGB LED. Exact hardware launch date unverified.
 

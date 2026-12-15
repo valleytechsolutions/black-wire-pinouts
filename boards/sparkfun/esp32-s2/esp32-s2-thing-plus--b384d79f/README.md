@@ -12,10 +12,12 @@ Architecture: **Xtensa**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.sparkfun.com/products/17743)
 
+- **datasheet / board**: [ESP32-S2 Thing Plus · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/d/b/4/3/e/graphical_datasheet_ESP32-S2_thing_plus.pdf) · [saved document](../../../../library/media/011b33a538bde5a07f772c218084489808d47e3d7ad565186704778817bb2424.pdf)
+- **datasheet / component**: [ESP32-S2 silicon datasheet](https://documentation.espressif.com/esp32-s2_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

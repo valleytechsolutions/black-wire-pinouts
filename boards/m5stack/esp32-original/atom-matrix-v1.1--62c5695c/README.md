@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Atom-Matrix v1.1 LED Board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1228/SCH_ATOM_KEYPAD_V1.2_20251211_2025_12_13_11_18_14.pdf) · [saved document](../../../../library/media/b4149d94898e4e0a8ded6f1056cc5e4bf0e11b1df17e1f236a9315cc17110c2a.pdf)
 - **hardware-guide / board**: [Atom-Matrix v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix_v1.1.pdf) · [saved document](../../../../library/media/fc0f2cb91fd2ec7f5a41dd627fd5bd293f3cbb696a0e8f467ed583d0ac877a5f.pdf)
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

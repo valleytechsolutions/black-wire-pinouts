@@ -6,9 +6,9 @@ Counts exclude alternate views. Check the review notes and the matching source i
 
 ## Diagram coverage
 
-The [visibility inventory](../catalog/pinout-visibility.csv) covers 4,068 board and maker listings.
-1,539 have a local map, 647 have only an online map and
-1,882 have no physical map recorded. A maker listing can share a board drawing.
+The [visibility inventory](../catalog/pinout-visibility.csv) covers 4,091 board and maker listings.
+1,553 have a local map, 672 have only an online map and
+1,866 have no physical map recorded. A maker listing can share a board drawing.
 The pixel columns report the shortest edge of each local raster, summarized by minimum and maximum.
 PDF and SVG files are counted separately. Pixel dimensions alone cannot establish label legibility.
 
@@ -140,7 +140,7 @@ PDF and SVG files are counted separately. Pixel dimensions alone cannot establis
 | Arduino | [Nano 33 BLE Sense](pin-sheets/arduino-other-nano-33-ble-sense.md) | 40 | double-entry |
 | Arduino | [Nano 33 BLE Sense Rev2](pin-sheets/arduino-other-nano-33-ble-sense-rev2.md) | 41 | double-entry |
 | Arduino | [Nano 33 IoT](pin-sheets/arduino-other-nano-33-iot.md) | 35 | double-entry |
-| Arduino | [Nano ESP32](pin-sheets/arduino-esp32-nano-esp32.md) | 43 | double-entry |
+| Arduino | [Nano ESP32](pin-sheets/arduino-esp32-nano-esp32.md) | 43 | reviewed |
 | Arduino | [Nano Every](pin-sheets/arduino-other-nano-every.md) | 36 | double-entry |
 | Arduino | [Nano Matter](pin-sheets/arduino-other-nano-matter.md) | 30 | double-entry |
 | Arduino | [Nano R4](pin-sheets/arduino-other-nano-r4.md) | 37 | single-entry |
@@ -194,9 +194,9 @@ PDF and SVG files are counted separately. Pixel dimensions alone cannot establis
 | Espressif | [ESP32-C3-DEVKIT-RUST-2](pin-sheets/espressif-esp32-esp32-c3-devkit-rust-2.md) | 30 | double-entry |
 | Espressif | [ESP32-C3-DEVKITC-02](pin-sheets/espressif-esp32-esp32-c3-devkitc-02.md) | 30 | double-entry |
 | Espressif | [ESP32-C3-DEVKITM-1](pin-sheets/espressif-esp32-esp32-c3-devkitm-1.md) | 30 | ocr-checked |
-| Espressif | [ESP32-C5-DEVKITC-1](pin-sheets/espressif-esp32-esp32-c5-devkitc-1.md) | 32 | double-entry |
-| Espressif | [ESP32-C5-DEVKITC-1 v1.1](pin-sheets/espressif-esp32-esp32-c5-devkitc-1-v1-1.md) | 32 | single-entry |
-| Espressif | [ESP32-C5-DEVKITC-1 v1.2](pin-sheets/espressif-esp32-esp32-c5-devkitc-1-v1-2.md) | 32 | ocr-checked |
+| Espressif | [ESP32-C5-DEVKITC-1](pin-sheets/espressif-esp32-esp32-c5-devkitc-1.md) | 32 | reviewed |
+| Espressif | [ESP32-C5-DEVKITC-1 v1.1](pin-sheets/espressif-esp32-esp32-c5-devkitc-1-v1-1.md) | 32 | reviewed |
+| Espressif | [ESP32-C5-DEVKITC-1 v1.2](pin-sheets/espressif-esp32-esp32-c5-devkitc-1-v1-2.md) | 32 | reviewed |
 | Espressif | [ESP32-C6-DEVKITC-1](pin-sheets/espressif-esp32-esp32-c6-devkitc-1.md) | 32 | ocr-checked |
 | Espressif | [ESP32-C6-DevKitC-1-N8](pin-sheets/espressif-esp32-esp32-c6-devkitc-1-n8.md) | 32 | ocr-checked |
 | Espressif | [ESP32-C6-DEVKITM-1](pin-sheets/espressif-esp32-esp32-c6-devkitm-1.md) | 30 | ocr-checked |
@@ -492,7 +492,7 @@ PDF and SVG files are counted separately. Pixel dimensions alone cannot establis
 | Waveshare | [ESP32-C3-Zero](pin-sheets/waveshare-esp32-esp32-c3-zero.md) | 18 | single-entry |
 | Waveshare | [ESP32-C5-LCD-1.47](pin-sheets/waveshare-esp32-esp32-c5-lcd-1-47.md) | 18 | ocr-checked |
 | Waveshare | [ESP32-C5-Touch-LCD-2.8](pin-sheets/waveshare-esp32-esp32-c5-touch-lcd-2-8.md) | 20 | ocr-checked |
-| Waveshare | [ESP32-C5-WIFI6-KIT](pin-sheets/waveshare-esp32-esp32-c5-wifi6-kit.md) | 32 | ocr-checked |
+| Waveshare | [ESP32-C5-WIFI6-KIT](pin-sheets/waveshare-esp32-esp32-c5-wifi6-kit.md) | 32 | reviewed |
 | Waveshare | [ESP32-C5-Zero](pin-sheets/waveshare-esp32-esp32-c5-zero.md) | 22 | ocr-checked |
 | Waveshare | [ESP32-C6-DEV-KIT-N8](pin-sheets/waveshare-esp32-esp32-c6-dev-kit-n8.md) | 64 | single-entry |
 | Waveshare | [ESP32-C6-LCD-1.28](pin-sheets/waveshare-esp32-esp32-c6-lcd-1-28.md) | 14 | ocr-checked |
@@ -595,7 +595,7 @@ PDF and SVG files are counted separately. Pixel dimensions alone cannot establis
 | Waveshare | [RP2350-Zero-CM](pin-sheets/waveshare-rp2350-rp2350-zero-cm.md) | 36 | ocr-checked |
 | Waveshare | [RP2350B-Plus-W](pin-sheets/waveshare-rp2350-rp2350b-plus-w.md) | 55 | ocr-checked |
 | Waveshare | [UPS Power Module (C)](pin-sheets/waveshare-expansion-ups-power-module-c.md) | 6 | ocr-checked |
-| WeAct Studio | [ESP32-C5-A](pin-sheets/weact-studio-esp32-esp32-c5-a.md) | 32 | double-entry |
+| WeAct Studio | [ESP32-C5-A](pin-sheets/weact-studio-esp32-esp32-c5-a.md) | 32 | reviewed |
 | WeAct Studio | [MiniSTM32F4x1 (v2.0+)](pin-sheets/weact-studio-other-ministm32f4x1-v2-0.md) | 44 | single-entry |
 | WeAct Studio | [RP2350A Core v1.0](pin-sheets/weact-studio-rp2350-rp2350a-core-v1-0.md) | 44 | single-entry |
 | WeAct Studio | [RP2350B Core](pin-sheets/weact-studio-rp2350-rp2350b-core.md) | 64 | single-entry |

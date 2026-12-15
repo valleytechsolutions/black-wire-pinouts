@@ -26,6 +26,7 @@ Wireless-Tag manufacturer documentation. No grant covering republication of this
 
 SHA-256 of manufacturer original: `f3ac817a91737000b3aba2d34cbe7e10950a5fa302e80395318a5d3bb33451d8`
 
+- **datasheet / component**: [ESP32-C61 silicon datasheet](https://documentation.espressif.com/esp32-c61_datasheet_en.pdf) · online
 
 The photograph shows the RS485 A/B and power positions at the lower left and the individual power, GPIO and NC key alongside the lower-right expansion connector.
 

@@ -1244,6 +1244,1414 @@
       ]
     }
   ],
+  "espressif-esp-mosaico": [
+    {
+      "connector": "H1 · rear left",
+      "orientation": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right.",
+      "scope": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use shared onboard I2C. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ee1444744a9dff2500cf7c40fc5b55686b242dad8d8049e55861ed36ef2ed143.svg",
+        "sha256": "ee1444744a9dff2500cf7c40fc5b55686b242dad8d8049e55861ed36ef2ed143",
+        "locator": "H1 and H2 · V1.0 rear pad map · H1 · rear left"
+      },
+      "review": "Both 20-contact banks checked against the V1.0 rear silkscreen, slot tables and BaseBoard-A schematic. H2 pin 3 is GPIO19. The guide says ADC while the connector schematic labels it TOUCH. Neither alternate function is asserted.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GPIO49",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GPIO46",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GPIO52",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 4",
+          "label": "GPIO47",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO54",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 6",
+          "label": "GPIO11",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO37",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GPIO10",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO40",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 10",
+          "label": "GPIO39",
+          "purpose": "Module EEPROM address select",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO38",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO5",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO59",
+          "purpose": "UART0 RX · GPIO59",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO1",
+          "purpose": "I2C clock · shared onboard I2C",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO58",
+          "purpose": "UART0 TX · GPIO58",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO0",
+          "purpose": "I2C data · shared onboard I2C",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 17",
+          "label": "5V_IN",
+          "purpose": "5 V input",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 18",
+          "label": "5V_OUT",
+          "purpose": "Switched 5 V output",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 19",
+          "label": "3V3",
+          "purpose": "Switched 3.3 V output",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Pin 1 at lower right on H1."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · rear right",
+      "orientation": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right.",
+      "scope": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use shared onboard I2C. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ee1444744a9dff2500cf7c40fc5b55686b242dad8d8049e55861ed36ef2ed143.svg",
+        "sha256": "ee1444744a9dff2500cf7c40fc5b55686b242dad8d8049e55861ed36ef2ed143",
+        "locator": "H1 and H2 · V1.0 rear pad map · H2 · rear right"
+      },
+      "review": "Both 20-contact banks checked against the V1.0 rear silkscreen, slot tables and BaseBoard-A schematic. H2 pin 3 is GPIO19. The guide says ADC while the connector schematic labels it TOUCH. Neither alternate function is asserted.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GPIO55",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GPIO53",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GPIO19",
+          "purpose": "GPIO19 only · alternate function disputed",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 4",
+          "label": "GPIO48",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO18",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 6",
+          "label": "GPIO13",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO17",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GPIO12",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO16",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 10",
+          "label": "GPIO14",
+          "purpose": "Module EEPROM address select",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO15",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO4",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO33",
+          "purpose": "USB Serial/JTAG D− · GPIO33",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO1",
+          "purpose": "I2C clock · shared onboard I2C",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO34",
+          "purpose": "USB Serial/JTAG D+ · GPIO34",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO0",
+          "purpose": "I2C data · shared onboard I2C",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 17",
+          "label": "5V_IN",
+          "purpose": "5 V input",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 18",
+          "label": "5V_OUT",
+          "purpose": "Switched 5 V output",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 19",
+          "label": "3V3",
+          "purpose": "Switched 3.3 V output",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Pin 1 at upper left on H2."
+        }
+      ]
+    }
+  ],
+  "espressif-esp-mosaico-v1-2": [
+    {
+      "connector": "H1 · rear left",
+      "orientation": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right.",
+      "scope": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use external I2C1. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a4a8f58366b3cf345469f5ca89db770d7885539a769cbcbbfd6923bcba78980f.svg",
+        "sha256": "a4a8f58366b3cf345469f5ca89db770d7885539a769cbcbbfd6923bcba78980f",
+        "locator": "H1 and H2 · V1.2 rear pad map · H1 · rear left"
+      },
+      "review": "Both 20-contact banks checked against the V1.2 rear silkscreen, slot tables and BaseBoard-A schematic. H2 pin 3 is GPIO19. The guide says ADC while the connector schematic labels it TOUCH. Neither alternate function is asserted.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GPIO49",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GPIO46",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GPIO52",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 4",
+          "label": "GPIO47",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO54",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 6",
+          "label": "GPIO11",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO37",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GPIO10",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO40",
+          "purpose": "GPIO shared with audio codec",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 10",
+          "label": "GPIO39",
+          "purpose": "Module EEPROM address select",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO38",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO5",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO59",
+          "purpose": "UART0 RX · GPIO59",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO1",
+          "purpose": "I2C clock · external I2C1",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO58",
+          "purpose": "UART0 TX · GPIO58",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO0",
+          "purpose": "I2C data · external I2C1",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 17",
+          "label": "5V_IN",
+          "purpose": "5 V input",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 18",
+          "label": "5V_OUT",
+          "purpose": "Switched 5 V output",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 19",
+          "label": "3V3",
+          "purpose": "Switched 3.3 V output",
+          "notes": "Pin 1 at lower right on H1."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Pin 1 at lower right on H1."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · rear right",
+      "orientation": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right.",
+      "scope": "Rear view, BaseBoard-A text upright. H1 is on the left in this view and H2 is on the right. H1 is rotated 180° relative to H2. GPIO0 and GPIO1 use external I2C1. The function on H2 pin 3 is disputed. Only its GPIO19 assignment is mapped.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a4a8f58366b3cf345469f5ca89db770d7885539a769cbcbbfd6923bcba78980f.svg",
+        "sha256": "a4a8f58366b3cf345469f5ca89db770d7885539a769cbcbbfd6923bcba78980f",
+        "locator": "H1 and H2 · V1.2 rear pad map · H2 · rear right"
+      },
+      "review": "Both 20-contact banks checked against the V1.2 rear silkscreen, slot tables and BaseBoard-A schematic. H2 pin 3 is GPIO19. The guide says ADC while the connector schematic labels it TOUCH. Neither alternate function is asserted.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GPIO55",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GPIO53",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GPIO19",
+          "purpose": "GPIO19 only · alternate function disputed",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 4",
+          "label": "GPIO48",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO18",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 6",
+          "label": "GPIO13",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO17",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GPIO12",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO16",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 10",
+          "label": "GPIO14",
+          "purpose": "Module EEPROM address select",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO15",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO4",
+          "purpose": "GPIO",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO33",
+          "purpose": "USB Serial/JTAG D− · GPIO33",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO1",
+          "purpose": "I2C clock · external I2C1",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO34",
+          "purpose": "USB Serial/JTAG D+ · GPIO34",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO0",
+          "purpose": "I2C data · external I2C1",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 17",
+          "label": "5V_IN",
+          "purpose": "5 V input",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 18",
+          "label": "5V_OUT",
+          "purpose": "Switched 5 V output",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 19",
+          "label": "3V3",
+          "purpose": "Switched 3.3 V output",
+          "notes": "Pin 1 at upper left on H2."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Pin 1 at upper left on H2."
+        }
+      ]
+    }
+  ],
+  "espressif-esp32-esp32-c5-devkitc-1-n8r8": [
+    {
+      "connector": "J1   /   LEFT",
+      "orientation": "Component side, antenna up. Read J1 and J3 from the top. Confirm the PCB revision separately from the memory suffix.",
+      "scope": "Component side, antenna up. Read J1 and J3 from the top. Confirm the PCB revision separately from the memory suffix. J3 pin 6 must stay unused. On N8R8, GPIO15 serves SPI PSRAM and cannot be used externally. The v1.2 header order differs from v1.1. Espressif identifies the change at PW-2025-04-0446.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/813f038ab0c76cdb413fd27871740759ec9090012f058993de6490048e16a491.svg",
+        "sha256": "813f038ab0c76cdb413fd27871740759ec9090012f058993de6490048e16a491",
+        "locator": "ESP32-C5-DevKitC-1-N8R8 · header map"
+      },
+      "review": "Compared the 32 positions with Espressif’s v1.2 header tables, pin layout and PSRAM footnote. The N8R8 variant excludes external GPIO15. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO2",
+          "purpose": "Strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO3",
+          "purpose": "Strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO0",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO1",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO6",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO7",
+          "purpose": "Strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO8",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "GPIO9",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "GPIO10",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "GPIO26",
+          "purpose": "Strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "GPIO25",
+          "purpose": "Strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "J3   /   RIGHT",
+      "orientation": "Component side, antenna up. Read J1 and J3 from the top. Confirm the PCB revision separately from the memory suffix.",
+      "scope": "Component side, antenna up. Read J1 and J3 from the top. Confirm the PCB revision separately from the memory suffix. J3 pin 6 must stay unused. On N8R8, GPIO15 serves SPI PSRAM and cannot be used externally. The v1.2 header order differs from v1.1. Espressif identifies the change at PW-2025-04-0446.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/813f038ab0c76cdb413fd27871740759ec9090012f058993de6490048e16a491.svg",
+        "sha256": "813f038ab0c76cdb413fd27871740759ec9090012f058993de6490048e16a491",
+        "locator": "ESP32-C5-DevKitC-1-N8R8 · header map"
+      },
+      "review": "Compared the 32 positions with Espressif’s v1.2 header tables, pin layout and PSRAM footnote. The N8R8 variant excludes external GPIO15. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO11",
+          "purpose": "UART0 TX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO12",
+          "purpose": "UART0 RX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO24",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO23",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "DNU",
+          "purpose": "Reserved · PSRAM",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO27",
+          "purpose": "RGB LED · strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO4",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO5",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "GPIO28",
+          "purpose": "Boot · strap",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "GPIO14",
+          "purpose": "USB D+",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "GPIO13",
+          "purpose": "USB D−",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
+  "espressif-esp32-esp32-s31-function-coreboard-1": [
+    {
+      "connector": "J2",
+      "orientation": "Component side, dual USB-C ports at left and Ethernet at the bottom. J2 runs down the right edge.",
+      "scope": "Component side, dual USB-C ports at left and Ethernet at the bottom. J2 runs down the right edge. Pin 1 is at the upper left of J2. Pins 26 to 31 carry SDIO signals. GPIO60 also drives the RGB LED.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/43ee832f579f9a5203d4b7b855d413c88573d2caca8c8c46e871329fa27949ea.svg",
+        "sha256": "43ee832f579f9a5203d4b7b855d413c88573d2caca8c8c46e871329fa27949ea",
+        "locator": "J2 · V1.0 physical pinout · J2"
+      },
+      "review": "J2 on the V1.0 schematic, sheet 2, and the top silkscreen on PCB page 9 match all 40 assignments in the user guide. RXD in the table is RX0 on the board.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GPIO58",
+          "purpose": "TX0  /  UART0 TX",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 4",
+          "label": "GPIO59",
+          "purpose": "RX0  /  UART0 RX",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO61",
+          "purpose": "BOOT",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 6",
+          "label": "GPIO60",
+          "purpose": "RGB LED",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO2",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO0",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 10",
+          "label": "GPIO3",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO49",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO1",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO47",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO48",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO45",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO46",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 17",
+          "label": "GPIO43",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 18",
+          "label": "GPIO44",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 19",
+          "label": "GPIO40",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GPIO42",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 21",
+          "label": "GPIO39",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 22",
+          "label": "GPIO38",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 23",
+          "label": "GPIO37",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 24",
+          "label": "GPIO36",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 25",
+          "label": "GPIO35",
+          "purpose": "GPIO",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 26",
+          "label": "GPIO20",
+          "purpose": "D0  /  SDIO data 0",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 27",
+          "label": "GPIO21",
+          "purpose": "D1  /  SDIO data 1",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 28",
+          "label": "GPIO22",
+          "purpose": "D2  /  SDIO data 2",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 29",
+          "label": "GPIO23",
+          "purpose": "D3  /  SDIO data 3",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 30",
+          "label": "GPIO24",
+          "purpose": "CLK  /  SDIO clock",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 31",
+          "label": "GPIO25",
+          "purpose": "CMD  /  SDIO command",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 32",
+          "label": "GPIO4",
+          "purpose": "GPIO",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 33",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 34",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 35",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 36",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 37",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 38",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 39",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 40",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Even column at right."
+        }
+      ]
+    }
+  ],
+  "espressif-esp32-esp32-s31-korvo-1": [
+    {
+      "connector": "J14",
+      "orientation": "Component side, control keys at the bottom and USB ports at the right. J14 runs down the left edge.",
+      "scope": "Component side, control keys at the bottom and USB ports at the right. J14 runs down the left edge. Pin 1 is at the upper left of J14. These LCD sub-board contacts include shared signals and boot-related pins.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9bfa6da587df5ca4c4c070aac5ef6848b6ffe20c69516a5467d7f9441822405d.svg",
+        "sha256": "9bfa6da587df5ca4c4c070aac5ef6848b6ffe20c69516a5467d7f9441822405d",
+        "locator": "J14 · V1.1 physical pinout · J14"
+      },
+      "review": "All 40 positions compared with J14 on the V1.1 schematic, sheet 3, and PCB layout page 5. RGB bus assignments checked against the peripheral table.",
+      "pins": [
+        {
+          "position": "Pin 1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 3",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 4",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 5",
+          "label": "GPIO0",
+          "purpose": "I2C data",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 6",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 7",
+          "label": "GPIO1",
+          "purpose": "I2C clock",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 8",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 9",
+          "label": "GPIO43",
+          "purpose": "Data enable",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 10",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 11",
+          "label": "GPIO44",
+          "purpose": "Horizontal sync",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 12",
+          "label": "GPIO45",
+          "purpose": "Vertical sync",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 13",
+          "label": "GPIO8",
+          "purpose": "DB0  /  B3",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 14",
+          "label": "GPIO40",
+          "purpose": "Pixel clock",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 15",
+          "label": "GPIO10",
+          "purpose": "DB2  /  B5",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 16",
+          "label": "GPIO9",
+          "purpose": "DB1  /  B4",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 17",
+          "label": "GPIO12",
+          "purpose": "DB4  /  B7",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 18",
+          "label": "GPIO11",
+          "purpose": "DB3  /  B6",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 19",
+          "label": "GPIO14",
+          "purpose": "DB6  /  G3",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 20",
+          "label": "GPIO13",
+          "purpose": "DB5  /  G2",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 21",
+          "label": "GPIO16",
+          "purpose": "DB8  /  G5",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 22",
+          "label": "GPIO15",
+          "purpose": "DB7  /  G4",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 23",
+          "label": "GPIO17",
+          "purpose": "DB9  /  G6",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 24",
+          "label": "GPIO18",
+          "purpose": "DB10  /  G7",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 25",
+          "label": "GPIO19",
+          "purpose": "DB11  /  R3",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 26",
+          "label": "GPIO33",
+          "purpose": "DB12  /  R4",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 27",
+          "label": "GPIO34",
+          "purpose": "DB13  /  R5",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 28",
+          "label": "GPIO35",
+          "purpose": "DB14  /  R6",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 29",
+          "label": "GPIO36",
+          "purpose": "DB15  /  R7",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 30",
+          "label": "GPIO60",
+          "purpose": "LCD MOSI",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 31",
+          "label": "GPIO38",
+          "purpose": "LCD select",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 32",
+          "label": "GPIO61",
+          "purpose": "LCD SPI clock",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 33",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 34",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 35",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 36",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 37",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 38",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Even column at right."
+        },
+        {
+          "position": "Pin 39",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Odd column at left."
+        },
+        {
+          "position": "Pin 40",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Even column at right."
+        }
+      ]
+    }
+  ],
+  "lifex-esp32-c5-tux-mini-v03": [
+    {
+      "connector": "J4   /   TOP",
+      "orientation": "Component side, USB-C down. Read the top header left to right, then the left header top to bottom.",
+      "scope": "Component side, USB-C down. Read the top header left to right, then the left header top to bottom. GPIO6 shares the switched battery monitor. SENSE denotes a signal input only. The printed pin names are on the reverse side. Do not mirror this component-side diagram.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c38bda5de01da0abf67354eef3ed7cbe0ea9a6f56b4eb3f967c0e458e6d3e511.svg",
+        "sha256": "c38bda5de01da0abf67354eef3ed7cbe0ea9a6f56b4eb3f967c0e458e6d3e511",
+        "locator": "ESP32-C5 Tux Dev Board · header map"
+      },
+      "review": "Verified J3 and J4 only. Compared 19 contacts against the front-side PCB coordinates, developer guide, rear silkscreen and schematic. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GPIO8",
+          "purpose": "SCK",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO7",
+          "purpose": "GPIO",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO6",
+          "purpose": "SENSE",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO5",
+          "purpose": "ADC",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO4",
+          "purpose": "ADC",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO3",
+          "purpose": "ADC",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO2",
+          "purpose": "ADC",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO1",
+          "purpose": "ADC",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO0",
+          "purpose": "GPIO",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "GND",
+          "purpose": "GND",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "J3   /   LEFT",
+      "orientation": "Component side, USB-C down. Read the top header left to right, then the left header top to bottom.",
+      "scope": "Component side, USB-C down. Read the top header left to right, then the left header top to bottom. GPIO6 shares the switched battery monitor. SENSE denotes a signal input only. The printed pin names are on the reverse side. Do not mirror this component-side diagram.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c38bda5de01da0abf67354eef3ed7cbe0ea9a6f56b4eb3f967c0e458e6d3e511.svg",
+        "sha256": "c38bda5de01da0abf67354eef3ed7cbe0ea9a6f56b4eb3f967c0e458e6d3e511",
+        "locator": "ESP32-C5 Tux Dev Board · header map"
+      },
+      "review": "Verified J3 and J4 only. Compared 19 contacts against the front-side PCB coordinates, developer guide, rear silkscreen and schematic. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GPIO9",
+          "purpose": "MISO",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO10",
+          "purpose": "MOSI",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO11",
+          "purpose": "TX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO12",
+          "purpose": "RX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO23",
+          "purpose": "SDA",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO24",
+          "purpose": "SCL",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO25",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
   "m5stack-cardputer-v1-1": [
     {
       "connector": "HY2.0-4P",
@@ -17482,6 +18890,284 @@
       "review": "Source table transcribed; independent technical review pending"
     }
   ],
+  "muselab-esp32-nanoesp32-c5": [
+    {
+      "connector": "J1   /   LEFT",
+      "orientation": "Component side, antenna up and two USB-C ports down. Both rows start at a square ground pad.",
+      "scope": "Component side, antenna up and two USB-C ports down. Both rows start at a square ground pad. Use this map only for the pictured N4 layout. The module marking differs from the schematic symbol. Avoid GPIO15 on modules with SPI PSRAM. Do not infer pin availability on other variants.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f10952d5cb15bbb838bd8e650294adde09c53bc7af8abc952ba9efd31ebb4ca8.svg",
+        "sha256": "f10952d5cb15bbb838bd8e650294adde09c53bc7af8abc952ba9efd31ebb4ca8",
+        "locator": "nanoESP32-C5 · header map"
+      },
+      "review": "All 30 header positions agree with the v1.0 circuit and N4 silkscreen. Photo shows a DOIT ESPC5-32 N4 module. The schematic uses a WROOM-1 symbol. Scope limited to the labeled headers. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "RST",
+          "purpose": "CHIP PU",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO2",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO3",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO0",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO1",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO6",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO7",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "GPIO8",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "GPIO9",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "GPIO10",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "GPIO13",
+          "purpose": "USB D−",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "GPIO14",
+          "purpose": "USB D+",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "J6   /   RIGHT",
+      "orientation": "Component side, antenna up and two USB-C ports down. Both rows start at a square ground pad.",
+      "scope": "Component side, antenna up and two USB-C ports down. Both rows start at a square ground pad. Use this map only for the pictured N4 layout. The module marking differs from the schematic symbol. Avoid GPIO15 on modules with SPI PSRAM. Do not infer pin availability on other variants.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f10952d5cb15bbb838bd8e650294adde09c53bc7af8abc952ba9efd31ebb4ca8.svg",
+        "sha256": "f10952d5cb15bbb838bd8e650294adde09c53bc7af8abc952ba9efd31ebb4ca8",
+        "locator": "nanoESP32-C5 · header map"
+      },
+      "review": "All 30 header positions agree with the v1.0 circuit and N4 silkscreen. Photo shows a DOIT ESPC5-32 N4 module. The schematic uses a WROOM-1 symbol. Scope limited to the labeled headers. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO26",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO25",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO11",
+          "purpose": "TX0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO12",
+          "purpose": "RX0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO24",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO23",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO15",
+          "purpose": "N4 only · check",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "GPIO27",
+          "purpose": "RGB LED",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "GPIO4",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "GPIO5",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "GPIO28",
+          "purpose": "Boot",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
+  "nicemcu-c5-2-8ips-v1-0": [
+    {
+      "connector": "LEFT I/O",
+      "orientation": "Rear component side, USB-C sockets down. Read the left I/O and upper-right I2C contacts from top to bottom.",
+      "scope": "Rear component side, USB-C sockets down. Read the left I/O and upper-right I2C contacts from top to bottom. Only the two labeled sockets are covered. The GPIO15 socket is intentionally excluded. The photographed module is N16R8. The schematic also contains an N4 label. Confirm the fitted module.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a50d309b808235846844b7cb7efa3bd8659279a03bc1fb006370f588be9bbffc.svg",
+        "sha256": "a50d309b808235846844b7cb7efa3bd8659279a03bc1fb006370f588be9bbffc",
+        "locator": "NiceMCU-C5-2.8IPS · I/O and I2C socket map"
+      },
+      "review": "Checked seven contacts against the rear photo in the product manual and the V1.0 circuit. The conflicting module labels prevent a claim about the right GPIO15 connector. No other ports included. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO0",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "UPPER RIGHT   /   I2C",
+      "orientation": "Rear component side, USB-C sockets down. Read the left I/O and upper-right I2C contacts from top to bottom.",
+      "scope": "Rear component side, USB-C sockets down. Read the left I/O and upper-right I2C contacts from top to bottom. Only the two labeled sockets are covered. The GPIO15 socket is intentionally excluded. The photographed module is N16R8. The schematic also contains an N4 label. Confirm the fitted module.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a50d309b808235846844b7cb7efa3bd8659279a03bc1fb006370f588be9bbffc.svg",
+        "sha256": "a50d309b808235846844b7cb7efa3bd8659279a03bc1fb006370f588be9bbffc",
+        "locator": "NiceMCU-C5-2.8IPS · I/O and I2C socket map"
+      },
+      "review": "Checked seven contacts against the rear photo in the product manual and the V1.0 circuit. The conflicting module labels prevent a claim about the right GPIO15 connector. No other ports included. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO3",
+          "purpose": "SCL",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "GPIO2",
+          "purpose": "SDA",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
   "pololu-2453-acs711kexlt-31ab-t": [
     {
       "connector": "Right edge",
@@ -19690,6 +21376,190 @@
           "position": "D10",
           "purpose": "GPIO, SPI Data",
           "notes": "Function: SPI0_MOSI; Chip Pin: GPIO3; Alternate Functions: ; Standard edge contact only; no physical ordering inferred."
+        }
+      ]
+    }
+  ],
+  "soldered-esp32-nula-dual-esp32-c5": [
+    {
+      "connector": "FIRST   /   LEFT",
+      "orientation": "Component side, antenna up and USB-C down. The numbers show reading order from the top of each row.",
+      "scope": "Component side, antenna up and USB-C down. The numbers show reading order from the top of each row. UART0 shares the USB-to-serial bridge. The onboard USB-C connector does not use GPIO13 or GPIO14. Check the supply section before connecting VCC or VBAT. Soldered lists both header assembly options.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1ee4b0b8f4365b5b71dd3cf074307b6c1fccdc10b1e47926d210f4f0ff13ec40.svg",
+        "sha256": "1ee4b0b8f4365b5b71dd3cf074307b6c1fccdc10b1e47926d210f4f0ff13ec40",
+        "locator": "NULA Dual ESP32-C5 · header map"
+      },
+      "review": "Both 13-contact lists agree with the component-side silkscreen. Checked the serial, I2C, LED and SPI assignments against the Arduino variant file. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "GPIO12",
+          "purpose": "RX · UART0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GPIO11",
+          "purpose": "TX · UART0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GPIO2",
+          "purpose": "MISO",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GPIO7",
+          "purpose": "MOSI",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 5",
+          "label": "GPIO6",
+          "purpose": "SCK",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 6",
+          "label": "GPIO10",
+          "purpose": "SS",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 7",
+          "label": "GPIO3",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 8",
+          "label": "GPIO0",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 9",
+          "label": "RESET",
+          "purpose": "Reset",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 10",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 11",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 12",
+          "label": "VCC",
+          "purpose": "VCC rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 13",
+          "label": "VBAT",
+          "purpose": "Battery rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "SECOND   /   RIGHT",
+      "orientation": "Component side, antenna up and USB-C down. The numbers show reading order from the top of each row.",
+      "scope": "Component side, antenna up and USB-C down. The numbers show reading order from the top of each row. UART0 shares the USB-to-serial bridge. The onboard USB-C connector does not use GPIO13 or GPIO14. Check the supply section before connecting VCC or VBAT. Soldered lists both header assembly options.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1ee4b0b8f4365b5b71dd3cf074307b6c1fccdc10b1e47926d210f4f0ff13ec40.svg",
+        "sha256": "1ee4b0b8f4365b5b71dd3cf074307b6c1fccdc10b1e47926d210f4f0ff13ec40",
+        "locator": "NULA Dual ESP32-C5 · header map"
+      },
+      "review": "Both 13-contact lists agree with the component-side silkscreen. Checked the serial, I2C, LED and SPI assignments against the Arduino variant file. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "Entry 1",
+          "label": "GPIO4",
+          "purpose": "Qwiic SDA",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 2",
+          "label": "GPIO5",
+          "purpose": "Qwiic SCL",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 3",
+          "label": "GPIO25",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 4",
+          "label": "GPIO24",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 5",
+          "label": "GPIO23",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 6",
+          "label": "GPIO13",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 7",
+          "label": "GPIO14",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 8",
+          "label": "GPIO9",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 9",
+          "label": "GPIO28",
+          "purpose": "User · boot",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 10",
+          "label": "GPIO1",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 11",
+          "label": "GPIO8",
+          "purpose": "RGB LED",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 12",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "Entry 13",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
         }
       ]
     }
@@ -23273,6 +25143,473 @@
       ]
     }
   ],
+  "sparkfun-esp32-thing-plus-esp32-c5": [
+    {
+      "connector": "U3   /   LEFT",
+      "orientation": "Component side, antenna up and USB-C down. Numbers follow U3 in the SparkFun schematic.",
+      "scope": "Component side, antenna up and USB-C down. Numbers follow U3 in the SparkFun schematic. DO is the optional LED output pad. JP11 is open by default. Pads 3 and 13 are unconnected. SD and I2C signals are shared with onboard hardware. Check jumper settings before using optional functions.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b8f63a697c32150ecb7bd3b5aa27f21be276a80198e403b17257b7a7ee7a0ed7.svg",
+        "sha256": "b8f63a697c32150ecb7bd3b5aa27f21be276a80198e403b17257b7a7ee7a0ed7",
+        "locator": "Thing Plus ESP32-C5 · header map"
+      },
+      "review": "All 28 edge positions agree with U3 pad coordinates and nets, the v10 schematic and board photos. GPIO numbers follow U1 nets, not generic U3 symbols. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GPIO23",
+          "purpose": "SDA",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GPIO24",
+          "purpose": "SCL",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GPIO28",
+          "purpose": "Boot",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO27",
+          "purpose": "RGB LED",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO26",
+          "purpose": "LP",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO25",
+          "purpose": "SD CS",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO7",
+          "purpose": "SD DET · JP10",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO0",
+          "purpose": "ALRT · JP9",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "VU",
+          "purpose": "USB rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "EN",
+          "purpose": "Regulator enable",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "VB",
+          "purpose": "Battery rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "U3   /   RIGHT",
+      "orientation": "Component side, antenna up and USB-C down. Numbers follow U3 in the SparkFun schematic.",
+      "scope": "Component side, antenna up and USB-C down. Numbers follow U3 in the SparkFun schematic. DO is the optional LED output pad. JP11 is open by default. Pads 3 and 13 are unconnected. SD and I2C signals are shared with onboard hardware. Check jumper settings before using optional functions.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b8f63a697c32150ecb7bd3b5aa27f21be276a80198e403b17257b7a7ee7a0ed7.svg",
+        "sha256": "b8f63a697c32150ecb7bd3b5aa27f21be276a80198e403b17257b7a7ee7a0ed7",
+        "locator": "Thing Plus ESP32-C5 · header map"
+      },
+      "review": "All 28 edge positions agree with U3 pad coordinates and nets, the v10 schematic and board photos. GPIO numbers follow U1 nets, not generic U3 symbols. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "13",
+          "label": "NC",
+          "purpose": "No connection",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "GPIO11",
+          "purpose": "TX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "GPIO12",
+          "purpose": "RX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "16",
+          "label": "GPIO9",
+          "purpose": "POCI · MISO",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "17",
+          "label": "GPIO8",
+          "purpose": "PICO · MOSI",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "18",
+          "label": "GPIO10",
+          "purpose": "SCK",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "19",
+          "label": "GPIO6",
+          "purpose": "A5 · ST via JP13",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "20",
+          "label": "GPIO5",
+          "purpose": "A4",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "21",
+          "label": "GPIO4",
+          "purpose": "A3",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "22",
+          "label": "GPIO3",
+          "purpose": "A2",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "23",
+          "label": "GPIO2",
+          "purpose": "A1",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "24",
+          "label": "GPIO1",
+          "purpose": "A0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "25",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "26",
+          "label": "DO",
+          "purpose": "JP11 · open",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "27",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "28",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
+  "viewe-plcm-ues31s043h800v480c-u": [
+    {
+      "connector": "CN3",
+      "orientation": "Component side facing you, USB ports at the bottom. CN3 is the green six-way terminal at right. Pin 6 is at the top.",
+      "scope": "Component side facing you, USB ports at the bottom. CN3 is the green six-way terminal at right. Pin 6 is at the top. Only CN3 is mapped. The H1 header image and the published 2 × 10 specification disagree. Confirm the exact PCB before using H1.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/27f5fda08dd7f0ff0d1da1477c6b0c1be3621a0bf154a3f73330fa451fd04dbc.svg",
+        "sha256": "27f5fda08dd7f0ff0d1da1477c6b0c1be3621a0bf154a3f73330fa451fd04dbc",
+        "locator": "CN3 · RS485 and CAN terminal positions · CN3"
+      },
+      "review": "CN3 contact order from the VIEWE V1.1 module specification section 2.8 matches the component-side labels and CN3 on sheet 2 of the schematic. No GPIO order inferred from the H1 photo.",
+      "pins": [
+        {
+          "position": "Pin 6",
+          "label": "CAN_H",
+          "purpose": "CAN high",
+          "notes": "Top to bottom on rear of display."
+        },
+        {
+          "position": "Pin 5",
+          "label": "CAN_L",
+          "purpose": "CAN low",
+          "notes": "Top to bottom on rear of display."
+        },
+        {
+          "position": "Pin 4",
+          "label": "VCC",
+          "purpose": "Supply terminal",
+          "notes": "Top to bottom on rear of display."
+        },
+        {
+          "position": "Pin 3",
+          "label": "GND",
+          "purpose": "Common ground",
+          "notes": "Top to bottom on rear of display."
+        },
+        {
+          "position": "Pin 2",
+          "label": "485_B",
+          "purpose": "RS485 B",
+          "notes": "Top to bottom on rear of display."
+        },
+        {
+          "position": "Pin 1",
+          "label": "485_A",
+          "purpose": "RS485 A",
+          "notes": "Top to bottom on rear of display."
+        }
+      ]
+    }
+  ],
+  "waveshare-esp32-esp32-c5-lcd-2-73": [
+    {
+      "connector": "P1   /   LEFT",
+      "orientation": "Rear component side, TF socket up and USB-C down. Read both rows from pin 16 at the top to the square pin 1 below.",
+      "scope": "Rear component side, TF socket up and USB-C down. Read both rows from pin 16 at the top to the square pin 1 below. EXIO4–14 connect to the CH32V003 expander. The PB, PC and PD names belong to that chip. The GPIO1 pad is labeled GPIO1′ in the schematic. Check link H5 on your board before using it.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6f7795dc35fb9a14ad8636eb86430846af6824a48c8a806deeee12502bc0faa3.svg",
+        "sha256": "6f7795dc35fb9a14ad8636eb86430846af6824a48c8a806deeee12502bc0faa3",
+        "locator": "ESP32-C5-LCD-2.73 · header map"
+      },
+      "review": "Matched both 16-position rows with the rear silkscreen, schematic and interface table. The GPIO1 connection depends on H5. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "16",
+          "label": "GPIO28",
+          "purpose": "Boot",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "GPIO25",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "GPIO24",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "GPIO23",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "GPIO14",
+          "purpose": "USB D+",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "GPIO13",
+          "purpose": "USB D−",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "GPIO1",
+          "purpose": "H5 · check link",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "GPIO0",
+          "purpose": "Digital I/O",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "GPIO27",
+          "purpose": "SDA",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "GPIO26",
+          "purpose": "SCL",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "GPIO12",
+          "purpose": "UART0 RX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "GPIO11",
+          "purpose": "UART0 TX",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "1",
+          "label": "5V",
+          "purpose": "VCC rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    },
+    {
+      "connector": "P2   /   RIGHT",
+      "orientation": "Rear component side, TF socket up and USB-C down. Read both rows from pin 16 at the top to the square pin 1 below.",
+      "scope": "Rear component side, TF socket up and USB-C down. Read both rows from pin 16 at the top to the square pin 1 below. EXIO4–14 connect to the CH32V003 expander. The PB, PC and PD names belong to that chip. The GPIO1 pad is labeled GPIO1′ in the schematic. Check link H5 on your board before using it.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6f7795dc35fb9a14ad8636eb86430846af6824a48c8a806deeee12502bc0faa3.svg",
+        "sha256": "6f7795dc35fb9a14ad8636eb86430846af6824a48c8a806deeee12502bc0faa3",
+        "locator": "ESP32-C5-LCD-2.73 · header map"
+      },
+      "review": "Matched both 16-position rows with the rear silkscreen, schematic and interface table. The GPIO1 connection depends on H5. Diagrammatic layout. No electrical tests.",
+      "pins": [
+        {
+          "position": "16",
+          "label": "EXIO14",
+          "purpose": "PB6",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "15",
+          "label": "EXIO13",
+          "purpose": "PB5",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "14",
+          "label": "EXIO12",
+          "purpose": "PB4",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "13",
+          "label": "EXIO11",
+          "purpose": "PB3",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "12",
+          "label": "EXIO10",
+          "purpose": "PB2",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "11",
+          "label": "EXIO9",
+          "purpose": "PB1",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "10",
+          "label": "EXIO8",
+          "purpose": "PB0",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "9",
+          "label": "EXIO7",
+          "purpose": "PC6",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "8",
+          "label": "EXIO6",
+          "purpose": "PD6",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "7",
+          "label": "EXIO5",
+          "purpose": "PD5",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "6",
+          "label": "EXIO4",
+          "purpose": "PD4",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "5",
+          "label": "RST",
+          "purpose": "CHIP PU",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "4",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "3",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Refer to the diagram for viewing direction."
+        },
+        {
+          "position": "1",
+          "label": "VBAT",
+          "purpose": "BAT rail",
+          "notes": "Refer to the diagram for viewing direction."
+        }
+      ]
+    }
+  ],
   "waveshare-esp32-esp32-c5-touch-lcd-3-5": [
     {
       "connector": "J3 / schematic-numbered reference",
@@ -23743,6 +26080,3250 @@
           "position": "VOUT+ / VOUT-",
           "purpose": "LED power output follows the external input voltage; not regulated to 5 V",
           "notes": "GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-can485devboardv1-esp32": [
+    {
+      "connector": "J5 · V1.1 only",
+      "scope": "V1.1 ribbon connector. V1.0 has no J5.",
+      "orientation": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/README.md",
+        "sha256": "cb389e525817b2ca91f673270bda668196aa6bca79e3503bbdebef0ad7b93400",
+        "locator": "Pinout / FPC-18Pin-0.5mm Connector"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "2",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "3",
+          "label": "IO37",
+          "purpose": "GPIO37",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "4",
+          "label": "IO38",
+          "purpose": "GPIO38",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "5",
+          "label": "IO39",
+          "purpose": "GPIO39",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "6",
+          "label": "IO34",
+          "purpose": "GPIO34",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "7",
+          "label": "IO35",
+          "purpose": "GPIO35",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "8",
+          "label": "IO32",
+          "purpose": "GPIO32",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "9",
+          "label": "IO33",
+          "purpose": "GPIO33",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "10",
+          "label": "IO25",
+          "purpose": "GPIO25",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "11",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "12",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "13",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "14",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "15",
+          "label": "IO16",
+          "purpose": "GPIO16",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "16",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "17",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        },
+        {
+          "position": "18",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32-c5-a": [
+    {
+      "connector": "H1 · left",
+      "orientation": "Component side, antenna up and both USB-C ports down. Read from the top of the header. Count one position per printed signal label on each edge.",
+      "scope": "Antenna up, both USB-C ports down. H1 is on the left, H3 on the right. H3 contact 6 is marked N/15. GPIO15 is reserved for PSRAM on modules with in-package SPI PSRAM, including N16R8. See the module datasheet, table 3-2, note 3.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C5-A/d5019f79805606326918815032a26809b035a5ae/Hardware/ESP32_C5_A_Sch.pdf",
+        "sha256": "290d73ab17f7f81030e562e52f73399c121bd362802a8f752e588e41fe52d7e8",
+        "locator": "Page 1 · H1 header"
+      },
+      "review": "All 16 positions checked against the board drawing and schematic. Verify board and module revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Left edge."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "CHIP_PU / reset",
+          "notes": "Left edge."
+        },
+        {
+          "position": "3",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "Left edge."
+        },
+        {
+          "position": "4",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "Left edge."
+        },
+        {
+          "position": "5",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "Left edge."
+        },
+        {
+          "position": "6",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "Left edge."
+        },
+        {
+          "position": "7",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "Left edge."
+        },
+        {
+          "position": "8",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "Left edge."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "Left edge."
+        },
+        {
+          "position": "10",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "Left edge."
+        },
+        {
+          "position": "11",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "Left edge."
+        },
+        {
+          "position": "12",
+          "label": "IO26",
+          "purpose": "GPIO26",
+          "notes": "Left edge."
+        },
+        {
+          "position": "13",
+          "label": "IO25",
+          "purpose": "GPIO25",
+          "notes": "Left edge."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Left edge."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "Left edge."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "Left edge."
+        }
+      ]
+    },
+    {
+      "connector": "H3 · right",
+      "orientation": "Component side, antenna up and both USB-C ports down. Read from the top of the header. Count one position per printed signal label on each edge.",
+      "scope": "Antenna up, both USB-C ports down. H1 is on the left, H3 on the right. H3 contact 6 is marked N/15. GPIO15 is reserved for PSRAM on modules with in-package SPI PSRAM, including N16R8. See the module datasheet, table 3-2, note 3.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C5-A/d5019f79805606326918815032a26809b035a5ae/Hardware/ESP32_C5_A_Sch.pdf",
+        "sha256": "290d73ab17f7f81030e562e52f73399c121bd362802a8f752e588e41fe52d7e8",
+        "locator": "Page 1 · H3 header"
+      },
+      "review": "All 16 positions checked against the board drawing and schematic. Verify board and module revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "Right edge."
+        },
+        {
+          "position": "2",
+          "label": "TX0",
+          "purpose": "UART0 transmit",
+          "notes": "Right edge."
+        },
+        {
+          "position": "3",
+          "label": "RX0",
+          "purpose": "UART0 receive",
+          "notes": "Right edge."
+        },
+        {
+          "position": "4",
+          "label": "IO24",
+          "purpose": "GPIO24",
+          "notes": "Right edge."
+        },
+        {
+          "position": "5",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "Right edge."
+        },
+        {
+          "position": "6",
+          "label": "N/15",
+          "purpose": "Conditional GPIO15",
+          "notes": "Reserved for PSRAM on N16R8. Check the exact module before use."
+        },
+        {
+          "position": "7",
+          "label": "IO27",
+          "purpose": "GPIO27",
+          "notes": "Shared with RGB LED."
+        },
+        {
+          "position": "8",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "Right edge."
+        },
+        {
+          "position": "9",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "Right edge."
+        },
+        {
+          "position": "10",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "Right edge."
+        },
+        {
+          "position": "11",
+          "label": "IO28",
+          "purpose": "GPIO28",
+          "notes": "Shared with BOOT."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "Right edge."
+        },
+        {
+          "position": "13",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "USB."
+        },
+        {
+          "position": "14",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "USB."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "Right edge."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "Right edge."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32-c6-a": [
+    {
+      "connector": "H1 · left",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H1 · left"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top. Shared with RGB."
+        },
+        {
+          "position": "10",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · right",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H2 · right"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top. BOOT."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32-c6-n4": [
+    {
+      "connector": "H1 · left",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H1 · left"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top. Shared with RGB."
+        },
+        {
+          "position": "10",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · right",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H2 · right"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top. BOOT."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32-c6-n8": [
+    {
+      "connector": "H1 · left",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H1 · left"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top. Shared with RGB."
+        },
+        {
+          "position": "10",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · right",
+      "scope": "Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf",
+        "sha256": "b275ced744b9ff4f87cdde9864a8d637e71a8ea7f8127d1f05c80f9f6b065811",
+        "locator": "Page 1 · H2 · right"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top. BOOT."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32-core-board": [
+    {
+      "connector": "P1 · left",
+      "scope": "USB down. Use page 1 for the component layout. The reverse side on page 3 has mirrored banks. P1 is on the left on the component side. VB denotes the VBAT net.",
+      "orientation": "Component side with USB down. Read each pair from left to right, then down.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32CoreBoard/823ee8f58643343854460c12e5730fa75b4ae17f/Hardware/WeAct-ESP32CoreBoard_V11_SchDoc.pdf",
+        "sha256": "67b83c1c93d36bfe5728671092600db7879246a8781db41d36f3bdfebf874304",
+        "locator": "Page 1 · P1 and P2"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO36",
+          "purpose": "GPIO36",
+          "notes": "Left column."
+        },
+        {
+          "position": "2",
+          "label": "IO37",
+          "purpose": "GPIO37",
+          "notes": "Right column."
+        },
+        {
+          "position": "3",
+          "label": "IO38",
+          "purpose": "GPIO38",
+          "notes": "Left column."
+        },
+        {
+          "position": "4",
+          "label": "IO39",
+          "purpose": "GPIO39",
+          "notes": "Right column."
+        },
+        {
+          "position": "5",
+          "label": "EN",
+          "purpose": "Enable / reset",
+          "notes": "Left column."
+        },
+        {
+          "position": "6",
+          "label": "IO34",
+          "purpose": "GPIO34",
+          "notes": "Right column."
+        },
+        {
+          "position": "7",
+          "label": "IO35",
+          "purpose": "GPIO35",
+          "notes": "Left column."
+        },
+        {
+          "position": "8",
+          "label": "IO32",
+          "purpose": "GPIO32",
+          "notes": "Right column."
+        },
+        {
+          "position": "9",
+          "label": "IO33",
+          "purpose": "GPIO33",
+          "notes": "Left column."
+        },
+        {
+          "position": "10",
+          "label": "IO25",
+          "purpose": "GPIO25",
+          "notes": "Right column."
+        },
+        {
+          "position": "11",
+          "label": "IO26",
+          "purpose": "GPIO26",
+          "notes": "Left column."
+        },
+        {
+          "position": "12",
+          "label": "IO27",
+          "purpose": "GPIO27",
+          "notes": "Right column."
+        },
+        {
+          "position": "13",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "Left column."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "Right column."
+        },
+        {
+          "position": "15",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "Left column."
+        },
+        {
+          "position": "16",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "Right column."
+        },
+        {
+          "position": "17",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "Left column."
+        },
+        {
+          "position": "18",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "Right column."
+        },
+        {
+          "position": "19",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Left column."
+        },
+        {
+          "position": "20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column."
+        }
+      ]
+    },
+    {
+      "connector": "P2 · right",
+      "scope": "USB down. Use page 1 for the component layout. The reverse side on page 3 has mirrored banks. P1 is on the left on the component side. VB denotes the VBAT net.",
+      "orientation": "Component side with USB down. Read each pair from left to right, then down.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32CoreBoard/823ee8f58643343854460c12e5730fa75b4ae17f/Hardware/WeAct-ESP32CoreBoard_V11_SchDoc.pdf",
+        "sha256": "67b83c1c93d36bfe5728671092600db7879246a8781db41d36f3bdfebf874304",
+        "locator": "Page 1 · P1 and P2"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "Left column."
+        },
+        {
+          "position": "2",
+          "label": "TX0",
+          "purpose": "UART0 transmit",
+          "notes": "Right column."
+        },
+        {
+          "position": "3",
+          "label": "RX0",
+          "purpose": "UART0 receive",
+          "notes": "Left column."
+        },
+        {
+          "position": "4",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "Right column."
+        },
+        {
+          "position": "5",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "Left column."
+        },
+        {
+          "position": "6",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "Right column."
+        },
+        {
+          "position": "7",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "Left column."
+        },
+        {
+          "position": "8",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "Right column."
+        },
+        {
+          "position": "9",
+          "label": "IO17",
+          "purpose": "GPIO17",
+          "notes": "Left column."
+        },
+        {
+          "position": "10",
+          "label": "IO16",
+          "purpose": "GPIO16",
+          "notes": "Right column."
+        },
+        {
+          "position": "11",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "Left column."
+        },
+        {
+          "position": "12",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column."
+        },
+        {
+          "position": "13",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "Left column."
+        },
+        {
+          "position": "14",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "Right column."
+        },
+        {
+          "position": "15",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "Left column."
+        },
+        {
+          "position": "16",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "Right column."
+        },
+        {
+          "position": "17",
+          "label": "VB",
+          "purpose": "VBAT net",
+          "notes": "Left column."
+        },
+        {
+          "position": "18",
+          "label": "VB",
+          "purpose": "VBAT net",
+          "notes": "Right column."
+        },
+        {
+          "position": "19",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Left column."
+        },
+        {
+          "position": "20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32c3-core-board": [
+    {
+      "connector": "P1 · left",
+      "scope": "USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10_SchDoc.pdf",
+        "sha256": "18589085e862593344a47a4c22aa70851825b2f9700ed5ba9e818b9c37f39970",
+        "locator": "Page 1 · P1 · left"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "VB",
+          "purpose": "VBAT net",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "P2 · right",
+      "scope": "USB down. The back view on page 3 mirrors the component layout. VB refers to VBAT in the schematic.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/957546eca41e4e312f231b69cf42512b97bba3e5/Hardware/WeAct-ESP32C3CoreBoard_V10_SchDoc.pdf",
+        "sha256": "18589085e862593344a47a4c22aa70851825b2f9700ed5ba9e818b9c37f39970",
+        "locator": "Page 1 · P2 · right"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "TX0",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "RX0",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "EN",
+          "purpose": "Enable / reset",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32c6-mini": [
+    {
+      "connector": "Left header",
+      "scope": "One USB-C connector. In the dimensioned drawing, USB is on the left. Turn USB down to read the two rows from the antenna. The dual USB-C C6-A is a different board.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C6-MINI/cf594b8412b8683d17b2666c905668f68bd1152d/Hardware/ESP32_C6_MINI_Sch.pdf",
+        "sha256": "f11dcaeeef55ffbf9c288244947ee7be3fabd3b5740561b6004869245c3c22d9",
+        "locator": "Page 1 · Left header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top. RGB."
+        },
+        {
+          "position": "10",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top. BOOT."
+        },
+        {
+          "position": "11",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "Right header",
+      "scope": "One USB-C connector. In the dimensioned drawing, USB is on the left. Turn USB down to read the two rows from the antenna. The dual USB-C C6-A is a different board.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C6-MINI/cf594b8412b8683d17b2666c905668f68bd1152d/Hardware/ESP32_C6_MINI_Sch.pdf",
+        "sha256": "f11dcaeeef55ffbf9c288244947ee7be3fabd3b5740561b6004869245c3c22d9",
+        "locator": "Page 1 · Right header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO23",
+          "purpose": "GPIO23",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "12",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top. USB."
+        },
+        {
+          "position": "13",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32h2-a": [
+    {
+      "connector": "H1 · left",
+      "scope": "Antenna right in the drawing. Turn both USB-C ports down to read H1 left and H2 right. Treat H1 contacts 7 and 8 as conditional. Check module population and the R15 and R16 links before using IO13 or IO14.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32H2-A/c53418dd9ca43a7e8243c68474f27160b4a60666/Hardware/ESP32_H2_A_Sch.pdf",
+        "sha256": "c1ad9d38dc49f31b15f34801602664af2b66d54de098e0cb9f380e9064a37734",
+        "locator": "Page 1 · H1 · left"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "13/N",
+          "purpose": "Conditional GPIO13",
+          "notes": "From top. Check fitted option."
+        },
+        {
+          "position": "8",
+          "label": "14/N",
+          "purpose": "Conditional GPIO14",
+          "notes": "From top. Check fitted option."
+        },
+        {
+          "position": "9",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "NC",
+          "purpose": "Unconnected",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "VBAT",
+          "purpose": "Battery net",
+          "notes": "From top. Consult schematic before power use."
+        },
+        {
+          "position": "13",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · right",
+      "scope": "Antenna right in the drawing. Turn both USB-C ports down to read H1 left and H2 right. Treat H1 contacts 7 and 8 as conditional. Check module population and the R15 and R16 links before using IO13 or IO14.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32H2-A/c53418dd9ca43a7e8243c68474f27160b4a60666/Hardware/ESP32_H2_A_Sch.pdf",
+        "sha256": "c1ad9d38dc49f31b15f34801602664af2b66d54de098e0cb9f380e9064a37734",
+        "locator": "Page 1 · H2 · right"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO25",
+          "purpose": "GPIO25",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO22",
+          "purpose": "GPIO22",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO27",
+          "purpose": "GPIO27",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "IO26",
+          "purpose": "GPIO26",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32s3-a": [
+    {
+      "connector": "Left header",
+      "scope": "A module layout. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-A/Hardware/ESP32_S3_A_Sch.pdf",
+        "sha256": "ad44dcae89c68d47c769958268a52bd499d6cb76730602efbe738c1fd79d63f7",
+        "locator": "Page 1 · Left header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO16",
+          "purpose": "GPIO16",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO17",
+          "purpose": "GPIO17",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "IO46",
+          "purpose": "GPIO46",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "17",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "18",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top."
+        },
+        {
+          "position": "19",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top."
+        },
+        {
+          "position": "20",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "From top."
+        },
+        {
+          "position": "21",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "22",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "Right header",
+      "scope": "A module layout. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-A/Hardware/ESP32_S3_A_Sch.pdf",
+        "sha256": "ad44dcae89c68d47c769958268a52bd499d6cb76730602efbe738c1fd79d63f7",
+        "locator": "Page 1 · Right header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO42",
+          "purpose": "GPIO42",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO41",
+          "purpose": "GPIO41",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO40",
+          "purpose": "GPIO40",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO39",
+          "purpose": "GPIO39",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO38",
+          "purpose": "GPIO38",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO37",
+          "purpose": "GPIO37",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "12",
+          "label": "IO36",
+          "purpose": "GPIO36",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "13",
+          "label": "IO35",
+          "purpose": "GPIO35",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "14",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "IO45",
+          "purpose": "GPIO45",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "IO48",
+          "purpose": "GPIO48",
+          "notes": "From top."
+        },
+        {
+          "position": "17",
+          "label": "IO47",
+          "purpose": "GPIO47",
+          "notes": "From top."
+        },
+        {
+          "position": "18",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "19",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "20",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "21",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "22",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32s3-b": [
+    {
+      "connector": "Left header",
+      "scope": "B layout with ESP32-S3-R8. Treat IO35 through IO37 as reserved for octal PSRAM. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-B/Hardware/ESP32_S3_B_Sch%20.pdf",
+        "sha256": "910a41eea1b8d111e8efc78667eb01d95a30b6e7ae2b9ce7567afcafd3913e68",
+        "locator": "Page 1 · Left header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RST",
+          "purpose": "Reset",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO16",
+          "purpose": "GPIO16",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO17",
+          "purpose": "GPIO17",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "From top."
+        },
+        {
+          "position": "12",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "From top."
+        },
+        {
+          "position": "13",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "From top."
+        },
+        {
+          "position": "14",
+          "label": "IO46",
+          "purpose": "GPIO46",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "From top."
+        },
+        {
+          "position": "17",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "From top."
+        },
+        {
+          "position": "18",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "From top."
+        },
+        {
+          "position": "19",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "From top."
+        },
+        {
+          "position": "20",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "From top."
+        },
+        {
+          "position": "21",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "From top."
+        },
+        {
+          "position": "22",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    },
+    {
+      "connector": "Right header",
+      "scope": "B layout with ESP32-S3-R8. Treat IO35 through IO37 as reserved for octal PSRAM. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.",
+      "orientation": "Component side, antenna up and USB down. Count from the top of each header.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-B/Hardware/ESP32_S3_B_Sch%20.pdf",
+        "sha256": "910a41eea1b8d111e8efc78667eb01d95a30b6e7ae2b9ce7567afcafd3913e68",
+        "locator": "Page 1 · Right header"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "2",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "From top."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "From top."
+        },
+        {
+          "position": "4",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "From top."
+        },
+        {
+          "position": "5",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "From top."
+        },
+        {
+          "position": "6",
+          "label": "IO42",
+          "purpose": "GPIO42",
+          "notes": "From top."
+        },
+        {
+          "position": "7",
+          "label": "IO41",
+          "purpose": "GPIO41",
+          "notes": "From top."
+        },
+        {
+          "position": "8",
+          "label": "IO40",
+          "purpose": "GPIO40",
+          "notes": "From top."
+        },
+        {
+          "position": "9",
+          "label": "IO39",
+          "purpose": "GPIO39",
+          "notes": "From top."
+        },
+        {
+          "position": "10",
+          "label": "IO38",
+          "purpose": "GPIO38",
+          "notes": "From top."
+        },
+        {
+          "position": "11",
+          "label": "IO37",
+          "purpose": "GPIO37",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "12",
+          "label": "IO36",
+          "purpose": "GPIO36",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "13",
+          "label": "IO35",
+          "purpose": "GPIO35",
+          "notes": "From top. Check memory. Reserved with octal PSRAM."
+        },
+        {
+          "position": "14",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "From top."
+        },
+        {
+          "position": "15",
+          "label": "IO45",
+          "purpose": "GPIO45",
+          "notes": "From top."
+        },
+        {
+          "position": "16",
+          "label": "IO48",
+          "purpose": "GPIO48",
+          "notes": "From top."
+        },
+        {
+          "position": "17",
+          "label": "IO47",
+          "purpose": "GPIO47",
+          "notes": "From top."
+        },
+        {
+          "position": "18",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "From top."
+        },
+        {
+          "position": "19",
+          "label": "IO20",
+          "purpose": "GPIO20",
+          "notes": "From top."
+        },
+        {
+          "position": "20",
+          "label": "IO19",
+          "purpose": "GPIO19",
+          "notes": "From top."
+        },
+        {
+          "position": "21",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        },
+        {
+          "position": "22",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "From top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-esp32s3-mini": [
+    {
+      "connector": "H1 · left bank",
+      "scope": "Single USB-C at the bottom for the pin table. The drawing has USB at left. Read the two columns in each bank from the antenna end. IO0 marks a separate pad. Check memory routing before using IO33 to IO37.",
+      "orientation": "Component side. Antenna up, USB down. Read each pair left to right, then down.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-MINI/1cc6095a4f8e867c43b59497f444ac8a94b6808c/Hardware/ESP32_S3_MINI_Sch.pdf",
+        "sha256": "4e863471eb5e980f86b3766467f873e23d8957a9ce121723b407b659b41ca519",
+        "locator": "Page 1 · H1 · left bank"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "EN",
+          "purpose": "Enable / reset",
+          "notes": "Left column."
+        },
+        {
+          "position": "2",
+          "label": "IO1",
+          "purpose": "GPIO1",
+          "notes": "Right column."
+        },
+        {
+          "position": "3",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "Left column."
+        },
+        {
+          "position": "4",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "Right column."
+        },
+        {
+          "position": "5",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "Left column."
+        },
+        {
+          "position": "6",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "Right column."
+        },
+        {
+          "position": "7",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "Left column."
+        },
+        {
+          "position": "8",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "Right column."
+        },
+        {
+          "position": "9",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "Left column."
+        },
+        {
+          "position": "10",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "Right column."
+        },
+        {
+          "position": "11",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "Left column."
+        },
+        {
+          "position": "12",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "Right column."
+        },
+        {
+          "position": "13",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "Left column."
+        },
+        {
+          "position": "14",
+          "label": "IO13",
+          "purpose": "GPIO13",
+          "notes": "Right column."
+        },
+        {
+          "position": "15",
+          "label": "IO14",
+          "purpose": "GPIO14",
+          "notes": "Left column."
+        },
+        {
+          "position": "16",
+          "label": "IO15",
+          "purpose": "GPIO15",
+          "notes": "Right column."
+        },
+        {
+          "position": "17",
+          "label": "IO16",
+          "purpose": "GPIO16",
+          "notes": "Left column."
+        },
+        {
+          "position": "18",
+          "label": "IO17",
+          "purpose": "GPIO17",
+          "notes": "Right column."
+        },
+        {
+          "position": "19",
+          "label": "5V",
+          "purpose": "5V rail",
+          "notes": "Left column."
+        },
+        {
+          "position": "20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · right bank",
+      "scope": "Single USB-C at the bottom for the pin table. The drawing has USB at left. Read the two columns in each bank from the antenna end. IO0 marks a separate pad. Check memory routing before using IO33 to IO37.",
+      "orientation": "Component side. Antenna up, USB down. Read each pair left to right, then down.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-MINI/1cc6095a4f8e867c43b59497f444ac8a94b6808c/Hardware/ESP32_S3_MINI_Sch.pdf",
+        "sha256": "4e863471eb5e980f86b3766467f873e23d8957a9ce121723b407b659b41ca519",
+        "locator": "Page 1 · H2 · right bank"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO46",
+          "purpose": "GPIO46",
+          "notes": "Left column."
+        },
+        {
+          "position": "2",
+          "label": "IO45",
+          "purpose": "GPIO45",
+          "notes": "Right column."
+        },
+        {
+          "position": "3",
+          "label": "RX",
+          "purpose": "UART0 receive",
+          "notes": "Left column."
+        },
+        {
+          "position": "4",
+          "label": "TX",
+          "purpose": "UART0 transmit",
+          "notes": "Right column."
+        },
+        {
+          "position": "5",
+          "label": "IO42",
+          "purpose": "GPIO42",
+          "notes": "Left column."
+        },
+        {
+          "position": "6",
+          "label": "IO41",
+          "purpose": "GPIO41",
+          "notes": "Right column."
+        },
+        {
+          "position": "7",
+          "label": "IO40",
+          "purpose": "GPIO40",
+          "notes": "Left column."
+        },
+        {
+          "position": "8",
+          "label": "IO39",
+          "purpose": "GPIO39",
+          "notes": "Right column."
+        },
+        {
+          "position": "9",
+          "label": "IO38",
+          "purpose": "GPIO38",
+          "notes": "Left column."
+        },
+        {
+          "position": "10",
+          "label": "IO37",
+          "purpose": "GPIO37",
+          "notes": "Right column. Check fitted memory routing."
+        },
+        {
+          "position": "11",
+          "label": "IO36",
+          "purpose": "GPIO36",
+          "notes": "Left column. Check fitted memory routing."
+        },
+        {
+          "position": "12",
+          "label": "IO35",
+          "purpose": "GPIO35",
+          "notes": "Right column. Check fitted memory routing."
+        },
+        {
+          "position": "13",
+          "label": "IO34",
+          "purpose": "GPIO34",
+          "notes": "Left column. Check fitted memory routing."
+        },
+        {
+          "position": "14",
+          "label": "IO33",
+          "purpose": "GPIO33",
+          "notes": "Right column. Check fitted memory routing."
+        },
+        {
+          "position": "15",
+          "label": "IO47",
+          "purpose": "GPIO47",
+          "notes": "Left column."
+        },
+        {
+          "position": "16",
+          "label": "IO48",
+          "purpose": "GPIO48",
+          "notes": "Right column."
+        },
+        {
+          "position": "17",
+          "label": "IO21",
+          "purpose": "GPIO21",
+          "notes": "Left column."
+        },
+        {
+          "position": "18",
+          "label": "IO18",
+          "purpose": "GPIO18",
+          "notes": "Right column."
+        },
+        {
+          "position": "19",
+          "label": "3V3",
+          "purpose": "3V3 rail",
+          "notes": "Left column."
+        },
+        {
+          "position": "20",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32-s31-a-v1-0": [
+    {
+      "connector": "H1 · GPIO",
+      "scope": "Left edge. GPIO numbers follow the printed labels. Selected module functions are alternatives.",
+      "orientation": "Component side with both USB-C ports at the bottom. Odd contacts on the left, even on the right, counted in pairs from the top.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S31-A/0431c3e4568dec4fb3b4eac16848ffae2c2f4842/Doc/ESP32S31-A%20Core%20Board%20Datasheet.pdf",
+        "sha256": "22f5b9e77b327f6043c23a44f2e84d1debc8105db74ebdfd726c62703a53dc72",
+        "locator": "Section 4 · Table 4-1 · H1 pin definition"
+      },
+      "review": "Matched to manufacturer table, drawing and schematic. Verify PCB revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO3",
+          "purpose": "GPIO3 · LP_SPI_CS",
+          "notes": "Left column, row 1 from top."
+        },
+        {
+          "position": "2",
+          "label": "IO2",
+          "purpose": "GPIO2 · LP_SPI_CK",
+          "notes": "Right column, row 1 from top."
+        },
+        {
+          "position": "3",
+          "label": "IO1",
+          "purpose": "GPIO1 · XTAL_32K_P",
+          "notes": "Left column, row 2 from top."
+        },
+        {
+          "position": "4",
+          "label": "IO0",
+          "purpose": "GPIO0 · XTAL_32K_N",
+          "notes": "Right column, row 2 from top."
+        },
+        {
+          "position": "5",
+          "label": "IO5",
+          "purpose": "GPIO5 · LP_SPI_Q",
+          "notes": "Left column, row 3 from top."
+        },
+        {
+          "position": "6",
+          "label": "IO4",
+          "purpose": "GPIO4 · LP_SPI_D",
+          "notes": "Right column, row 3 from top."
+        },
+        {
+          "position": "7",
+          "label": "IO7",
+          "purpose": "GPIO7 · TOUCH_CH1 · LP_I2C_SDA",
+          "notes": "Left column, row 4 from top."
+        },
+        {
+          "position": "8",
+          "label": "IO6",
+          "purpose": "GPIO6 · TOUCH_CH0 · LP_I2C_SCL",
+          "notes": "Right column, row 4 from top."
+        },
+        {
+          "position": "9",
+          "label": "IO9",
+          "purpose": "GPIO9 · TOUCH_CH3",
+          "notes": "Left column, row 5 from top."
+        },
+        {
+          "position": "10",
+          "label": "IO8",
+          "purpose": "GPIO8 · TOUCH_CH2",
+          "notes": "Right column, row 5 from top."
+        },
+        {
+          "position": "11",
+          "label": "IO11",
+          "purpose": "GPIO11 · TOUCH_CH5",
+          "notes": "Left column, row 6 from top."
+        },
+        {
+          "position": "12",
+          "label": "IO10",
+          "purpose": "GPIO10 · TOUCH_CH4",
+          "notes": "Right column, row 6 from top."
+        },
+        {
+          "position": "13",
+          "label": "IO13",
+          "purpose": "GPIO13 · TOUCH_CH7",
+          "notes": "Left column, row 7 from top."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12 · TOUCH_CH6",
+          "notes": "Right column, row 7 from top."
+        },
+        {
+          "position": "15",
+          "label": "IO15",
+          "purpose": "GPIO15 · TOUCH_CH9",
+          "notes": "Left column, row 8 from top."
+        },
+        {
+          "position": "16",
+          "label": "IO14",
+          "purpose": "GPIO14 · TOUCH_CH8",
+          "notes": "Right column, row 8 from top."
+        },
+        {
+          "position": "17",
+          "label": "IO17",
+          "purpose": "GPIO17 · TOUCH_CH11",
+          "notes": "Left column, row 9 from top."
+        },
+        {
+          "position": "18",
+          "label": "IO16",
+          "purpose": "GPIO16 · TOUCH_CH10",
+          "notes": "Right column, row 9 from top."
+        },
+        {
+          "position": "19",
+          "label": "IO19",
+          "purpose": "GPIO19 · TOUCH_CH13",
+          "notes": "Left column, row 10 from top."
+        },
+        {
+          "position": "20",
+          "label": "IO18",
+          "purpose": "GPIO18 · TOUCH_CH12",
+          "notes": "Right column, row 10 from top."
+        }
+      ]
+    },
+    {
+      "connector": "H2 · GPIO and power",
+      "scope": "Lower right. Check the shared RGB and KEY signals. ADC labels are module functions.",
+      "orientation": "Component side with both USB-C ports at the bottom. Odd contacts on the left, even on the right, counted in pairs from the top.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S31-A/0431c3e4568dec4fb3b4eac16848ffae2c2f4842/Doc/ESP32S31-A%20Core%20Board%20Datasheet.pdf",
+        "sha256": "22f5b9e77b327f6043c23a44f2e84d1debc8105db74ebdfd726c62703a53dc72",
+        "locator": "Section 4 · Table 4-2 · H2 pin definition"
+      },
+      "review": "Matched to manufacturer table, drawing and schematic. Verify PCB revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "IO57",
+          "purpose": "GPIO57 · ADC2_CH3_P",
+          "notes": "Left column, row 1 from top."
+        },
+        {
+          "position": "2",
+          "label": "IO56",
+          "purpose": "GPIO56 · ADC2_CH3_N",
+          "notes": "Right column, row 1 from top."
+        },
+        {
+          "position": "3",
+          "label": "IO55",
+          "purpose": "GPIO55 · ADC2_CH2_P",
+          "notes": "Left column, row 2 from top."
+        },
+        {
+          "position": "4",
+          "label": "IO54",
+          "purpose": "GPIO54 · ADC2_CH2_N",
+          "notes": "Right column, row 2 from top."
+        },
+        {
+          "position": "5",
+          "label": "IO53",
+          "purpose": "GPIO53 · ADC2_CH1_P",
+          "notes": "Left column, row 3 from top."
+        },
+        {
+          "position": "6",
+          "label": "IO52",
+          "purpose": "GPIO52 · ADC2_CH1_N",
+          "notes": "Right column, row 3 from top."
+        },
+        {
+          "position": "7",
+          "label": "IO51",
+          "purpose": "GPIO51 · ADC2_CH0_P",
+          "notes": "Left column, row 4 from top."
+        },
+        {
+          "position": "8",
+          "label": "IO50",
+          "purpose": "GPIO50 · ADC2_CH0_N",
+          "notes": "Right column, row 4 from top."
+        },
+        {
+          "position": "9",
+          "label": "IO49",
+          "purpose": "GPIO49 · ADC1_CH3_P",
+          "notes": "Left column, row 5 from top."
+        },
+        {
+          "position": "10",
+          "label": "IO48",
+          "purpose": "GPIO48 · ADC1_CH3_N",
+          "notes": "Right column, row 5 from top."
+        },
+        {
+          "position": "11",
+          "label": "IO47",
+          "purpose": "GPIO47 · ADC1_CH2_P",
+          "notes": "Left column, row 6 from top."
+        },
+        {
+          "position": "12",
+          "label": "IO46",
+          "purpose": "GPIO46 · ADC1_CH2_N",
+          "notes": "Right column, row 6 from top."
+        },
+        {
+          "position": "13",
+          "label": "IO45",
+          "purpose": "GPIO45 · ADC1_CH1_P",
+          "notes": "Left column, row 7 from top."
+        },
+        {
+          "position": "14",
+          "label": "IO44",
+          "purpose": "GPIO44 · ADC1_CH1_N",
+          "notes": "Right column, row 7 from top."
+        },
+        {
+          "position": "15",
+          "label": "IO43",
+          "purpose": "GPIO43 · ADC1_CH0_P",
+          "notes": "Left column, row 8 from top. Shared with KEY button."
+        },
+        {
+          "position": "16",
+          "label": "IO42",
+          "purpose": "GPIO42 · ADC1_CH0_N",
+          "notes": "Right column, row 8 from top. Shared with RGB driver."
+        },
+        {
+          "position": "17",
+          "label": "IO40",
+          "purpose": "GPIO40 · SD2_CCMD",
+          "notes": "Left column, row 9 from top."
+        },
+        {
+          "position": "18",
+          "label": "IO39",
+          "purpose": "GPIO39 · SD2_CCLK",
+          "notes": "Right column, row 9 from top."
+        },
+        {
+          "position": "19",
+          "label": "IO38",
+          "purpose": "GPIO38 · SD2_CDATA3",
+          "notes": "Left column, row 10 from top."
+        },
+        {
+          "position": "20",
+          "label": "IO37",
+          "purpose": "GPIO37 · SD2_CDATA2",
+          "notes": "Right column, row 10 from top."
+        },
+        {
+          "position": "21",
+          "label": "IO36",
+          "purpose": "GPIO36 · SD2_CDATA1",
+          "notes": "Left column, row 11 from top."
+        },
+        {
+          "position": "22",
+          "label": "IO35",
+          "purpose": "GPIO35 · SD2_CDATA0",
+          "notes": "Right column, row 11 from top."
+        },
+        {
+          "position": "23",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Left column, row 12 from top. Output rail."
+        },
+        {
+          "position": "24",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column, row 12 from top."
+        },
+        {
+          "position": "25",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Left column, row 13 from top. Output rail."
+        },
+        {
+          "position": "26",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column, row 13 from top."
+        },
+        {
+          "position": "27",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Left column, row 14 from top."
+        },
+        {
+          "position": "28",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column, row 14 from top."
+        },
+        {
+          "position": "29",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Left column, row 15 from top."
+        },
+        {
+          "position": "30",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column, row 15 from top."
+        }
+      ]
+    },
+    {
+      "connector": "H3 · UART0 and BOOT",
+      "scope": "Upper right. RX and TX refer to the module.",
+      "orientation": "Component side with both USB-C ports at the bottom. Odd contacts on the left, even on the right, counted in pairs from the top.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S31-A/0431c3e4568dec4fb3b4eac16848ffae2c2f4842/Doc/ESP32S31-A%20Core%20Board%20Datasheet.pdf",
+        "sha256": "22f5b9e77b327f6043c23a44f2e84d1debc8105db74ebdfd726c62703a53dc72",
+        "locator": "Section 4 · Table 4-3 · H3 pin definition"
+      },
+      "review": "Matched to manufacturer table, drawing and schematic. Verify PCB revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Left column, row 1 from top."
+        },
+        {
+          "position": "2",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Right column, row 1 from top."
+        },
+        {
+          "position": "3",
+          "label": "EN",
+          "purpose": "Reset, active low",
+          "notes": "Left column, row 2 from top."
+        },
+        {
+          "position": "4",
+          "label": "IO61",
+          "purpose": "GPIO61 · BOOT",
+          "notes": "Right column, row 2 from top. BOOT button."
+        },
+        {
+          "position": "5",
+          "label": "RX0",
+          "purpose": "UART0 receive · GPIO59",
+          "notes": "Left column, row 3 from top."
+        },
+        {
+          "position": "6",
+          "label": "TX0",
+          "purpose": "UART0 transmit · GPIO58",
+          "notes": "Right column, row 3 from top."
+        }
+      ]
+    }
+  ],
+  "weact-studio-esp32c5-canfd-devboard-v1": [
+    {
+      "connector": "J2 · 18-contact FPC",
+      "scope": "GPIO ribbon connector only. Match contact numbers before wiring.",
+      "orientation": "Component side with USB at the bottom. Read upward from contact 1 near KEY to contact 18 near the RGB indicator.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.CANFDDevBoardV1_ESP32C5/143842e3c12bba5c3fd9f02ceb5764410045baa5/README.md",
+        "sha256": "0038d08676d9a467f7667577891ceefcdc523876e768553860a3d5cb0368ac71",
+        "locator": "Pinout / FPC-18Pin-0.5mm Connector"
+      },
+      "review": "Matched to manufacturer table, drawing and schematic. Verify PCB revision.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "2",
+          "label": "3V3",
+          "purpose": "3.3 V rail",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "3",
+          "label": "IO10",
+          "purpose": "GPIO10",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "4",
+          "label": "IO9",
+          "purpose": "GPIO9",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "5",
+          "label": "IO8",
+          "purpose": "GPIO8",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "6",
+          "label": "IO7",
+          "purpose": "GPIO7",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "7",
+          "label": "IO6",
+          "purpose": "GPIO6",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "8",
+          "label": "IO0",
+          "purpose": "GPIO0",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "9",
+          "label": "IO3",
+          "purpose": "GPIO3",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "10",
+          "label": "IO2",
+          "purpose": "GPIO2",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "11",
+          "label": "IO26",
+          "purpose": "GPIO26",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "12",
+          "label": "IO25",
+          "purpose": "GPIO25",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "13",
+          "label": "IO11",
+          "purpose": "GPIO11",
+          "notes": "Match the J2 contact number on the board. Module TX0."
+        },
+        {
+          "position": "14",
+          "label": "IO12",
+          "purpose": "GPIO12",
+          "notes": "Match the J2 contact number on the board. Module RX0."
+        },
+        {
+          "position": "15",
+          "label": "IO4",
+          "purpose": "GPIO4",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "16",
+          "label": "IO5",
+          "purpose": "GPIO5",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "17",
+          "label": "5V",
+          "purpose": "5 V rail",
+          "notes": "Match the J2 contact number on the board."
+        },
+        {
+          "position": "18",
+          "label": "GND",
+          "purpose": "Ground",
+          "notes": "Match the J2 contact number on the board."
+        }
+      ]
+    }
+  ],
+  "weact-studio-usb2canfd-v2": [
+    {
+      "connector": "J2 · CAN terminal",
+      "scope": "Component side with USB at left. The isolated terminal is at right. Read G, L, H from top to bottom. No assignment is inferred for the unlabeled service pads.",
+      "orientation": "USB left, component side. Start at bottom and read upward.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.USB2CANFDV2/ae272fe0c190338f9f7c0316fb6c1189215545a5/Hardware/WeAct-USB2CANFDV2_V10%20SchDoc.pdf",
+        "sha256": "3bc95b8c4d086badfa1f72846aa75843eb85a9a7643a13d6d48fd5e9845dc191",
+        "locator": "Page 1 · J2"
+      },
+      "review": "Header labels checked against the WeAct Studio schematic. Verify board and memory variant.",
+      "pins": [
+        {
+          "position": "1",
+          "label": "H",
+          "purpose": "CAN high",
+          "notes": "USB left, component side. Start at bottom and read upward."
+        },
+        {
+          "position": "2",
+          "label": "L",
+          "purpose": "CAN low",
+          "notes": "USB left, component side. Start at bottom and read upward."
+        },
+        {
+          "position": "3",
+          "label": "G",
+          "purpose": "Ground",
+          "notes": "Isolated bus ground."
         }
       ]
     }

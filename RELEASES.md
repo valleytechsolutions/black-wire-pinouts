@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## ESP32-S31 and C5 pinouts / 2026.12.8
+
+This update adds 23 listings and revises 21 others across ten brands. The 44 distinct physical pinout drawings include 14 original Black Wire sheets available offline and 30 diagrams hosted by manufacturers. Browse WeAct Studio, ESP32-S31 and ESP32-C5 boards alongside 16 RAKwireless WisBlock modules. [Browse diagrams and revisions](docs/EXPANSION-2026.12.8.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## Motor drivers, sensors and development boards / 2026.12.7
 
 This update adds 111 listings across five brands and 109 distinct physical pinout drawings. Browse 53 RAKwireless WisBlock modules, 31 Pololu boards and carriers, 12 Adafruit breakouts, eight George Robotics boards and seven Pycom boards. Nine Adafruit drawings are included for offline use. The other 100 drawings open at the source. [Browse diagrams and revisions](docs/EXPANSION-2026.12.7.md) · [Read 595 board pin sheets](docs/PIN-SHEETS.md)

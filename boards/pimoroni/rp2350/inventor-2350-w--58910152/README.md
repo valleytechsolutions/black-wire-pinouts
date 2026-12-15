@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://shop.pimoroni.com/products/inventor-2350-w) · online
 - **schematic / board**: [Inventor 2350 W schematic](https://cdn.shopify.com/s/files/1/0174/1800/files/inventor_2350_w_schematic.pdf?v=1774870556) · [saved document](../../../../library/media/282b145761b85e3e50fa2c2cd300b64ad77fef9e9eeaf09327e63dec0a5c02d4.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 Manufacturer board schematic and specifications recorded. A physical pinout diagram has not yet been verified; supporting documentation must not be mistaken for a complete connector map.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Pico 2 Schematic — schematic](https://files.waveshare.com/wiki/common/Pico-2-schematic.pdf) · [saved document](../../../../library/media/66093b01f7b4cb3cfdd35cf0c4419c2630495f585e584bacbdfafa8676b937e6.pdf)
 - **schematic / board**: [RP2350-CAN Schematic — schematic](https://files.waveshare.com/wiki/RP2350-CAN/RP2350-CAN-Schematic.pdf) · [saved document](../../../../library/media/c544a3ce86924ed6d0dd24ba409d02209a32406c70b0c091c944f82bcde26bf9.pdf)
+- **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

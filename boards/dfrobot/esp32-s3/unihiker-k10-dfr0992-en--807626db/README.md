@@ -24,6 +24,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Schematics](https://dfimg.dfrobot.com/wiki/24709/DFR0992-EN_unihiker-k10_schematics_V1.0.pdf) · [saved document](../../../../library/media/fc96ef054f2634064ce2895d963999681a933e58b2afd4e82971be3afc282794.pdf)
 - **schematic / recorded-source**: [UNIHIKER K10 Schematic](https://www.unihiker.com/wiki/K10/HardwareReference/img/hardwarereference_onboard/UnihikerK10Schematic.pdf) · [saved document](../../../../library/media/82dcf164729303f234d91c384e2ee9bfcdb5a2f80b924d51c2ab3bbffba41021.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://www.unihiker.com/wiki/K10/HardwareReference/hardwarereference_stepschematic/) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 Original source reviewed for model and visual type. Pin assignments and electrical limits have not been independently verified. Match the PCB revision before wiring.
 

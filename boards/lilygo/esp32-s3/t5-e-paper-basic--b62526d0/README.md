@@ -28,6 +28,7 @@ SHA-256 of manufacturer original: `abf7d194dd2ad82244933c90ea6a41fc5931897ccfb32
 
 - **source / board**: [Manufacturer background and documentation](https://lilygo.cc/products/t5-e-paper-basic.json) · online
 - **source / board**: [Manufacturer background and documentation](https://github.com/Xinyuan-LilyGO/T5-E-Paper-Basic) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The manufacturer identifies the 4.7-inch Basic device and maps the display bus, TF card, I2C devices and buttons. External connector coverage is partial. Manufacturer store listing published 2026-10-16 (store publication date).
 

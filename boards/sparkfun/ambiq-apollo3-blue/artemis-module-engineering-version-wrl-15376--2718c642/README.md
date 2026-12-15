@@ -10,10 +10,11 @@ Coverage: Manufacturer original available offline. Scope is the engineering-vers
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://www.sparkfun.com/sparkfun-artemis-module-engineering-version.html)
 
+- **datasheet / board**: [Artemis Module – Engineering Version (WRL-15376) · SparkFun graphical datasheet](https://cdn.sparkfun.com/assets/learn_tutorials/9/1/2/ArtemisModulev2.pdf) · [saved document](../../../../library/media/1093d031fdd03d7a48ad8d0a9320c8303290e2b5c0ea999c819ec7d1864ccf12.pdf)
 
 Scope is the engineering-version module identified on the sheet. The later WRL-15484 module has a separate product identity.
 

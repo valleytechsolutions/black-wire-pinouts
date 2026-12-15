@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://wiki.wireless-tag.com/docs/en/WT9932P4-MINI-A1/board_resources.html) · online
 - **hardware-guide / board**: [2. WT9932P4-MINI-A1 User Guide](https://res.8ms.xyz/wiki_assets/WT9932P4-MINI-A1/WT9932P4-MINI-A1%E5%BC%80%E5%8F%91%E6%9D%BF%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97v1.0.pdf) · [saved document](../../../../library/media/c34d6876fb2b6031965b2affee863588d5474fd063fbb9da5b8498fa9f46bb9d.pdf)
 - **schematic / board**: [3. WT9932P4-MINI-A1 Schematic Diagram](https://res.8ms.xyz/wiki_assets/WT9932P4-MINI-A1/ESP32-P4-MINI-%E5%8E%9F%E7%90%86%E5%9B%BE.pdf) · [saved document](../../../../library/media/f05ed72fd0ec49cd720a0940627cf6158b968b65dafbfde57cdece6498249c8d.pdf)
+- **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
 Manufacturer board manual and schematic saved. These are earlier omissions, not claimed October launches. Separate verified physical pinout image remains missing; some manuals are Chinese-language originals.
 

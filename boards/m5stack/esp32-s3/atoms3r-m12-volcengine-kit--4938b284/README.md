@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [AtomS3R-M12 Daughterboard Schematic PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/683/C126-CAM-Sch_M5_AtomS3R_CAM.pdf) · [saved document](../../../../library/media/cfcd17239517965cb2b2845ea6fec2d312d2fc053540ca9c77339d192362d2c4.pdf)
 - **schematic / board**: [AtomS3R-M12 Mainboard Schematic PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/683/C126-CAM-Sch_M5_AtomS3R_v0.4.1.pdf) · [saved document](../../../../library/media/b9cc5d5bd7a539cae3027ae1a221943337435c2141a2c249d13abb2e8616a4ab.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

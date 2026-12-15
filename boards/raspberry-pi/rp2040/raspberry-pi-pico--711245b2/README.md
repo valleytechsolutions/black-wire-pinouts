@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://pip.raspberrypi.com/categories/610-raspberry-pi-pico)
 
 - **datasheet / board**: [Raspberry Pi Pico board datasheet (release 22)](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Official board datasheet release 22 saved as a complete, unchanged PDF. Figure 2 shows Pico Rev3. The existing pinout images, source notes and PCB revision metadata are preserved.
 

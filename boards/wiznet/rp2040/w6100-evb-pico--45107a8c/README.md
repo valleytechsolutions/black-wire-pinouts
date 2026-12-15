@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://docs.wiznet.io/Product/Chip/Ethernet/W6100/w6100-evb-pico) · online
 - **schematic / board**: [W6100-EVB-Pico schematic](https://raw.githubusercontent.com/Wiznet/Hardware-Files-of-WIZnet/e3f0b08d2916cb961c0d723c476b693202c6fe79/02_iEthernet/W6100/W6100-EVB-Pico/W6100-EVB-Pico_V100/Schematic/W6100-EVB-Pico_SCH_V100.pdf) · [saved document](../../../../library/media/e52a8382d98b243a58cc042af4add77d465c38829d5b8663cb3c2eb774216bed.pdf)
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Manufacturer physical pinout and schematic, with Ethernet controller connections identified. The manufacturer map legend says W5100S even though the source page and schematic identify W6100; retained unchanged and flagged for manual cross-check.
 

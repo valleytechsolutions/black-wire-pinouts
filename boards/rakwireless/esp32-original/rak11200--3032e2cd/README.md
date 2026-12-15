@@ -10,10 +10,12 @@ Coverage: Partial pinout collected; full reference still needed
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.rakwireless.com/product-categories/wisblock/rak11200/datasheet/)
 
+- **datasheet / board**: [RAK11200 WisBlock WiFi Module Datasheet](https://docs.rakwireless.com/product-categories/wisblock/rak11200/datasheet/) · online
+- **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

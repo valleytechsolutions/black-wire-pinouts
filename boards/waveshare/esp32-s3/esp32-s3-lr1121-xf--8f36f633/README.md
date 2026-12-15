@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [ESP32-S3-LR1121-HF Schematic Diagram — schematic](https://github.com/waveshareteam/ESP32-S3-LR1121-XF/raw/main/hardware/schematics/ESP32-S3-LR1121-HF.pdf) · [saved document](../../../../library/media/a405de6ab30e5d48ac586250a487eee6e9f68e143661895ccef55d3bb05f264c.pdf)
 - **schematic / board**: [ESP32-S3-LR1121-LF Schematic Diagram — schematic](https://github.com/waveshareteam/ESP32-S3-LR1121-XF/raw/main/hardware/schematics/ESP32-S3-LR1121-LF.pdf) · [saved document](../../../../library/media/f311b44f5cc04521c1c3fa2f0bd9bb6c1997044fc4ab9f086c856bc9dec241f8.pdf)
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

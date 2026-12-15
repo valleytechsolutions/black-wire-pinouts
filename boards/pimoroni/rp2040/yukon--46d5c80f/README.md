@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `58ee7319ea8576985c9948ed08e00370a4a9a3cc66420
 
 - **schematic / board**: [Yukon host schematic](https://cdn.shopify.com/s/files/1/0174/1800/files/yukon_host_schematic.pdf?v=1701869757) · online
 - **hardware-guide / board**: [Yukon printable diagram](https://cdn.shopify.com/s/files/1/0174/1800/files/yukon_pinout_diagram.pdf?v=1700758554) · online
+- **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
 Slot and expansion connector diagram. Includes the host GPIO assignments and board orientation.
 

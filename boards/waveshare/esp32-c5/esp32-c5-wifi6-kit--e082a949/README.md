@@ -4,7 +4,7 @@
 
 Revision: Not identified
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: The NXRX schematic labels the right header contact NC/GPIO15. On ESP32-C5-WROOM-1 modules with SPI PSRAM, this GPIO is reserved. Check the module suffix. The GPIO5 label on the image was not machine-confirmed.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-c5-wifi6-kit)
 
@@ -15,8 +15,10 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX)
 
 - **schematic / board**: [ESP32-C5-WIFI6-KIT-NXRX Schematic — schematic](https://files.waveshare.com/wiki/ESP32-C5-WIFI6-KIT-NXRX/ESP32-C5-WIFI6-KIT-NXRX-Schematic.pdf) · [saved document](../../../../library/media/70c71e53a50cfdb757bcb927708e68a3fbce8ff4477688313b2a8d3d4647838a.pdf)
+- **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online
+- **datasheet / component**: [Espressif ESP32-C5-WROOM-1 / 1U module datasheet · check PSRAM options](https://documentation.espressif.com/esp32-c5-wroom-1_wroom-1u_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+The NXRX schematic labels the right header contact NC/GPIO15. On ESP32-C5-WROOM-1 modules with SPI PSRAM, this GPIO is reserved. Check the module suffix. The GPIO5 label on the image was not machine-confirmed.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

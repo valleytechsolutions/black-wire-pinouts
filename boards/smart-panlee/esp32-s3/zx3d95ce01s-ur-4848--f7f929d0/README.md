@@ -27,6 +27,7 @@ Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The co
 SHA-256 of manufacturer original: `505ad22c46a2549f8b067e42dd352e481abeb775254632c68dc9340b5c847adc`
 
 - **datasheet / board**: [Manufacturer model datasheet](https://doc.panel-tag.com/_static/espboard/ESP32S3/ZX3D95CE01S-UR/ZX3D95CE01S-UR-4848.pdf) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 The rear assembly drawing positions the six labeled debug contacts on the top edge and keys the two-column sub-board connector. See the numbered interface tables on subsequent pages.
 

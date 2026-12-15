@@ -15,10 +15,32 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer hardware documentation](https://docs.waveshare.com/ESP32-S3-RS485-WLED)
 
 - **hardware-guide / board**: [Manufacturer specifications and hardware documentation](https://docs.waveshare.com/ESP32-S3-RS485-WLED) · online
+- **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## External terminals (signal labels only)
+
+Only named external terminals; physical order is not inferred.
+
+Use the manufacturer hardware overview, terminal silkscreen and exact board revision.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GPIO2' / GPIO2' | LED channel 1; level-shifted 5 V output | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| GPIO16' / GPIO16' | LED channel 2; level-shifted 5 V output | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| GPIO3 / GPIO3 | Expansion GPIO; 3.3 V logic | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| GPIO4 / GPIO4 | Expansion GPIO; 3.3 V logic | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| 3V3 / 3V3 | 3.3 V power rail | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| GND / GND | Ground reference | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| A+ / A+ | Isolated RS485 differential bus A | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| B- / B- | Isolated RS485 differential bus B | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| VIN+ / VIN+ | 5–24 V terminal input; match the connected LED strip voltage | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+| VOUT+ / VOUT- / VOUT+ / VOUT- | LED power output follows the external input voltage; not regulated to 5 V | GPIO2 prime and GPIO16 prime are 5 V outputs; GPIO3/GPIO4 are 3.3 V. Confirm supply polarity, shared power paths, wire rating and heat dissipation in the source. |
+
+[Source evidence](https://docs.waveshare.com/ESP32-S3-RS485-WLED) · Interface Quick Reference; WLED and LED Strip Output; Precautions · Transcribed manufacturer signal labels; independent electrical validation pending
 
 ## Hardware and terminal locations
 
