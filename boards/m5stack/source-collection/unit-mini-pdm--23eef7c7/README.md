@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack U089 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B · cable view
-
-**pinout image** · M5Stack U089 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit Mini PDM reference preview](../../../../library/thumbs/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.webp)](../../../../library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg)
-
-[Open original reference](../../../../library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Mini_PDM) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The microphone uses PDM data and clock. Check your host peripheral configuration.
-
-Image revision: Unit Mini PDM · U089 · M5Stack manual 2026-11-17 · match your PCB revision
-
-SHA-256: `cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -92,5 +74,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `e9a49a3addc893341796d055e0b7e67f88dc586a9732a39d3c958b98003f5dea`
+
+## HY2.0-4P · PORT.B · cable view
+
+**connector reference** · M5Stack U089 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit Mini PDM reference preview](../../../../library/thumbs/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.webp)](../../../../library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg)
+
+[Open original reference](../../../../library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Mini_PDM) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The microphone uses PDM data and clock. Check your host peripheral configuration.
+
+Image revision: Unit Mini PDM · U089 · M5Stack manual 2026-11-17 · match your PCB revision
+
+SHA-256: `cc48044bf4fbb1e46d178aaea72dc785959ea3ca87b1222c5717a98b33505c15`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

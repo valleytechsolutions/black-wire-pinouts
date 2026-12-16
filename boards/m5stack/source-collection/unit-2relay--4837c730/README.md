@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U131 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U131 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit 2Relay reference preview](../../../../library/thumbs/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.webp)](../../../../library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
-
-[Open original reference](../../../../library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_2Relay) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Both signals control relay channels. They require GPIO outputs despite the Port A label.
-
-Image revision: Unit 2Relay · U131 · M5Stack manual 2026-11-13 · match your PCB revision
-
-SHA-256: `f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -92,5 +74,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `8bebf85583febe5ffe71398c611e3f41dc571bd66691aae8827bf53a00361258`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U131 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit 2Relay reference preview](../../../../library/thumbs/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.webp)](../../../../library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
+
+[Open original reference](../../../../library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_2Relay) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Both signals control relay channels. They require GPIO outputs despite the Port A label.
+
+Image revision: Unit 2Relay · U131 · M5Stack manual 2026-11-13 · match your PCB revision
+
+SHA-256: `f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

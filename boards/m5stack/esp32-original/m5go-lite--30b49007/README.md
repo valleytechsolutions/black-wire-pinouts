@@ -57,24 +57,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K022 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B · cable view
-
-**pinout image** · M5Stack K022 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![M5GO-Lite reference preview](../../../../library/thumbs/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.webp)](../../../../library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg)
-
-[Open original reference](../../../../library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg) · [Source 2](https://docs.m5stack.com/en/core/m5go_lite) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Port C is omitted. Its conductor order requires confirmation against the base.
-
-Image revision: M5GO-Lite · K022 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395`
-
 ## Pinout
 
 **GPIO reference image** · Reviewed source · PNG
@@ -92,5 +74,23 @@ Imported from existing M5Stack Board Reference; original working path preserved.
 Image revision: Not identified
 
 SHA-256: `1d56ae18bba4846fa50bdbeb8e114e57de55f0adedf32fc68b32176828283ec0`
+
+## HY2.0-4P · PORT.A, PORT.B · cable view
+
+**connector reference** · M5Stack K022 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![M5GO-Lite reference preview](../../../../library/thumbs/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.webp)](../../../../library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg)
+
+[Open original reference](../../../../library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395.svg) · [Source 2](https://docs.m5stack.com/en/core/m5go_lite) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Port C is omitted. Its conductor order requires confirmation against the base.
+
+Image revision: M5GO-Lite · K022 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `52c3a0e06b6e37067258d4783261aed2047790cdf9d57858f718bc5c59c7d395`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

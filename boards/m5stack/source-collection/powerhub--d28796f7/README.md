@@ -56,24 +56,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack C148/K148 manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.C · cable view
-
-**pinout image** · M5Stack C148/K148 manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![PowerHub reference preview](../../../../library/thumbs/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.webp)](../../../../library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg)
-
-[Open original reference](../../../../library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg) · [Source 2](https://docs.m5stack.com/en/core/PowerHub) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Check power control and the supply mode in the manual before attaching a load.
-
-Image revision: PowerHub · C148/K148 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -145,5 +127,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `8a49a5c41bf3ac027cee34e36c6ec90c473cc617c45bc2ed9a64a9bd105282e8`
+
+## HY2.0-4P · PORT.A, PORT.C · cable view
+
+**connector reference** · M5Stack C148/K148 manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![PowerHub reference preview](../../../../library/thumbs/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.webp)](../../../../library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg)
+
+[Open original reference](../../../../library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a.svg) · [Source 2](https://docs.m5stack.com/en/core/PowerHub) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Check power control and the supply mode in the manual before attaching a load.
+
+Image revision: PowerHub · C148/K148 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `4675773044e7856d003159612379b8fff71213ada78dda65c6fc9481711df90a`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

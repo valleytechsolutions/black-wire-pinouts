@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/8Servos%20Unit) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit 8Servos · PORT.A cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit 8Servos reference preview](../../../../library/thumbs/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.webp)](../../../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
-
-[Open original reference](../../../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg) · [Source 2](https://docs.m5stack.com/en/unit/8Servos%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U165 · PCB revision unspecified
-
-SHA-256: `367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -71,6 +53,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252`
+
+## Unit 8Servos — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit 8Servos reference preview](../../../../library/thumbs/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.webp)](../../../../library/media/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.pdf)
+
+[Open original reference](../../../../library/media/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_8Servos.pdf) · [Source 2](https://docs.m5stack.com/en/unit/8Servos%20Unit)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594`
 
 ## Unit 8Servos Schematics PDF — schematic
 
@@ -90,22 +90,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `a756ca90c6695402f412eb1f7024c4338455d39bb3189043d45bf34bc9ce008f`
 
-## Unit 8Servos — manufacturer hardware guide
+## Unit 8Servos · PORT.A cable pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
 
-[![Unit 8Servos reference preview](../../../../library/thumbs/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.webp)](../../../../library/media/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.pdf)
+[![Unit 8Servos reference preview](../../../../library/thumbs/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.webp)](../../../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
 
-[Open original reference](../../../../library/media/72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594.pdf)
+[Open original reference](../../../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_8Servos.pdf) · [Source 2](https://docs.m5stack.com/en/unit/8Servos%20Unit)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg) · [Source 2](https://docs.m5stack.com/en/unit/8Servos%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: U165 · PCB revision unspecified
 
-SHA-256: `72f9914a31d269c16a63cb1192c3471932586f474a0a07733e0922c74fd3a594`
+SHA-256: `367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

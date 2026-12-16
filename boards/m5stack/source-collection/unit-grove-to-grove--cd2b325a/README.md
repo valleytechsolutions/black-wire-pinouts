@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/unit_grove2grove) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Grove to Grove · PORT.B cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Grove to Grove reference preview](../../../../library/thumbs/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.webp)](../../../../library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg)
-
-[Open original reference](../../../../library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg) · [Source 2](https://docs.m5stack.com/en/unit/unit_grove2grove) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U148 · PCB revision unspecified
-
-SHA-256: `1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -71,6 +53,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `67f8a94797c7f5ff7bb9b811b701e7c96858fe930eb2048f8deb5a16ffbcb612`
+
+## Unit Grove to Grove — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit Grove to Grove reference preview](../../../../library/thumbs/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.webp)](../../../../library/media/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.pdf)
+
+[Open original reference](../../../../library/media/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Grove_to_Grove.pdf) · [Source 2](https://docs.m5stack.com/en/unit/unit_grove2grove)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a`
 
 ## Unit Grove to Grove Schematics PDF — schematic
 
@@ -90,22 +90,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `f785b19976fc0eb0e7c44af29c00855220116854f4cdb3c912379af84b95dda5`
 
-## Unit Grove to Grove — manufacturer hardware guide
+## Unit Grove to Grove · PORT.B cable pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
 
-[![Unit Grove to Grove reference preview](../../../../library/thumbs/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.webp)](../../../../library/media/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.pdf)
+[![Unit Grove to Grove reference preview](../../../../library/thumbs/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.webp)](../../../../library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg)
 
-[Open original reference](../../../../library/media/2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a.pdf)
+[Open original reference](../../../../library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Grove_to_Grove.pdf) · [Source 2](https://docs.m5stack.com/en/unit/unit_grove2grove)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201.svg) · [Source 2](https://docs.m5stack.com/en/unit/unit_grove2grove) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: U148 · PCB revision unspecified
 
-SHA-256: `2c8270265f1b08ae20373312620efb0bbca40ed2009227386de6eb86a92d9f6a`
+SHA-256: `1b9a54ddd6f89f5b82ead7d9cfa5bd8bf2503e422452ad10a3f2a2ebbbcba201`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

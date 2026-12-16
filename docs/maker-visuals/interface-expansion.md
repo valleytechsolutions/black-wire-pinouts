@@ -964,11 +964,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-0cbb8cb1ff28e5754b)
 
-[![Unit ADC / pinout image](../../library/maker-thumbs/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.webp)](../../library/maker-media/d60fab47ab10bcc53febd237fe8b22261f816b541e9fce42529e679ec6d27ef1.svg)
+[![Unit ADC / source reference](../../library/thumbs/c52b852e63c00eecc7e5e051582bd3665aa927bacf06e8cc1f97eef4fe952875.webp)](../../library/media/c52b852e63c00eecc7e5e051582bd3665aa927bacf06e8cc1f97eef4fe952875.jpg)
 
-**pinout image** · M5Stack U013 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit DAC
 
@@ -976,11 +976,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-8ce1cf3d0ee0a51ed1)
 
-[![Unit DAC / pinout image](../../library/thumbs/279c2d2370f36c9e29844615a82d5f79733cf5a75569c90f2cceaed71db2dc0f.webp)](../../library/media/279c2d2370f36c9e29844615a82d5f79733cf5a75569c90f2cceaed71db2dc0f.svg)
+[![Unit DAC / source reference](../../library/thumbs/81924274754982fab26aef5ff3b0e8fc1c2ca7d483ac100c6399dd82eaee33c4.webp)](../../library/media/81924274754982fab26aef5ff3b0e8fc1c2ca7d483ac100c6399dd82eaee33c4.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit DAC2
 
@@ -988,11 +988,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-18ed5c1f767cc2e793)
 
-[![Unit DAC2 / pinout image](../../library/maker-thumbs/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.webp)](../../library/maker-media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg)
+[![Unit DAC2 / source reference](../../library/thumbs/5596042c997ff011c98775cfe392140f34a2d4221c28e07f017ec0f4db0cfac6.webp)](../../library/media/5596042c997ff011c98775cfe392140f34a2d4221c28e07f017ec0f4db0cfac6.jpg)
 
-**pinout image** · M5Stack U012-B manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit Hub
 
@@ -1012,11 +1012,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-ba9e5f605961dcedee)
 
-[![Unit PaHub / pinout image](../../library/maker-thumbs/6e37a906600e7998bfa371bb7711629044500b6575d24b72e082626457ef597c.webp)](../../library/maker-media/6e37a906600e7998bfa371bb7711629044500b6575d24b72e082626457ef597c.svg)
+[![Unit PaHub / source reference](../../library/thumbs/78d6ddcc2ec86ec7d7f4d6302976c3cee28eee25aa3ae4fa4b9a63647f7bacb3.webp)](../../library/media/78d6ddcc2ec86ec7d7f4d6302976c3cee28eee25aa3ae4fa4b9a63647f7bacb3.png)
 
-**pinout image** · M5Stack U040 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit PaHub v2.1
 
@@ -1024,11 +1024,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-2d9e671dd6280fac66)
 
-[![Unit PaHub v2.1 / pinout image](../../library/maker-thumbs/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.webp)](../../library/maker-media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg)
+[![Unit PaHub v2.1 / source reference](../../library/thumbs/5720fa4591ea8a2acbd2a82beeebe2c04d8b28ebb5419aa20d9f0423a37ea0bd.webp)](../../library/media/5720fa4591ea8a2acbd2a82beeebe2c04d8b28ebb5419aa20d9f0423a37ea0bd.jpg)
 
-**pinout image** · M5Stack U040-B-V21 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit PbHub
 
@@ -1036,11 +1036,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-unit-pbhub)
 
-[![Unit PbHub / pinout image](../../library/thumbs/70ebf9cab675b2accab15edc94a4c95b1ef316b3f96001abb3adb085c604eac6.webp)](../../library/media/70ebf9cab675b2accab15edc94a4c95b1ef316b3f96001abb3adb085c604eac6.svg)
+[![Unit PbHub / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**GPIO reference image** · Reviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Not established; source attribution retained
 
 ## Wifi Shield V1.2
 

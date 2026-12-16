@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg) · GROVE / HY2.0-4P · cable colors · M5Stack A154 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · GROVE · cable view
-
-**pinout image** · M5Stack A154 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Chain Return reference preview](../../../../library/thumbs/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.webp)](../../../../library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg)
-
-[Open original reference](../../../../library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Return) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. IO1 and IO2 label the adapter signals. Check the direction of the return link.
-
-Image revision: Chain Return · A154 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -74,5 +56,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `1ae4020883a64f6bf31cff987c56c5c188f0b2601bfb1ac3a54dff5848ebb78c`
+
+## HY2.0-4P · GROVE · cable view
+
+**connector reference** · M5Stack A154 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Chain Return reference preview](../../../../library/thumbs/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.webp)](../../../../library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg)
+
+[Open original reference](../../../../library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c.svg) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Return) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. IO1 and IO2 label the adapter signals. Check the direction of the return link.
+
+Image revision: Chain Return · A154 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `9a8cae2095b86bf40b79aa75da791164708b38fb8a9cadeafda95516b1e0349c`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

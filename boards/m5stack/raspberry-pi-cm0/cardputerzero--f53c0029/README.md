@@ -64,24 +64,6 @@ Pin 1 at top left. Odd contacts on the left, even contacts on the right.
 
 [Source evidence](https://docs.m5stack.com/en/CardputerZero) · PinMap / EXT 2.54-14P · Manufacturer table checked. Confirm hardware revision.
 
-## CardputerZero · 14-pin EXT and Grove pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![CardputerZero reference preview](../../../../library/thumbs/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.webp)](../../../../library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg)
-
-[Open original reference](../../../../library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg) · [Source 2](https://docs.m5stack.com/en/CardputerZero) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Match the four labeled conductors by color. G4 selects UART (low, default) or I2C1 (high). PYG4 controls Grove power. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
-
-Image revision: C154-V1/C154/C154-B/C155/C155-B · M5Stack PinMap
-
-SHA-256: `cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54`
-
 ## Rear GPIO and peripheral reference label
 
 **pinout image** · Reviewed source · WEBP
@@ -117,6 +99,24 @@ Official source marks this product and documentation as work in progress; not as
 Image revision: Not identified
 
 SHA-256: `6aee9f746bd4b25c57dcb64e4337865e848b7dfc138bc2831a2e644c9f9c2259`
+
+## CardputerZero · 14-pin EXT and Grove pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![CardputerZero reference preview](../../../../library/thumbs/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.webp)](../../../../library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg)
+
+[Open original reference](../../../../library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54.svg) · [Source 2](https://docs.m5stack.com/en/CardputerZero) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Match the four labeled conductors by color. G4 selects UART (low, default) or I2C1 (high). PYG4 controls Grove power. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
+
+Image revision: C154-V1/C154/C154-B/C155/C155-B · M5Stack PinMap
+
+SHA-256: `cf05e655ef10d60abcf7af1e88caa433eee12147cbf7de2779f54ab1be15ea54`
 
 ## Pinout
 

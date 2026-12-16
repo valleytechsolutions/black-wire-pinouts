@@ -41,23 +41,23 @@ Use the manufacturer diagram for orientation. Source labels are preserved; physi
 
 [Source evidence](https://docs.m5stack.com/en/core/Tab5) · HY2.0-4P / PORT.A · Transcribed from manufacturer table; independent electrical validation pending
 
-## HY2.0-4P · PORT.A · cable view
+## Tab5 Board PinMap Overview
 
-**pinout image** · M5Stack C145/K145 manual p. 15 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+**GPIO reference image** · Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending. · PNG
 
-[![Tab5 reference preview](../../../../library/thumbs/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.webp)](../../../../library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg)
+[![Tab5 reference preview](../../../../library/thumbs/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.webp)](../../../../library/media/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.png)
 
-[Open original reference](../../../../library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg)
+[Open original reference](../../../../library/media/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.png)
 
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+**Credit and rights:** Manufacturer artwork; reuse and print rights not established. Inclusion does not relicense the original.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg) · [Source 2](https://docs.m5stack.com/en/core/Tab5) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1132/C145_Pinmap_Overview.png) · [Source 2](https://docs.m5stack.com/en/core/Tab5)
 
-Grove cable contacts only. The external 5 V rail is switched. Verify the Tab5 power and port settings.
+Manufacturer source retained unchanged. Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending.
 
-Image revision: Tab5 · C145/K145 · M5Stack manual 2026-12-04 · match your PCB revision
+Image revision: As supplied in the original; match exact board revision
 
-SHA-256: `3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e`
+SHA-256: `82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85`
 
 ## Dimensions
 
@@ -77,23 +77,23 @@ Image revision: Not identified
 
 SHA-256: `07f88cce34945190d8cddcab4b3adcb8ac415c83c20ac6a8f7ecf3d70c7032e6`
 
-## Tab5 Board PinMap Overview
+## Tab5 — manufacturer hardware guide
 
-**GPIO reference image** · Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending. · PNG
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
 
-[![Tab5 reference preview](../../../../library/thumbs/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.webp)](../../../../library/media/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.png)
+[![Tab5 reference preview](../../../../library/thumbs/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.webp)](../../../../library/media/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.pdf)
 
-[Open original reference](../../../../library/media/82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85.png)
+[Open original reference](../../../../library/media/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.pdf)
 
-**Credit and rights:** Manufacturer artwork; reuse and print rights not established. Inclusion does not relicense the original.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1132/C145_Pinmap_Overview.png) · [Source 2](https://docs.m5stack.com/en/core/Tab5)
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tab5.pdf) · [Source 2](https://docs.m5stack.com/en/core/Tab5)
 
-Manufacturer source retained unchanged. Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending.
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
 
-Image revision: As supplied in the original; match exact board revision
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
-SHA-256: `82ef49b176e53bf2cbd062cde416684d358e038f2486824c1d31618df197ea85`
+SHA-256: `2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44`
 
 ## Tab5 Schematics PDF
 
@@ -113,22 +113,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `13cf3fd9954d39aa198e57b1bb94ec56af7d49107c80a245acc5bd90ac8ea329`
 
-## Tab5 — manufacturer hardware guide
+## HY2.0-4P · PORT.A · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack C145/K145 manual p. 15 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Tab5 reference preview](../../../../library/thumbs/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.webp)](../../../../library/media/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.pdf)
+[![Tab5 reference preview](../../../../library/thumbs/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.webp)](../../../../library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg)
 
-[Open original reference](../../../../library/media/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.pdf)
+[Open original reference](../../../../library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tab5.pdf) · [Source 2](https://docs.m5stack.com/en/core/Tab5)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e.svg) · [Source 2](https://docs.m5stack.com/en/core/Tab5) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. The external 5 V rail is switched. Verify the Tab5 power and port settings.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Tab5 · C145/K145 · M5Stack manual 2026-12-04 · match your PCB revision
 
-SHA-256: `2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44`
+SHA-256: `3ecf75b332fad901dc5165fa44b6b8deff718554f5538a8bfe0e76dd901b7a2e`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

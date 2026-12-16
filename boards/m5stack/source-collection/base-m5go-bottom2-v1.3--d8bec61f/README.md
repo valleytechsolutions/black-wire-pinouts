@@ -56,24 +56,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B, PORT.C · cable view
-
-**pinout image** · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Base M5GO Bottom2 v1.3 reference preview](../../../../library/thumbs/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.webp)](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
-
-[Open original reference](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Use with the matching Core2 host. Check the revision printed on the base.
-
-Image revision: Base M5GO Bottom2 v1.3 · A014-C-V13 · M5Stack manual 2026-09-29 · match your PCB revision
-
-SHA-256: `0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -91,6 +73,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `afb95d767fbd7c2d9c66bdbe145055e59f153e651d5e5f5775619a14808a7681`
+
+## Base M5GO Bottom2 v1.3 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Base M5GO Bottom2 v1.3 reference preview](../../../../library/thumbs/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.webp)](../../../../library/media/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.pdf)
+
+[Open original reference](../../../../library/media/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_M5GO_Bottom2_v1.3.pdf) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110`
 
 ## Base M5GO Bottom2 v1.3 Schematics PDF
 
@@ -110,22 +110,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `3763ab7883b2b2b0908c182aeeff385a653fd80707f2d07b1119aa7ddee10e6d`
 
-## Base M5GO Bottom2 v1.3 — manufacturer hardware guide
+## HY2.0-4P · PORT.B, PORT.C · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack A014-C-V13 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Base M5GO Bottom2 v1.3 reference preview](../../../../library/thumbs/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.webp)](../../../../library/media/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.pdf)
+[![Base M5GO Bottom2 v1.3 reference preview](../../../../library/thumbs/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.webp)](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
 
-[Open original reference](../../../../library/media/7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110.pdf)
+[Open original reference](../../../../library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_M5GO_Bottom2_v1.3.pdf) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Use with the matching Core2 host. Check the revision printed on the base.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Base M5GO Bottom2 v1.3 · A014-C-V13 · M5Stack manual 2026-09-29 · match your PCB revision
 
-SHA-256: `7dd4ef888bf00d0cd62b2d1048cbebfde134dc60e72452c2491a6b66b53d3110`
+SHA-256: `0c9dc9d178786b862f3327283d196e76caef50121c37a15bad7246347011bf01`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

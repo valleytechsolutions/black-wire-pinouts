@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atom DTU NBIoT2 v1.1 · A106-V21 · match the cited M5Stack hardware revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. Host UART TX goes to modem RX. RS485 labels are logic signals, separate from A and B.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-59012570dfcf09c535)
 
@@ -20,9 +20,62 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/atom/Atom_DTU_NBIoT2_v1.1) · online
 - **hardware-guide / board**: [Atom DTU NBIoT2 v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_DTU_NBIoT2_v1.1.pdf) · [saved document](../../../../library/media/ac02a0db9fd54ad8f93731e9a65cfd2146373d73b1be8b6adf2ce8a1459159c9.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. Host UART TX goes to modem RX. RS485 labels are logic signals, separate from A and B.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atom_DTU_NBIoT2_v1.1)
+
+## Atomic header left
+
+Host UART TX goes to modem RX. RS485 labels are logic signals, separate from A and B.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| PORT.A / 2 | Port A signal. See host pin table. |  |
+| PORT.A / 4 | Port A signal. See host pin table. |  |
+| 5V / 6 | Supply net. Check direction and limits before wiring. |  |
+| GND / 8 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.svg) · Atomic header left · contact numbers · Checked Schematic p. 1, P2 and P3 with Atomic PinMap and M5Stack A106-V21 on 2026-12-16. No electrical test.
+
+## Atomic header right
+
+Host UART TX goes to modem RX. RS485 labels are logic signals, separate from A and B.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply net. Check direction and limits before wiring. |  |
+| UART_TX / 3 | UART transmit |  |
+| UART_RX / 5 | UART receive |  |
+| RS485_TX / 7 | Logic transmit to RS485 interface |  |
+| RS485_RX / 9 | Logic receive from RS485 interface |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.svg) · Atomic header right · contact numbers · Checked Schematic p. 1, P2 and P3 with Atomic PinMap and M5Stack A106-V21 on 2026-12-16. No electrical test.
+
+## M5Stack Atom DTU NBIoT2 v1.1 · A106-V21 · Atomic expansion header
+
+**pinout image** · Checked Schematic p. 1, P2 and P3 with Atomic PinMap and M5Stack A106-V21 on 2026-12-16. No electrical test. · SVG
+
+[![Atom DTU NBIoT2 v1.1 reference preview](../../../../library/thumbs/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.webp)](../../../../library/media/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.svg)
+
+[Open original reference](../../../../library/media/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atom_DTU_NBIoT2_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Host UART TX goes to modem RX. RS485 labels are logic signals, separate from A and B.
+
+Image revision: Atom DTU NBIoT2 v1.1 · A106-V21 · match the cited M5Stack hardware revision
+
+SHA-256: `02589469ce7167cb3de8630f09015b6177142f390d9ceb720346a28aa2a8675b`
 
 ## Dimensions
 

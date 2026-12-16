@@ -42,24 +42,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K128-LITE/K128-LITE-V1B manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack K128-LITE/K128-LITE-V1B manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![CoreS3-Lite reference preview](../../../../library/thumbs/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.webp)](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
-
-[Open original reference](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg) · [Source 2](https://docs.m5stack.com/en/core/CoreS3-Lite) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the two K128-LITE variants listed in this manual. Check the installed revision.
-
-Image revision: CoreS3-Lite · K128-LITE/K128-LITE-V1B · M5Stack manual 2026-12-14 · match your PCB revision
-
-SHA-256: `7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15`
-
 ## Pinout
 
 **GPIO reference image** · Reviewed source · JPG
@@ -95,5 +77,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `67b15f2e0d59864c62e0fe872e9e73924229047389ec81a661b5c4d35b5e5398`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack K128-LITE/K128-LITE-V1B manual p. 13 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![CoreS3-Lite reference preview](../../../../library/thumbs/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.webp)](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
+
+[Open original reference](../../../../library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15.svg) · [Source 2](https://docs.m5stack.com/en/core/CoreS3-Lite) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the two K128-LITE variants listed in this manual. Check the installed revision.
+
+Image revision: CoreS3-Lite · K128-LITE/K128-LITE-V1B · M5Stack manual 2026-12-14 · match your PCB revision
+
+SHA-256: `7c827ef017ac9751709117ba0d20b17d2cc6d3e6526b9a4be2a24d09c3522f15`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

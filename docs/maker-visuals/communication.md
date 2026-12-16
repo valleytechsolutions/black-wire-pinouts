@@ -1242,11 +1242,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4d02ce62687c830d61)
 
-[![Unit CatM GNSS / pinout image](../../library/thumbs/464ad7a10f411b2556495da94b7abdbf11717c64c07ab385d8619b801d66cd46.webp)](../../library/media/464ad7a10f411b2556495da94b7abdbf11717c64c07ab385d8619b801d66cd46.svg)
+[![Unit CatM GNSS / source reference](../../library/thumbs/8d6b8ec0a3f24a1897cdd90f4ebf558ec5722f8067dd27ca7cdf10ae9882d265.webp)](../../library/media/8d6b8ec0a3f24a1897cdd90f4ebf558ec5722f8067dd27ca7cdf10ae9882d265.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit GPS
 
@@ -1254,11 +1254,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-4469908e23dfc1079d)
 
-[![Unit GPS / pinout image](../../library/thumbs/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.webp)](../../library/media/616eef1a7ae06cc0776f019dcaf3c6dbaad3f9b178684996590baade1f5c7983.svg)
+[![Unit GPS / source reference](../../library/thumbs/fdbc801b874ed401d6ce2f3b5d377a6b15dea13c99a685ec0bc787bb91136797.webp)](../../library/media/fdbc801b874ed401d6ce2f3b5d377a6b15dea13c99a685ec0bc787bb91136797.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit LoRaE220-433
 
@@ -1266,11 +1266,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-cfb352c345e0ddda30)
 
-[![Unit LoRaE220-433 / pinout image](../../library/thumbs/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.webp)](../../library/media/5894f31a9b9152ab5252d759806d77cae4ba376a416493e8bf2f46610c69e03a.svg)
+[![Unit LoRaE220-433 / source reference](../../library/thumbs/5e049c898baa3a1aa7c758a8128244518edee0ed8aab43e966e532a8747fee3d.webp)](../../library/media/5e049c898baa3a1aa7c758a8128244518edee0ed8aab43e966e532a8747fee3d.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit UWB
 
@@ -1278,11 +1278,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-fd2e7091a16298609a)
 
-[![Unit UWB / pinout image](../../library/thumbs/7baf84ea59e20846e629b5da290b37ad7a31a4235e6238ba1449a071586dff73.webp)](../../library/media/7baf84ea59e20846e629b5da290b37ad7a31a4235e6238ba1449a071586dff73.svg)
+[![Unit UWB / source reference](../../library/thumbs/6235e927705e96fb499300eabe21b7f30aacb49d9d69529bf6c93a64f6c59fb1.webp)](../../library/media/6235e927705e96fb499300eabe21b7f30aacb49d9d69529bf6c93a64f6c59fb1.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## USB2CANFD V2
 
@@ -1300,11 +1300,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-wi-fi-halow-module-for-xiao)
 
-[![Wi-Fi HaLow Module for XIAO / board labeling image](../../library/thumbs/57e1ff9086539630deff510eab53766ca188055478086c808bceed32079804ab.webp)](../../library/media/57e1ff9086539630deff510eab53766ca188055478086c808bceed32079804ab.jpg)
+[![Wi-Fi HaLow Module for XIAO / pinout image](../../library/maker-thumbs/91e78f84f7a611bd0dd27dea13b82180a1e40cd35417c355e8e428abb7f877e6.webp)](../../library/maker-media/91e78f84f7a611bd0dd27dea13b82180a1e40cd35417c355e8e428abb7f877e6.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio · Schematic p. 1 · CN2. Connector order and signals reviewed on 2026-12-16. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## WIZ107SR
 

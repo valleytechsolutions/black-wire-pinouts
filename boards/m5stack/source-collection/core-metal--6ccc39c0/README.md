@@ -4,7 +4,7 @@
 
 Revision: Core Metal · C001-CNC · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Main unit Port A only. Ports on an attached base depend on the selected accessory. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Bottom view. Bus at the left, pin 1 upper left. Odd pins on the left and even pins on the right. Use this model only. Check shared signals, boot pins and power limits before wiring. Power contacts are not GPIO.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-7248f9fc326a4d6853)
 
@@ -14,17 +14,59 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/CORE%20Metal)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/Core_Metal)
 
 - **hardware-guide / board**: [M5Stack C001-CNC · manual p. 10 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Core_Metal.pdf) · online
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Main unit Port A only. Ports on an attached base depend on the selected accessory. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Bottom view. Bus at the left, pin 1 upper left. Odd pins on the left and even pins on the right. Use this model only. Check shared signals, boot pins and power limits before wiring. Power contacts are not GPIO.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/core/CORE%20Metal)
+- [Manufacturer model documentation](https://docs.m5stack.com/en/core/Core_Metal)
+
+## M5-Bus
+
+Use this model only. Check shared signals, boot pins and power limits before wiring. Power contacts are not GPIO.
+
+Bottom view. Bus at the left, pin 1 upper left. Odd pins on the left and even pins on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| G35 / 2 | ADC · Analog input |  |
+| GND / 3 | Ground |  |
+| G36 / 4 | ADC · Analog input |  |
+| GND / 5 | Ground |  |
+| RST / 6 | EN · Enable / reset |  |
+| G23 / 7 | MOSI · SPI data out |  |
+| G25 / 8 | DAC/SPK · Analog out / speaker |  |
+| G19 / 9 | MISO · SPI data in |  |
+| G26 / 10 | DAC · Analog output |  |
+| G18 / 11 | SCK · SPI clock |  |
+| 3V3 / 12 | 3.3 V rail |  |
+| G3 / 13 | RXD0 · UART0 receive |  |
+| G1 / 14 | TXD0 · UART0 transmit |  |
+| G16 / 15 | RXD2 · UART2 receive |  |
+| G17 / 16 | TXD2 · UART2 transmit |  |
+| G21 / 17 | Int SDA · Internal I²C data |  |
+| G22 / 18 | Int SCL · Internal I²C clock |  |
+| G2 / 19 | GPIO · Digital I/O |  |
+| G5 / 20 | GPIO · Digital I/O |  |
+| G12 / 21 | I2S_SK · Audio serial clock |  |
+| G13 / 22 | I2S_WS · Audio word select |  |
+| G15 / 23 | I2S_OUT · Audio data out |  |
+| G0 / 24 | I2S_MK · Audio master clock |  |
+| HPWR / 25 | Power contact |  |
+| G34 / 26 | I2S_IN · Audio data in |  |
+| HPWR / 27 | Power contact |  |
+| 5V / 28 | 5 V rail |  |
+| HPWR / 29 | Power contact |  |
+| BAT / 30 | Battery connection |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209.svg) · Core Metal - M5-Bus · M5-Bus · Matched to the manufacturer diagram and model. Confirm the viewing side before use.
 
 ## PORT.A / HY2.0-4P
 
@@ -41,23 +83,23 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack C001-CNC manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
+## Core Metal - M5-Bus
 
-**pinout image** · M5Stack C001-CNC manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+**pinout image** · Checked against M5Stack M5-Bus pin map, bottom view. Verify hardware revision before use. No bench testing. · SVG
 
-[![Core Metal reference preview](../../../../library/thumbs/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.webp)](../../../../library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg)
+[![Core Metal reference preview](../../../../library/thumbs/fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209.webp)](../../../../library/media/fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209.svg)
 
-[Open original reference](../../../../library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg)
+[Open original reference](../../../../library/media/fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209.svg)
 
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to M5Stack.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg) · [Source 2](https://docs.m5stack.com/en/core/CORE%20Metal) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209.svg) · [Source 2](https://docs.m5stack.com/en/core/Core_Metal) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Grove cable contacts only. Main unit Port A only. Ports on an attached base depend on the selected accessory.
+Bottom view. Bus at the left, pin 1 upper left. Odd pins on the left and even pins on the right. Use this model only. Check shared signals, boot pins and power limits before wiring. Power contacts are not GPIO.
 
 Image revision: Core Metal · C001-CNC · M5Stack manual 2026-12-04 · match your PCB revision
 
-SHA-256: `8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961`
+SHA-256: `fb68c5628f9f99ae9b7a2591fb71230efddd952ed10a1cea57f1960a0f7ac209`
 
 ## Dimensions
 
@@ -76,5 +118,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `a9f605998089945bdb0b87709bfbf08cd2bd6208b338c6620c106f7421c55cc8`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack C001-CNC manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Core Metal reference preview](../../../../library/thumbs/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.webp)](../../../../library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg)
+
+[Open original reference](../../../../library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961.svg) · [Source 2](https://docs.m5stack.com/en/core/CORE%20Metal) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Main unit Port A only. Ports on an attached base depend on the selected accessory.
+
+Image revision: Core Metal · C001-CNC · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `8a6771fdeada90728df6e249964ca1c93243ec93b387922aadd5d94b25560961`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

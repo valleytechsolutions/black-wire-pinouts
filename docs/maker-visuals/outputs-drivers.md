@@ -580,11 +580,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-led-driver-board-for-xiao)
 
-[![LED Driver Board for XIAO / board labeling image](../../library/thumbs/ffe6a89aab5b196aac552d72fc24b7585ebd45522bbdf66560611ad62420d711.webp)](../../library/media/ffe6a89aab5b196aac552d72fc24b7585ebd45522bbdf66560611ad62420d711.jpg)
+[![LED Driver Board for XIAO / pinout image](../../library/maker-thumbs/18b04f7503f32a430ea2c39bf586a2f797bf10db1ee47efd4b9ae39a3126689e.webp)](../../library/maker-media/18b04f7503f32a430ea2c39bf586a2f797bf10db1ee47efd4b9ae39a3126689e.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio · Schematic p. 1 · CN1. Connector order and signals reviewed on 2026-12-16. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Module DCMotor
 
@@ -920,11 +920,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-65eb2a314dd301abcc)
 
-[![Unit 2Relay / pinout image](../../library/maker-thumbs/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.webp)](../../library/maker-media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg)
+[![Unit 2Relay / source reference](../../library/thumbs/f80df2a33652551fbd762e3fee031206c69c3bad4044029406b73972f47b5b2e.webp)](../../library/media/f80df2a33652551fbd762e3fee031206c69c3bad4044029406b73972f47b5b2e.png)
 
-**pinout image** · M5Stack U131 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit 4EncoderMotor Driver (U233)
 
@@ -942,11 +942,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-7a1c360932c2af5e64)
 
-[![Unit 4Relay / pinout image](../../library/thumbs/ff06b0c85317f6baf426194e67feed0b660bd99ecda948a119c2133c269b6a70.webp)](../../library/media/ff06b0c85317f6baf426194e67feed0b660bd99ecda948a119c2133c269b6a70.svg)
+[![Unit 4Relay / source reference](../../library/thumbs/3432bf885d49a5ae90007605c6819be5bad54eeb379dd4ccaedd03004edfae54.webp)](../../library/media/3432bf885d49a5ae90007605c6819be5bad54eeb379dd4ccaedd03004edfae54.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit 8Servos
 
@@ -954,11 +954,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-aac83aba13e5a6ef0c)
 
-[![Unit 8Servos / pinout image](../../library/thumbs/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.webp)](../../library/media/367a01a12b798f24711eff1ea5d505ad198f90d1af14bb0bb44b0d3c365fb105.svg)
+[![Unit 8Servos / source reference](../../library/thumbs/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.webp)](../../library/media/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit 8Servos2-Chain
 
@@ -990,11 +990,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-801de8099af0a1c5c4)
 
-[![Unit Buzzer / pinout image](../../library/thumbs/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.webp)](../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
+[![Unit Buzzer / source reference](../../library/thumbs/f325a2e06246acb311a0fd71b8b1c5c02866a5b76e6cccf768b2ebcdad455020.webp)](../../library/media/f325a2e06246acb311a0fd71b8b1c5c02866a5b76e6cccf768b2ebcdad455020.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit EncoderMotor Driver
 
@@ -1016,11 +1016,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-d68745531c69f4b7db)
 
-[![Unit Relay / pinout image](../../library/maker-thumbs/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.webp)](../../library/maker-media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
+[![Unit Relay / source reference](../../library/thumbs/6cd191a82515b185efbc6ffe4588db860936b853f37f4bb5ac5280af2bc2fcc4.webp)](../../library/media/6cd191a82515b185efbc6ffe4588db860936b853f37f4bb5ac5280af2bc2fcc4.png)
 
-**pinout image** · M5Stack U023 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## WS2812 addressable LED modules
 

@@ -55,24 +55,6 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg) · J2 / OUT / HY2.0-4P · cable colors · Checked U225 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain PIR · U225 · HY2.0-4P pinout
-
-**pinout image** · Checked U225 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
-
-[![Chain PIR reference preview](../../../../library/thumbs/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.webp)](../../../../library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg)
-
-[Open original reference](../../../../library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_PIR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
-
-Image revision: Chain PIR · U225 · match the referenced schematic and PCB revision
-
-SHA-256: `aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -108,5 +90,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `e7d7092b3614d1f95507c888ca657a521241f20b328a0cc307ddca94a06bf065`
+
+## M5Stack Chain PIR · U225 · HY2.0-4P pinout
+
+**connector reference** · Checked U225 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+
+[![Chain PIR reference preview](../../../../library/thumbs/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.webp)](../../../../library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg)
+
+[Open original reference](../../../../library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_PIR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Image revision: Chain PIR · U225 · match the referenced schematic and PCB revision
+
+SHA-256: `aa772211e186ccab741f70ad1ed07be92103d083648ab584a5a30ff5d178bf99`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

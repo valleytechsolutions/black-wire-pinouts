@@ -55,24 +55,6 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg) · J2 / OUT / HY2.0-4P · cable colors · Checked U208 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain Angle · U208 · HY2.0-4P pinout
-
-**pinout image** · Checked U208 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
-
-[![Chain Angle reference preview](../../../../library/thumbs/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.webp)](../../../../library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg)
-
-[Open original reference](../../../../library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Angle) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
-
-Image revision: Chain Angle · U208 · match the referenced schematic and PCB revision
-
-SHA-256: `fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -108,5 +90,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `7df2884fc65e042cc21937c636fb8dc8d8c6dbf95484ee8bfbb882de27edca85`
+
+## M5Stack Chain Angle · U208 · HY2.0-4P pinout
+
+**connector reference** · Checked U208 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+
+[![Chain Angle reference preview](../../../../library/thumbs/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.webp)](../../../../library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg)
+
+[Open original reference](../../../../library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Angle) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Image revision: Chain Angle · U208 · match the referenced schematic and PCB revision
+
+SHA-256: `fb0bfa6133f0570f5d9844cdd2944c099f49b2bf4c48b532ece906d53b1f1f73`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

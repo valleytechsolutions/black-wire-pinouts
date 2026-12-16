@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U119 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U119 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit OLED reference preview](../../../../library/thumbs/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.webp)](../../../../library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg)
-
-[Open original reference](../../../../library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_OLED.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit OLED · U119 · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -92,5 +74,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `0eb9325b145210d0eecdf4ef466c3cf8fe1378635833a5fac516df72dec28ed1`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U119 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit OLED reference preview](../../../../library/thumbs/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.webp)](../../../../library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg)
+
+[Open original reference](../../../../library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_OLED.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit OLED · U119 · M5Stack manual 2026-12-03 · match your PCB revision
+
+SHA-256: `97c2925193cab55e887dae03af86c68ab391905f372aebcd1dc92829081c28ad`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

@@ -35,24 +35,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/BPS(QMP6988)) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Mini BPS v1.1 · PORT.A cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Mini BPS v1.1 reference preview](../../../../library/thumbs/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.webp)](../../../../library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg)
-
-[Open original reference](../../../../library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg) · [Source 2](https://docs.m5stack.com/en/unit/BPS(QMP6988)) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U090-B · PCB revision unspecified
-
-SHA-256: `254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -88,5 +70,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `7a4305241862bff10c1e5e37646701295a17695f858cf7f3609ed93e95b43807`
+
+## Unit Mini BPS v1.1 · PORT.A cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Mini BPS v1.1 reference preview](../../../../library/thumbs/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.webp)](../../../../library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg)
+
+[Open original reference](../../../../library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e.svg) · [Source 2](https://docs.m5stack.com/en/unit/BPS(QMP6988)) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U090-B · PCB revision unspecified
+
+SHA-256: `254b62d69cfcf7dc3d00b40c51f54d448f629995bf935598df80ebf6c82c2d3e`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

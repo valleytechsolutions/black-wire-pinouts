@@ -55,24 +55,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack M145 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B · cable view
-
-**pinout image** · M5Stack M145 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Module13.2 QRCode reference preview](../../../../library/thumbs/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.webp)](../../../../library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg)
-
-[Open original reference](../../../../library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg) · [Source 2](https://docs.m5stack.com/en/module/Module13.2_QRCode) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Ports A and B only. Port C is switchable between USB and UART and is excluded.
-
-Image revision: Module13.2 QRCode · M145 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -108,5 +90,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `3b5a2f96e01b417f534e426401e1afac6b6f08bb81e5de41d42b0f461fc7dfa6`
+
+## HY2.0-4P · PORT.A, PORT.B · cable view
+
+**connector reference** · M5Stack M145 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Module13.2 QRCode reference preview](../../../../library/thumbs/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.webp)](../../../../library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg)
+
+[Open original reference](../../../../library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b.svg) · [Source 2](https://docs.m5stack.com/en/module/Module13.2_QRCode) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Ports A and B only. Port C is switchable between USB and UART and is excluded.
+
+Image revision: Module13.2 QRCode · M145 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `00301e7a9e0fa68f36acb52927dbd210434dc021a4676ab50eaa44f7a1cf280b`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

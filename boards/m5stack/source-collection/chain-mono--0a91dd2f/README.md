@@ -55,24 +55,6 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg) · J3 / OUT / HY2.0-4P · cable colors · Checked U217 Schematic p. 1 · J1 + J3 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain Mono · U217 · HY2.0-4P pinout
-
-**pinout image** · Checked U217 Schematic p. 1 · J1 + J3 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
-
-[![Chain Mono reference preview](../../../../library/thumbs/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.webp)](../../../../library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg)
-
-[Open original reference](../../../../library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Mono) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
-
-Image revision: Chain Mono · U217 · match the referenced schematic and PCB revision
-
-SHA-256: `9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -108,5 +90,23 @@ Manufacturer source retained unchanged. Manufacturer source and first-page previ
 Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `7f7290bc9c8ffc9731fd9fd5e3fbc8e7683938d073b6bcff0812172b9a00a2e7`
+
+## M5Stack Chain Mono · U217 · HY2.0-4P pinout
+
+**connector reference** · Checked U217 Schematic p. 1 · J1 + J3 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+
+[![Chain Mono reference preview](../../../../library/thumbs/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.webp)](../../../../library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg)
+
+[Open original reference](../../../../library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Mono) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Image revision: Chain Mono · U217 · match the referenced schematic and PCB revision
+
+SHA-256: `9aba810147d5c299bfccd014d1e9fd5aabe5a2cca0222ee94334bffd82affe83`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

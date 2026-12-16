@@ -25,8 +25,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Seeed Studio | [reCamera Gimbal](boards/seeed-studio/source-collection/recamera-gimbal--dbc213ea/README.md) | Not recorded | 0 | 5 |
 | Seeed Studio | [reCamera HQ PoE](boards/seeed-studio/gpio-device/recamera-hq-poe--c69e30cb/README.md) | Not recorded | 1 | 2 |
 | Seeed Studio | [reCamera Pro](boards/seeed-studio/source-collection/recamera-pro--cf4ea424/README.md) | Not recorded | 0 | 2 |
-| Seeed Studio | [reSpeaker 2-Mics Pi HAT](boards/seeed-studio/source-collection/respeaker-2-mics-pi-hat--58241581/README.md) | Not recorded | 0 | 2 |
-| Seeed Studio | [reSpeaker 4-Mic Array for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-array-for-raspberry-pi--ff508824/README.md) | Not recorded | 0 | 1 |
+| Seeed Studio | [reSpeaker 2-Mics Pi HAT](boards/seeed-studio/source-collection/respeaker-2-mics-pi-hat--58241581/README.md) | Not recorded | 1 | 3 |
+| Seeed Studio | [reSpeaker 4-Mic Array for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-array-for-raspberry-pi--ff508824/README.md) | Not recorded | 1 | 2 |
 | Seeed Studio | [reSpeaker 4-Mic Linear Array Kit for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-linear-array-kit-for-raspberry-pi--2771b6f1/README.md) | Not recorded | 0 | 2 |
 | Seeed Studio | [reSpeaker 6-Mic Circular Array Kit for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-6-mic-circular-array-kit-for-raspberry-pi--0eaf7427/README.md) | Not recorded | 0 | 1 |
 | Seeed Studio | [reSpeaker Clip](boards/seeed-studio/source-collection/respeaker-clip--9ccbdfda/README.md) | Not recorded | 0 | 1 |
@@ -106,8 +106,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | LILYGO | [T5-4.7-S3 Capacitive Touch](boards/lilygo/esp32-s3/t5-4.7-s3-capacitive-touch--a869276a/README.md) | ESP32-S3 | 1 | 1 |
 | M5Stack | [ATOM Lite ESP32 IoT](boards/m5stack/esp32-original/atom-lite-esp32-iot--60a1b810/README.md) | ESP32 original | 1 | 2 |
 | M5Stack | [ATOM Matrix ESP32](boards/m5stack/esp32-original/atom-matrix-esp32--9c80ed51/README.md) | ESP32 original | 1 | 1 |
-| M5Stack | [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Not recorded | 0 | 3 |
-| M5Stack | [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Not recorded | 1 | 4 |
+| M5Stack | [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom Hub Proto](boards/m5stack/source-collection/atom-hub-proto--c0a82a47/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom JoyStick](boards/m5stack/source-collection/atom-joystick--98bf203b/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom JoyStick v1.1](boards/m5stack/source-collection/atom-joystick-v1.1--96a823e3/README.md) | Not recorded | 0 | 2 |
@@ -117,12 +117,12 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atom Socket](boards/m5stack/source-collection/atom-socket--492597e4/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom Switch](boards/m5stack/source-collection/atom-switch--2082c441/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom TFCard](boards/m5stack/source-collection/atom-tfcard--6ce87675/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 1 | 5 |
+| M5Stack | [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 0 | 5 |
 | M5Stack | [Atom-Lite](boards/m5stack/source-collection/atom-lite--d4513ac7/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [Atom-Matrix v1.1](boards/m5stack/esp32-original/atom-matrix-v1.1--62c5695c/README.md) | ESP32 original | 1 | 3 |
-| M5Stack | [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [AtomS3 Dev Kit w/ 0.85-inch Screen](boards/m5stack/esp32-s3/atoms3-dev-kit-w-0.85-inch-screen--473300c4/README.md) | ESP32-S3 | 1 | 1 |
 | M5Stack | [AtomS3 Lite ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3-lite-esp32s3-dev-kit--3dbd4798/README.md) | ESP32-S3 | 1 | 3 |
 | M5Stack | [AtomS3R](boards/m5stack/esp32-s3/atoms3r--c2a8bea8/README.md) | ESP32-S3 | 1 | 1 |
@@ -132,14 +132,14 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [AtomS3R-M12](boards/m5stack/esp32-s3/atoms3r-m12--6bfae22f/README.md) | ESP32-S3 | 1 | 5 |
 | M5Stack | [AtomS3R-M12 Volcengine Kit](boards/m5stack/esp32-s3/atoms3r-m12-volcengine-kit--4938b284/README.md) | ESP32-S3 | 1 | 3 |
 | M5Stack | [AtomS3U](boards/m5stack/esp32-s3/atoms3u--f7bbe3a8/README.md) | ESP32-S3 | 1 | 3 |
-| M5Stack | [AtomS3U ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3u-esp32s3-dev-kit--f872b2e8/README.md) | ESP32-S3 | 1 | 1 |
+| M5Stack | [AtomS3U ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3u-esp32s3-dev-kit--f872b2e8/README.md) | ESP32-S3 | 1 | 2 |
 | M5Stack | [AtomU](boards/m5stack/esp32-original/atomu--45dd178f/README.md) | ESP32 original | 1 | 2 |
-| M5Stack | [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 1 | 1 |
+| M5Stack | [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 1 | 2 |
 | M5Stack | [Atomic](boards/m5stack/source-collection/atomic--18909e56/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atomic Audio-3.5 Base](boards/m5stack/source-collection/atomic-audio-3.5-base--28c751d2/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic Battery Base](boards/m5stack/source-collection/atomic-battery-base--66ed689c/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atomic GPS Base](boards/m5stack/source-collection/atomic-gps-base--50ac30a1/README.md) | Not recorded | 0 | 2 |
+| M5Stack | [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atomic GPS Base](boards/m5stack/source-collection/atomic-gps-base--50ac30a1/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atomic GPS Base v2.0](boards/m5stack/source-collection/atomic-gps-base-v2.0--eb658755/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atomic Motion Base](boards/m5stack/source-collection/atomic-motion-base--6183f6c7/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic PoE Base](boards/m5stack/source-collection/atomic-poe-base--8d9eb2f3/README.md) | Not recorded | 1 | 3 |
@@ -147,35 +147,35 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atomic SPK Base](boards/m5stack/source-collection/atomic-spk-base--cd092f52/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atomic Stepmotor Base](boards/m5stack/source-collection/atomic-stepmotor-base--b7725769/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic ToChain Base](boards/m5stack/source-collection/atomic-tochain-base--073adae5/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [Atomic ToUnit Base](boards/m5stack/source-collection/atomic-tounit-base--08d633cb/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atomic ToUnit Base](boards/m5stack/source-collection/atomic-tounit-base--08d633cb/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [Atomic Voice Base](boards/m5stack/source-collection/atomic-voice-base--3383a8ef/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Bala](boards/m5stack/gpio-device/bala--cd67d443/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Chain Captain](boards/m5stack/esp32-s3r8/chain-captain--82429e82/README.md) | ESP32-S3R8 | 0 | 0 |
-| M5Stack | [Core Metal](boards/m5stack/source-collection/core-metal--6ccc39c0/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [Core2](boards/m5stack/esp32-original/core2--0a447d1b/README.md) | ESP32 original | 1 | 5 |
-| M5Stack | [Core2 ESP32 IoT](boards/m5stack/esp32-original/core2-esp32-iot--1bca0fea/README.md) | ESP32 original | 1 | 3 |
-| M5Stack | [Core2 For AWS](boards/m5stack/source-collection/core2-for-aws--a6876e4a/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [Core2 For AWS v1.3](boards/m5stack/source-collection/core2-for-aws-v1.3--013215c0/README.md) | Not recorded | 1 | 5 |
-| M5Stack | [Core2 v1.1](boards/m5stack/esp32-original/core2-v1.1--64a2cd79/README.md) | ESP32 original | 1 | 2 |
-| M5Stack | [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [Core Metal](boards/m5stack/source-collection/core-metal--6ccc39c0/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Core2](boards/m5stack/esp32-original/core2--0a447d1b/README.md) | ESP32 original | 0 | 5 |
+| M5Stack | [Core2 ESP32 IoT](boards/m5stack/esp32-original/core2-esp32-iot--1bca0fea/README.md) | ESP32 original | 1 | 4 |
+| M5Stack | [Core2 For AWS](boards/m5stack/source-collection/core2-for-aws--a6876e4a/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Core2 For AWS v1.3](boards/m5stack/source-collection/core2-for-aws-v1.3--013215c0/README.md) | Not recorded | 1 | 6 |
+| M5Stack | [Core2 v1.1](boards/m5stack/esp32-original/core2-v1.1--64a2cd79/README.md) | ESP32 original | 0 | 2 |
+| M5Stack | [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Not recorded | 1 | 5 |
+| M5Stack | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Not recorded | 1 | 5 |
-| M5Stack | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 1 | 6 |
-| M5Stack | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 1 | 4 |
-| M5Stack | [CoreS3 SE ESP32S3 IoT](boards/m5stack/esp32-s3/cores3-se-esp32s3-iot--28dff493/README.md) | ESP32-S3 | 1 | 1 |
-| M5Stack | [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 1 | 3 |
-| M5Stack | [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 1 | 2 |
-| M5Stack | [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 1 | 2 |
-| M5Stack | [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 1 | 2 |
-| M5Stack | [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 1 | 2 |
-| M5Stack | [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 1 | 2 |
-| M5Stack | [Paper](boards/m5stack/source-collection/paper--8258c917/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [PaperColor](boards/m5stack/source-collection/papercolor--deae4834/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 1 | 7 |
+| M5Stack | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 1 | 5 |
+| M5Stack | [CoreS3 SE ESP32S3 IoT](boards/m5stack/esp32-s3/cores3-se-esp32s3-iot--28dff493/README.md) | ESP32-S3 | 1 | 2 |
+| M5Stack | [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 0 | 3 |
+| M5Stack | [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 1 | 3 |
+| M5Stack | [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 0 | 2 |
+| M5Stack | [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Not recorded | 0 | 4 |
+| M5Stack | [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 0 | 2 |
+| M5Stack | [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 0 | 2 |
+| M5Stack | [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Not recorded | 1 | 4 |
+| M5Stack | [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 0 | 2 |
+| M5Stack | [Paper](boards/m5stack/source-collection/paper--8258c917/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [PaperColor](boards/m5stack/source-collection/papercolor--deae4834/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [PaperDIY](boards/m5stack/esp32-s3r8/paperdiy--dc8a1aa8/README.md) | ESP32-S3R8 | 2 | 3 |
 | M5Stack | [PaperMono](boards/m5stack/source-collection/papermono--4e2a3be2/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [PaperMono-Lite](boards/m5stack/esp32-s3r8/papermono-lite--aa91cb06/README.md) | ESP32-S3R8 | 0 | 2 |
@@ -184,12 +184,12 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Station-485](boards/m5stack/esp32-original/station-485--089eaecf/README.md) | ESP32 original | 1 | 4 |
 | M5Stack | [Station-Bat](boards/m5stack/esp32-original/station-bat--7aa23e61/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [StickC-Plus](boards/m5stack/esp32-original/stickc-plus--ab7c68a6/README.md) | ESP32 original | 2 | 2 |
-| M5Stack | [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Not recorded | 1 | 2 |
-| M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Not recorded | 0 | 4 |
+| M5Stack | [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Not recorded | 0 | 4 |
+| M5Stack | [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Not recorded | 0 | 2 |
+| M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 1 | 7 |
-| M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 2 | 7 |
+| M5Stack | [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 1 | 7 |
 | Particle | [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
 | Seeed Studio | [SenseCAP M2 Multi-Platform Gateway](boards/seeed-studio/source-collection/sensecap-m2-multi-platform-gateway--1dfbbd2c/README.md) | Not recorded | 0 | 2 |
 | Smart Panlee | [ZX7621 4G/5G CPE](boards/smart-panlee/mediatek-mt7621a/zx7621-4g-5g-cpe--f8d823df/README.md) | MediaTek MT7621A | 0 | 0 |
@@ -287,9 +287,9 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Seeed Studio | [reTerminal D1001](boards/seeed-studio/source-collection/reterminal-d1001--d717b253/README.md) | Not recorded | 0 | 3 |
 | Seeed Studio | [reTerminal DM](boards/seeed-studio/source-collection/reterminal-dm--7c0536a3/README.md) | Not recorded | 0 | 6 |
 | Seeed Studio | [reTerminal E10-1](boards/seeed-studio/source-collection/reterminal-e10-1--2932b108/README.md) | Not recorded | 0 | 3 |
-| Seeed Studio | [reTerminal E1001](boards/seeed-studio/source-collection/reterminal-e1001--95067bdc/README.md) | Not recorded | 0 | 1 |
-| Seeed Studio | [reTerminal E1002](boards/seeed-studio/source-collection/reterminal-e1002--7e6d3497/README.md) | Not recorded | 0 | 1 |
-| Seeed Studio | [reTerminal E1003](boards/seeed-studio/source-collection/reterminal-e1003--5699652c/README.md) | Not recorded | 0 | 1 |
+| Seeed Studio | [reTerminal E1001](boards/seeed-studio/source-collection/reterminal-e1001--95067bdc/README.md) | Not recorded | 1 | 2 |
+| Seeed Studio | [reTerminal E1002](boards/seeed-studio/source-collection/reterminal-e1002--7e6d3497/README.md) | Not recorded | 1 | 2 |
+| Seeed Studio | [reTerminal E1003](boards/seeed-studio/source-collection/reterminal-e1003--5699652c/README.md) | Not recorded | 1 | 2 |
 | Seeed Studio | [reTerminal E1004](boards/seeed-studio/gpio-device/reterminal-e1004--0a305321/README.md) | Not recorded | 1 | 2 |
 | Seeed Studio | [reTerminal Sticky](boards/seeed-studio/source-collection/reterminal-sticky--a32161e6/README.md) | Not recorded | 0 | 1 |
 | Smart Panlee | [ZX154-S2MI1](boards/smart-panlee/esp32-s2-solo-u/zx154-s2mi1--885c6df1/README.md) | ESP32-S2-SOLO-U | 0 | 0 |
@@ -431,8 +431,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | LILYGO | [T-LoRa Pager](boards/lilygo/esp32-s3/t-lora-pager--5dc2dcfe/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-TWR](boards/lilygo/esp32-s3/t-twr--32d9dc25/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-TWR-Plus](boards/lilygo/esp32-s3/t-twr-plus--9f789403/README.md) | ESP32-S3 | 1 | 1 |
-| M5Stack | [ATOM Echo Smart Speaker](boards/m5stack/esp32-original/atom-echo-smart-speaker--9312f7a0/README.md) | ESP32 original | 1 | 1 |
-| M5Stack | [Atom DTU LoRaWAN-CN470](boards/m5stack/source-collection/atom-dtu-lorawan-cn470--91a6f9ad/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [ATOM Echo Smart Speaker](boards/m5stack/esp32-original/atom-echo-smart-speaker--9312f7a0/README.md) | ESP32 original | 1 | 2 |
+| M5Stack | [Atom DTU LoRaWAN-CN470](boards/m5stack/source-collection/atom-dtu-lorawan-cn470--91a6f9ad/README.md) | Not recorded | 0 | 3 |
 | OpenSourceSDRLab | [PortaPack H4M Pro](boards/opensourcesdrlab/hackrf-pro-h4m-pro/portapack-h4m-pro--789886c7/README.md) | HackRF Pro / H4M Pro | 0 | 6 |
 | Seeed Studio | [SenseCAP A1101 (LoRaWAN Vision AI Sensor)](boards/seeed-studio/source-collection/sensecap-a1101-lorawan-vision-ai-sensor--cf659ba6/README.md) | Not recorded | 0 | 1 |
 | Seeed Studio | [SenseCAP Card Tracker T1000-E](boards/seeed-studio/source-collection/sensecap-card-tracker-t1000-e--70e5528b/README.md) | Not recorded | 0 | 3 |

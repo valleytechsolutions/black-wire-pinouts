@@ -85,24 +85,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) · PORT.E / HY2.0-4P · cable colors · M5Stack M123 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B, PORT.C, PORT.D, PORT.E · cable view
-
-**pinout image** · M5Stack M123 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Module ExtPort For Core2 reference preview](../../../../library/thumbs/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.webp)](../../../../library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg)
-
-[Open original reference](../../../../library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The D and E rows show default routes. Check all four selector switches before use.
-
-Image revision: Module ExtPort For Core2 · M123 · M5Stack manual 2026-12-02 · match your PCB revision
-
-SHA-256: `f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -139,6 +121,24 @@ Image revision: Not identified
 
 SHA-256: `8280de26a1e2e8f2dbb2bb43dee45a3dc5d2f80d6c122a5ca6fa71fe15121385`
 
+## Module ExtPort For Core2 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Module ExtPort For Core2 reference preview](../../../../library/thumbs/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.webp)](../../../../library/media/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.pdf)
+
+[Open original reference](../../../../library/media/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf) · [Source 2](https://docs.m5stack.com/en/module/extport_for_core2)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd`
+
 ## Module ExtPort For Core2 Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
@@ -157,22 +157,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `e8105f9bfa2b4b4281cd1622e423a79bc50d8055127eff9af7bad2846d6dd93d`
 
-## Module ExtPort For Core2 — manufacturer hardware guide
+## HY2.0-4P · PORT.B, PORT.C, PORT.D, PORT.E · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack M123 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Module ExtPort For Core2 reference preview](../../../../library/thumbs/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.webp)](../../../../library/media/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.pdf)
+[![Module ExtPort For Core2 reference preview](../../../../library/thumbs/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.webp)](../../../../library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg)
 
-[Open original reference](../../../../library/media/7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd.pdf)
+[Open original reference](../../../../library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf) · [Source 2](https://docs.m5stack.com/en/module/extport_for_core2)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. The D and E rows show default routes. Check all four selector switches before use.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Module ExtPort For Core2 · M123 · M5Stack manual 2026-12-02 · match your PCB revision
 
-SHA-256: `7abc1a3221bf1b861d9ec4fec46d81ffe7c75141cda539781b7273a2c7c9c8dd`
+SHA-256: `f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

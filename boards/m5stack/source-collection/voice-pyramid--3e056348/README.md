@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Voice Pyramid · A167 · match the cited M5Stack hardware revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. AtomS3R expansion header only. Use the I²S and I²C labels for this base.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-1b6514403a237a2b59)
 
@@ -12,13 +12,67 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Echo_Pyramid)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Voice_Pyramid)
 
 - **schematic / board**: [Voice Pyramid Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1214/sche_ECHOPyramid.pdf) · [saved document](../../../../library/media/ccc80ffa7144b414bed678f608af04db7d0e037429ba378586926e4cc86ede4d.pdf)
+- **hardware-guide / board**: [M5Stack A167 · Voice Pyramid](https://docs.m5stack.com/en/atom/Voice_Pyramid) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. AtomS3R expansion header only. Use the I²S and I²C labels for this base.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Voice_Pyramid)
+
+## Atomic header left
+
+AtomS3R expansion header only. Use the I²S and I²C labels for this base.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| SCL / 2 | I²C clock |  |
+| SDA / 4 | I²C data |  |
+| 5V / 6 | Supply net. Check direction and limits before wiring. |  |
+| GND / 8 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.svg) · Atomic header left · contact numbers · Checked Schematic p. 2, U8 and Atomic PinMap and M5Stack A167 on 2026-12-16. No electrical test.
+
+## Atomic header right
+
+AtomS3R expansion header only. Use the I²S and I²C labels for this base.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply net. Check direction and limits before wiring. |  |
+| I2S_DOUT / 3 | I²S data out |  |
+| I2S_SCLK / 5 | I²S serial clock |  |
+| I2S_DIN / 7 | I²S data in |  |
+| I2S_LRCK / 9 | I²S left / right clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.svg) · Atomic header right · contact numbers · Checked Schematic p. 2, U8 and Atomic PinMap and M5Stack A167 on 2026-12-16. No electrical test.
+
+## M5Stack Voice Pyramid · A167 · Atomic expansion header
+
+**pinout image** · Checked Schematic p. 2, U8 and Atomic PinMap and M5Stack A167 on 2026-12-16. No electrical test. · SVG
+
+[![Voice Pyramid reference preview](../../../../library/thumbs/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.webp)](../../../../library/media/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.svg)
+
+[Open original reference](../../../../library/media/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b.svg) · [Source 2](https://docs.m5stack.com/en/atom/Voice_Pyramid) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+AtomS3R expansion header only. Use the I²S and I²C labels for this base.
+
+Image revision: Voice Pyramid · A167 · match the cited M5Stack hardware revision
+
+SHA-256: `176aef07d9f485861fca29ab4b2a6da265c187c88f057e6cd6e196ae2c125e8b`
 
 ## Dimensions
 

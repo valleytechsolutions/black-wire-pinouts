@@ -16,7 +16,15 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.11**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.12**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Pin functions and connector layouts / 2026.12.12
+
+Find the board first. Device pinouts now take priority over cable diagrams. This update adds 138 distinct physical pinout drawings across 97 listings from Seeed Studio, M5Stack and Waveshare. Each Black Wire sheet is available offline.
+
+The new sheets label 4,490 positions in 165 tables, counting shared drawings on each listing. Eight model datasheets cover nine Seeed Studio and Guition listings. The guide now keeps 223 cable and four-pin drawings as supporting references. That change puts 284 board and linked module listings back in the research queue. Across 4,093 listings, 1,352 still need a physical map and 3,585 need a board or module datasheet.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.12.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
 
 ## Board layouts and pin labels / 2026.12.11
 

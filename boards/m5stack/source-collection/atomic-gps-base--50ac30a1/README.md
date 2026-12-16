@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic GPS Base · A134 · match the cited M5Stack hardware revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. GPS and SPI lines. A dash indicates no PinMap label. Leave those positions unused.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-de7bf9d45be54755ea)
 
@@ -14,13 +14,67 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20GPS%20Base)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_GPS_Base)
 
 - **hardware-guide / board**: [Atomic GPS Base — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atomic_GPS_Base.pdf) · [saved document](../../../../library/media/6687f18e93f41e9e1f22345e4a3c60bc8abc3884f4b7151e6b33c591a23f4798.pdf)
+- **hardware-guide / board**: [M5Stack A134 · Atomic GPS Base](https://docs.m5stack.com/en/atom/Atomic_GPS_Base) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. GPS and SPI lines. A dash indicates no PinMap label. Leave those positions unused.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_GPS_Base)
+
+## Atomic header left
+
+GPS and SPI lines. A dash indicates no PinMap label. Leave those positions unused.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| — / 2 | Unspecified by the manufacturer. |  |
+| — / 4 | Unspecified by the manufacturer. |  |
+| 5V / 6 | Supply net. Check direction and limits before wiring. |  |
+| GND / 8 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.svg) · Atomic header left · contact numbers · Checked Schematic P1 and Atomic PinMap and M5Stack A134 on 2026-12-16. No electrical test.
+
+## Atomic header right
+
+GPS and SPI lines. A dash indicates no PinMap label. Leave those positions unused.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply net. Check direction and limits before wiring. |  |
+| UART_TX / 3 | UART transmit |  |
+| SPI_MOSI / 5 | SPI data from the controller |  |
+| SPI_CLK / 7 | SPI clock |  |
+| SPI_MISO / 9 | SPI data toward the controller |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.svg) · Atomic header right · contact numbers · Checked Schematic P1 and Atomic PinMap and M5Stack A134 on 2026-12-16. No electrical test.
+
+## M5Stack Atomic GPS Base · A134 · Atomic expansion header
+
+**pinout image** · Checked Schematic P1 and Atomic PinMap and M5Stack A134 on 2026-12-16. No electrical test. · SVG
+
+[![Atomic GPS Base reference preview](../../../../library/thumbs/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.webp)](../../../../library/media/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.svg)
+
+[Open original reference](../../../../library/media/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atomic_GPS_Base) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+GPS and SPI lines. A dash indicates no PinMap label. Leave those positions unused.
+
+Image revision: Atomic GPS Base · A134 · match the cited M5Stack hardware revision
+
+SHA-256: `b0137825e65319911d369432582a15942c45a08cf69adbb9520bf8ee061e01d2`
 
 ## Dimensions
 

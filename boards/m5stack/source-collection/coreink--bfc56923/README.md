@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack K048 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.CUSTOM · cable view
-
-**pinout image** · M5Stack K048 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![CoreInk reference preview](../../../../library/thumbs/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.webp)](../../../../library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg)
-
-[Open original reference](../../../../library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg) · [Source 2](https://docs.m5stack.com/en/core/coreink) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: CoreInk · K048 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -76,5 +58,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `b09392f14324e848570e43c971a27ed4dd48f9aeac065f955d77351a4af53280`
+
+## HY2.0-4P · PORT.CUSTOM · cable view
+
+**connector reference** · M5Stack K048 manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![CoreInk reference preview](../../../../library/thumbs/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.webp)](../../../../library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg)
+
+[Open original reference](../../../../library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23.svg) · [Source 2](https://docs.m5stack.com/en/core/coreink) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: CoreInk · K048 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `4b116e43fd0e408500b3ec894a75dd40fed23934a3aa9a75e03f9f7d931d3b23`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

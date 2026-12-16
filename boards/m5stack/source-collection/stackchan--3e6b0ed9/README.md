@@ -69,24 +69,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K151/K151-R manual p. 15 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
-
-**pinout image** · M5Stack K151/K151-R manual p. 15 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![StackChan reference preview](../../../../library/thumbs/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.webp)](../../../../library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg)
-
-[Open original reference](../../../../library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg) · [Source 2](https://docs.m5stack.com/en/StackChan) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. StackChan robot body with CoreS3. The separate remote controller is outside this map.
-
-Image revision: StackChan · K151/K151-R · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -122,5 +104,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `f28f607625cc17db8a50dba523369a9ab2142b964395c62c8f3ac5d4a934ee21`
+
+## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
+
+**connector reference** · M5Stack K151/K151-R manual p. 15 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![StackChan reference preview](../../../../library/thumbs/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.webp)](../../../../library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg)
+
+[Open original reference](../../../../library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7.svg) · [Source 2](https://docs.m5stack.com/en/StackChan) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. StackChan robot body with CoreS3. The separate remote controller is outside this map.
+
+Image revision: StackChan · K151/K151-R · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `5017edae12489acb0369679de2a77d2a617989c04c422b3615c9fcfae4c3aba7`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

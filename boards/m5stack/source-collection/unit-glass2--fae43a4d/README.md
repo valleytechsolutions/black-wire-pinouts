@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U158-B manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U158-B manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit Glass2 reference preview](../../../../library/thumbs/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.webp)](../../../../library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg)
-
-[Open original reference](../../../../library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg) · [Source 2](https://docs.m5stack.com/en/unit/Glass2%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit Glass2 · U158-B · M5Stack manual 2026-11-18 · match your PCB revision
-
-SHA-256: `f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `4c79f1914571ceb472d95b282438118fa669bb11c60df92b56b49d2519372e21`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U158-B manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit Glass2 reference preview](../../../../library/thumbs/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.webp)](../../../../library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg)
+
+[Open original reference](../../../../library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36.svg) · [Source 2](https://docs.m5stack.com/en/unit/Glass2%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit Glass2 · U158-B · M5Stack manual 2026-11-18 · match your PCB revision
+
+SHA-256: `f1b6169b15865150b0b2ce304a84c75248091a1b7d3e6dfc924abdc43ee84a36`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

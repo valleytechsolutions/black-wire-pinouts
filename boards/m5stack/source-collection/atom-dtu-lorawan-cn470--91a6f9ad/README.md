@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack A152-CN470 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack A152-CN470 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Atom DTU LoRaWAN-CN470 reference preview](../../../../library/thumbs/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.webp)](../../../../library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg)
-
-[Open original reference](../../../../library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atom_DTU_LoRaWAN-CN470) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only with the Atom Lite host. Other Atom variants can route different GPIOs.
-
-Image revision: Atom DTU LoRaWAN-CN470 · A152-CN470 · M5Stack manual 2026-12-10 · match your PCB revision
-
-SHA-256: `b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -94,5 +76,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `31381565355e150b527268c0d792033ccac61019aa14d5fc08a567f81450978c`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack A152-CN470 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Atom DTU LoRaWAN-CN470 reference preview](../../../../library/thumbs/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.webp)](../../../../library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg)
+
+[Open original reference](../../../../library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atom_DTU_LoRaWAN-CN470) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only with the Atom Lite host. Other Atom variants can route different GPIOs.
+
+Image revision: Atom DTU LoRaWAN-CN470 · A152-CN470 · M5Stack manual 2026-12-10 · match your PCB revision
+
+SHA-256: `b9d8b001c99a820d8e480baaa61904ece8c30a6c8d3f9451e76fe1f440992955`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

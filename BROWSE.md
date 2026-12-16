@@ -1052,17 +1052,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [6060-Push](boards/m5stack/source-collection/6060-push--dc291493/README.md) | Source collection | 1 | 0 |
 | [AddOn Display In For PoE-P4](boards/m5stack/expansion/addon-display-in-for-poe-p4--0924c673/README.md) | Expansion | 4 | 1 |
 | [AddOn Display Out For PoE-P4](boards/m5stack/expansion/addon-display-out-for-poe-p4--fcfd668b/README.md) | Expansion | 4 | 1 |
-| [AI Pyramid](boards/m5stack/source-collection/ai-pyramid--50032434/README.md) | Source collection | 5 | 1 |
-| [AI Pyramid-Pro](boards/m5stack/axera-ax8850/ai-pyramid-pro--aab92513/README.md) | Axera AX8850 | 4 | 1 |
-| [Air Quality](boards/m5stack/source-collection/air-quality--4627b9b1/README.md) | Source collection | 4 | 1 |
-| [Air Quality v1.1](boards/m5stack/source-collection/air-quality-v1.1--36d8b87e/README.md) | Source collection | 2 | 1 |
+| [AI Pyramid](boards/m5stack/source-collection/ai-pyramid--50032434/README.md) | Source collection | 5 | 0 |
+| [AI Pyramid-Pro](boards/m5stack/axera-ax8850/ai-pyramid-pro--aab92513/README.md) | Axera AX8850 | 4 | 0 |
+| [Air Quality](boards/m5stack/source-collection/air-quality--4627b9b1/README.md) | Source collection | 4 | 0 |
+| [Air Quality v1.1](boards/m5stack/source-collection/air-quality-v1.1--36d8b87e/README.md) | Source collection | 2 | 0 |
 | [Aluminium Extrusions](boards/m5stack/source-collection/aluminium-extrusions--6350d450/README.md) | Source collection | 5 | 0 |
 | [Arduino Nesso N1](boards/m5stack/source-collection/arduino-nesso-n1--f7c37620/README.md) | Source collection | 8 | 3 |
 | [Atom Display](boards/m5stack/source-collection/atom-display--50021de6/README.md) | Source collection | 3 | 0 |
-| [Atom DTU LoRaWAN-CN470](boards/m5stack/source-collection/atom-dtu-lorawan-cn470--91a6f9ad/README.md) | Source collection | 3 | 1 |
-| [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Source collection | 3 | 0 |
-| [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Source collection | 3 | 0 |
-| [ATOM Echo Smart Speaker](boards/m5stack/esp32-original/atom-echo-smart-speaker--9312f7a0/README.md) | ESP32 original | 1 | 1 |
+| [Atom DTU LoRaWAN-CN470](boards/m5stack/source-collection/atom-dtu-lorawan-cn470--91a6f9ad/README.md) | Source collection | 3 | 0 |
+| [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Source collection | 4 | 1 |
+| [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Source collection | 4 | 1 |
+| [ATOM Echo Smart Speaker](boards/m5stack/esp32-original/atom-echo-smart-speaker--9312f7a0/README.md) | ESP32 original | 2 | 1 |
 | [Atom Hub Proto](boards/m5stack/source-collection/atom-hub-proto--c0a82a47/README.md) | Source collection | 1 | 0 |
 | [Atom JoyStick](boards/m5stack/source-collection/atom-joystick--98bf203b/README.md) | Source collection | 1 | 0 |
 | [Atom JoyStick v1.1](boards/m5stack/source-collection/atom-joystick-v1.1--96a823e3/README.md) | Source collection | 2 | 0 |
@@ -1074,17 +1074,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Atom Socket](boards/m5stack/source-collection/atom-socket--492597e4/README.md) | Source collection | 1 | 0 |
 | [Atom Switch](boards/m5stack/source-collection/atom-switch--2082c441/README.md) | Source collection | 3 | 1 |
 | [Atom TFCard](boards/m5stack/source-collection/atom-tfcard--6ce87675/README.md) | Source collection | 2 | 1 |
-| [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Source collection | 2 | 1 |
-| [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Source collection | 5 | 1 |
+| [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Source collection | 3 | 1 |
+| [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Source collection | 5 | 0 |
 | [Atom-Lite](boards/m5stack/source-collection/atom-lite--d4513ac7/README.md) | Source collection | 3 | 1 |
-| [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Source collection | 3 | 1 |
+| [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Source collection | 3 | 0 |
 | [Atom-Matrix v1.1](boards/m5stack/esp32-original/atom-matrix-v1.1--62c5695c/README.md) | ESP32 original | 3 | 1 |
 | [Atomic](boards/m5stack/source-collection/atomic--18909e56/README.md) | Source collection | 1 | 0 |
 | [Atomic Audio-3.5 Base](boards/m5stack/source-collection/atomic-audio-3.5-base--28c751d2/README.md) | Source collection | 2 | 1 |
 | [Atomic Battery Base](boards/m5stack/source-collection/atomic-battery-base--66ed689c/README.md) | Source collection | 2 | 0 |
-| [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Source collection | 2 | 0 |
+| [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Source collection | 3 | 1 |
 | [Atomic Display Base](boards/m5stack/source-collection/atomic-display-base--20fcd7cc/README.md) | Source collection | 3 | 0 |
-| [Atomic GPS Base](boards/m5stack/source-collection/atomic-gps-base--50ac30a1/README.md) | Source collection | 2 | 0 |
+| [Atomic GPS Base](boards/m5stack/source-collection/atomic-gps-base--50ac30a1/README.md) | Source collection | 3 | 1 |
 | [Atomic GPS Base v2.0](boards/m5stack/source-collection/atomic-gps-base-v2.0--eb658755/README.md) | Source collection | 4 | 1 |
 | [Atomic Motion Base](boards/m5stack/source-collection/atomic-motion-base--6183f6c7/README.md) | Source collection | 2 | 1 |
 | [Atomic PoE Base](boards/m5stack/source-collection/atomic-poe-base--8d9eb2f3/README.md) | Source collection | 3 | 1 |
@@ -1093,9 +1093,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Atomic SPK Base](boards/m5stack/source-collection/atomic-spk-base--cd092f52/README.md) | Source collection | 3 | 1 |
 | [Atomic Stepmotor Base](boards/m5stack/source-collection/atomic-stepmotor-base--b7725769/README.md) | Source collection | 2 | 1 |
 | [Atomic ToChain Base](boards/m5stack/source-collection/atomic-tochain-base--073adae5/README.md) | Source collection | 4 | 1 |
-| [Atomic ToUnit Base](boards/m5stack/source-collection/atomic-tounit-base--08d633cb/README.md) | Source collection | 3 | 1 |
+| [Atomic ToUnit Base](boards/m5stack/source-collection/atomic-tounit-base--08d633cb/README.md) | Source collection | 3 | 0 |
 | [Atomic Voice Base](boards/m5stack/source-collection/atomic-voice-base--3383a8ef/README.md) | Source collection | 4 | 1 |
-| [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Source collection | 2 | 1 |
+| [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Source collection | 2 | 0 |
 | [AtomS3 Dev Kit w/ 0.85-inch Screen](boards/m5stack/esp32-s3/atoms3-dev-kit-w-0.85-inch-screen--473300c4/README.md) | ESP32-S3 | 1 | 1 |
 | [AtomS3 Lite ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3-lite-esp32s3-dev-kit--3dbd4798/README.md) | ESP32-S3 | 3 | 1 |
 | [AtomS3R](boards/m5stack/esp32-s3/atoms3r--c2a8bea8/README.md) | ESP32-S3 | 1 | 1 |
@@ -1106,35 +1106,35 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [AtomS3R-M12](boards/m5stack/esp32-s3/atoms3r-m12--6bfae22f/README.md) | ESP32-S3 | 5 | 1 |
 | [AtomS3R-M12 Volcengine Kit](boards/m5stack/esp32-s3/atoms3r-m12-volcengine-kit--4938b284/README.md) | ESP32-S3 | 3 | 1 |
 | [AtomS3U](boards/m5stack/esp32-s3/atoms3u--f7bbe3a8/README.md) | ESP32-S3 | 3 | 1 |
-| [AtomS3U ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3u-esp32s3-dev-kit--f872b2e8/README.md) | ESP32-S3 | 1 | 1 |
+| [AtomS3U ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3u-esp32s3-dev-kit--f872b2e8/README.md) | ESP32-S3 | 2 | 1 |
 | [AtomU](boards/m5stack/esp32-original/atomu--45dd178f/README.md) | ESP32 original | 2 | 1 |
-| [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 1 | 1 |
+| [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 2 | 1 |
 | [Bala](boards/m5stack/gpio-device/bala--cd67d443/README.md) | GPIO device | 2 | 0 |
 | [Base AAA](boards/m5stack/source-collection/base-aaa--d01939e9/README.md) | Source collection | 3 | 1 |
 | [Base AC Power](boards/m5stack/source-collection/base-ac-power--ea82d27d/README.md) | Source collection | 1 | 0 |
 | [Base Bottom](boards/m5stack/expansion/base-bottom--2af6b20d/README.md) | Expansion | 2 | 1 |
-| [Base Bottom v1.1](boards/m5stack/source-collection/base-bottom-v1.1--6494a76e/README.md) | Source collection | 3 | 0 |
+| [Base Bottom v1.1](boards/m5stack/source-collection/base-bottom-v1.1--6494a76e/README.md) | Source collection | 4 | 1 |
 | [Base BTC](boards/m5stack/source-collection/base-btc--395d5501/README.md) | Source collection | 4 | 1 |
-| [Base DIN](boards/m5stack/source-collection/base-din--a69c4a0c/README.md) | Source collection | 3 | 1 |
+| [Base DIN](boards/m5stack/source-collection/base-din--a69c4a0c/README.md) | Source collection | 3 | 0 |
 | [Base DMX](boards/m5stack/source-collection/base-dmx--4fea61e8/README.md) | Source collection | 5 | 1 |
-| [Base Dual 16340](boards/m5stack/source-collection/base-dual-16340--f4ba7773/README.md) | Source collection | 4 | 1 |
+| [Base Dual 16340](boards/m5stack/source-collection/base-dual-16340--f4ba7773/README.md) | Source collection | 4 | 0 |
 | [Base LAN](boards/m5stack/source-collection/base-lan--d57827ef/README.md) | Source collection | 4 | 1 |
 | [Base LAN PoE v1.2](boards/m5stack/source-collection/base-lan-poe-v1.2--29f9a8a9/README.md) | Source collection | 2 | 1 |
-| [Base M5GO Bottom](boards/m5stack/source-collection/base-m5go-bottom--eaa6a71d/README.md) | Source collection | 4 | 1 |
-| [Base M5GO Bottom2 v1.3](boards/m5stack/source-collection/base-m5go-bottom2-v1.3--d8bec61f/README.md) | Source collection | 4 | 1 |
+| [Base M5GO Bottom](boards/m5stack/source-collection/base-m5go-bottom--eaa6a71d/README.md) | Source collection | 4 | 0 |
+| [Base M5GO Bottom2 v1.3](boards/m5stack/source-collection/base-m5go-bottom2-v1.3--d8bec61f/README.md) | Source collection | 4 | 0 |
 | [Base M5GO Charger](boards/m5stack/source-collection/base-m5go-charger--0e2ca801/README.md) | Source collection | 3 | 1 |
 | [Base PLC-M12](boards/m5stack/source-collection/base-plc-m12--c315344d/README.md) | Source collection | 3 | 1 |
 | [Base PLC-M12 v1.1](boards/m5stack/expansion-module/base-plc-m12-v1-1--c3da5d6c/README.md) | Expansion module | 3 | 1 |
 | [Base X](boards/m5stack/source-collection/base-x--2870935e/README.md) | Source collection | 3 | 1 |
 | [Base15](boards/m5stack/source-collection/base15--29693613/README.md) | Source collection | 4 | 1 |
 | [Base26](boards/m5stack/source-collection/base26--ef065695/README.md) | Source collection | 2 | 1 |
-| [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Source collection | 2 | 1 |
+| [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Source collection | 3 | 1 |
 | [BAVG to Socket](boards/m5stack/source-collection/bavg-to-socket--dbc2e226/README.md) | Source collection | 2 | 0 |
 | [BugC2](boards/m5stack/source-collection/bugc2--d6aa5f8e/README.md) | Source collection | 3 | 0 |
 | [Bus Socket SMD 13.2](boards/m5stack/source-collection/bus-socket-smd-13.2--23f35935/README.md) | Source collection | 2 | 0 |
 | [Butterfly Launcher](boards/m5stack/expansion/butterfly-launcher--d83e1f9d/README.md) | Expansion | 1 | 0 |
 | [CamModule SC850SL](boards/m5stack/source-collection/cammodule-sc850sl--2b00fee9/README.md) | Source collection | 2 | 0 |
-| [Cap CC1101](boards/m5stack/source-collection/cap-cc1101--0dc7f571/README.md) | Source collection | 4 | 1 |
+| [Cap CC1101](boards/m5stack/source-collection/cap-cc1101--0dc7f571/README.md) | Source collection | 4 | 0 |
 | [Cap LoRa-1262](boards/m5stack/source-collection/cap-lora-1262--cf7400c3/README.md) | SX1262 | 4 | 1 |
 | [Cap LoRa868](boards/m5stack/source-collection/cap-lora868--853e9c01/README.md) | Source collection | 3 | 1 |
 | [Capsule](boards/m5stack/esp32-s3/capsule--8cbfd0c9/README.md) | ESP32-S3 | 3 | 1 |
@@ -1146,56 +1146,56 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Cardputer v1.1](boards/m5stack/esp32-s3/cardputer-v1-1--084cf66d/README.md) | ESP32-S3 | 1 | 1 |
 | [Cardputer-Adv](boards/m5stack/esp32-s3/cardputer-adv--52772803/README.md) | ESP32-S3 | 5 | 2 |
 | [CardputerZero](boards/m5stack/raspberry-pi-cm0/cardputerzero--f53c0029/README.md) | Raspberry Pi CM0 | 4 | 3 |
-| [Chain Angle](boards/m5stack/source-collection/chain-angle--2a4b1a5d/README.md) | Source collection | 3 | 1 |
-| [Chain Blank](boards/m5stack/source-collection/chain-blank--cf70fbde/README.md) | Source collection | 3 | 1 |
-| [Chain Bridge](boards/m5stack/source-collection/chain-bridge--4120c793/README.md) | Source collection | 4 | 1 |
-| [Chain Buzzer](boards/m5stack/source-collection/chain-buzzer--140ef1bf/README.md) | Source collection | 4 | 1 |
+| [Chain Angle](boards/m5stack/source-collection/chain-angle--2a4b1a5d/README.md) | Source collection | 3 | 0 |
+| [Chain Blank](boards/m5stack/source-collection/chain-blank--cf70fbde/README.md) | Source collection | 3 | 0 |
+| [Chain Bridge](boards/m5stack/source-collection/chain-bridge--4120c793/README.md) | Source collection | 4 | 0 |
+| [Chain Buzzer](boards/m5stack/source-collection/chain-buzzer--140ef1bf/README.md) | Source collection | 4 | 0 |
 | [Chain Captain](boards/m5stack/esp32-s3r8/chain-captain--82429e82/README.md) | ESP32-S3R8 | 0 | 0 |
 | [Chain DualKey](boards/m5stack/source-collection/chain-dualkey--1b422833/README.md) | Source collection | 3 | 0 |
-| [Chain Encoder](boards/m5stack/source-collection/chain-encoder--f2b0a69a/README.md) | Source collection | 2 | 1 |
-| [Chain Joystick](boards/m5stack/source-collection/chain-joystick--fe3a54d5/README.md) | Source collection | 4 | 1 |
-| [Chain Key](boards/m5stack/source-collection/chain-key--755967eb/README.md) | Source collection | 2 | 1 |
+| [Chain Encoder](boards/m5stack/source-collection/chain-encoder--f2b0a69a/README.md) | Source collection | 2 | 0 |
+| [Chain Joystick](boards/m5stack/source-collection/chain-joystick--fe3a54d5/README.md) | Source collection | 4 | 0 |
+| [Chain Key](boards/m5stack/source-collection/chain-key--755967eb/README.md) | Source collection | 2 | 0 |
 | [Chain MIC](boards/m5stack/stm32g031g8u6/chain-mic--7c407238/README.md) | STM32G031G8U6 | 2 | 0 |
-| [Chain Mono](boards/m5stack/source-collection/chain-mono--0a91dd2f/README.md) | Source collection | 3 | 1 |
+| [Chain Mono](boards/m5stack/source-collection/chain-mono--0a91dd2f/README.md) | Source collection | 3 | 0 |
 | [Chain Mount](boards/m5stack/source-collection/chain-mount--c321cf89/README.md) | Source collection | 1 | 0 |
-| [Chain PIR](boards/m5stack/source-collection/chain-pir--ec1ef1bf/README.md) | Source collection | 3 | 1 |
-| [Chain Return](boards/m5stack/source-collection/chain-return--f0369dbb/README.md) | Source collection | 2 | 1 |
-| [Chain RGB](boards/m5stack/stm32g031g8u6/chain-rgb--27e97649/README.md) | STM32G031G8U6 | 3 | 1 |
-| [Chain Switch](boards/m5stack/stm32g031g8u6/chain-switch--d718d350/README.md) | STM32G031G8U6 | 2 | 1 |
-| [Chain ToF](boards/m5stack/source-collection/chain-tof--6e076c99/README.md) | Source collection | 4 | 1 |
+| [Chain PIR](boards/m5stack/source-collection/chain-pir--ec1ef1bf/README.md) | Source collection | 3 | 0 |
+| [Chain Return](boards/m5stack/source-collection/chain-return--f0369dbb/README.md) | Source collection | 2 | 0 |
+| [Chain RGB](boards/m5stack/stm32g031g8u6/chain-rgb--27e97649/README.md) | STM32G031G8U6 | 3 | 0 |
+| [Chain Switch](boards/m5stack/stm32g031g8u6/chain-switch--d718d350/README.md) | STM32G031G8U6 | 2 | 0 |
+| [Chain ToF](boards/m5stack/source-collection/chain-tof--6e076c99/README.md) | Source collection | 4 | 0 |
 | [CLIP-A](boards/m5stack/source-collection/clip-a--a1243de4/README.md) | Source collection | 5 | 0 |
 | [CLIP-B](boards/m5stack/source-collection/clip-b--f3d3eaeb/README.md) | Source collection | 4 | 0 |
 | [CM4Stack](boards/m5stack/other-sbc/cm4stack--f3066c35/README.md) | Other SBC | 4 | 0 |
 | [Connector](boards/m5stack/source-collection/connector--7739064e/README.md) | Source collection | 12 | 0 |
-| [Core Metal](boards/m5stack/source-collection/core-metal--6ccc39c0/README.md) | Source collection | 2 | 1 |
-| [Core2](boards/m5stack/esp32-original/core2--0a447d1b/README.md) | ESP32 original | 5 | 1 |
-| [Core2 ESP32 IoT](boards/m5stack/esp32-original/core2-esp32-iot--1bca0fea/README.md) | ESP32 original | 3 | 1 |
-| [Core2 For AWS](boards/m5stack/source-collection/core2-for-aws--a6876e4a/README.md) | Source collection | 2 | 1 |
-| [Core2 For AWS v1.3](boards/m5stack/source-collection/core2-for-aws-v1.3--013215c0/README.md) | Source collection | 5 | 1 |
-| [Core2 v1.1](boards/m5stack/esp32-original/core2-v1.1--64a2cd79/README.md) | ESP32 original | 2 | 1 |
-| [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Source collection | 4 | 1 |
-| [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Source collection | 2 | 1 |
+| [Core Metal](boards/m5stack/source-collection/core-metal--6ccc39c0/README.md) | Source collection | 3 | 1 |
+| [Core2](boards/m5stack/esp32-original/core2--0a447d1b/README.md) | ESP32 original | 5 | 0 |
+| [Core2 ESP32 IoT](boards/m5stack/esp32-original/core2-esp32-iot--1bca0fea/README.md) | ESP32 original | 4 | 1 |
+| [Core2 For AWS](boards/m5stack/source-collection/core2-for-aws--a6876e4a/README.md) | Source collection | 3 | 1 |
+| [Core2 For AWS v1.3](boards/m5stack/source-collection/core2-for-aws-v1.3--013215c0/README.md) | Source collection | 6 | 1 |
+| [Core2 v1.1](boards/m5stack/esp32-original/core2-v1.1--64a2cd79/README.md) | ESP32 original | 2 | 0 |
+| [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Source collection | 5 | 1 |
+| [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Source collection | 2 | 0 |
 | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Source collection | 1 | 0 |
 | [CoreMatrix](boards/m5stack/esp32-c61hr8/corematrix--c2a82694/README.md) | ESP32-C61HR8 | 0 | 0 |
 | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Other SBC | 5 | 1 |
 | [CoreP4X](boards/m5stack/esp32-p4nrw32x/corep4x--c0fb5f49/README.md) | ESP32-P4NRW32X | 0 | 0 |
-| [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 6 | 1 |
-| [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 4 | 1 |
-| [CoreS3 SE ESP32S3 IoT](boards/m5stack/esp32-s3/cores3-se-esp32s3-iot--28dff493/README.md) | ESP32-S3 | 1 | 1 |
-| [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Source collection | 2 | 1 |
-| [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 3 | 1 |
+| [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 7 | 1 |
+| [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 5 | 1 |
+| [CoreS3 SE ESP32S3 IoT](boards/m5stack/esp32-s3/cores3-se-esp32s3-iot--28dff493/README.md) | ESP32-S3 | 2 | 1 |
+| [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Source collection | 3 | 1 |
+| [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 3 | 0 |
 | [CoreS3-Lite V1B](boards/m5stack/esp32-s3/cores3-lite-v1b--35ff74d1/README.md) | ESP32-S3 | 0 | 0 |
-| [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 2 | 1 |
+| [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 3 | 1 |
 | [Corner](boards/m5stack/source-collection/corner--e95db1f2/README.md) | Source collection | 3 | 0 |
 | [Demo Board](boards/m5stack/source-collection/demo-board--a56ce74e/README.md) | Source collection | 2 | 0 |
 | [Demo Board-SHT30](boards/m5stack/source-collection/demo-board-sht30--60c8c260/README.md) | Source collection | 1 | 0 |
-| [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 2 | 1 |
-| [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Source collection | 4 | 1 |
-| [DinMeter](boards/m5stack/source-collection/dinmeter--99b12b29/README.md) | Source collection | 4 | 1 |
-| [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 2 | 1 |
+| [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 2 | 0 |
+| [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Source collection | 4 | 0 |
+| [DinMeter](boards/m5stack/source-collection/dinmeter--99b12b29/README.md) | Source collection | 4 | 0 |
+| [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 2 | 0 |
 | [Display 1.14 For StickS3](boards/m5stack/expansion/display-1.14-for-sticks3--3057bd8c/README.md) | Expansion | 3 | 1 |
 | [Display 1.14 Inch](boards/m5stack/source-collection/display-1.14-inch--4fcfe976/README.md) | Source collection | 1 | 0 |
-| [ESP32 Basic Core IoT](boards/m5stack/esp32-original/esp32-basic-core-iot--bc242080/README.md) | ESP32 original | 1 | 1 |
+| [ESP32 Basic Core IoT](boards/m5stack/esp32-original/esp32-basic-core-iot--bc242080/README.md) | ESP32 original | 2 | 1 |
 | [ESP32-CAM PSRAM](boards/m5stack/esp32/esp32-cam-psram--cb895c83/README.md) | ESP32 | 2 | 0 |
 | [Faces Bottom3](boards/m5stack/source-collection/faces-bottom3--43dddeac/README.md) | Source collection | 3 | 0 |
 | [Faces Calculator](boards/m5stack/expansion/faces-calculator--8aab9420/README.md) | Expansion | 2 | 1 |
@@ -1205,9 +1205,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Faces Gamepad3](boards/m5stack/source-collection/faces-gamepad3--c613f5ed/README.md) | Source collection | 4 | 1 |
 | [Faces Joystick](boards/m5stack/expansion/faces-joystick--e16a44b0/README.md) | Expansion | 3 | 1 |
 | [Faces Keyboard3](boards/m5stack/source-collection/faces-keyboard3--3e641f27/README.md) | Source collection | 4 | 1 |
-| [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 2 | 1 |
+| [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 2 | 0 |
 | [Faces QWERTY](boards/m5stack/expansion/faces-qwerty--f0daefca/README.md) | Expansion | 2 | 0 |
-| [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Source collection | 3 | 1 |
+| [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Source collection | 4 | 1 |
 | [Frame](boards/m5stack/source-collection/frame--a7814bc7/README.md) | Source collection | 1 | 0 |
 | [Grove Converter](boards/m5stack/source-collection/grove-converter--f451a7b4/README.md) | Source collection | 2 | 0 |
 | [Grove T](boards/m5stack/source-collection/grove-t--a8efc59d/README.md) | Source collection | 1 | 0 |
@@ -1252,17 +1252,17 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LLM630 Compute Kit](boards/m5stack/other-sbc/llm630-compute-kit--ed1fe5e7/README.md) | Other SBC | 4 | 0 |
 | [M5Camera](boards/m5stack/esp32-original/m5camera--d6433470/README.md) | ESP32 original | 2 | 0 |
 | [M5Camera-X](boards/m5stack/source-collection/m5camera-x--99d2e3ac/README.md) | Source collection | 2 | 0 |
-| [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 2 | 1 |
-| [M5Paper ESP32 Dev Kit](boards/m5stack/esp32-original/m5paper-esp32-dev-kit--ebf85768/README.md) | ESP32 original | 2 | 1 |
+| [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 2 | 0 |
+| [M5Paper ESP32 Dev Kit](boards/m5stack/esp32-original/m5paper-esp32-dev-kit--ebf85768/README.md) | ESP32 original | 2 | 0 |
 | [M5Stack CardPuter - M5StampS3 powered mini computer](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer--72476bc2/README.md) | ESP32-S3 | 3 | 1 |
 | [M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS)](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer-microros--52fedaa4/README.md) | ESP32-S3 | 3 | 1 |
-| [M5Stack Din Meter w/ M5StampS3](boards/m5stack/esp32-s3/m5stack-din-meter-w-m5stamps3--267e0ce2/README.md) | ESP32-S3 | 3 | 1 |
-| [M5Stack FIRE IoT](boards/m5stack/esp32-original/m5stack-fire-iot--48c32837/README.md) | ESP32 original | 3 | 1 |
+| [M5Stack Din Meter w/ M5StampS3](boards/m5stack/esp32-s3/m5stack-din-meter-w-m5stamps3--267e0ce2/README.md) | ESP32-S3 | 3 | 0 |
+| [M5Stack FIRE IoT](boards/m5stack/esp32-original/m5stack-fire-iot--48c32837/README.md) | ESP32 original | 4 | 1 |
 | [M5Stack Tab5 IoT Development Kit](boards/m5stack/esp32-p4/m5stack-tab5-iot-development-kit--afd4122f/README.md) | ESP32-P4 | 2 | 1 |
 | [M5Stamp C3](boards/m5stack/esp32-c3/m5stamp-c3--d1af5d77/README.md) | ESP32-C3 | 2 | 1 |
 | [M5Stamp S3](boards/m5stack/esp32-s3/m5stamp-s3--f3e1b26f/README.md) | ESP32-S3 | 1 | 1 |
-| [M5StickC ESP32-PICO Mini IoT](boards/m5stack/esp32-original/m5stickc-esp32-pico-mini-iot--28c28c27/README.md) | ESP32 original | 1 | 1 |
-| [M5StickC PLUS ESP32-PICO Mini IoT](boards/m5stack/esp32-original/m5stickc-plus-esp32-pico-mini-iot--4598637c/README.md) | ESP32 original | 1 | 1 |
+| [M5StickC ESP32-PICO Mini IoT](boards/m5stack/esp32-original/m5stickc-esp32-pico-mini-iot--28c28c27/README.md) | ESP32 original | 2 | 1 |
+| [M5StickC PLUS ESP32-PICO Mini IoT](boards/m5stack/esp32-original/m5stickc-plus-esp32-pico-mini-iot--4598637c/README.md) | ESP32 original | 3 | 2 |
 | [Magnet Nut](boards/m5stack/source-collection/magnet-nut--99e42be2/README.md) | Source collection | 2 | 0 |
 | [Magnetic Type-C Cable](boards/m5stack/source-collection/magnetic-type-c-cable--4b2eb1fa/README.md) | Source collection | 2 | 0 |
 | [Module 4EncoderMotor](boards/m5stack/source-collection/module-4encodermotor--83e7ecef/README.md) | Source collection | 2 | 0 |
@@ -1276,7 +1276,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Module COMMU](boards/m5stack/source-collection/module-commu--25965cbf/README.md) | Source collection | 2 | 0 |
 | [Module COMX Cat1](boards/m5stack/source-collection/module-comx-cat1--33ab70fd/README.md) | Source collection | 3 | 1 |
 | [Module DCMotor](boards/m5stack/expansion/module-dcmotor--c4c6cd2f/README.md) | Expansion | 3 | 1 |
-| [Module ExtPort For Core2](boards/m5stack/source-collection/module-extport-for-core2--f30d7d51/README.md) | Source collection | 5 | 1 |
+| [Module ExtPort For Core2](boards/m5stack/source-collection/module-extport-for-core2--f30d7d51/README.md) | Source collection | 5 | 0 |
 | [Module Fan v1.1](boards/m5stack/source-collection/module-fan-v1.1--02a36515/README.md) | Source collection | 4 | 1 |
 | [Module Gateway H2](boards/m5stack/source-collection/module-gateway-h2--e46c999f/README.md) | Source collection | 1 | 0 |
 | [Module GoPlus](boards/m5stack/expansion/module-goplus--6bd0d9c6/README.md) | Expansion | 3 | 1 |
@@ -1310,38 +1310,38 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Module13.2 Proto](boards/m5stack/source-collection/module13.2-proto--c571ab0a/README.md) | Source collection | 2 | 0 |
 | [Module13.2 Proto-Meas](boards/m5stack/source-collection/module13.2-proto-meas--ac36c9ca/README.md) | Source collection | 2 | 0 |
 | [Module13.2 PwrCAN](boards/m5stack/expansion/module13.2-pwrcan--c4f185a8/README.md) | Expansion | 4 | 1 |
-| [Module13.2 QRCode](boards/m5stack/source-collection/module13.2-qrcode--319a57c7/README.md) | Source collection | 3 | 1 |
+| [Module13.2 QRCode](boards/m5stack/source-collection/module13.2-qrcode--319a57c7/README.md) | Source collection | 3 | 0 |
 | [Module13.2 RCA](boards/m5stack/source-collection/module13.2-rca--17046b3a/README.md) | Source collection | 3 | 1 |
 | [Module13.2 RS232F](boards/m5stack/source-collection/module13.2-rs232f--897efd5c/README.md) | Source collection | 3 | 0 |
 | [Module13.2 Servo2](boards/m5stack/source-collection/module13.2-servo2--4a8979f5/README.md) | Source collection | 4 | 1 |
 | [Module13.2 Stepmotor Driver v1.1](boards/m5stack/expansion/module13.2-stepmotor-driver-v1.1--dce2be1a/README.md) | Expansion | 2 | 1 |
-| [NanoC6](boards/m5stack/source-collection/nanoc6--2c53d67b/README.md) | Source collection | 2 | 1 |
+| [NanoC6](boards/m5stack/source-collection/nanoc6--2c53d67b/README.md) | Source collection | 2 | 0 |
 | [Nut](boards/m5stack/source-collection/nut--128754ee/README.md) | Source collection | 1 | 0 |
 | [Panel Frame](boards/m5stack/source-collection/panel-frame--b138ec90/README.md) | Source collection | 1 | 0 |
-| [Paper](boards/m5stack/source-collection/paper--8258c917/README.md) | Source collection | 3 | 1 |
-| [PaperColor](boards/m5stack/source-collection/papercolor--deae4834/README.md) | Source collection | 3 | 1 |
+| [Paper](boards/m5stack/source-collection/paper--8258c917/README.md) | Source collection | 3 | 0 |
+| [PaperColor](boards/m5stack/source-collection/papercolor--deae4834/README.md) | Source collection | 3 | 0 |
 | [PaperDIY](boards/m5stack/esp32-s3r8/paperdiy--dc8a1aa8/README.md) | ESP32-S3R8 | 3 | 2 |
 | [PaperMono](boards/m5stack/source-collection/papermono--4e2a3be2/README.md) | Source collection | 3 | 0 |
 | [PaperMono-Lite](boards/m5stack/esp32-s3r8/papermono-lite--aa91cb06/README.md) | ESP32-S3R8 | 2 | 0 |
 | [PaperS3](boards/m5stack/source-collection/papers3--adfc71d1/README.md) | Source collection | 1 | 0 |
 | [PM2.5 Air Quality Kit-SHT30](boards/m5stack/source-collection/pm2.5-air-quality-kit-sht30--0c814a03/README.md) | Source collection | 4 | 0 |
-| [PowerHub](boards/m5stack/source-collection/powerhub--d28796f7/README.md) | Source collection | 5 | 1 |
+| [PowerHub](boards/m5stack/source-collection/powerhub--d28796f7/README.md) | Source collection | 5 | 0 |
 | [Proto Board](boards/m5stack/source-collection/proto-board--d78170dd/README.md) | Source collection | 1 | 0 |
 | [SandwichC](boards/m5stack/source-collection/sandwichc--233e1327/README.md) | Source collection | 2 | 0 |
 | [Scales Kit](boards/m5stack/source-collection/scales-kit--8884770a/README.md) | Source collection | 1 | 0 |
 | [Servo Kit 180°](boards/m5stack/source-collection/servo-kit-180--b56dba84/README.md) | Source collection | 2 | 0 |
-| [StackChan](boards/m5stack/source-collection/stackchan--3e6b0ed9/README.md) | Source collection | 3 | 1 |
+| [StackChan](boards/m5stack/source-collection/stackchan--3e6b0ed9/README.md) | Source collection | 3 | 0 |
 | [StackChan Body](boards/m5stack/source-collection/stackchan-body--7c913482/README.md) | Source collection | 6 | 0 |
 | [StackChan Core](boards/m5stack/esp32-s3/stackchan-core--417d7268/README.md) | ESP32-S3 | 1 | 0 |
 | [Stamp C6LoRa](boards/m5stack/esp32-c6/stamp-c6lora--dd3c9e5c/README.md) | ESP32-C6 | 4 | 1 |
 | [Stamp Cat1](boards/m5stack/source-collection/stamp-cat1--02971278/README.md) | Source collection | 3 | 0 |
-| [Stamp IO](boards/m5stack/source-collection/stamp-io--f759ca2a/README.md) | Source collection | 2 | 0 |
+| [Stamp IO](boards/m5stack/source-collection/stamp-io--f759ca2a/README.md) | Source collection | 3 | 1 |
 | [Stamp ISP](boards/m5stack/source-collection/stamp-isp--469076c8/README.md) | Source collection | 2 | 0 |
 | [Stamp LoRa-1262](boards/m5stack/expansion/stamp-lora-1262--f494a95f/README.md) | Expansion | 7 | 3 |
 | [Stamp LoRa-1262 I](boards/m5stack/expansion/stamp-lora-1262-i--f7ce58e1/README.md) | Expansion | 1 | 1 |
 | [Stamp LoRa-1262 IF](boards/m5stack/expansion/stamp-lora-1262-if--7c9aa2c3/README.md) | Expansion | 1 | 1 |
 | [Stamp PWR485](boards/m5stack/source-collection/stamp-pwr485--18074507/README.md) | Source collection | 2 | 0 |
-| [Stamp Timer Power](boards/m5stack/source-collection/stamp-timer-power--ea8df782/README.md) | Source collection | 3 | 0 |
+| [Stamp Timer Power](boards/m5stack/source-collection/stamp-timer-power--ea8df782/README.md) | Source collection | 4 | 1 |
 | [Stamp Timer Power2](boards/m5stack/m5pm1-py32/stamp-timer-power2--3c124989/README.md) | M5PM1 / PY32 | 3 | 1 |
 | [Stamp UWB](boards/m5stack/expansion/stamp-uwb--ad26f54f/README.md) | Expansion | 4 | 1 |
 | [Stamp UWB F](boards/m5stack/expansion/stamp-uwb-f--7f31436c/README.md) | Expansion | 3 | 1 |
@@ -1359,7 +1359,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Stamp-Pico DIY Kit](boards/m5stack/esp32-original/stamp-pico-diy-kit--8b0e9330/README.md) | ESP32 original | 1 | 1 |
 | [Stamp-Pico Mate](boards/m5stack/esp32-original/stamp-pico-mate--7ae19829/README.md) | ESP32 original | 1 | 1 |
 | [Stamp-S3](boards/m5stack/esp32-s3/stamp-s3--98d81433/README.md) | ESP32-S3 | 2 | 1 |
-| [Stamp-S3 BreakOut](boards/m5stack/source-collection/stamp-s3-breakout--379e162f/README.md) | Source collection | 2 | 0 |
+| [Stamp-S3 BreakOut](boards/m5stack/source-collection/stamp-s3-breakout--379e162f/README.md) | Source collection | 3 | 1 |
 | [Stamp-S3 GroveBreakOut](boards/m5stack/source-collection/stamp-s3-grovebreakout--9bdd20d5/README.md) | Source collection | 3 | 0 |
 | [Stamp-S3 Mini](boards/m5stack/esp32-s3-pico-1-n8r8/stamp-s3-mini--0c325928/README.md) | ESP32-S3-PICO-1-N8R8 | 0 | 0 |
 | [Stamp-S3 Mini DIP](boards/m5stack/esp32-s3-pico-1-n8r8/stamp-s3-mini-dip--9b1fdc40/README.md) | ESP32-S3-PICO-1-N8R8 | 0 | 0 |
@@ -1372,7 +1372,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Stamp-S3Bat DIP](boards/m5stack/esp32-s3/stamp-s3bat-dip--1b5b7ba1/README.md) | ESP32-S3 | 3 | 1 |
 | [StampFly](boards/m5stack/source-collection/stampfly--3f2649c6/README.md) | Source collection | 1 | 0 |
 | [StampFly v1.1](boards/m5stack/source-collection/stampfly-v1.1--9dfc1cc3/README.md) | Source collection | 5 | 0 |
-| [StamPLC](boards/m5stack/source-collection/stamplc--32fadc5c/README.md) | Source collection | 2 | 1 |
+| [StamPLC](boards/m5stack/source-collection/stamplc--32fadc5c/README.md) | Source collection | 2 | 0 |
 | [StamPLC AC](boards/m5stack/source-collection/stamplc-ac--bff7a789/README.md) | Source collection | 2 | 1 |
 | [StamPLC IO](boards/m5stack/source-collection/stamplc-io--6de1e2d1/README.md) | Source collection | 3 | 1 |
 | [StamPLC PoE](boards/m5stack/source-collection/stamplc-poe--c54ee433/README.md) | Source collection | 4 | 1 |
@@ -1380,155 +1380,155 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Station-Bat](boards/m5stack/esp32-original/station-bat--7aa23e61/README.md) | ESP32 original | 3 | 1 |
 | [Stick Watch Accessory Kit](boards/m5stack/source-collection/stick-watch-accessory-kit--734c1c50/README.md) | Source collection | 4 | 0 |
 | [StickC-Plus](boards/m5stack/esp32-original/stickc-plus--ab7c68a6/README.md) | ESP32 original | 2 | 2 |
-| [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Source collection | 4 | 1 |
+| [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Source collection | 4 | 0 |
 | [StickC-Plus2 Watch Kit](boards/m5stack/source-collection/stickc-plus2-watch-kit--934703df/README.md) | Source collection | 1 | 0 |
-| [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Source collection | 4 | 1 |
-| [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Source collection | 2 | 1 |
-| [StopWatch](boards/m5stack/source-collection/stopwatch--963feef8/README.md) | Source collection | 3 | 1 |
+| [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Source collection | 4 | 0 |
+| [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Source collection | 2 | 0 |
+| [StopWatch](boards/m5stack/source-collection/stopwatch--963feef8/README.md) | Source collection | 3 | 0 |
 | [SwitchC6](boards/m5stack/source-collection/switchc6--d064d41f/README.md) | Source collection | 2 | 0 |
 | [T-Lite](boards/m5stack/source-collection/t-lite--a7008fb9/README.md) | Source collection | 2 | 0 |
-| [Tab5](boards/m5stack/source-collection/tab5--96db330c/README.md) | Source collection | 5 | 1 |
+| [Tab5](boards/m5stack/source-collection/tab5--96db330c/README.md) | Source collection | 5 | 0 |
 | [Tab5 Keyboard](boards/m5stack/source-collection/tab5-keyboard--bd40d6da/README.md) | Source collection | 2 | 0 |
 | [Tail Bat](boards/m5stack/source-collection/tail-bat--ff1c2bfe/README.md) | Source collection | 2 | 0 |
 | [Tail RS485](boards/m5stack/source-collection/tail-rs485--5b2c2e9e/README.md) | Source collection | 1 | 0 |
 | [TimerCamera-F](boards/m5stack/source-collection/timercamera-f--37a4e98a/README.md) | Source collection | 2 | 0 |
-| [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Source collection | 3 | 1 |
+| [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Source collection | 4 | 1 |
 | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 7 | 1 |
-| [Unit 2Relay](boards/m5stack/source-collection/unit-2relay--4837c730/README.md) | Source collection | 3 | 1 |
+| [Unit 2Relay](boards/m5stack/source-collection/unit-2relay--4837c730/README.md) | Source collection | 3 | 0 |
 | [Unit 3.96](boards/m5stack/source-collection/unit-3.96--97462562/README.md) | Source collection | 2 | 0 |
-| [Unit 4Relay](boards/m5stack/source-collection/unit-4relay--d4fee14f/README.md) | Source collection | 3 | 1 |
-| [Unit 8Angle](boards/m5stack/source-collection/unit-8angle--21752937/README.md) | Source collection | 4 | 1 |
-| [Unit 8Encoder](boards/m5stack/source-collection/unit-8encoder--02a62c2e/README.md) | Source collection | 4 | 1 |
-| [Unit 8Servos](boards/m5stack/source-collection/unit-8servos--be2fa9fe/README.md) | Source collection | 4 | 1 |
+| [Unit 4Relay](boards/m5stack/source-collection/unit-4relay--d4fee14f/README.md) | Source collection | 3 | 0 |
+| [Unit 8Angle](boards/m5stack/source-collection/unit-8angle--21752937/README.md) | Source collection | 4 | 0 |
+| [Unit 8Encoder](boards/m5stack/source-collection/unit-8encoder--02a62c2e/README.md) | Source collection | 4 | 0 |
+| [Unit 8Servos](boards/m5stack/source-collection/unit-8servos--be2fa9fe/README.md) | Source collection | 4 | 0 |
 | [Unit 8Servos2-Chain](boards/m5stack/source-collection/unit-8servos2-chain--66163395/README.md) | Source collection | 2 | 0 |
 | [Unit 8Servos2-I2C](boards/m5stack/expansion/unit-8servos2-i2c--194af06b/README.md) | Expansion | 4 | 1 |
-| [Unit AC Measure](boards/m5stack/expansion/unit-ac-measure--f8659975/README.md) | Expansion | 4 | 1 |
-| [Unit Accel](boards/m5stack/source-collection/unit-accel--9f090672/README.md) | Source collection | 3 | 1 |
-| [Unit ACSSR](boards/m5stack/source-collection/unit-acssr--a0b523a7/README.md) | Source collection | 2 | 1 |
-| [Unit ADC](boards/m5stack/source-collection/unit-adc--5c52ad60/README.md) | Source collection | 3 | 1 |
-| [Unit AIN4-20mA](boards/m5stack/source-collection/unit-ain4-20ma--a69cd351/README.md) | Source collection | 4 | 1 |
-| [Unit AMeter](boards/m5stack/source-collection/unit-ameter--55cc721a/README.md) | Source collection | 3 | 1 |
-| [Unit Angle](boards/m5stack/source-collection/unit-angle--f882d3ad/README.md) | Source collection | 3 | 1 |
-| [Unit ASR](boards/m5stack/source-collection/unit-asr--20e6e1b6/README.md) | Source collection | 3 | 1 |
-| [Unit AudioPlayer](boards/m5stack/source-collection/unit-audioplayer--a0e5eb4e/README.md) | Source collection | 4 | 1 |
-| [Unit BLDC Driver](boards/m5stack/source-collection/unit-bldc-driver--020b8f5a/README.md) | Source collection | 4 | 1 |
-| [Unit Button](boards/m5stack/source-collection/unit-button--0267d8f9/README.md) | Source collection | 4 | 1 |
-| [Unit Buzzer](boards/m5stack/source-collection/unit-buzzer--5b74714b/README.md) | Source collection | 2 | 1 |
-| [Unit ByteButton](boards/m5stack/source-collection/unit-bytebutton--db1296ff/README.md) | Source collection | 4 | 1 |
-| [Unit ByteSwitch](boards/m5stack/source-collection/unit-byteswitch--a1d516fd/README.md) | Source collection | 4 | 1 |
-| [Unit C6L](boards/m5stack/source-collection/unit-c6l--e1b63892/README.md) | Source collection | 4 | 1 |
+| [Unit AC Measure](boards/m5stack/expansion/unit-ac-measure--f8659975/README.md) | Expansion | 4 | 0 |
+| [Unit Accel](boards/m5stack/source-collection/unit-accel--9f090672/README.md) | Source collection | 3 | 0 |
+| [Unit ACSSR](boards/m5stack/source-collection/unit-acssr--a0b523a7/README.md) | Source collection | 2 | 0 |
+| [Unit ADC](boards/m5stack/source-collection/unit-adc--5c52ad60/README.md) | Source collection | 3 | 0 |
+| [Unit AIN4-20mA](boards/m5stack/source-collection/unit-ain4-20ma--a69cd351/README.md) | Source collection | 4 | 0 |
+| [Unit AMeter](boards/m5stack/source-collection/unit-ameter--55cc721a/README.md) | Source collection | 3 | 0 |
+| [Unit Angle](boards/m5stack/source-collection/unit-angle--f882d3ad/README.md) | Source collection | 3 | 0 |
+| [Unit ASR](boards/m5stack/source-collection/unit-asr--20e6e1b6/README.md) | Source collection | 3 | 0 |
+| [Unit AudioPlayer](boards/m5stack/source-collection/unit-audioplayer--a0e5eb4e/README.md) | Source collection | 4 | 0 |
+| [Unit BLDC Driver](boards/m5stack/source-collection/unit-bldc-driver--020b8f5a/README.md) | Source collection | 4 | 0 |
+| [Unit Button](boards/m5stack/source-collection/unit-button--0267d8f9/README.md) | Source collection | 4 | 0 |
+| [Unit Buzzer](boards/m5stack/source-collection/unit-buzzer--5b74714b/README.md) | Source collection | 2 | 0 |
+| [Unit ByteButton](boards/m5stack/source-collection/unit-bytebutton--db1296ff/README.md) | Source collection | 4 | 0 |
+| [Unit ByteSwitch](boards/m5stack/source-collection/unit-byteswitch--a1d516fd/README.md) | Source collection | 4 | 0 |
+| [Unit C6L](boards/m5stack/source-collection/unit-c6l--e1b63892/README.md) | Source collection | 4 | 0 |
 | [Unit Camera](boards/m5stack/source-collection/unit-camera--cc271499/README.md) | Source collection | 1 | 0 |
 | [Unit CamS3](boards/m5stack/source-collection/unit-cams3--1043def3/README.md) | Source collection | 2 | 0 |
-| [Unit CardKB](boards/m5stack/expansion/unit-cardkb--60f45e76/README.md) | Expansion | 2 | 1 |
-| [Unit CardKB v1.1](boards/m5stack/expansion/unit-cardkb-v1.1--81b2fff0/README.md) | Expansion | 4 | 1 |
-| [Unit CardKB2](boards/m5stack/source-collection/unit-cardkb2--b953d2dc/README.md) | Source collection | 4 | 1 |
-| [Unit Cat1-CN](boards/m5stack/source-collection/unit-cat1-cn--7da2f2de/README.md) | Source collection | 4 | 1 |
-| [Unit Catch](boards/m5stack/source-collection/unit-catch--dcb7e64d/README.md) | Source collection | 3 | 1 |
-| [Unit CatM GNSS](boards/m5stack/source-collection/unit-catm-gnss--578e1b73/README.md) | Source collection | 3 | 1 |
-| [Unit ChainBus](boards/m5stack/source-collection/unit-chainbus--784fef24/README.md) | Source collection | 3 | 1 |
-| [Unit CO2](boards/m5stack/source-collection/unit-co2--78e61bd8/README.md) | Source collection | 4 | 1 |
-| [Unit CO2L](boards/m5stack/source-collection/unit-co2l--bad3bd36/README.md) | Source collection | 3 | 1 |
-| [Unit Color](boards/m5stack/source-collection/unit-color--90341249/README.md) | Source collection | 2 | 1 |
-| [Unit DAC](boards/m5stack/source-collection/unit-dac--da2c93de/README.md) | Source collection | 2 | 1 |
-| [Unit DAC2](boards/m5stack/source-collection/unit-dac2--540442bb/README.md) | Source collection | 3 | 1 |
-| [Unit DDS](boards/m5stack/source-collection/unit-dds--48e138f7/README.md) | Source collection | 3 | 1 |
-| [Unit DLight](boards/m5stack/source-collection/unit-dlight--1cc28fca/README.md) | Source collection | 2 | 1 |
-| [Unit DMX](boards/m5stack/source-collection/unit-dmx--130a85df/README.md) | Source collection | 3 | 1 |
-| [Unit Dual Button](boards/m5stack/source-collection/unit-dual-button--076280f2/README.md) | Source collection | 4 | 1 |
-| [Unit Earth](boards/m5stack/source-collection/unit-earth--966cc766/README.md) | Source collection | 2 | 1 |
-| [Unit Encoder](boards/m5stack/source-collection/unit-encoder--c6abd83e/README.md) | Source collection | 3 | 1 |
-| [Unit ENV-III](boards/m5stack/source-collection/unit-env-iii--01ebbc4d/README.md) | Source collection | 3 | 1 |
-| [Unit EXT.IO](boards/m5stack/source-collection/unit-ext.io--1013a544/README.md) | Source collection | 2 | 1 |
-| [Unit ExtEncoder](boards/m5stack/source-collection/unit-extencoder--d57ac1b6/README.md) | Source collection | 5 | 1 |
-| [Unit Fader](boards/m5stack/source-collection/unit-fader--2b0a81ac/README.md) | Source collection | 3 | 1 |
-| [Unit Fan](boards/m5stack/source-collection/unit-fan--22233b57/README.md) | Source collection | 3 | 1 |
-| [Unit Finger](boards/m5stack/source-collection/unit-finger--8b53e7c4/README.md) | Source collection | 4 | 1 |
-| [Unit Fingerprint2](boards/m5stack/source-collection/unit-fingerprint2--8d236501/README.md) | Source collection | 4 | 1 |
-| [Unit FlashLight](boards/m5stack/source-collection/unit-flashlight--158893b8/README.md) | Source collection | 4 | 1 |
-| [Unit Gateway H2](boards/m5stack/source-collection/unit-gateway-h2--470cf578/README.md) | Source collection | 4 | 1 |
-| [Unit Gesture](boards/m5stack/source-collection/unit-gesture--d547dda7/README.md) | Source collection | 3 | 1 |
-| [Unit Glass](boards/m5stack/source-collection/unit-glass--2a15b32b/README.md) | Source collection | 4 | 1 |
-| [Unit Glass2](boards/m5stack/source-collection/unit-glass2--fae43a4d/README.md) | Source collection | 3 | 1 |
-| [Unit GPS](boards/m5stack/source-collection/unit-gps--7e74a3c1/README.md) | Source collection | 2 | 1 |
-| [Unit Grove to Grove](boards/m5stack/source-collection/unit-grove-to-grove--cd2b325a/README.md) | Source collection | 4 | 1 |
-| [Unit Heart](boards/m5stack/source-collection/unit-heart--a94b799a/README.md) | Source collection | 3 | 1 |
-| [Unit HEX](boards/m5stack/source-collection/unit-hex--7ab8bbdd/README.md) | Source collection | 3 | 1 |
+| [Unit CardKB](boards/m5stack/expansion/unit-cardkb--60f45e76/README.md) | Expansion | 2 | 0 |
+| [Unit CardKB v1.1](boards/m5stack/expansion/unit-cardkb-v1.1--81b2fff0/README.md) | Expansion | 4 | 0 |
+| [Unit CardKB2](boards/m5stack/source-collection/unit-cardkb2--b953d2dc/README.md) | Source collection | 4 | 0 |
+| [Unit Cat1-CN](boards/m5stack/source-collection/unit-cat1-cn--7da2f2de/README.md) | Source collection | 4 | 0 |
+| [Unit Catch](boards/m5stack/source-collection/unit-catch--dcb7e64d/README.md) | Source collection | 3 | 0 |
+| [Unit CatM GNSS](boards/m5stack/source-collection/unit-catm-gnss--578e1b73/README.md) | Source collection | 3 | 0 |
+| [Unit ChainBus](boards/m5stack/source-collection/unit-chainbus--784fef24/README.md) | Source collection | 3 | 0 |
+| [Unit CO2](boards/m5stack/source-collection/unit-co2--78e61bd8/README.md) | Source collection | 4 | 0 |
+| [Unit CO2L](boards/m5stack/source-collection/unit-co2l--bad3bd36/README.md) | Source collection | 3 | 0 |
+| [Unit Color](boards/m5stack/source-collection/unit-color--90341249/README.md) | Source collection | 2 | 0 |
+| [Unit DAC](boards/m5stack/source-collection/unit-dac--da2c93de/README.md) | Source collection | 2 | 0 |
+| [Unit DAC2](boards/m5stack/source-collection/unit-dac2--540442bb/README.md) | Source collection | 3 | 0 |
+| [Unit DDS](boards/m5stack/source-collection/unit-dds--48e138f7/README.md) | Source collection | 3 | 0 |
+| [Unit DLight](boards/m5stack/source-collection/unit-dlight--1cc28fca/README.md) | Source collection | 2 | 0 |
+| [Unit DMX](boards/m5stack/source-collection/unit-dmx--130a85df/README.md) | Source collection | 3 | 0 |
+| [Unit Dual Button](boards/m5stack/source-collection/unit-dual-button--076280f2/README.md) | Source collection | 4 | 0 |
+| [Unit Earth](boards/m5stack/source-collection/unit-earth--966cc766/README.md) | Source collection | 2 | 0 |
+| [Unit Encoder](boards/m5stack/source-collection/unit-encoder--c6abd83e/README.md) | Source collection | 3 | 0 |
+| [Unit ENV-III](boards/m5stack/source-collection/unit-env-iii--01ebbc4d/README.md) | Source collection | 3 | 0 |
+| [Unit EXT.IO](boards/m5stack/source-collection/unit-ext.io--1013a544/README.md) | Source collection | 2 | 0 |
+| [Unit ExtEncoder](boards/m5stack/source-collection/unit-extencoder--d57ac1b6/README.md) | Source collection | 5 | 0 |
+| [Unit Fader](boards/m5stack/source-collection/unit-fader--2b0a81ac/README.md) | Source collection | 3 | 0 |
+| [Unit Fan](boards/m5stack/source-collection/unit-fan--22233b57/README.md) | Source collection | 3 | 0 |
+| [Unit Finger](boards/m5stack/source-collection/unit-finger--8b53e7c4/README.md) | Source collection | 4 | 0 |
+| [Unit Fingerprint2](boards/m5stack/source-collection/unit-fingerprint2--8d236501/README.md) | Source collection | 4 | 0 |
+| [Unit FlashLight](boards/m5stack/source-collection/unit-flashlight--158893b8/README.md) | Source collection | 4 | 0 |
+| [Unit Gateway H2](boards/m5stack/source-collection/unit-gateway-h2--470cf578/README.md) | Source collection | 4 | 0 |
+| [Unit Gesture](boards/m5stack/source-collection/unit-gesture--d547dda7/README.md) | Source collection | 3 | 0 |
+| [Unit Glass](boards/m5stack/source-collection/unit-glass--2a15b32b/README.md) | Source collection | 4 | 0 |
+| [Unit Glass2](boards/m5stack/source-collection/unit-glass2--fae43a4d/README.md) | Source collection | 3 | 0 |
+| [Unit GPS](boards/m5stack/source-collection/unit-gps--7e74a3c1/README.md) | Source collection | 2 | 0 |
+| [Unit Grove to Grove](boards/m5stack/source-collection/unit-grove-to-grove--cd2b325a/README.md) | Source collection | 4 | 0 |
+| [Unit Heart](boards/m5stack/source-collection/unit-heart--a94b799a/README.md) | Source collection | 3 | 0 |
+| [Unit HEX](boards/m5stack/source-collection/unit-hex--7ab8bbdd/README.md) | Source collection | 3 | 0 |
 | [Unit Hub](boards/m5stack/source-collection/unit-hub--11b9bed2/README.md) | Source collection | 1 | 0 |
-| [Unit ID](boards/m5stack/source-collection/unit-id--8ac3dff8/README.md) | Source collection | 3 | 1 |
-| [Unit IR](boards/m5stack/source-collection/unit-ir--3de8e630/README.md) | Source collection | 2 | 1 |
-| [Unit Joystick v1.1](boards/m5stack/source-collection/unit-joystick-v1.1--efce755c/README.md) | Source collection | 3 | 1 |
-| [Unit Joystick2](boards/m5stack/source-collection/unit-joystick2--390dccae/README.md) | Source collection | 3 | 1 |
-| [Unit Key](boards/m5stack/source-collection/unit-key--3dc45a2a/README.md) | Source collection | 4 | 1 |
-| [Unit KMeter-ISO](boards/m5stack/source-collection/unit-kmeter-iso--e3d906fb/README.md) | Source collection | 4 | 1 |
-| [Unit Laser RX](boards/m5stack/source-collection/unit-laser-rx--e70ec477/README.md) | Source collection | 3 | 1 |
-| [Unit LCD](boards/m5stack/source-collection/unit-lcd--eccc2abd/README.md) | Source collection | 3 | 1 |
-| [Unit Light](boards/m5stack/source-collection/unit-light--cdd86664/README.md) | Source collection | 3 | 1 |
-| [Unit Limit](boards/m5stack/source-collection/unit-limit--3d16fab4/README.md) | Source collection | 4 | 1 |
-| [Unit LoRaE220-433](boards/m5stack/source-collection/unit-lorae220-433--d5e47257/README.md) | Source collection | 3 | 1 |
-| [Unit MIDI](boards/m5stack/source-collection/unit-midi--d242e814/README.md) | Source collection | 4 | 1 |
-| [Unit Mini BPS v1.1](boards/m5stack/source-collection/unit-mini-bps-v1.1--f0f2b520/README.md) | Source collection | 3 | 1 |
-| [Unit Mini CAN](boards/m5stack/source-collection/unit-mini-can--09af24d4/README.md) | Source collection | 4 | 1 |
-| [Unit Mini IMU-Pro](boards/m5stack/source-collection/unit-mini-imu-pro--b7f2a60e/README.md) | Source collection | 3 | 1 |
-| [Unit Mini OLED](boards/m5stack/source-collection/unit-mini-oled--b9cf1510/README.md) | Source collection | 4 | 1 |
-| [Unit Mini PDM](boards/m5stack/source-collection/unit-mini-pdm--23eef7c7/README.md) | Source collection | 3 | 1 |
+| [Unit ID](boards/m5stack/source-collection/unit-id--8ac3dff8/README.md) | Source collection | 3 | 0 |
+| [Unit IR](boards/m5stack/source-collection/unit-ir--3de8e630/README.md) | Source collection | 2 | 0 |
+| [Unit Joystick v1.1](boards/m5stack/source-collection/unit-joystick-v1.1--efce755c/README.md) | Source collection | 3 | 0 |
+| [Unit Joystick2](boards/m5stack/source-collection/unit-joystick2--390dccae/README.md) | Source collection | 3 | 0 |
+| [Unit Key](boards/m5stack/source-collection/unit-key--3dc45a2a/README.md) | Source collection | 4 | 0 |
+| [Unit KMeter-ISO](boards/m5stack/source-collection/unit-kmeter-iso--e3d906fb/README.md) | Source collection | 4 | 0 |
+| [Unit Laser RX](boards/m5stack/source-collection/unit-laser-rx--e70ec477/README.md) | Source collection | 3 | 0 |
+| [Unit LCD](boards/m5stack/source-collection/unit-lcd--eccc2abd/README.md) | Source collection | 3 | 0 |
+| [Unit Light](boards/m5stack/source-collection/unit-light--cdd86664/README.md) | Source collection | 3 | 0 |
+| [Unit Limit](boards/m5stack/source-collection/unit-limit--3d16fab4/README.md) | Source collection | 4 | 0 |
+| [Unit LoRaE220-433](boards/m5stack/source-collection/unit-lorae220-433--d5e47257/README.md) | Source collection | 3 | 0 |
+| [Unit MIDI](boards/m5stack/source-collection/unit-midi--d242e814/README.md) | Source collection | 4 | 0 |
+| [Unit Mini BPS v1.1](boards/m5stack/source-collection/unit-mini-bps-v1.1--f0f2b520/README.md) | Source collection | 3 | 0 |
+| [Unit Mini CAN](boards/m5stack/source-collection/unit-mini-can--09af24d4/README.md) | Source collection | 4 | 0 |
+| [Unit Mini IMU-Pro](boards/m5stack/source-collection/unit-mini-imu-pro--b7f2a60e/README.md) | Source collection | 3 | 0 |
+| [Unit Mini OLED](boards/m5stack/source-collection/unit-mini-oled--b9cf1510/README.md) | Source collection | 4 | 0 |
+| [Unit Mini PDM](boards/m5stack/source-collection/unit-mini-pdm--23eef7c7/README.md) | Source collection | 3 | 0 |
 | [Unit Mini Proto](boards/m5stack/source-collection/unit-mini-proto--35b9f495/README.md) | Source collection | 3 | 0 |
-| [Unit Mini Scales](boards/m5stack/source-collection/unit-mini-scales--178977e1/README.md) | Source collection | 3 | 1 |
-| [Unit Mini ToF-90°](boards/m5stack/source-collection/unit-mini-tof-90--85257bf8/README.md) | Source collection | 4 | 1 |
-| [Unit MQ](boards/m5stack/source-collection/unit-mq--abf994ad/README.md) | Source collection | 4 | 1 |
-| [Unit MQTT](boards/m5stack/source-collection/unit-mqtt--9287feb9/README.md) | Source collection | 3 | 1 |
-| [Unit NBIoT2](boards/m5stack/source-collection/unit-nbiot2--5f49c374/README.md) | Source collection | 4 | 1 |
-| [Unit NCIR](boards/m5stack/source-collection/unit-ncir--15b2b495/README.md) | Source collection | 3 | 1 |
-| [Unit NCIR2](boards/m5stack/source-collection/unit-ncir2--47307584/README.md) | Source collection | 4 | 1 |
-| [Unit Neco](boards/m5stack/source-collection/unit-neco--0adc358e/README.md) | Source collection | 4 | 1 |
-| [Unit NeoHEX](boards/m5stack/source-collection/unit-neohex--11267989/README.md) | Source collection | 2 | 1 |
-| [Unit NFC](boards/m5stack/source-collection/unit-nfc--efd937cf/README.md) | Source collection | 4 | 1 |
-| [Unit OLED](boards/m5stack/source-collection/unit-oled--f54bc470/README.md) | Source collection | 3 | 1 |
-| [Unit OP180](boards/m5stack/source-collection/unit-op180--32d28db3/README.md) | Source collection | 3 | 1 |
-| [Unit OP90](boards/m5stack/source-collection/unit-op90--13fdab48/README.md) | Source collection | 3 | 1 |
-| [Unit PaHub](boards/m5stack/source-collection/unit-pahub--3ff6f456/README.md) | Source collection | 3 | 1 |
-| [Unit PaHub v2.1](boards/m5stack/source-collection/unit-pahub-v2.1--880b4b70/README.md) | Source collection | 2 | 1 |
-| [Unit PbHub](boards/m5stack/expansion/unit-pbhub--d45d3738/README.md) | Expansion | 3 | 1 |
-| [Unit PIR](boards/m5stack/source-collection/unit-pir--02dd6cf6/README.md) | Source collection | 3 | 1 |
+| [Unit Mini Scales](boards/m5stack/source-collection/unit-mini-scales--178977e1/README.md) | Source collection | 3 | 0 |
+| [Unit Mini ToF-90°](boards/m5stack/source-collection/unit-mini-tof-90--85257bf8/README.md) | Source collection | 4 | 0 |
+| [Unit MQ](boards/m5stack/source-collection/unit-mq--abf994ad/README.md) | Source collection | 4 | 0 |
+| [Unit MQTT](boards/m5stack/source-collection/unit-mqtt--9287feb9/README.md) | Source collection | 3 | 0 |
+| [Unit NBIoT2](boards/m5stack/source-collection/unit-nbiot2--5f49c374/README.md) | Source collection | 4 | 0 |
+| [Unit NCIR](boards/m5stack/source-collection/unit-ncir--15b2b495/README.md) | Source collection | 3 | 0 |
+| [Unit NCIR2](boards/m5stack/source-collection/unit-ncir2--47307584/README.md) | Source collection | 4 | 0 |
+| [Unit Neco](boards/m5stack/source-collection/unit-neco--0adc358e/README.md) | Source collection | 4 | 0 |
+| [Unit NeoHEX](boards/m5stack/source-collection/unit-neohex--11267989/README.md) | Source collection | 2 | 0 |
+| [Unit NFC](boards/m5stack/source-collection/unit-nfc--efd937cf/README.md) | Source collection | 4 | 0 |
+| [Unit OLED](boards/m5stack/source-collection/unit-oled--f54bc470/README.md) | Source collection | 3 | 0 |
+| [Unit OP180](boards/m5stack/source-collection/unit-op180--32d28db3/README.md) | Source collection | 3 | 0 |
+| [Unit OP90](boards/m5stack/source-collection/unit-op90--13fdab48/README.md) | Source collection | 3 | 0 |
+| [Unit PaHub](boards/m5stack/source-collection/unit-pahub--3ff6f456/README.md) | Source collection | 3 | 0 |
+| [Unit PaHub v2.1](boards/m5stack/source-collection/unit-pahub-v2.1--880b4b70/README.md) | Source collection | 2 | 0 |
+| [Unit PbHub](boards/m5stack/expansion/unit-pbhub--d45d3738/README.md) | Expansion | 3 | 0 |
+| [Unit PIR](boards/m5stack/source-collection/unit-pir--02dd6cf6/README.md) | Source collection | 3 | 0 |
 | [Unit PoE CAM-W](boards/m5stack/source-collection/unit-poe-cam-w--adcbb254/README.md) | Source collection | 2 | 0 |
 | [Unit PoE CAM-W v1.1](boards/m5stack/source-collection/unit-poe-cam-w-v1.1--893bee64/README.md) | Source collection | 3 | 0 |
-| [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 7 | 2 |
+| [Unit PoE-P4](boards/m5stack/esp32-p4/unit-poe-p4--287ba2ba/README.md) | ESP32-P4 | 7 | 1 |
 | [Unit Proto](boards/m5stack/source-collection/unit-proto--90fc806a/README.md) | Source collection | 3 | 0 |
 | [Unit Proto Case](boards/m5stack/source-collection/unit-proto-case--d863e26c/README.md) | Source collection | 2 | 0 |
 | [Unit Puzzle](boards/m5stack/source-collection/unit-puzzle--081ec28d/README.md) | Source collection | 2 | 0 |
-| [Unit QRCode](boards/m5stack/source-collection/unit-qrcode--1f5e81a9/README.md) | Source collection | 4 | 1 |
-| [Unit RCA](boards/m5stack/source-collection/unit-rca--b47e34a9/README.md) | Source collection | 3 | 1 |
-| [Unit Reflective IR](boards/m5stack/source-collection/unit-reflective-ir--d997f5b4/README.md) | Source collection | 4 | 1 |
-| [Unit Relay](boards/m5stack/source-collection/unit-relay--856b9007/README.md) | Source collection | 3 | 1 |
-| [Unit RGB](boards/m5stack/source-collection/unit-rgb--540a2ef9/README.md) | Source collection | 3 | 1 |
-| [Unit Roller485](boards/m5stack/source-collection/unit-roller485--3c14b4c8/README.md) | Source collection | 7 | 1 |
-| [Unit Scales](boards/m5stack/source-collection/unit-scales--2edd65de/README.md) | Source collection | 4 | 1 |
-| [Unit Scroll](boards/m5stack/source-collection/unit-scroll--46de8b9b/README.md) | Source collection | 4 | 1 |
-| [Unit SSR](boards/m5stack/source-collection/unit-ssr--35fd83ce/README.md) | Source collection | 3 | 1 |
-| [Unit Step16](boards/m5stack/source-collection/unit-step16--318ea7f2/README.md) | Source collection | 4 | 1 |
-| [Unit Thermal2](boards/m5stack/source-collection/unit-thermal2--1d6881f8/README.md) | Source collection | 3 | 1 |
-| [Unit TimerPWR](boards/m5stack/source-collection/unit-timerpwr--7b985b45/README.md) | Source collection | 4 | 1 |
-| [Unit TMOS PIR](boards/m5stack/source-collection/unit-tmos-pir--41114b81/README.md) | Source collection | 3 | 1 |
-| [Unit ToF](boards/m5stack/source-collection/unit-tof--4442def7/README.md) | Source collection | 3 | 1 |
-| [Unit ToF4M](boards/m5stack/source-collection/unit-tof4m--d1ba2e12/README.md) | Source collection | 4 | 1 |
-| [Unit Trace](boards/m5stack/expansion/unit-trace--0819830e/README.md) | Expansion | 3 | 1 |
-| [Unit Tube Pressure](boards/m5stack/source-collection/unit-tube-pressure--34c55b95/README.md) | Source collection | 3 | 1 |
+| [Unit QRCode](boards/m5stack/source-collection/unit-qrcode--1f5e81a9/README.md) | Source collection | 4 | 0 |
+| [Unit RCA](boards/m5stack/source-collection/unit-rca--b47e34a9/README.md) | Source collection | 3 | 0 |
+| [Unit Reflective IR](boards/m5stack/source-collection/unit-reflective-ir--d997f5b4/README.md) | Source collection | 4 | 0 |
+| [Unit Relay](boards/m5stack/source-collection/unit-relay--856b9007/README.md) | Source collection | 3 | 0 |
+| [Unit RGB](boards/m5stack/source-collection/unit-rgb--540a2ef9/README.md) | Source collection | 3 | 0 |
+| [Unit Roller485](boards/m5stack/source-collection/unit-roller485--3c14b4c8/README.md) | Source collection | 7 | 0 |
+| [Unit Scales](boards/m5stack/source-collection/unit-scales--2edd65de/README.md) | Source collection | 4 | 0 |
+| [Unit Scroll](boards/m5stack/source-collection/unit-scroll--46de8b9b/README.md) | Source collection | 4 | 0 |
+| [Unit SSR](boards/m5stack/source-collection/unit-ssr--35fd83ce/README.md) | Source collection | 3 | 0 |
+| [Unit Step16](boards/m5stack/source-collection/unit-step16--318ea7f2/README.md) | Source collection | 4 | 0 |
+| [Unit Thermal2](boards/m5stack/source-collection/unit-thermal2--1d6881f8/README.md) | Source collection | 3 | 0 |
+| [Unit TimerPWR](boards/m5stack/source-collection/unit-timerpwr--7b985b45/README.md) | Source collection | 4 | 0 |
+| [Unit TMOS PIR](boards/m5stack/source-collection/unit-tmos-pir--41114b81/README.md) | Source collection | 3 | 0 |
+| [Unit ToF](boards/m5stack/source-collection/unit-tof--4442def7/README.md) | Source collection | 3 | 0 |
+| [Unit ToF4M](boards/m5stack/source-collection/unit-tof4m--d1ba2e12/README.md) | Source collection | 4 | 0 |
+| [Unit Trace](boards/m5stack/expansion/unit-trace--0819830e/README.md) | Expansion | 3 | 0 |
+| [Unit Tube Pressure](boards/m5stack/source-collection/unit-tube-pressure--34c55b95/README.md) | Source collection | 3 | 0 |
 | [Unit TypeC to Grove](boards/m5stack/expansion/unit-typec-to-grove--45c9a829/README.md) | Expansion | 4 | 1 |
-| [Unit UHF-RFID](boards/m5stack/source-collection/unit-uhf-rfid--4c2e3d25/README.md) | Source collection | 2 | 1 |
-| [Unit Ultrasonic](boards/m5stack/source-collection/unit-ultrasonic--84000e44/README.md) | Source collection | 3 | 1 |
-| [Unit Ultrasonic-I2C](boards/m5stack/source-collection/unit-ultrasonic-i2c--e839641c/README.md) | Source collection | 2 | 1 |
-| [Unit UWB](boards/m5stack/source-collection/unit-uwb--8b386d14/README.md) | Source collection | 3 | 1 |
-| [Unit Vibrator](boards/m5stack/source-collection/unit-vibrator--d83f8c56/README.md) | Source collection | 2 | 1 |
-| [Unit Watering](boards/m5stack/source-collection/unit-watering--bbd89bad/README.md) | Source collection | 4 | 1 |
-| [Unit Weight](boards/m5stack/source-collection/unit-weight--1cb0109d/README.md) | Source collection | 4 | 1 |
-| [Unit Weight-I2C](boards/m5stack/source-collection/unit-weight-i2c--62ff1864/README.md) | Source collection | 3 | 1 |
+| [Unit UHF-RFID](boards/m5stack/source-collection/unit-uhf-rfid--4c2e3d25/README.md) | Source collection | 2 | 0 |
+| [Unit Ultrasonic](boards/m5stack/source-collection/unit-ultrasonic--84000e44/README.md) | Source collection | 3 | 0 |
+| [Unit Ultrasonic-I2C](boards/m5stack/source-collection/unit-ultrasonic-i2c--e839641c/README.md) | Source collection | 2 | 0 |
+| [Unit UWB](boards/m5stack/source-collection/unit-uwb--8b386d14/README.md) | Source collection | 3 | 0 |
+| [Unit Vibrator](boards/m5stack/source-collection/unit-vibrator--d83f8c56/README.md) | Source collection | 2 | 0 |
+| [Unit Watering](boards/m5stack/source-collection/unit-watering--bbd89bad/README.md) | Source collection | 4 | 0 |
+| [Unit Weight](boards/m5stack/source-collection/unit-weight--1cb0109d/README.md) | Source collection | 4 | 0 |
+| [Unit Weight-I2C](boards/m5stack/source-collection/unit-weight-i2c--62ff1864/README.md) | Source collection | 3 | 0 |
 | [UnitV-M12](boards/m5stack/source-collection/unitv-m12--64c9f00c/README.md) | Source collection | 2 | 0 |
 | [UnitV-OV2640](boards/m5stack/gpio-device/unitv-ov2640--31f9f70a/README.md) | GPIO device | 3 | 1 |
 | [UnitV-OV7740](boards/m5stack/gpio-device/unitv-ov7740--f72a5472/README.md) | GPIO device | 3 | 1 |
 | [UnitV2](boards/m5stack/source-collection/unitv2--6dd22f8a/README.md) | Source collection | 3 | 0 |
 | [UnitV2-M12](boards/m5stack/source-collection/unitv2-m12--1dcbfca4/README.md) | Source collection | 1 | 0 |
 | [UnitV2-USB](boards/m5stack/source-collection/unitv2-usb--fa9108e3/README.md) | Source collection | 1 | 0 |
-| [VAMeter](boards/m5stack/source-collection/vameter--0ae32103/README.md) | Source collection | 4 | 1 |
-| [Voice Pyramid](boards/m5stack/source-collection/voice-pyramid--3e056348/README.md) | Source collection | 2 | 0 |
+| [VAMeter](boards/m5stack/source-collection/vameter--0ae32103/README.md) | Source collection | 4 | 0 |
+| [Voice Pyramid](boards/m5stack/source-collection/voice-pyramid--3e056348/README.md) | Source collection | 3 | 1 |
 | [Watch Dev Kit v1.1](boards/m5stack/source-collection/watch-dev-kit-v1.1--8165d031/README.md) | Source collection | 1 | 0 |
 | [Xiaozhi Card Kit](boards/m5stack/esp32-s3/xiaozhi-card-kit--da4a6d59/README.md) | ESP32-S3 | 3 | 1 |
 
@@ -2143,7 +2143,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Grove - Protoshield](boards/seeed-studio/source-collection/grove---protoshield--f4b1f38a/README.md) | Source collection | 1 | 0 |
 | [Grove - Wio-E5](boards/seeed-studio/source-collection/grove---wio-e5--291d1a2b/README.md) | Source collection | 1 | 0 |
 | [Grove - XBee Carrier](boards/seeed-studio/source-collection/grove---xbee-carrier--16cb8be1/README.md) | Source collection | 1 | 0 |
-| [Grove AI HAT for Edge Computing](boards/seeed-studio/source-collection/grove-ai-hat-for-edge-computing--9012fc0e/README.md) | Source collection | 1 | 0 |
+| [Grove AI HAT for Edge Computing](boards/seeed-studio/source-collection/grove-ai-hat-for-edge-computing--9012fc0e/README.md) | Source collection | 2 | 1 |
 | [Grove Base BoosterPack](boards/seeed-studio/expansion/grove-base-boosterpack--97a32a9c/README.md) | Expansion | 1 | 1 |
 | [Grove Base Cape for BeagleBone V2](boards/seeed-studio/source-collection/grove-base-cape-for-beaglebone-v2--f486fdf1/README.md) | Source collection | 2 | 1 |
 | [Grove Base HAT](boards/seeed-studio/source-collection/grove-base-hat--7c991e25/README.md) | Source collection | 1 | 0 |
@@ -2169,16 +2169,16 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [IoT Button](boards/seeed-studio/source-collection/iot-button--bf18a3cc/README.md) | Source collection | 1 | 0 |
 | [IoT Button for AWS](boards/seeed-studio/source-collection/iot-button-for-aws--cea9c869/README.md) | Source collection | 1 | 0 |
 | [IoT Fast Prototyping Kit S5D9](boards/seeed-studio/source-collection/iot-fast-prototyping-kit-s5d9--d4ea96a5/README.md) | Source collection | 8 | 0 |
-| [J101 Carrier Board](boards/seeed-studio/source-collection/j101-carrier-board--f3bc5d5c/README.md) | Source collection | 2 | 0 |
-| [J202 Carrier Board](boards/seeed-studio/source-collection/j202-carrier-board--494bf59d/README.md) | Source collection | 2 | 0 |
-| [J401 Carrier Board](boards/seeed-studio/source-collection/j401-carrier-board--bb7566c9/README.md) | Source collection | 2 | 0 |
+| [J101 Carrier Board](boards/seeed-studio/source-collection/j101-carrier-board--f3bc5d5c/README.md) | Source collection | 3 | 1 |
+| [J202 Carrier Board](boards/seeed-studio/source-collection/j202-carrier-board--494bf59d/README.md) | Source collection | 3 | 1 |
+| [J401 Carrier Board](boards/seeed-studio/source-collection/j401-carrier-board--bb7566c9/README.md) | Source collection | 3 | 1 |
 | [J401-Mini Carrier Board](boards/seeed-studio/source-collection/j401-mini-carrier-board--85176f13/README.md) | Source collection | 5 | 0 |
-| [J401B Carrier Board](boards/seeed-studio/source-collection/j401b-carrier-board--7e5f33eb/README.md) | Source collection | 1 | 0 |
+| [J401B Carrier Board](boards/seeed-studio/source-collection/j401b-carrier-board--7e5f33eb/README.md) | Source collection | 2 | 1 |
 | [J501 Carrier Board](boards/seeed-studio/source-collection/j501-carrier-board--a6dc1cc5/README.md) | Source collection | 1 | 0 |
 | [Jetson Mate](boards/seeed-studio/source-collection/jetson-mate--e39d92c5/README.md) | Source collection | 2 | 0 |
 | [L76-L GNSS Module for XIAO](boards/seeed-studio/expansion/l76-l-gnss-module-for-xiao--c030a8d8/README.md) | Expansion | 1 | 1 |
 | [L76K GNSS Module for XIAO](boards/seeed-studio/expansion/l76k-gnss-module-for-xiao--b4cd8672/README.md) | Expansion | 1 | 1 |
-| [LED Driver Board for XIAO](boards/seeed-studio/expansion/led-driver-board-for-xiao--e8ad44f0/README.md) | Expansion | 2 | 0 |
+| [LED Driver Board for XIAO](boards/seeed-studio/expansion/led-driver-board-for-xiao--e8ad44f0/README.md) | Expansion | 3 | 1 |
 | [LinkIt Connect 7681](boards/seeed-studio/source-collection/linkit-connect-7681--7f4557bc/README.md) | Source collection | 1 | 0 |
 | [LinkIt Smart 7688](boards/seeed-studio/source-collection/linkit-smart-7688--584ebe26/README.md) | Source collection | 2 | 0 |
 | [LinkIt Smart 7688 Duo](boards/seeed-studio/source-collection/linkit-smart-7688-duo--4ef81295/README.md) | Source collection | 2 | 0 |
@@ -2192,7 +2192,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [LoNet 808 - Mini GSM-GPRS + GPS Breakout](boards/seeed-studio/source-collection/lonet-808---mini-gsm-gprs-+-gps-breakout--6b99bc49/README.md) | Source collection | 2 | 0 |
 | [LoRa-LoRaWAN Gateway Kit](boards/seeed-studio/source-collection/lora-lorawan-gateway-kit--a06cbb04/README.md) | Source collection | 1 | 0 |
 | [LPWAN Dev Kit for Sidewalk](boards/seeed-studio/source-collection/lpwan-dev-kit-for-sidewalk--b67bac8c/README.md) | Source collection | 1 | 0 |
-| [LTE Cat 1 Pi HAT](boards/seeed-studio/expansion/lte-cat-1-pi-hat--21953f95/README.md) | Expansion | 4 | 0 |
+| [LTE Cat 1 Pi HAT](boards/seeed-studio/expansion/lte-cat-1-pi-hat--21953f95/README.md) | Expansion | 5 | 1 |
 | [Mbed Shield](boards/seeed-studio/source-collection/mbed-shield--5774e7c4/README.md) | Source collection | 2 | 1 |
 | [Mini AI Computer T906](boards/seeed-studio/other-sbc/mini-ai-computer-t906--67b22e5b/README.md) | Other SBC | 9 | 1 |
 | [Mini J501 Carrier Board](boards/seeed-studio/source-collection/mini-j501-carrier-board--2e2fad09/README.md) | NVIDIA Jetson AGX Orin (carrier) | 4 | 0 |
@@ -2201,7 +2201,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Motor Shield](boards/seeed-studio/source-collection/motor-shield--8b7dee92/README.md) | Source collection | 1 | 0 |
 | [Motor Shield V1.0](boards/seeed-studio/source-collection/motor-shield-v1.0--5c374e8b/README.md) | Source collection | 1 | 0 |
 | [Motor Shield V2.0](boards/seeed-studio/source-collection/motor-shield-v2.0--10c2c33d/README.md) | Source collection | 2 | 1 |
-| [MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6](boards/seeed-studio/esp32/mr60bha2-60ghz-mmwave-breathing-and-heartbeat-detection-sensor-kit-with-xiao-esp32c6--22be5db7/README.md) | ESP32 | 1 | 0 |
+| [MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6](boards/seeed-studio/esp32/mr60bha2-60ghz-mmwave-breathing-and-heartbeat-detection-sensor-kit-with-xiao-esp32c6--22be5db7/README.md) | ESP32 | 2 | 1 |
 | [MT3620 Ethernet Shield V1.0](boards/seeed-studio/source-collection/mt3620-ethernet-shield-v1.0--bdc79c89/README.md) | Source collection | 6 | 0 |
 | [MT3620 Grove Breakout](boards/seeed-studio/expansion/mt3620-grove-breakout--b27d20a7/README.md) | Expansion | 4 | 1 |
 | [MT3620 Grove Shield](boards/seeed-studio/source-collection/mt3620-grove-shield--f50c5e8b/README.md) | Source collection | 2 | 1 |
@@ -2238,12 +2238,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [reComputer Industrial R20xx](boards/seeed-studio/source-collection/recomputer-industrial-r20xx--4e3b1ea5/README.md) | Source collection | 10 | 0 |
 | [reComputer Industrial R21xx](boards/seeed-studio/source-collection/recomputer-industrial-r21xx--5585e472/README.md) | Source collection | 3 | 0 |
 | [reComputer Industrial R22xx](boards/seeed-studio/source-collection/recomputer-industrial-r22xx--7bf79860/README.md) | Source collection | 13 | 0 |
-| [reComputer J1010](boards/seeed-studio/source-collection/recomputer-j1010--09d0226e/README.md) | Source collection | 4 | 0 |
+| [reComputer J1010](boards/seeed-studio/source-collection/recomputer-j1010--09d0226e/README.md) | Source collection | 5 | 1 |
 | [reComputer J1020 V1](boards/seeed-studio/source-collection/recomputer-j1020-v1--7bb048eb/README.md) | Source collection | 1 | 0 |
 | [reComputer J1020 V2](boards/seeed-studio/source-collection/recomputer-j1020-v2--a11cd5e0/README.md) | Source collection | 3 | 0 |
 | [reComputer J2011](boards/seeed-studio/source-collection/recomputer-j2011--6a4b7433/README.md) | Source collection | 3 | 0 |
-| [reComputer J3010](boards/seeed-studio/source-collection/recomputer-j3010--97843970/README.md) | Source collection | 3 | 0 |
-| [reComputer J4012](boards/seeed-studio/source-collection/recomputer-j4012--7a5e3636/README.md) | NVIDIA Jetson Orin NX | 1 | 0 |
+| [reComputer J3010](boards/seeed-studio/source-collection/recomputer-j3010--97843970/README.md) | Source collection | 4 | 1 |
+| [reComputer J4012](boards/seeed-studio/source-collection/recomputer-j4012--7a5e3636/README.md) | NVIDIA Jetson Orin NX | 2 | 1 |
 | [reComputer Jetson Series](boards/seeed-studio/source-collection/recomputer-jetson-series--64dbc160/README.md) | Source collection | 3 | 0 |
 | [reComputer Mini J3010](boards/seeed-studio/source-collection/recomputer-mini-j3010--d90fead8/README.md) | Source collection | 9 | 0 |
 | [reComputer Mini J3011](boards/seeed-studio/source-collection/recomputer-mini-j3011--cf5ac28c/README.md) | Source collection | 2 | 0 |
@@ -2261,7 +2261,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [reComputer Rugged J401](boards/seeed-studio/source-collection/recomputer-rugged-j401--a6df2f3b/README.md) | Source collection | 4 | 0 |
 | [reComputer Super J3010](boards/seeed-studio/other-sbc/recomputer-super-j3010--b820db9b/README.md) | Other SBC | 3 | 1 |
 | [reComputer Super J3011](boards/seeed-studio/source-collection/recomputer-super-j3011--4129b091/README.md) | Source collection | 1 | 0 |
-| [Relay Add On Module for XIAO](boards/seeed-studio/source-collection/relay-add-on-module-for-xiao--f32c598e/README.md) | Source collection | 1 | 0 |
+| [Relay Add On Module for XIAO](boards/seeed-studio/source-collection/relay-add-on-module-for-xiao--f32c598e/README.md) | Source collection | 2 | 1 |
 | [Relay Shield](boards/seeed-studio/source-collection/relay-shield--f2506e6a/README.md) | Source collection | 2 | 0 |
 | [Relay Shield V1.0](boards/seeed-studio/source-collection/relay-shield-v1.0--b3784c9b/README.md) | Source collection | 1 | 0 |
 | [Relay Shield V2.0](boards/seeed-studio/source-collection/relay-shield-v2.0--57c7bbb2/README.md) | Source collection | 2 | 1 |
@@ -2277,8 +2277,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [reServer J2032](boards/seeed-studio/other-sbc/reserver-j2032--6252b9f6/README.md) | Other SBC | 6 | 1 |
 | [reServer J501](boards/seeed-studio/source-collection/reserver-j501--2ddbb472/README.md) | Source collection | 1 | 0 |
 | [reServer X86](boards/seeed-studio/other-sbc/reserver-x86--c3ecd102/README.md) | Other SBC | 9 | 3 |
-| [reSpeaker 2-Mics Pi HAT](boards/seeed-studio/source-collection/respeaker-2-mics-pi-hat--58241581/README.md) | Source collection | 2 | 0 |
-| [reSpeaker 4-Mic Array for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-array-for-raspberry-pi--ff508824/README.md) | Source collection | 1 | 0 |
+| [reSpeaker 2-Mics Pi HAT](boards/seeed-studio/source-collection/respeaker-2-mics-pi-hat--58241581/README.md) | Source collection | 3 | 1 |
+| [reSpeaker 4-Mic Array for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-array-for-raspberry-pi--ff508824/README.md) | Source collection | 2 | 1 |
 | [reSpeaker 4-Mic Linear Array Kit for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-4-mic-linear-array-kit-for-raspberry-pi--2771b6f1/README.md) | Source collection | 2 | 0 |
 | [reSpeaker 6-Mic Circular Array Kit for Raspberry Pi](boards/seeed-studio/source-collection/respeaker-6-mic-circular-array-kit-for-raspberry-pi--0eaf7427/README.md) | Source collection | 1 | 0 |
 | [reSpeaker Clip](boards/seeed-studio/source-collection/respeaker-clip--9ccbdfda/README.md) | Source collection | 1 | 0 |
@@ -2298,9 +2298,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [reTerminal D1001](boards/seeed-studio/source-collection/reterminal-d1001--d717b253/README.md) | Source collection | 3 | 0 |
 | [reTerminal DM](boards/seeed-studio/source-collection/reterminal-dm--7c0536a3/README.md) | Source collection | 6 | 0 |
 | [reTerminal E10-1](boards/seeed-studio/source-collection/reterminal-e10-1--2932b108/README.md) | Source collection | 3 | 0 |
-| [reTerminal E1001](boards/seeed-studio/source-collection/reterminal-e1001--95067bdc/README.md) | Source collection | 1 | 0 |
-| [reTerminal E1002](boards/seeed-studio/source-collection/reterminal-e1002--7e6d3497/README.md) | Source collection | 1 | 0 |
-| [reTerminal E1003](boards/seeed-studio/source-collection/reterminal-e1003--5699652c/README.md) | Source collection | 1 | 0 |
+| [reTerminal E1001](boards/seeed-studio/source-collection/reterminal-e1001--95067bdc/README.md) | Source collection | 2 | 1 |
+| [reTerminal E1002](boards/seeed-studio/source-collection/reterminal-e1002--7e6d3497/README.md) | Source collection | 2 | 1 |
+| [reTerminal E1003](boards/seeed-studio/source-collection/reterminal-e1003--5699652c/README.md) | Source collection | 2 | 1 |
 | [reTerminal E1004](boards/seeed-studio/gpio-device/reterminal-e1004--0a305321/README.md) | GPIO device | 2 | 1 |
 | [reTerminal Sticky](boards/seeed-studio/source-collection/reterminal-sticky--a32161e6/README.md) | Source collection | 1 | 0 |
 | [RFbee V1.1](boards/seeed-studio/other/rfbee-v1.1--a251d932/README.md) | Other | 1 | 1 |
@@ -2316,7 +2316,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [SD Card Shield](boards/seeed-studio/expansion/sd-card-shield--24e6f4f8/README.md) | Expansion | 1 | 0 |
 | [SD Card Shield V3.0](boards/seeed-studio/source-collection/sd-card-shield-v3.0--f061095e/README.md) | Source collection | 1 | 0 |
 | [SD Card Shield V4.0](boards/seeed-studio/source-collection/sd-card-shield-v4.0--21ab71cc/README.md) | Source collection | 2 | 1 |
-| [Seeed Studio XIAO ESP32-S3 TRMNL DIY Kit](boards/seeed-studio/esp32-s3/seeed-studio-xiao-esp32-s3-trmnl-diy-kit--0f20e143/README.md) | ESP32-S3 | 0 | 0 |
+| [Seeed Studio XIAO ESP32-S3 TRMNL DIY Kit](boards/seeed-studio/esp32-s3/seeed-studio-xiao-esp32-s3-trmnl-diy-kit--0f20e143/README.md) | ESP32-S3 | 1 | 1 |
 | [Seeeduino ADK Main Board](boards/seeed-studio/source-collection/seeeduino-adk-main-board--26a6adf2/README.md) | Source collection | 1 | 0 |
 | [Seeeduino Arch](boards/seeed-studio/other/seeeduino-arch--6f26a85f/README.md) | Other | 1 | 1 |
 | [Seeeduino Cloud](boards/seeed-studio/source-collection/seeeduino-cloud--18b33ecd/README.md) | Source collection | 2 | 1 |
@@ -2372,7 +2372,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Spartan Edge Accelerator Board](boards/seeed-studio/source-collection/spartan-edge-accelerator-board--e4c07f9f/README.md) | Source collection | 1 | 0 |
 | [Starter Shield EN](boards/seeed-studio/source-collection/starter-shield-en--9f658f2c/README.md) | Source collection | 1 | 0 |
 | [Tiny BLE](boards/seeed-studio/other/tiny-ble--becfcb92/README.md) | Other | 2 | 2 |
-| [TRMNL 7.5inch (OG) DIY Kit](boards/seeed-studio/source-collection/trmnl-7.5inch-og-diy-kit--54db4f54/README.md) | Source collection | 1 | 0 |
+| [TRMNL 7.5inch (OG) DIY Kit](boards/seeed-studio/source-collection/trmnl-7.5inch-og-diy-kit--54db4f54/README.md) | Source collection | 2 | 1 |
 | [UartSB Frame](boards/seeed-studio/expansion/uartsb-frame--2cb2e772/README.md) | Expansion | 3 | 1 |
 | [UartSBee V3.1](boards/seeed-studio/expansion/uartsbee-v3.1--a1a32714/README.md) | Expansion | 2 | 1 |
 | [UartSBee V4](boards/seeed-studio/expansion/uartsbee-v4--ff14cedb/README.md) | Expansion | 1 | 1 |
@@ -2383,7 +2383,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [W5500 Ethernet Shield V1.0](boards/seeed-studio/source-collection/w5500-ethernet-shield-v1.0--ba95fb3a/README.md) | Source collection | 2 | 1 |
 | [W600 Module](boards/seeed-studio/other/w600-module--09f67166/README.md) | Other | 2 | 1 |
 | [Wi-Fi HaLow Module for reCamera](boards/seeed-studio/source-collection/wi-fi-halow-module-for-recamera--47363c16/README.md) | Source collection | 3 | 0 |
-| [Wi-Fi HaLow Module for XIAO](boards/seeed-studio/expansion/wi-fi-halow-module-for-xiao--63e9b5fe/README.md) | Expansion | 1 | 0 |
+| [Wi-Fi HaLow Module for XIAO](boards/seeed-studio/expansion/wi-fi-halow-module-for-xiao--63e9b5fe/README.md) | Expansion | 2 | 1 |
 | [Wifi Bee](boards/seeed-studio/source-collection/wifi-bee--442f43cf/README.md) | Source collection | 2 | 0 |
 | [Wifi Shield](boards/seeed-studio/source-collection/wifi-shield--87619363/README.md) | Source collection | 1 | 0 |
 | [Wifi Shield (Fi250) V1.1](boards/seeed-studio/source-collection/wifi-shield-fi250-v1.1--4f8d72b5/README.md) | Source collection | 2 | 1 |
@@ -2418,7 +2418,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Wio-LR2021](boards/seeed-studio/expansion/wio-lr2021--d3ec5d5b/README.md) | Expansion | 2 | 2 |
 | [Wio-S3 Wireless Module](boards/seeed-studio/esp32-s3/wio-s3-wireless-module--68bbed34/README.md) | ESP32-S3 | 5 | 1 |
 | [Wio-SX1262](boards/seeed-studio/expansion/wio-sx1262--255d5042/README.md) | Expansion | 3 | 1 |
-| [Wio-SX1262-LF LoRaWAN module](boards/seeed-studio/stm32wle5jc/wio-sx1262-lf-lorawan-module--5c65a21d/README.md) | STM32WLE5JC | 3 | 0 |
+| [Wio-SX1262-LF LoRaWAN module](boards/seeed-studio/stm32wle5jc/wio-sx1262-lf-lorawan-module--5c65a21d/README.md) | STM32WLE5JC | 4 | 1 |
 | [Wio-WM1110 Dev Kit](boards/seeed-studio/other/wio-wm1110-dev-kit--8ab43e0a/README.md) | Other | 5 | 3 |
 | [Wio-WM1110 Module](boards/seeed-studio/source-collection/wio-wm1110-module--084ff04f/README.md) | nRF52840 / LR1110 | 2 | 1 |
 | [Wireless Gate Shield V1.0](boards/seeed-studio/source-collection/wireless-gate-shield-v1.0--6a61a00e/README.md) | Source collection | 1 | 0 |
@@ -2466,10 +2466,10 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [XIAO Bus Servo Adapter](boards/seeed-studio/source-collection/xiao-bus-servo-adapter--e8e3cdb1/README.md) | Source collection | 1 | 0 |
 | [XIAO CAN Bus Expansion Board](boards/seeed-studio/source-collection/xiao-can-bus-expansion-board--4108001f/README.md) | Source collection | 2 | 0 |
 | [XIAO Debug Mate](boards/seeed-studio/expansion/xiao-debug-mate--edaabafd/README.md) | Expansion | 3 | 2 |
-| [XIAO ePaper Display Board EE02](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee02--86260109/README.md) | Source collection | 1 | 0 |
-| [XIAO ePaper Display Board EE03](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee03--bca94545/README.md) | Source collection | 1 | 0 |
-| [XIAO ePaper Display Board EE04](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee04--fef76e3e/README.md) | Source collection | 2 | 0 |
-| [XIAO ePaper Display Board EE05](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee05--cf9a68b8/README.md) | Source collection | 2 | 0 |
+| [XIAO ePaper Display Board EE02](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee02--86260109/README.md) | Source collection | 2 | 1 |
+| [XIAO ePaper Display Board EE03](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee03--bca94545/README.md) | Source collection | 2 | 1 |
+| [XIAO ePaper Display Board EE04](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee04--fef76e3e/README.md) | Source collection | 3 | 1 |
+| [XIAO ePaper Display Board EE05](boards/seeed-studio/source-collection/xiao-epaper-display-board-ee05--cf9a68b8/README.md) | Source collection | 3 | 1 |
 | [XIAO ePaper Display Board EN04](boards/seeed-studio/source-collection/xiao-epaper-display-board-en04--24c32852/README.md) | Source collection | 2 | 0 |
 | [XIAO ePaper Display Board EN05](boards/seeed-studio/source-collection/xiao-epaper-display-board-en05--1257301e/README.md) | Source collection | 1 | 0 |
 | [XIAO ESP32C3](boards/seeed-studio/esp32-c3/xiao-esp32c3--e5bf2c21/README.md) | ESP32-C3 | 7 | 3 |
@@ -2484,7 +2484,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [XIAO Logger HAT](boards/seeed-studio/expansion/xiao-logger-hat--4110ec1a/README.md) | Expansion | 2 | 0 |
 | [XIAO MG24](boards/seeed-studio/other/xiao-mg24--2442f7e3/README.md) | Other | 2 | 2 |
 | [XIAO MG24 Sense](boards/seeed-studio/other/xiao-mg24-sense--02c53336/README.md) | Other | 3 | 2 |
-| [XIAO MIDI Synthesizer](boards/seeed-studio/source-collection/xiao-midi-synthesizer--52da6384/README.md) | Source collection | 2 | 0 |
+| [XIAO MIDI Synthesizer](boards/seeed-studio/source-collection/xiao-midi-synthesizer--52da6384/README.md) | Source collection | 3 | 1 |
 | [XIAO nRF52840](boards/seeed-studio/other/xiao-nrf52840--ce908910/README.md) | Other | 5 | 2 |
 | [XIAO nRF52840 & Wio-SX1262 Kit](boards/seeed-studio/nrf52840/xiao-nrf52840-wio-sx1262-kit--adead0cc/README.md) | nRF52840 | 2 | 2 |
 | [XIAO nRF52840 Plus](boards/seeed-studio/other/xiao-nrf52840-plus--5fbe55b3/README.md) | Other | 2 | 2 |
@@ -2498,16 +2498,16 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [XIAO nRF54LM20A Sense](boards/seeed-studio/other/xiao-nrf54lm20a-sense--8aac37fc/README.md) | Other | 4 | 2 |
 | [XIAO PowerBread](boards/seeed-studio/expansion/xiao-powerbread--b0b00876/README.md) | Expansion | 3 | 0 |
 | [XIAO RA4M1](boards/seeed-studio/other/xiao-ra4m1--ad6cf22e/README.md) | Other | 3 | 2 |
-| [XIAO Robot Board V1.0](boards/seeed-studio/esp32-s3/xiao-robot-board-v1-0--38d52fa0/README.md) | ESP32-S3 | 1 | 0 |
+| [XIAO Robot Board V1.0](boards/seeed-studio/esp32-s3/xiao-robot-board-v1-0--38d52fa0/README.md) | ESP32-S3 | 2 | 1 |
 | [XIAO RP2040](boards/seeed-studio/rp2040/xiao-rp2040--66dfff81/README.md) | RP2040 | 5 | 3 |
 | [XIAO RP2040 Plus](boards/seeed-studio/rp2040/xiao-rp2040-plus--5fea6e23/README.md) | RP2040 | 3 | 2 |
 | [XIAO RP2350](boards/seeed-studio/rp2350/xiao-rp2350--7e9b2aee/README.md) | RP2350 | 5 | 3 |
 | [XIAO SAMD21](boards/seeed-studio/other/xiao-samd21--9f0f112b/README.md) | Other | 5 | 4 |
 | [XIAO SAMD21 Plus](boards/seeed-studio/other/xiao-samd21-plus--5a2281df/README.md) | Other | 3 | 2 |
-| [XIAO Soil Moisture Sensor](boards/seeed-studio/source-collection/xiao-soil-moisture-sensor--55527a6b/README.md) | Source collection | 1 | 0 |
+| [XIAO Soil Moisture Sensor](boards/seeed-studio/source-collection/xiao-soil-moisture-sensor--55527a6b/README.md) | Source collection | 2 | 1 |
 | [XIAO STM32C5](boards/seeed-studio/stm32c5a3cg/xiao-stm32c5--269cfb88/README.md) | STM32C5A3CG | 3 | 2 |
 | [XIAO Vision AI Camera](boards/seeed-studio/source-collection/xiao-vision-ai-camera--062a7346/README.md) | Source collection | 1 | 0 |
-| [XIAO W5500 Ethernet Adapter](boards/seeed-studio/source-collection/xiao-w5500-ethernet-adapter--195dff1d/README.md) | Source collection | 3 | 0 |
+| [XIAO W5500 Ethernet Adapter](boards/seeed-studio/source-collection/xiao-w5500-ethernet-adapter--195dff1d/README.md) | Source collection | 4 | 1 |
 
 ## Silicognition LLC
 
@@ -2812,28 +2812,28 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [8.8-DSI-TOUCH-A](boards/waveshare/expansion/8.8-dsi-touch-a--3c22dfa7/README.md) | Expansion | 1 | 1 |
-| [Core103R](boards/waveshare/other/core103r--26e11b1b/README.md) | Other | 1 | 0 |
-| [Core103V](boards/waveshare/other/core103v--bdd681c3/README.md) | Other | 0 | 0 |
-| [Core103Z](boards/waveshare/other/core103z--d34891a8/README.md) | Other | 0 | 0 |
-| [Core107V](boards/waveshare/other/core107v--418d8966/README.md) | Other | 0 | 0 |
-| [Core205R](boards/waveshare/other/core205r--f1ee2a54/README.md) | Other | 0 | 0 |
+| [Core103R](boards/waveshare/other/core103r--26e11b1b/README.md) | Other | 3 | 2 |
+| [Core103V](boards/waveshare/other/core103v--bdd681c3/README.md) | Other | 2 | 2 |
+| [Core103Z](boards/waveshare/other/core103z--d34891a8/README.md) | Other | 1 | 1 |
+| [Core107V](boards/waveshare/other/core107v--418d8966/README.md) | Other | 2 | 2 |
+| [Core205R](boards/waveshare/other/core205r--f1ee2a54/README.md) | Other | 2 | 2 |
 | [Core2350B](boards/waveshare/rp2350/core2350b--738486fd/README.md) | RP2350 | 3 | 1 |
 | [Core2530 (B)](boards/waveshare/other/core2530-b--e2687e57/README.md) | Other | 0 | 0 |
-| [Core3S250E](boards/waveshare/other/core3s250e--416458b3/README.md) | Other | 0 | 0 |
-| [Core3S500E](boards/waveshare/other/core3s500e--32714391/README.md) | Other | 0 | 0 |
-| [Core405R](boards/waveshare/other/core405r--fac869ea/README.md) | Other | 0 | 0 |
-| [Core407I](boards/waveshare/other/core407i--5e75f068/README.md) | Other | 0 | 0 |
-| [Core407V](boards/waveshare/other/core407v--4dd46d20/README.md) | Other | 0 | 0 |
-| [Core407Z](boards/waveshare/other/core407z--d0845d88/README.md) | Other | 0 | 0 |
-| [Core429I](boards/waveshare/other/core429i--a79ec5b8/README.md) | Other | 0 | 0 |
+| [Core3S250E](boards/waveshare/other/core3s250e--416458b3/README.md) | Other | 2 | 2 |
+| [Core3S500E](boards/waveshare/other/core3s500e--32714391/README.md) | Other | 2 | 2 |
+| [Core405R](boards/waveshare/other/core405r--fac869ea/README.md) | Other | 2 | 2 |
+| [Core407I](boards/waveshare/other/core407i--5e75f068/README.md) | Other | 1 | 1 |
+| [Core407V](boards/waveshare/other/core407v--4dd46d20/README.md) | Other | 2 | 2 |
+| [Core407Z](boards/waveshare/other/core407z--d0845d88/README.md) | Other | 1 | 1 |
+| [Core429I](boards/waveshare/other/core429i--a79ec5b8/README.md) | Other | 1 | 1 |
 | [Core4337](boards/waveshare/other/core4337--0cc3d0e7/README.md) | Other | 0 | 0 |
-| [Core4357](boards/waveshare/other/core4357--70b8f5ac/README.md) | Other | 0 | 0 |
+| [Core4357](boards/waveshare/other/core4357--70b8f5ac/README.md) | Other | 4 | 4 |
 | [Core51822](boards/waveshare/other/core51822--303c319c/README.md) | Other | 1 | 1 |
 | [Core51822 (B)](boards/waveshare/other/core51822-b--2335a30d/README.md) | Other | 2 | 1 |
 | [Core52840](boards/waveshare/other/core52840--abd842d7/README.md) | Other | 1 | 1 |
-| [Core746I](boards/waveshare/other/core746i--bb304dfa/README.md) | Other | 0 | 0 |
-| [CoreEP4CE10](boards/waveshare/other/coreep4ce10--af0ad35b/README.md) | Other | 0 | 0 |
-| [CoreEP4CE6](boards/waveshare/other/coreep4ce6--682de9e2/README.md) | Other | 0 | 0 |
+| [Core746I](boards/waveshare/other/core746i--bb304dfa/README.md) | Other | 1 | 1 |
+| [CoreEP4CE10](boards/waveshare/other/coreep4ce10--af0ad35b/README.md) | Other | 2 | 2 |
+| [CoreEP4CE6](boards/waveshare/other/coreep4ce6--682de9e2/README.md) | Other | 2 | 2 |
 | [DDSM210](boards/waveshare/expansion/ddsm210--01d12b68/README.md) | Expansion | 1 | 1 |
 | [DDSM315](boards/waveshare/expansion/ddsm315--ba5bdc14/README.md) | Expansion | 1 | 1 |
 | [E-Paper ESP32 Driver Board](boards/waveshare/esp32/e-paper-esp32-driver-board--ddf7d4be/README.md) | ESP32 | 3 | 1 |
@@ -3001,42 +3001,43 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [ESP32-S31-Touch-LCD-4.3C](boards/waveshare/esp32-s31/esp32-s31-touch-lcd-4-3c--679d14fe/README.md) | ESP32-S31 | 0 | 0 |
 | [ESP32-S31-Zero](boards/waveshare/esp32-s31/esp32-s31-zero--a993ebd6/README.md) | ESP32-S31 | 2 | 1 |
 | [ESP32-Touch-LCD-3.5](boards/waveshare/esp32-original/esp32-touch-lcd-3.5--22979f6b/README.md) | ESP32 original | 3 | 3 |
+| [ESP32S3-LCD-1.28](boards/waveshare/esp32-s3/esp32s3-lcd-1-28--be43b26b/README.md) | ESP32-S3 | 2 | 2 |
 | [ESP32S3-TOUCH-LCD-2](boards/waveshare/esp32-s3/esp32s3-touch-lcd-2--7e518958/README.md) | ESP32-S3 | 1 | 1 |
 | [EVK407I](boards/waveshare/other/evk407i--f0704728/README.md) | Other | 0 | 0 |
 | [IMX415 8MP USB Camera (B)](boards/waveshare/expansion/imx415-8mp-usb-camera-b--3956aed7/README.md) | Expansion | 1 | 1 |
 | [Micro-bit V2](boards/waveshare/source-collection/micro-bit-v2--9bfe43c1/README.md) | Source collection | 1 | 0 |
 | [NRF52840 Eval Kit](boards/waveshare/other/nrf52840-eval-kit--50fbe575/README.md) | Other | 2 | 1 |
 | [Open051C](boards/waveshare/other/open051c--a9d360a7/README.md) | Other | 1 | 1 |
-| [Open103C](boards/waveshare/other/open103c--95fe5b9f/README.md) | Other | 0 | 0 |
-| [Open103R](boards/waveshare/other/open103r--64fad79e/README.md) | Other | 0 | 0 |
+| [Open103C](boards/waveshare/other/open103c--95fe5b9f/README.md) | Other | 4 | 4 |
+| [Open103R](boards/waveshare/other/open103r--64fad79e/README.md) | Other | 4 | 4 |
 | [Open103V](boards/waveshare/other/open103v--f656c168/README.md) | Other | 1 | 1 |
 | [Open103Z](boards/waveshare/other/open103z--df469905/README.md) | Other | 1 | 1 |
 | [Open107V](boards/waveshare/other/open107v--5bd56d6d/README.md) | Other | 1 | 1 |
 | [Open1114](boards/waveshare/other/open1114--6933d65b/README.md) | Other | 1 | 1 |
-| [Open1343](boards/waveshare/other/open1343--8a46c2c8/README.md) | Other | 0 | 0 |
-| [Open16F877A](boards/waveshare/other/open16f877a--01ac60ca/README.md) | Other | 0 | 0 |
-| [Open1768](boards/waveshare/other/open1768--44b60242/README.md) | Other | 0 | 0 |
-| [Open1788](boards/waveshare/other/open1788--1b68e123/README.md) | Other | 0 | 0 |
-| [Open18F4520](boards/waveshare/other/open18f4520--226564cd/README.md) | Other | 0 | 0 |
+| [Open1343](boards/waveshare/other/open1343--8a46c2c8/README.md) | Other | 2 | 2 |
+| [Open16F877A](boards/waveshare/other/open16f877a--01ac60ca/README.md) | Other | 4 | 4 |
+| [Open1768](boards/waveshare/other/open1768--44b60242/README.md) | Other | 5 | 5 |
+| [Open1788](boards/waveshare/other/open1788--1b68e123/README.md) | Other | 2 | 2 |
+| [Open18F4520](boards/waveshare/other/open18f4520--226564cd/README.md) | Other | 4 | 4 |
 | [Open205R-C](boards/waveshare/other/open205r-c--5657778a/README.md) | Other | 1 | 1 |
-| [Open32F0-D](boards/waveshare/other/open32f0-d--01bfcdd0/README.md) | Other | 0 | 0 |
+| [Open32F0-D](boards/waveshare/other/open32f0-d--01bfcdd0/README.md) | Other | 2 | 2 |
 | [Open32F3-D](boards/waveshare/other/open32f3-d--beacf74f/README.md) | Other | 1 | 1 |
-| [Open32L-D](boards/waveshare/other/open32l-d--9d4b107d/README.md) | Other | 0 | 0 |
+| [Open32L-D](boards/waveshare/other/open32l-d--9d4b107d/README.md) | Other | 2 | 2 |
 | [Open405R-C](boards/waveshare/other/open405r-c--749b185c/README.md) | Other | 1 | 1 |
 | [Open407I-C](boards/waveshare/other/open407i-c--830d5efc/README.md) | Other | 1 | 1 |
-| [Open407V-C](boards/waveshare/other/open407v-c--56d52cee/README.md) | Other | 0 | 0 |
-| [Open407V-D](boards/waveshare/other/open407v-d--8d577bb1/README.md) | Other | 0 | 0 |
+| [Open407V-C](boards/waveshare/other/open407v-c--56d52cee/README.md) | Other | 2 | 2 |
+| [Open407V-D](boards/waveshare/other/open407v-d--8d577bb1/README.md) | Other | 1 | 1 |
 | [Open407Z-C](boards/waveshare/other/open407z-c--40ca3a44/README.md) | Other | 1 | 1 |
 | [Open429I-C](boards/waveshare/other/open429i-c--474ffb63/README.md) | Other | 1 | 1 |
 | [Open429Z-D](boards/waveshare/other/open429z-d--b5c1bd4c/README.md) | Other | 1 | 1 |
-| [Open746I-C](boards/waveshare/other/open746i-c--840bdfec/README.md) | Other | 0 | 0 |
-| [OpenEPM1270](boards/waveshare/other/openepm1270--92d27d10/README.md) | Other | 0 | 0 |
-| [OpenM128](boards/waveshare/other/openm128--c8ed7e0b/README.md) | Other | 0 | 0 |
+| [Open746I-C](boards/waveshare/other/open746i-c--840bdfec/README.md) | Other | 6 | 6 |
+| [OpenEPM1270](boards/waveshare/other/openepm1270--92d27d10/README.md) | Other | 7 | 7 |
+| [OpenM128](boards/waveshare/other/openm128--c8ed7e0b/README.md) | Other | 4 | 4 |
 | [OS05A20 5MP USB Camera (B)](boards/waveshare/expansion/os05a20-5mp-usb-camera-b--39f305e5/README.md) | Expansion | 1 | 1 |
 | [OS05A20 5MP USB Camera (C)](boards/waveshare/expansion/os05a20-5mp-usb-camera-c--8391470a/README.md) | Expansion | 1 | 1 |
 | [PCIe TO MiniPCIe GbE USB3.2 HAT Plus](boards/waveshare/expansion/pcie-to-minipcie-gbe-usb3.2-hat-plus--07829872/README.md) | Expansion | 1 | 1 |
 | [PICO-Cam-A](boards/waveshare/rp2040/pico-cam-a--9928bab2/README.md) | RP2040 | 0 | 0 |
-| [Port103Z](boards/waveshare/other/port103z--dcbe7524/README.md) | Other | 0 | 0 |
+| [Port103Z](boards/waveshare/other/port103z--dcbe7524/README.md) | Other | 4 | 4 |
 | [R3 PLUS](boards/waveshare/other/r3-plus--a0e00bc9/README.md) | Other | 1 | 1 |
 | [RP2040-BLE](boards/waveshare/rp2040/rp2040-ble--4f94e486/README.md) | RP2040 | 2 | 2 |
 | [RP2040-ETH](boards/waveshare/rp2040/rp2040-eth--9c3a21e0/README.md) | RP2040 | 3 | 1 |
@@ -3050,6 +3051,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [RP2040-One](boards/waveshare/rp2040/rp2040-one--9b71d803/README.md) | RP2040 | 1 | 1 |
 | [RP2040-PiZero](boards/waveshare/rp2040/rp2040-pizero--537c1d29/README.md) | RP2040 | 2 | 1 |
 | [RP2040-Plus](boards/waveshare/rp2040/rp2040-plus--d7fcd44f/README.md) | RP2040 | 3 | 3 |
+| [RP2040-Plus with 16MB Flash](boards/waveshare/rp2040/rp2040-plus-with-16mb-flash--06b581cd/README.md) | RP2040 | 1 | 1 |
+| [RP2040-Plus with 4MB Flash](boards/waveshare/rp2040/rp2040-plus-with-4mb-flash--4e19a2e3/README.md) | RP2040 | 1 | 1 |
 | [RP2040-Tiny](boards/waveshare/rp2040/rp2040-tiny--80499cb6/README.md) | RP2040 | 5 | 2 |
 | [RP2040-Touch-LCD-1.28](boards/waveshare/rp2040/rp2040-touch-lcd-1.28--4e898fd8/README.md) | RP2040 | 1 | 1 |
 | [RP2040-Touch-LCD-1.69](boards/waveshare/rp2040/rp2040-touch-lcd-1.69--8c02eb6b/README.md) | RP2040 | 2 | 2 |

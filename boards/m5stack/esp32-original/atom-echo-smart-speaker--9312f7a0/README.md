@@ -4,7 +4,7 @@
 
 Revision: Atom Voice · C008-C · M5Stack manual 2026-12-04 · match your PCB revision
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. C008-C Atom Voice, also sold as ATOM Echo. The VoiceS3R model uses a different controller. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Rear label facing you, USB-C down. Read each socket top to bottom. Numbers indicate reading order. The left socket carries onboard audio signals. Do not drive these lines externally. The right socket is the expansion side.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=m5stack-esp32-atom-echo-smart-speaker)
 
@@ -19,13 +19,44 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 - **hardware-guide / board**: [M5Stack C008-C · manual p. 6 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Voice.pdf) · online
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. C008-C Atom Voice, also sold as ATOM Echo. The VoiceS3R model uses a different controller. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Rear label facing you, USB-C down. Read each socket top to bottom. Numbers indicate reading order. The left socket carries onboard audio signals. Do not drive these lines externally. The right socket is the expansion side.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Voice.pdf)
+
+## Left · onboard audio
+
+The left socket carries onboard audio signals. Do not drive these lines externally. The right socket is the expansion side.
+
+Rear label facing you, USB-C down. Read each socket top to bottom. Numbers indicate reading order.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | 3.3 V rail |  |
+| G22 / 2 | Speaker data |  |
+| G19 / 3 | Audio bit clock |  |
+| G23 / 4 | Microphone data |  |
+| G33 / 5 | LRCK / mic clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.svg) · Atom Voice C008-C - rear sockets · Left · onboard audio · Matched to the manufacturer diagram and model. Confirm the viewing side before use.
+
+## Right · expansion
+
+The left socket carries onboard audio signals. Do not drive these lines externally. The right socket is the expansion side.
+
+Rear label facing you, USB-C down. Read each socket top to bottom. Numbers indicate reading order.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| G21 / 1 | GPIO 21 |  |
+| G25 / 2 | GPIO 25 |  |
+| 5V / 3 | 5 V rail |  |
+| GND / 4 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.svg) · Atom Voice C008-C - rear sockets · Right · expansion · Matched to the manufacturer diagram and model. Confirm the viewing side before use.
 
 ## PORT.CUSTOM / HY2.0-4P
 
@@ -42,9 +73,27 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/abbe5198c93b187271c07a0041dd81c3a0c01acf8bb639696799eb85694138d1.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack C008-C manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
+## Atom Voice C008-C - rear sockets
+
+**pinout image** · Checked against M5Stack manual p. 1 rear label and p. 6 audio table. Verify hardware revision before use. No bench testing. · SVG
+
+[![ATOM Echo Smart Speaker reference preview](../../../../library/thumbs/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.webp)](../../../../library/media/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.svg)
+
+[Open original reference](../../../../library/media/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to M5Stack.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Voice.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Rear label facing you, USB-C down. Read each socket top to bottom. Numbers indicate reading order. The left socket carries onboard audio signals. Do not drive these lines externally. The right socket is the expansion side.
+
+Image revision: Atom Voice · C008-C · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `fb0ef54b9749af143ab09c384e330c10097e26e60ac9cb6524f959799596dd89`
+
 ## HY2.0-4P · PORT.CUSTOM · cable view
 
-**pinout image** · M5Stack C008-C manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+**connector reference** · M5Stack C008-C manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
 [![ATOM Echo Smart Speaker reference preview](../../../../library/thumbs/abbe5198c93b187271c07a0041dd81c3a0c01acf8bb639696799eb85694138d1.webp)](../../../../library/media/abbe5198c93b187271c07a0041dd81c3a0c01acf8bb639696799eb85694138d1.svg)
 

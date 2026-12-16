@@ -70,24 +70,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg) · Right · OUT / HY2.0-4P · cable colors · M5Stack U212 manual pp. 4, 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · Top · PORT, Left · IN, Right · OUT · cable view
-
-**pinout image** · M5Stack U212 manual pp. 4, 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit ChainBus reference preview](../../../../library/thumbs/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.webp)](../../../../library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg)
-
-[Open original reference](../../../../library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ChainBus) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The expansion port is on top. IN is on the left and OUT is on the right in the manual.
-
-Image revision: Unit ChainBus · U212 · M5Stack manual 2026-12-11 · match your PCB revision
-
-SHA-256: `992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -123,5 +105,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `497404e926a719613b82a1aef6ed8ffde97b865c291d79af600a6a7da2c8a50e`
+
+## HY2.0-4P · Top · PORT, Left · IN, Right · OUT · cable view
+
+**connector reference** · M5Stack U212 manual pp. 4, 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit ChainBus reference preview](../../../../library/thumbs/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.webp)](../../../../library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg)
+
+[Open original reference](../../../../library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ChainBus) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The expansion port is on top. IN is on the left and OUT is on the right in the manual.
+
+Image revision: Unit ChainBus · U212 · M5Stack manual 2026-12-11 · match your PCB revision
+
+SHA-256: `992425257aceda130649b253fa17e9d4321b0f2077555e6b049824b3c0b9e30b`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

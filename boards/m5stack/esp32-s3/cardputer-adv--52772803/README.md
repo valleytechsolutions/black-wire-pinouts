@@ -65,24 +65,6 @@ Use the manufacturer diagram for orientation. Source labels are preserved; physi
 
 [Source evidence](https://docs.m5stack.com/en/core/Cardputer-Adv) · EXT 2.54-14P · Transcribed from manufacturer table; independent electrical validation pending
 
-## Cardputer-Adv · 14-pin EXT and Grove pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Cardputer-Adv reference preview](../../../../library/thumbs/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.webp)](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
-
-[Open original reference](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg) · [Source 2](https://docs.m5stack.com/en/core/Cardputer-Adv) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
-
-Image revision: K132-Adv · M5Stack PinMap
-
-SHA-256: `fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4`
-
 ## Rear GPIO and peripheral reference label
 
 **pinout image** · Reviewed source · WEBP
@@ -100,6 +82,24 @@ SHA-256: `fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4`
 Image revision: Not identified
 
 SHA-256: `a42e191744a0ef12ed4a8e5b89623b384e1252fd5e6ebbaece763b8f78f96460`
+
+## Cardputer-Adv · 14-pin EXT and Grove pinout
+
+**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Cardputer-Adv reference preview](../../../../library/thumbs/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.webp)](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
+
+[Open original reference](../../../../library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4.svg) · [Source 2](https://docs.m5stack.com/en/core/Cardputer-Adv) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Match the four labeled conductors by color. G2 and G1 are the external GPIO signals. The 5V wire is a power rail. EXT contacts follow the manufacturer connector view, pin 1 at upper left. Align the pin 1 mark before wiring.
+
+Image revision: K132-Adv · M5Stack PinMap
+
+SHA-256: `fdcddc8d4b11757e8a2e4544e5458d9651bd636de1dc51f3af860d6cd39c2cd4`
 
 ## Device component and port locations
 

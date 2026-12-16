@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack U065 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B · cable view
-
-**pinout image** · M5Stack U065 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit Laser RX reference preview](../../../../library/thumbs/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.webp)](../../../../library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg)
-
-[Open original reference](../../../../library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Laser_RX.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit Laser RX · U065 · M5Stack manual 2026-11-12 · match your PCB revision
-
-SHA-256: `f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `a2b89ed6157519d2f872de6c473ed46f876b085aacbd0d3af4c83017a799a070`
+
+## HY2.0-4P · PORT.B · cable view
+
+**connector reference** · M5Stack U065 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit Laser RX reference preview](../../../../library/thumbs/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.webp)](../../../../library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg)
+
+[Open original reference](../../../../library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Laser_RX.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit Laser RX · U065 · M5Stack manual 2026-11-12 · match your PCB revision
+
+SHA-256: `f15a171b549c42911886c3965c8cf3ea34bfdfb51759c3fc9ce6bffd5dc0b060`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

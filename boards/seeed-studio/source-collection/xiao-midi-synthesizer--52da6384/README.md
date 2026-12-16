@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: XIAO MIDI Synthesizer v1.0
 
-Coverage: Source collection; review pending
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-edc5342af766fe6ef7)
 
@@ -16,9 +16,67 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [XIAO MIDI Synthesizer V1.0 schematic](https://files.seeedstudio.com/wiki/xiao_midi_synthesizer/res/202004281_XIAO_MIDI_Synthesizer_v1.0_SCH&PDF_250421.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_midi_synthesizer/)
+
+## J1  /  XIAO signal edge
+
+XIAO MIDI Synthesizer v1.0. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
+
+Read each header separately from its pin 1 mark. In the top view with USB up, D0 and 5V_IN are at the USB end. Confirm the silkscreen.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| D0 / 1 | Button K1 |  |
+| D1 / 2 | Button K2 |  |
+| D2 / 3 | Button K3 |  |
+| D3 / 4 | Button K4 |  |
+| D4 / 5 | D4 line |  |
+| D5 / 6 | D5 line |  |
+| SYS_MIDI / 7 | D6 · MIDI signal |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.svg) · J1  /  XIAO signal edge · connector positions · Seeed Studio · Schematic p. 6 · J1, J3 and switches. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## J3  /  XIAO supply edge
+
+XIAO MIDI Synthesizer v1.0. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
+
+Read each header separately from its pin 1 mark. In the top view with USB up, D0 and 5V_IN are at the USB end. Confirm the silkscreen.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V_IN / 1 | Power rail |  |
+| GND / 2 | Ground |  |
+| DVDD_3V3 / 3 | Digital power rail |  |
+| D10 / 4 | D10 line |  |
+| D9 / 5 | D9 line |  |
+| D8 / 6 | D8 line |  |
+| D7 / 7 | D7 line |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.svg) · J3  /  XIAO supply edge · connector positions · Seeed Studio · Schematic p. 6 · J1, J3 and switches. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · XIAO MIDI Synthesizer v1.0
+
+**pinout image** · Seeed Studio · Schematic p. 6 · J1, J3 and switches. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![XIAO MIDI Synthesizer reference preview](../../../../library/thumbs/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.webp)](../../../../library/media/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.svg)
+
+[Open original reference](../../../../library/media/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8.svg) · [Source 2](https://wiki.seeedstudio.com/xiao_midi_synthesizer/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+XIAO MIDI Synthesizer v1.0. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
+
+Image revision: XIAO MIDI Synthesizer v1.0
+
+SHA-256: `d731b272660f7745136a5741d81f54e575e2264aec6369ff613150250cd437f8`
 
 ## Hardware Overview (Bottom)
 

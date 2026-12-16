@@ -42,24 +42,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack C151 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack C151 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![PaperColor reference preview](../../../../library/thumbs/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.webp)](../../../../library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg)
-
-[Open original reference](../../../../library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg) · [Source 2](https://docs.m5stack.com/en/core/PaperColor) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The PY_GROVE_OUT_EN setting controls the Grove power direction. Check it first.
-
-Image revision: PaperColor · C151 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -95,5 +77,23 @@ Manufacturer source retained unchanged. Source identity and visual scope inspect
 Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `9f274d721209b2336e51407853b90f5423807538a6231d2044a6702234b0dd9e`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack C151 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![PaperColor reference preview](../../../../library/thumbs/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.webp)](../../../../library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg)
+
+[Open original reference](../../../../library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34.svg) · [Source 2](https://docs.m5stack.com/en/core/PaperColor) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The PY_GROVE_OUT_EN setting controls the Grove power direction. Check it first.
+
+Image revision: PaperColor · C151 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `3c004c8fca4bc6edb22c5c1ba1178da4da425b4b40a0f7c99f3da3a898ea7e34`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

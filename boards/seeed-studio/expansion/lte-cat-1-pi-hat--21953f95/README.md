@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Expansion
 
-Revision: Not identified
+Revision: LTE Cat 1 Pi HAT
 
-Coverage: Board labels only; pinout needed
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. HAT signals use Seeed names. GPIO numbers refer to the host. A host pin without a HAT signal is not a guarantee of availability.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=seeed-studio-expansion-lte-cat-1-pi-hat)
 
@@ -16,9 +16,82 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [LTE Cat 1 Pi HAT V1.0 schematic](https://files.seeedstudio.com/wiki/LTE_Cat_1_Pi_HAT/res/LTE%20CAT.1%20Pi%20HAT%20v1.0.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. HAT signals use Seeed names. GPIO numbers refer to the host. A host pin without a HAT signal is not a guarantee of availability.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/)
+
+## P1  /  Raspberry Pi header
+
+LTE Cat 1 Pi HAT. HAT signals use Seeed names. GPIO numbers refer to the host. A host pin without a HAT signal is not a guarantee of availability.
+
+Facing the Raspberry Pi header pins, put pin 1 at upper left and pin 2 at upper right. The socket face on the HAT is mirrored.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3_RPI / 1 | Power rail |  |
+| 5V_RPI / 2 | Power rail |  |
+| SDA_RPI / 3 | GPIO02 |  |
+| 5V_RPI / 4 | Power rail |  |
+| SCL_RPI / 5 | GPIO03 |  |
+| GND / 6 | Ground |  |
+| GPIO04 / 7 | Host GPIO |  |
+| TX_RPI / 8 | GPIO14 |  |
+| GND / 9 | Ground |  |
+| RX_RPI / 10 | GPIO15 |  |
+| RTS_RPI / 11 | GPIO17 |  |
+| GPIO18 / 12 | Host GPIO |  |
+| GPIO27 / 13 | Host GPIO |  |
+| GND / 14 | Ground |  |
+| GPIO22 / 15 | Host GPIO |  |
+| GPIO23 / 16 | Host GPIO |  |
+| 3V3_RPI / 17 | Power rail |  |
+| GPIO24 / 18 | Host GPIO |  |
+| GPIO10 / 19 | Host GPIO |  |
+| GND / 20 | Ground |  |
+| GPIO09 / 21 | Host GPIO |  |
+| GPIO25 / 22 | Host GPIO |  |
+| GPIO11 / 23 | Host GPIO |  |
+| GPIO08 / 24 | Host GPIO |  |
+| GND / 25 | Ground |  |
+| GPIO07 / 26 | Host GPIO |  |
+| Reserved / 27 | Host reserved |  |
+| Reserved / 28 | Host reserved |  |
+| LARA_PWR / 29 | GPIO05 |  |
+| GND / 30 | Ground |  |
+| LARA_RST / 31 | GPIO06 |  |
+| GPIO12 / 32 | Host GPIO |  |
+| GPIO13 / 33 | Host GPIO |  |
+| GND / 34 | Ground |  |
+| GPIO19 / 35 | Host GPIO |  |
+| CTS_RPI / 36 | GPIO16 |  |
+| GPIO26 / 37 | Host GPIO |  |
+| GPIO20 / 38 | Host GPIO |  |
+| GND / 39 | Ground |  |
+| GPIO21 / 40 | Host GPIO |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9.svg) · P1  /  Raspberry Pi header · connector positions · Seeed Studio · LTE Cat 1 Pi HAT · P1 pin table. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · LTE Cat 1 Pi HAT
+
+**pinout image** · Seeed Studio · LTE Cat 1 Pi HAT · P1 pin table. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![LTE Cat 1 Pi HAT reference preview](../../../../library/thumbs/b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9.webp)](../../../../library/media/b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9.svg)
+
+[Open original reference](../../../../library/media/b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9.svg) · [Source 2](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+LTE Cat 1 Pi HAT. HAT signals use Seeed names. GPIO numbers refer to the host. A host pin without a HAT signal is not a guarantee of availability.
+
+Image revision: LTE Cat 1 Pi HAT
+
+SHA-256: `b3ce0c12e3b86c45fee3be1b79a78c128f3b818a27abbe4823e3b49e41c515c9`
 
 ## Pinout
 

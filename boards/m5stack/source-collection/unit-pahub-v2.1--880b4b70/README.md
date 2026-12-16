@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U040-B-V21 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U040-B-V21 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit PaHub v2.1 reference preview](../../../../library/thumbs/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.webp)](../../../../library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg)
-
-[Open original reference](../../../../library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-PaHub%20v2.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The upstream port is shown. Check the selected downstream channel separately.
-
-Image revision: Unit PaHub v2.1 · U040-B-V21 · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -74,5 +56,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `5720fa4591ea8a2acbd2a82beeebe2c04d8b28ebb5419aa20d9f0423a37ea0bd`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U040-B-V21 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit PaHub v2.1 reference preview](../../../../library/thumbs/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.webp)](../../../../library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg)
+
+[Open original reference](../../../../library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-PaHub%20v2.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The upstream port is shown. Check the selected downstream channel separately.
+
+Image revision: Unit PaHub v2.1 · U040-B-V21 · M5Stack manual 2026-12-03 · match your PCB revision
+
+SHA-256: `0a4c6621393806954c2930cdfd8e38a8edb6aa8982f6a0f04364d2273291ba6c`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

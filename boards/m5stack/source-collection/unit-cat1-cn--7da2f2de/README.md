@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack U204 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.C · cable view
-
-**pinout image** · M5Stack U204 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit Cat1-CN reference preview](../../../../library/thumbs/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.webp)](../../../../library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg)
-
-[Open original reference](../../../../library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Cat1-CN) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Use the device-side UART labels. Check the host pin assignments separately.
-
-Image revision: Unit Cat1-CN · U204 · M5Stack manual 2026-11-13 · match your PCB revision
-
-SHA-256: `606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -75,6 +57,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `d2f0189f2fe32c3d4e56ce2637784661887ebc161e7b6d0293c36e39e3caebed`
+
+## Unit Cat1-CN — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit Cat1-CN reference preview](../../../../library/thumbs/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.webp)](../../../../library/media/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.pdf)
+
+[Open original reference](../../../../library/media/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Cat1-CN.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Cat1-CN)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9`
 
 ## Unit Cat1-CN Schematics PDF — schematic
 
@@ -94,22 +94,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `1e4b6b41d22e8a39b4b72302ebe9b84476d22ac1f3fa2067c1d0970b86c91b62`
 
-## Unit Cat1-CN — manufacturer hardware guide
+## HY2.0-4P · PORT.C · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack U204 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Unit Cat1-CN reference preview](../../../../library/thumbs/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.webp)](../../../../library/media/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.pdf)
+[![Unit Cat1-CN reference preview](../../../../library/thumbs/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.webp)](../../../../library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg)
 
-[Open original reference](../../../../library/media/1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9.pdf)
+[Open original reference](../../../../library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_Cat1-CN.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Cat1-CN)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Cat1-CN) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Use the device-side UART labels. Check the host pin assignments separately.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Unit Cat1-CN · U204 · M5Stack manual 2026-11-13 · match your PCB revision
 
-SHA-256: `1b57b428750669748d03a845c8ee61cb80c4ee72a5e3bdd6bd3210dbf34442d9`
+SHA-256: `606b61e9055f50249b20479a1954fb274098fc1d6fb421399ceda03a2230038e`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

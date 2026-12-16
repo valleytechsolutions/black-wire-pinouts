@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack U155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B · cable view
-
-**pinout image** · M5Stack U155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit RCA reference preview](../../../../library/thumbs/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.webp)](../../../../library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg)
-
-[Open original reference](../../../../library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg) · [Source 2](https://docs.m5stack.com/en/unit/RCA) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Match the AIN channel numbers before connecting the analog source.
-
-Image revision: Unit RCA · U155 · M5Stack manual 2026-11-16 · match your PCB revision
-
-SHA-256: `be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `6e134b0a32ea4955f8fd2b46085ec862abbcc07940dd1dd8433b2e91059bce72`
+
+## HY2.0-4P · PORT.B · cable view
+
+**connector reference** · M5Stack U155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit RCA reference preview](../../../../library/thumbs/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.webp)](../../../../library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg)
+
+[Open original reference](../../../../library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6.svg) · [Source 2](https://docs.m5stack.com/en/unit/RCA) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Match the AIN channel numbers before connecting the analog source.
+
+Image revision: Unit RCA · U155 · M5Stack manual 2026-11-16 · match your PCB revision
+
+SHA-256: `be64c24b0b7c3e1d075d2e393ac43fba27268cb28a2e2edde909d17941a9b3b6`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

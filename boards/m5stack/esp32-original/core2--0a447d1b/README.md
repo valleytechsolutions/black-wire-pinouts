@@ -43,24 +43,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K010 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack K010 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Core2 reference preview](../../../../library/thumbs/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.webp)](../../../../library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg)
-
-[Open original reference](../../../../library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg) · [Source 2](https://docs.m5stack.com/en/core/Core2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. K010 main unit only. Check the attached base separately for B and C.
-
-Image revision: Core2 · K010 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b`
-
 ## Pinout
 
 **GPIO reference image** · Reviewed source · PNG
@@ -97,6 +79,24 @@ Image revision: Not identified
 
 SHA-256: `3e20685bc8d203c5380e4ce97c72475059d89a89c6785ebd77af87c1ef546b1b`
 
+## Core2 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Core2 reference preview](../../../../library/thumbs/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.webp)](../../../../library/media/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.pdf)
+
+[Open original reference](../../../../library/media/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Core2.pdf) · [Source 2](https://docs.m5stack.com/en/core/core2)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b`
+
 ## Core2 - Core Section Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
@@ -115,22 +115,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `4a59d16291c7de9d9deda31fe154c8b5ac3c8f92209f6f8206d72f97afeea94f`
 
-## Core2 — manufacturer hardware guide
+## HY2.0-4P · PORT.A · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack K010 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Core2 reference preview](../../../../library/thumbs/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.webp)](../../../../library/media/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.pdf)
+[![Core2 reference preview](../../../../library/thumbs/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.webp)](../../../../library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg)
 
-[Open original reference](../../../../library/media/5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b.pdf)
+[Open original reference](../../../../library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Core2.pdf) · [Source 2](https://docs.m5stack.com/en/core/core2)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b.svg) · [Source 2](https://docs.m5stack.com/en/core/Core2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. K010 main unit only. Check the attached base separately for B and C.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Core2 · K010 · M5Stack manual 2026-12-04 · match your PCB revision
 
-SHA-256: `5954e69fc57581ae0ca0318911ec326d20a4d191df9f45f06b87c3b6952a761b`
+SHA-256: `1b2e42d58a5fed2093abc4748e2f1a5e0c466d07196778f69e5d92966fcb160b`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

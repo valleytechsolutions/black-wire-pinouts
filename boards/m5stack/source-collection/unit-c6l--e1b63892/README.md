@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/Unit_C6L) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit C6L · PORT.A cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit C6L reference preview](../../../../library/thumbs/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.webp)](../../../../library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg)
-
-[Open original reference](../../../../library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_C6L) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U202 · PCB revision unspecified
-
-SHA-256: `8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -71,6 +53,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `ff6c76245b8a6290bf18b5e76b23eae2f9314f1c7865c3067a3b296ee1f1d9ca`
+
+## Unit C6L — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit C6L reference preview](../../../../library/thumbs/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.webp)](../../../../library/media/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.pdf)
+
+[Open original reference](../../../../library/media/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_C6L.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_C6L)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5`
 
 ## Stamp C6LoRa Schematics PDF — schematic
 
@@ -90,22 +90,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `2dafe92c5090a01aa948c1ce88b17d1237421d09701c1e0a15a122bd9d844d35`
 
-## Unit C6L — manufacturer hardware guide
+## Unit C6L · PORT.A cable pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
 
-[![Unit C6L reference preview](../../../../library/thumbs/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.webp)](../../../../library/media/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.pdf)
+[![Unit C6L reference preview](../../../../library/thumbs/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.webp)](../../../../library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg)
 
-[Open original reference](../../../../library/media/70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5.pdf)
+[Open original reference](../../../../library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_C6L.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_C6L)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_C6L) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: U202 · PCB revision unspecified
 
-SHA-256: `70de6112d34a9e1b15d99de528562c07399482315c921a21907a884db62dc9a5`
+SHA-256: `8123943d41c3b21c28de267f6df5a7289ca29fd36c9231951a6b014cc53ee2a9`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

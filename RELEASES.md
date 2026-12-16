@@ -4,6 +4,14 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Pin functions and connector layouts / 2026.12.12
+
+Find the board first. Device pinouts now take priority over cable diagrams. This update adds 138 distinct physical pinout drawings across 97 listings from Seeed Studio, M5Stack and Waveshare. Each Black Wire sheet is available offline.
+
+The new sheets label 4,490 positions in 165 tables, counting shared drawings on each listing. Eight model datasheets cover nine Seeed Studio and Guition listings. The guide now keeps 223 cable and four-pin drawings as supporting references. That change puts 284 board and linked module listings back in the research queue. Across 4,093 listings, 1,352 still need a physical map and 3,585 need a board or module datasheet.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.12.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## Board layouts and pin labels / 2026.12.11
 
 This update gives 287 existing listings their first physical connector map in the guide. The 267 distinct physical pinout drawings are original Black Wire vector sheets, available offline. Some listings share a drawing and some boards have several connectors. [Browse diagrams and revisions](docs/EXPANSION-2026.12.11.md) · [Read board pin sheets](docs/PIN-SHEETS.md)

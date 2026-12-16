@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack C152 manual p. 12. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack C152 manual p. 12. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![StopWatch reference preview](../../../../library/thumbs/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.webp)](../../../../library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg)
-
-[Open original reference](../../../../library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StopWatch.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: StopWatch · C152 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -94,5 +76,23 @@ Manufacturer source retained unchanged. Manufacturer source and first-page previ
 Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `8d4755c341f966a6191f9f16a7a45c558a99749a5e39a30d0513f86a5e10ef80`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack C152 manual p. 12. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![StopWatch reference preview](../../../../library/thumbs/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.webp)](../../../../library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg)
+
+[Open original reference](../../../../library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StopWatch.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: StopWatch · C152 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `100fed16ac0c23fe56f4ed5563319909fa63337c4f1795cb7d38c4fa6a6e8278`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

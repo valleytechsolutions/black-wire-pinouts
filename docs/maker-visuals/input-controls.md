@@ -364,11 +364,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-834f40b2126ac18fbc)
 
-[![Unit 8Encoder / pinout image](../../library/thumbs/3bc9c0d15d7e61b4b3fd80069fb6474007d29f1e21386cf1b005c65f4fe1ef24.webp)](../../library/media/3bc9c0d15d7e61b4b3fd80069fb6474007d29f1e21386cf1b005c65f4fe1ef24.svg)
+[![Unit 8Encoder / source reference](../../library/thumbs/8f63277c68e8ff2d519ebe9f18c706ac5916f9a90e49c640b0b0dda91d5b61b3.webp)](../../library/media/8f63277c68e8ff2d519ebe9f18c706ac5916f9a90e49c640b0b0dda91d5b61b3.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Button
 
@@ -376,11 +376,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-93f8f5b86b82e353c4)
 
-[![Unit Button / pinout image](../../library/thumbs/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.webp)](../../library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg)
+[![Unit Button / source reference](../../library/thumbs/b88d91527a3aba43016d3cf21ee1e37485cce260fbfc5bd67376519530f4a3ad.webp)](../../library/media/b88d91527a3aba43016d3cf21ee1e37485cce260fbfc5bd67376519530f4a3ad.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit ByteButton
 
@@ -388,11 +388,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a5c1c864be6e705563)
 
-[![Unit ByteButton / pinout image](../../library/thumbs/825a281f1ffdb0523a1edd0cc304d6eee16603bbb33d50a97cd515902b9c8ced.webp)](../../library/media/825a281f1ffdb0523a1edd0cc304d6eee16603bbb33d50a97cd515902b9c8ced.svg)
+[![Unit ByteButton / source reference](../../library/thumbs/726d4c1e93a92d1ab904163f6af147a486be628adaf0c992e5160e1febb1d3e8.webp)](../../library/media/726d4c1e93a92d1ab904163f6af147a486be628adaf0c992e5160e1febb1d3e8.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit ByteSwitch
 
@@ -400,11 +400,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-49a7e629a0418a8886)
 
-[![Unit ByteSwitch / pinout image](../../library/maker-thumbs/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.webp)](../../library/maker-media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
+[![Unit ByteSwitch / source reference](../../library/thumbs/ee3e2cc03f7a9dd7c0600f4725e5214f14897f266e8f892b8bd42ee765e7c07d.webp)](../../library/media/ee3e2cc03f7a9dd7c0600f4725e5214f14897f266e8f892b8bd42ee765e7c07d.png)
 
-**pinout image** · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit CardKB
 
@@ -412,11 +412,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-unit-cardkb)
 
-[![Unit CardKB / pinout image](../../library/thumbs/d0f4d899ab41cb6df928eb04e4e9e96dcd93f9b90668522614b2c833808eb94d.webp)](../../library/media/d0f4d899ab41cb6df928eb04e4e9e96dcd93f9b90668522614b2c833808eb94d.svg)
+[![Unit CardKB / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**GPIO reference image** · Reviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Not established; source attribution retained
 
 ## Unit CardKB v1.1
 
@@ -424,11 +424,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-unit-cardkb-v1-1)
 
-[![Unit CardKB v1.1 / pinout image](../../library/thumbs/cdc4a0a14a3d993da3efb3e5eed113dd315ec93e8b479a3a2a2fd0848cf72e2a.webp)](../../library/media/cdc4a0a14a3d993da3efb3e5eed113dd315ec93e8b479a3a2a2fd0848cf72e2a.svg)
+[![Unit CardKB v1.1 / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**GPIO reference image** · Reviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Not established; source attribution retained
 
 ## Unit CardKB2
 
@@ -436,11 +436,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-399179cf665cf2d916)
 
-[![Unit CardKB2 / pinout image](../../library/maker-thumbs/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.webp)](../../library/maker-media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
+[![Unit CardKB2 / source reference](../../library/thumbs/13739352e9fdb47e194847cec8767d9236fb57b5c02fd4df1d9f5c23ad805f62.webp)](../../library/media/13739352e9fdb47e194847cec8767d9236fb57b5c02fd4df1d9f5c23ad805f62.png)
 
-**pinout image** · M5Stack U215 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit Dual Button
 
@@ -448,11 +448,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-943d0b181f92dbfc8e)
 
-[![Unit Dual Button / pinout image](../../library/thumbs/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.webp)](../../library/media/3b26a8633411acd6e5bc0dbac8e721ef6724382b422d0e49a388d11833c15d49.svg)
+[![Unit Dual Button / source reference](../../library/thumbs/a295a259de010b359cd24d93f27f3997a417ae331165a7a3435260daae86f494.webp)](../../library/media/a295a259de010b359cd24d93f27f3997a417ae331165a7a3435260daae86f494.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Encoder
 
@@ -460,11 +460,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a70dad63858e101475)
 
-[![Unit Encoder / pinout image](../../library/thumbs/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.webp)](../../library/media/03adf0521cb06c50f1f1dd4a91746fa6f0cbd3887d30d0e960a88688080be841.svg)
+[![Unit Encoder / source reference](../../library/thumbs/49e0f3c8a04b8765b9d745b405d81581b42afa11a9207aa8ba723f8a78b168d2.webp)](../../library/media/49e0f3c8a04b8765b9d745b405d81581b42afa11a9207aa8ba723f8a78b168d2.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit ExtEncoder
 
@@ -472,11 +472,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-57db784a8a3386d537)
 
-[![Unit ExtEncoder / pinout image](../../library/thumbs/20cc23f5f5e4ef6e7aef55eee12adf64857fafac2130fba58caae69beb860a63.webp)](../../library/media/20cc23f5f5e4ef6e7aef55eee12adf64857fafac2130fba58caae69beb860a63.svg)
+[![Unit ExtEncoder / source reference](../../library/thumbs/2ade64d0bda52f52453522b34884a9405b2db1f73e8057f381d7f1d1c37ffef4.webp)](../../library/media/2ade64d0bda52f52453522b34884a9405b2db1f73e8057f381d7f1d1c37ffef4.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Joystick v1.1
 
@@ -484,11 +484,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-8b464318f392fbaf9c)
 
-[![Unit Joystick v1.1 / pinout image](../../library/thumbs/92d4e577a084db67a181916321996bc655750b6f0b8fe03c6cc657b0d7eb7f3a.webp)](../../library/media/92d4e577a084db67a181916321996bc655750b6f0b8fe03c6cc657b0d7eb7f3a.svg)
+[![Unit Joystick v1.1 / source reference](../../library/thumbs/d49382277f3d0a02c9389752879fb8f1a9d03a8e63355782ce9a934ef95eff02.webp)](../../library/media/d49382277f3d0a02c9389752879fb8f1a9d03a8e63355782ce9a934ef95eff02.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Joystick2
 
@@ -496,11 +496,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-637ca1de735dc5e859)
 
-[![Unit Joystick2 / pinout image](../../library/thumbs/135f466d7a40cfc5ddc3f7cacb24acd98386db2a0e0799d375a6ac3ff8c4977d.webp)](../../library/media/135f466d7a40cfc5ddc3f7cacb24acd98386db2a0e0799d375a6ac3ff8c4977d.svg)
+[![Unit Joystick2 / source reference](../../library/thumbs/2acf99dafc31548996cd62313aa34252a006be1559ef7209b4be5af29997ce2b.webp)](../../library/media/2acf99dafc31548996cd62313aa34252a006be1559ef7209b4be5af29997ce2b.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Xadow - Q Touch Sensor
 

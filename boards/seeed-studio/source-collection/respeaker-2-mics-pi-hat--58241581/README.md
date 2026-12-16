@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reSpeaker 2-Mics Pi HAT v2.0
 
-Coverage: Source collection; review pending
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Revision 2.0 only. The earlier Pi HAT uses different nets. No connection means the HAT marks this host pin unused.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b2d3dd8ee676eeb89f)
 
@@ -20,9 +20,82 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [reSpeaker 2-Mics Pi HAT original schematic](https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf) · online
 - **schematic / board**: [reSpeaker 2-Mics Pi HAT V2.0 schematic](https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Revision 2.0 only. The earlier Pi HAT uses different nets. No connection means the HAT marks this host pin unused.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/)
+
+## J6  /  Raspberry Pi interface
+
+reSpeaker 2-Mics Pi HAT v2.0. Revision 2.0 only. The earlier Pi HAT uses different nets. No connection means the HAT marks this host pin unused.
+
+Face the Pi host pins with pin 1 at upper left and pin 2 at upper right. The HAT mating face is mirrored. Outer labels show HAT nets.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Power rail |  |
+| 5V / 2 | Power rail |  |
+| GPIO2 / 3 | I2C SDA |  |
+| 5V / 4 | Power rail |  |
+| GPIO3 / 5 | I2C SCL |  |
+| GND / 6 | Ground |  |
+| GPIO4 / 7 | RPI GPCLK |  |
+| GPIO14 / 8 | No connection |  |
+| GND / 9 | Ground |  |
+| GPIO15 / 10 | No connection |  |
+| GPIO17 / 11 | GPIO17 |  |
+| GPIO18 / 12 | I2S CLK |  |
+| GPIO27 / 13 | No connection |  |
+| GND / 14 | Ground |  |
+| GPIO22 / 15 | No connection |  |
+| GPIO23 / 16 | No connection |  |
+| 3V3 / 17 | Power rail |  |
+| GPIO24 / 18 | No connection |  |
+| GPIO10 / 19 | SPI MOSI |  |
+| GND / 20 | Ground |  |
+| GPIO9 / 21 | No connection |  |
+| GPIO25 / 22 | No connection |  |
+| GPIO11 / 23 | SPI SCLK |  |
+| GPIO8 / 24 | No connection |  |
+| GND / 25 | Ground |  |
+| GPIO7 / 26 | No connection |  |
+| ID_SD / 27 | No connection |  |
+| ID_SC / 28 | No connection |  |
+| GPIO5 / 29 | No connection |  |
+| GND / 30 | Ground |  |
+| GPIO6 / 31 | No connection |  |
+| GPIO12 / 32 | GPIO12 |  |
+| GPIO13 / 33 | GPIO13 |  |
+| GND / 34 | Ground |  |
+| GPIO19 / 35 | I2S LRCLK |  |
+| GPIO16 / 36 | No connection |  |
+| GPIO26 / 37 | AUD RST |  |
+| GPIO20 / 38 | I2S DIN |  |
+| GND / 39 | Ground |  |
+| GPIO21 / 40 | I2S DOUT |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5.svg) · J6  /  Raspberry Pi interface · connector positions · Seeed Studio · Schematic p. 3 · J6. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · reSpeaker 2-Mics Pi HAT v2.0
+
+**pinout image** · Seeed Studio · Schematic p. 3 · J6. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![reSpeaker 2-Mics Pi HAT reference preview](../../../../library/thumbs/370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5.webp)](../../../../library/media/370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5.svg)
+
+[Open original reference](../../../../library/media/370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5.svg) · [Source 2](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+reSpeaker 2-Mics Pi HAT v2.0. Revision 2.0 only. The earlier Pi HAT uses different nets. No connection means the HAT marks this host pin unused.
+
+Image revision: reSpeaker 2-Mics Pi HAT v2.0
+
+SHA-256: `370f8c8c7431be8ac2d366b236cb26cf7c6d6f8c5d7cf0b3d0fdd62eadd0a4e5`
 
 ## Hardware Overview
 

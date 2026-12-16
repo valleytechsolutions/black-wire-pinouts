@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg) · GROVE / HY2.0-4P · cable colors · M5Stack A155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · GROVE · cable view
-
-**pinout image** · M5Stack A155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Chain Bridge reference preview](../../../../library/thumbs/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.webp)](../../../../library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg)
-
-[Open original reference](../../../../library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Bridge) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. IO1 and IO2 label the adapter signals. Match the devices on the two sides.
-
-Image revision: Chain Bridge · A155 · M5Stack manual 2026-09-29 · match your PCB revision
-
-SHA-256: `da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -75,6 +57,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `0dad9caf77a5b1ae1b96b723cbf2273d527dc72108a0b4a104d80fca1120ebef`
+
+## Chain Bridge — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Chain Bridge reference preview](../../../../library/thumbs/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.webp)](../../../../library/media/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.pdf)
+
+[Open original reference](../../../../library/media/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/accessory/converter/Chain_Bridge.pdf) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Bridge)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed`
 
 ## Chain Bridge Schematics PDF — schematic
 
@@ -94,22 +94,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `5f6be76292f5c36d2d474a3a9ad4ca79b09614a571a7442256c59f1ad10ff5b5`
 
-## Chain Bridge — manufacturer hardware guide
+## HY2.0-4P · GROVE · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack A155 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Chain Bridge reference preview](../../../../library/thumbs/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.webp)](../../../../library/media/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.pdf)
+[![Chain Bridge reference preview](../../../../library/thumbs/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.webp)](../../../../library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg)
 
-[Open original reference](../../../../library/media/c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed.pdf)
+[Open original reference](../../../../library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/accessory/converter/Chain_Bridge.pdf) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Bridge)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770.svg) · [Source 2](https://docs.m5stack.com/en/accessory/converter/Chain_Bridge) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. IO1 and IO2 label the adapter signals. Match the devices on the two sides.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Chain Bridge · A155 · M5Stack manual 2026-09-29 · match your PCB revision
 
-SHA-256: `c5f92320a8013802ca797a7eba93b1d62a708f09bc24b4c4135d20943fbc78ed`
+SHA-256: `da5f6ac99f61abc390abcb778787f05a0b8cf9154120b08db7b729fe5e1ee770`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

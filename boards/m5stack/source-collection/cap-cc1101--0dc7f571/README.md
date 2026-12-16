@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U219 manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U219 manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Cap CC1101 reference preview](../../../../library/thumbs/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.webp)](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
-
-[Open original reference](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Grove interface only. This sheet excludes the separate Cap-Bus header.
-
-Image revision: Cap CC1101 · U219 · M5Stack manual 2026-12-12 · match your PCB revision
-
-SHA-256: `5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -76,6 +58,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `33843bd35a2f4dde58440c345fc1fa45f100963000a6ae6c5ae9560692d5a060`
+
+## Cap CC1101 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Cap CC1101 reference preview](../../../../library/thumbs/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.webp)](../../../../library/media/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.pdf)
+
+[Open original reference](../../../../library/media/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [Source 2](https://docs.m5stack.com/en/cap/Cap_CC1101)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6`
 
 ## Cap CC1101 Schematic PDF
 
@@ -95,22 +95,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `2c24e78ff5fff44ca2ddb274ad4a514fb736caefb5c8969dacf57f481a965e0b`
 
-## Cap CC1101 — manufacturer hardware guide
+## HY2.0-4P · PORT.A · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack U219 manual p. 6. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Cap CC1101 reference preview](../../../../library/thumbs/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.webp)](../../../../library/media/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.pdf)
+[![Cap CC1101 reference preview](../../../../library/thumbs/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.webp)](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
 
-[Open original reference](../../../../library/media/9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6.pdf)
+[Open original reference](../../../../library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [Source 2](https://docs.m5stack.com/en/cap/Cap_CC1101)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Grove interface only. This sheet excludes the separate Cap-Bus header.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Cap CC1101 · U219 · M5Stack manual 2026-12-12 · match your PCB revision
 
-SHA-256: `9d8043ae19d623be2eef9ca0ba92c058b2a128348b8a1f7be001742c40d46ad6`
+SHA-256: `5164e9c973051de2f28ae800d85d4b2bce7f1785606bcb2ff38cdc44939eed64`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

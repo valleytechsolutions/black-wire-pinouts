@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/button) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Button · PORT.B cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Button reference preview](../../../../library/thumbs/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.webp)](../../../../library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg)
-
-[Open original reference](../../../../library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg) · [Source 2](https://docs.m5stack.com/en/unit/button) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U027 · PCB revision unspecified
-
-SHA-256: `52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -107,5 +89,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `36ca23cb05aca9250c308fc3a8540e7aa7e8f74b160c6c055ddb126d82f76c7f`
+
+## Unit Button · PORT.B cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Button reference preview](../../../../library/thumbs/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.webp)](../../../../library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg)
+
+[Open original reference](../../../../library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2.svg) · [Source 2](https://docs.m5stack.com/en/unit/button) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U027 · PCB revision unspecified
+
+SHA-256: `52a1be433e2c3ce7d4b3aa007aebb6840420117f50c621203ead790840607ae2`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

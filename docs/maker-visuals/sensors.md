@@ -1752,11 +1752,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-6a46acf091548bef03)
 
-[![MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 / source reference](../../library/thumbs/3d8bdb22a0be04252a8189158f5066b9c4b5397a187be23c8f182af81c99d297.webp)](../../library/media/3d8bdb22a0be04252a8189158f5066b9c4b5397a187be23c8f182af81c99d297.jpg)
+[![MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 / pinout image](../../library/maker-thumbs/02ffbea0288e21f0926b83e75eee85063546bc5b4b1069256a402357a9ddd522.webp)](../../library/maker-media/02ffbea0288e21f0926b83e75eee85063546bc5b4b1069256a402357a9ddd522.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio · mmWave Sensor v1.0 schematic p. 1 · CN1 and CN2. Connector order and signals reviewed on 2026-12-16. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## OPT4048 XYZ Color Sensor
 
@@ -2436,11 +2436,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-bmm350)
 
-[![Unit BMM350 / pinout image](../../library/maker-thumbs/de107f208392d32b447cc691010b5e5962b28b02c74dd35019e1ed77fcae5d98.webp)](../../library/maker-media/de107f208392d32b447cc691010b5e5962b28b02c74dd35019e1ed77fcae5d98.svg)
+[![Unit BMM350 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
 
-**pinout image** · M5Stack U231 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
 
 ## Unit DoF10
 
@@ -2448,11 +2448,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof10)
 
-[![Unit DoF10 / pinout image](../../library/maker-thumbs/24d346b7e92520f313d08edc93d17e5c83a49cd627cde4c8927e5963d111336c.webp)](../../library/maker-media/24d346b7e92520f313d08edc93d17e5c83a49cd627cde4c8927e5963d111336c.svg)
+[![Unit DoF10 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
 
-**pinout image** · M5Stack U230 manual p. 5. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
 
 ## Unit DoF6
 
@@ -2460,11 +2460,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof6)
 
-[![Unit DoF6 / pinout image](../../library/maker-thumbs/93cac3b03ba50584bd544d7db929f8b164a172f11152fd2daba165f849650987.webp)](../../library/maker-media/93cac3b03ba50584bd544d7db929f8b164a172f11152fd2daba165f849650987.svg)
+[![Unit DoF6 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
 
-**pinout image** · M5Stack U228 manual p. 4. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
 
 ## Unit DoF9
 
@@ -2472,11 +2472,11 @@ M5Stack · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-m5stack-unit-dof9)
 
-[![Unit DoF9 / pinout image](../../library/maker-thumbs/7fc0f067dc50b6d24f99bd005be8cf24f743e46d44b25e71acb0d6d15746e287.webp)](../../library/maker-media/7fc0f067dc50b6d24f99bd005be8cf24f743e46d44b25e71acb0d6d15746e287.svg)
+[![Unit DoF9 / connector label](../../library/thumbs/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)](../../library/media/458c79fbd23ba97ac750ce8b913b9bc8a84f0f29dcbb0a877be423c02967fb5b.webp)
 
-**pinout image** · M5Stack U229 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**connector label** · Source identity and visual scope reviewed on 2026-10-30; independent electrical and all-connector review pending
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Original manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.
 
 ## Unit Mini IMU-Pro
 
@@ -2484,11 +2484,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-58a3464523a4a2c02e)
 
-[![Unit Mini IMU-Pro / pinout image](../../library/thumbs/710e4dd4118dfd77e0bcb76a6822717bf06290ee513042043119baec6041ae4a.webp)](../../library/media/710e4dd4118dfd77e0bcb76a6822717bf06290ee513042043119baec6041ae4a.svg)
+[![Unit Mini IMU-Pro / source reference](../../library/thumbs/a643585c5155a74c30ba63499079e9964d7e18f1941779d5f58d216809807760.webp)](../../library/media/a643585c5155a74c30ba63499079e9964d7e18f1941779d5f58d216809807760.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Thermal2
 
@@ -2496,11 +2496,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-0e3122dd0f2d467be1)
 
-[![Unit Thermal2 / pinout image](../../library/maker-thumbs/bed6fd4be6859b63086f149aa450a7596d2dc271b68e3bbeca804e0459e7b05e.webp)](../../library/maker-media/bed6fd4be6859b63086f149aa450a7596d2dc271b68e3bbeca804e0459e7b05e.svg)
+[![Unit Thermal2 / source reference](../../library/thumbs/8b10bfba61caf882c04cf8fee0a96b2d38ae0b46c6e7c45cec3695ed4b23fd71.webp)](../../library/media/8b10bfba61caf882c04cf8fee0a96b2d38ae0b46c6e7c45cec3695ed4b23fd71.png)
 
-**pinout image** · M5Stack U149 manual p. 3. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+**source reference** · Unreviewed source
 
-Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
+Source rights not yet established
 
 ## Unit Tube Pressure
 
@@ -2508,11 +2508,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-f128bcb679828e9993)
 
-[![Unit Tube Pressure / pinout image](../../library/thumbs/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.webp)](../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
+[![Unit Tube Pressure / source reference](../../library/thumbs/b832473286455f634b94598e7271a3447015e0c8f0ee4e9531bf6eb667234169.webp)](../../library/media/b832473286455f634b94598e7271a3447015e0c8f0ee4e9531bf6eb667234169.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Ultrasonic
 
@@ -2520,11 +2520,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a2285d667efa547c38)
 
-[![Unit Ultrasonic / pinout image](../../library/thumbs/cb3fff35dcda30bbcb3949a92f12274d3fa5f7f9acd6addc5aed528da25375db.webp)](../../library/media/cb3fff35dcda30bbcb3949a92f12274d3fa5f7f9acd6addc5aed528da25375db.svg)
+[![Unit Ultrasonic / source reference](../../library/thumbs/1a6b71200d0249ae5e906490d500ec39195734abb6273e6e349c2a5316f9587e.webp)](../../library/media/1a6b71200d0249ae5e906490d500ec39195734abb6273e6e349c2a5316f9587e.png)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## Unit Ultrasonic-I2C
 
@@ -2532,11 +2532,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-1944bd7d1e9fc877a6)
 
-[![Unit Ultrasonic-I2C / pinout image](../../library/thumbs/130b51b32534454bd7d75d73fe5914965e096c917fdb7f1da50991c37528a516.webp)](../../library/media/130b51b32534454bd7d75d73fe5914965e096c917fdb7f1da50991c37528a516.svg)
+[![Unit Ultrasonic-I2C / source reference](../../library/thumbs/e241d461687544cc6ff1d9813ca02a9eba7e12e1e18ea8e3d72cc0cdffe159dc.webp)](../../library/media/e241d461687544cc6ff1d9813ca02a9eba7e12e1e18ea8e3d72cc0cdffe159dc.jpg)
 
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending.
+**source reference** · Unreviewed source
 
-Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.
+Source rights not yet established
 
 ## VCNL4040 Proximity Sensor
 
@@ -2628,8 +2628,8 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-86ebac141812f19aab)
 
-[![XIAO Soil Moisture Sensor / source reference](../../library/thumbs/70ec2fdd3b9b6da71d3bf5179d3f361b62e02ebd8082c8c34891d361053c7a40.webp)](../../library/media/70ec2fdd3b9b6da71d3bf5179d3f361b62e02ebd8082c8c34891d361053c7a40.jpg)
+[![XIAO Soil Moisture Sensor / pinout image](../../library/maker-thumbs/941d0798fbc29ef9c61e65c0103765e7aa6b0dae26f3bb61473d1dd6a49e40bd.webp)](../../library/maker-media/941d0798fbc29ef9c61e65c0103765e7aa6b0dae26f3bb61473d1dd6a49e40bd.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio · Schematic p. 1 · CN3. Connector order and signals reviewed on 2026-12-16. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.

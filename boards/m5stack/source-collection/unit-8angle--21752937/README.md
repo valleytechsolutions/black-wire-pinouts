@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/8Angle) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit 8Angle · PORT.A cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit 8Angle reference preview](../../../../library/thumbs/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.webp)](../../../../library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg)
-
-[Open original reference](../../../../library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg) · [Source 2](https://docs.m5stack.com/en/unit/8Angle) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U154 · PCB revision unspecified
-
-SHA-256: `dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -71,6 +53,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `71a87e3d887632dc42c7390a37b841afb194f984aa9c7db2b56bbdb3eb671e2d`
+
+## Unit 8Angle — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit 8Angle reference preview](../../../../library/thumbs/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.webp)](../../../../library/media/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.pdf)
+
+[Open original reference](../../../../library/media/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_8Angle.pdf) · [Source 2](https://docs.m5stack.com/en/unit/8Angle)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864`
 
 ## Unit 8Angle Schematics PDF — schematic
 
@@ -90,22 +90,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `62a0e48d9f93ef30637b9675162ae5355845cd644da213da7eb1a36f359125a9`
 
-## Unit 8Angle — manufacturer hardware guide
+## Unit 8Angle · PORT.A cable pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
 
-[![Unit 8Angle reference preview](../../../../library/thumbs/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.webp)](../../../../library/media/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.pdf)
+[![Unit 8Angle reference preview](../../../../library/thumbs/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.webp)](../../../../library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg)
 
-[Open original reference](../../../../library/media/e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864.pdf)
+[Open original reference](../../../../library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_8Angle.pdf) · [Source 2](https://docs.m5stack.com/en/unit/8Angle)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc.svg) · [Source 2](https://docs.m5stack.com/en/unit/8Angle) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: U154 · PCB revision unspecified
 
-SHA-256: `e7a10347687adc87203f35415764b11c24ef71249ecf1a434b13ed4f825ae864`
+SHA-256: `dc7268cc31a588e07d82ca4c62e73f8975646d91642f70fde1f5b4e066217bbc`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

@@ -115,24 +115,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg) · CoreS3  /  C / HY2.0-4P · cable colors · M5Stack M132 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · Port B and C by host · cable view
-
-**pinout image** · M5Stack M132 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Base DIN reference preview](../../../../library/thumbs/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.webp)](../../../../library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg)
-
-[Open original reference](../../../../library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg) · [Source 2](https://docs.m5stack.com/en/base/DIN%20BASE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Select one pair of rows for the fitted Core, Core2 or CoreS3 host.
-
-Image revision: Base DIN · M132 · M5Stack manual 2026-11-12 · match your PCB revision
-
-SHA-256: `8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -168,5 +150,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `91298e0fbfb2b73b92f8d53a6f24dd68f543e40adba93f3be1b686b515515af2`
+
+## HY2.0-4P · Port B and C by host · cable view
+
+**connector reference** · M5Stack M132 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Base DIN reference preview](../../../../library/thumbs/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.webp)](../../../../library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg)
+
+[Open original reference](../../../../library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg) · [Source 2](https://docs.m5stack.com/en/base/DIN%20BASE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Select one pair of rows for the fitted Core, Core2 or CoreS3 host.
+
+Image revision: Base DIN · M132 · M5Stack manual 2026-11-12 · match your PCB revision
+
+SHA-256: `8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

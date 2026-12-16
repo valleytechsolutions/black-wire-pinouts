@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reSpeaker 4-Mic Array for Raspberry Pi v1.0
 
-Coverage: Source collection; review pending
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Host only means no HAT net is shown on this sheet. The 3.3 V labels identify Pi host contacts. Check the fitted board before use.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-b84e8a922e3a30cb4f)
 
@@ -18,9 +18,82 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [reSpeaker 4-Mic Array for Raspberry Pi V1.0 schematic](https://files.seeedstudio.com/wiki/ReSpeaker-4-Mic-Array-for-Raspberry-Pi/src/ReSpeaker%204-Mic%20Array%20for%20Raspberry%20Pi%20%20v1.0.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Host only means no HAT net is shown on this sheet. The 3.3 V labels identify Pi host contacts. Check the fitted board before use.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi/)
+
+## PI  /  Raspberry Pi interface
+
+reSpeaker 4-Mic Array for Raspberry Pi v1.0. Host only means no HAT net is shown on this sheet. The 3.3 V labels identify Pi host contacts. Check the fitted board before use.
+
+Face the Pi host pins with pin 1 at upper left and pin 2 at upper right. The HAT mating face is mirrored. Outer labels show HAT nets.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Host only |  |
+| 5V / 2 | Power rail |  |
+| GPIO2 / 3 | I2C SDA |  |
+| 5V / 4 | Power rail |  |
+| GPIO3 / 5 | I2C SCL |  |
+| GND / 6 | Ground |  |
+| GPIO4 / 7 | Host only |  |
+| GPIO14 / 8 | Host only |  |
+| GND / 9 | Ground |  |
+| GPIO15 / 10 | Host only |  |
+| GPIO17 / 11 | GPIO17 |  |
+| GPIO18 / 12 | I2S CLK |  |
+| GPIO27 / 13 | Host only |  |
+| GND / 14 | Ground |  |
+| GPIO22 / 15 | Host only |  |
+| GPIO23 / 16 | Host only |  |
+| 3V3 / 17 | Host only |  |
+| GPIO24 / 18 | Host only |  |
+| GPIO10 / 19 | SPI MOSI |  |
+| GND / 20 | Ground |  |
+| GPIO9 / 21 | Host only |  |
+| GPIO25 / 22 | Host only |  |
+| GPIO11 / 23 | SPI SCLK |  |
+| GPIO8 / 24 | Host only |  |
+| GND / 25 | Ground |  |
+| GPIO7 / 26 | Host only |  |
+| ID_SD / 27 | Host only |  |
+| ID_SC / 28 | Host only |  |
+| GPIO5 / 29 | GPIO5 |  |
+| GND / 30 | Ground |  |
+| GPIO6 / 31 | Host only |  |
+| GPIO12 / 32 | GPIO12 |  |
+| GPIO13 / 33 | GPIO13 |  |
+| GND / 34 | Ground |  |
+| GPIO19 / 35 | I2S LRCLK |  |
+| GPIO16 / 36 | Host only |  |
+| GPIO26 / 37 | Host only |  |
+| GPIO20 / 38 | I2S ADC |  |
+| GND / 39 | Ground |  |
+| GPIO21 / 40 | I2S DAC |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785.svg) · PI  /  Raspberry Pi interface · connector positions · Seeed Studio · Schematic p. 3 · PI. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · reSpeaker 4-Mic Array for Raspberry Pi v1.0
+
+**pinout image** · Seeed Studio · Schematic p. 3 · PI. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![reSpeaker 4-Mic Array for Raspberry Pi reference preview](../../../../library/thumbs/5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785.webp)](../../../../library/media/5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785.svg)
+
+[Open original reference](../../../../library/media/5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785.svg) · [Source 2](https://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+reSpeaker 4-Mic Array for Raspberry Pi v1.0. Host only means no HAT net is shown on this sheet. The 3.3 V labels identify Pi host contacts. Check the fitted board before use.
+
+Image revision: reSpeaker 4-Mic Array for Raspberry Pi v1.0
+
+SHA-256: `5f6a899f049e3fc6f668066f3243f9a6f9a900d6d5396d5f6ec6785c4ab6a785`
 
 ## Hardware Overview
 

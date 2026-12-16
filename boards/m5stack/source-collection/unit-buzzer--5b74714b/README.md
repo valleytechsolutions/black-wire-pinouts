@@ -34,24 +34,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/buzzer) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Buzzer · PORT.B cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Buzzer reference preview](../../../../library/thumbs/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.webp)](../../../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
-
-[Open original reference](../../../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg) · [Source 2](https://docs.m5stack.com/en/unit/buzzer) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U132 · PCB revision unspecified
-
-SHA-256: `b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -69,5 +51,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `f325a2e06246acb311a0fd71b8b1c5c02866a5b76e6cccf768b2ebcdad455020`
+
+## Unit Buzzer · PORT.B cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Buzzer reference preview](../../../../library/thumbs/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.webp)](../../../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
+
+[Open original reference](../../../../library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6.svg) · [Source 2](https://docs.m5stack.com/en/unit/buzzer) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U132 · PCB revision unspecified
+
+SHA-256: `b46e44886b455969eb5a887f6cecb13b8a487da8df0c7beecddb2aab6df223d6`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

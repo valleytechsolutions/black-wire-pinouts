@@ -42,9 +42,27 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fcf7d127fffcc6b3d68064410072a787ccd99733da752ed276645ec1861ad991.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack K125 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
+## Pinout
+
+**pinout image** · Reviewed source · JPG
+
+[![AtomS3U ESP32S3 Dev Kit reference preview](../../../../library/thumbs/5dd54cd8f4c46e2aee72aaeef3932a526c149e122c64a68f7ea98a381e6e677c.webp)](../../../../library/media/5dd54cd8f4c46e2aee72aaeef3932a526c149e122c64a68f7ea98a381e6e677c.jpg)
+
+[Open original reference](../../../../library/media/5dd54cd8f4c46e2aee72aaeef3932a526c149e122c64a68f7ea98a381e6e677c.jpg)
+
+**Credit and rights:** Not established; source attribution retained. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/477/K125_PinMap_01.jpg) · [Source 2](https://docs.m5stack.com/en/core/AtomS3U)
+
+Imported from existing M5Stack Board Reference; original working path preserved.
+
+Image revision: Not identified
+
+SHA-256: `5dd54cd8f4c46e2aee72aaeef3932a526c149e122c64a68f7ea98a381e6e677c`
+
 ## HY2.0-4P · PORT.CUSTOM · cable view
 
-**pinout image** · M5Stack K125 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+**connector reference** · M5Stack K125 manual p. 5 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
 [![AtomS3U ESP32S3 Dev Kit reference preview](../../../../library/thumbs/fcf7d127fffcc6b3d68064410072a787ccd99733da752ed276645ec1861ad991.webp)](../../../../library/media/fcf7d127fffcc6b3d68064410072a787ccd99733da752ed276645ec1861ad991.svg)
 

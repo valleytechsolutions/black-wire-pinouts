@@ -47,7 +47,9 @@ def main():
         gl=['# '+cat+' / visual references','','[All categories](../../MAKER_VISUALS.md) · [Image attribution ledger](../../catalog/maker-attributions.json)','','Manufacturer originals remain unchanged. Connector-model sheets add separately labeled callouts under the recorded source license. Check exact PCB/revision, source notes and rights before reuse. Photos and partial connector diagrams are not complete-device approvals.','']
         for p in sorted(parts,key=lambda p:p['name'].lower()):
             assets={a['file']:a for a in [*p.get('assets',[]),*(a for id in p['boardIds'] for a in boards[id]['assets'])]}
-            a=next((a for a in assets.values() if a['type']=='pinout image' and a.get('thumb')),None) or next((a for a in assets.values() if a.get('thumb')),None)
+            # Linked board artwork can be a better preview than a part's own cable legend.
+            images=[a for a in assets.values() if a.get('thumb') and not (a.get('editorial') and a['type']=='connector reference')]
+            a=min(images,key=lambda a: (0 if not a.get('editorial') else 1) if a['type']=='pinout image' else 3 if a['extension']=='pdf' else 2,default=None)
             gl += ['## '+p['name'],'',f"{p['brand']} · {p['documentationStatus']}",'',f"[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part={p['id']})",'']
             if a:gl += [f"[![{p['name']} / {a['type']}](../../library/{a['thumb']})](../../library/{a['file']})",'',f"**{a['type']}** · {a['review']}",'',a['rights'],'']
             elif online := [r for r in p.get('documentation',{}).get('resources',[]) if r.get('kind')=='connector-reference' and isinstance(r.get('physicalPinout'),bool) and not r.get('file')]:

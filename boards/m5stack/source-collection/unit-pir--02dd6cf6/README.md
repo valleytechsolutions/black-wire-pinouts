@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack U004 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B · cable view
-
-**pinout image** · M5Stack U004 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit PIR reference preview](../../../../library/thumbs/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.webp)](../../../../library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg)
-
-[Open original reference](../../../../library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg) · [Source 2](https://docs.m5stack.com/en/unit/PIR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit PIR · U004 · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `fbcbc5ca83588d48afab0a1bf4bdaab2740b43044f28ece8f7ddcff9bddb095e`
+
+## HY2.0-4P · PORT.B · cable view
+
+**connector reference** · M5Stack U004 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit PIR reference preview](../../../../library/thumbs/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.webp)](../../../../library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg)
+
+[Open original reference](../../../../library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg) · [Source 2](https://docs.m5stack.com/en/unit/PIR) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit PIR · U004 · M5Stack manual 2026-12-03 · match your PCB revision
+
+SHA-256: `616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

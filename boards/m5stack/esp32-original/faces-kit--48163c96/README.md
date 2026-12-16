@@ -42,24 +42,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack K005 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack K005 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Faces Kit reference preview](../../../../library/thumbs/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.webp)](../../../../library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg)
-
-[Open original reference](../../../../library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg) · [Source 2](https://docs.m5stack.com/en/core/Faces_Kit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the main controller’s Port A is shown. Other ports depend on the fitted base.
-
-Image revision: Faces Kit · K005 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2`
-
 ## Pinout (ISP Header)
 
 **GPIO reference image** · Reviewed source · PNG
@@ -77,5 +59,23 @@ Imported from existing M5Stack Board Reference; original working path preserved.
 Image revision: Not identified
 
 SHA-256: `b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack K005 manual p. 9 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Faces Kit reference preview](../../../../library/thumbs/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.webp)](../../../../library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg)
+
+[Open original reference](../../../../library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2.svg) · [Source 2](https://docs.m5stack.com/en/core/Faces_Kit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the main controller’s Port A is shown. Other ports depend on the fitted base.
+
+Image revision: Faces Kit · K005 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `414b137068b2893053b181770d0c268d3c3dfdec3373242385a0c07b475d5bd2`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

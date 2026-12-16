@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Stamp Timer Power · S005 · match the cited M5Stack hardware revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Rear view with SCL at upper left and 5V_IN at upper right. J1 only. Check the input and output directions before using the power control signals.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-60f1879faa5e41dd97)
 
@@ -12,14 +12,62 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/module/StampTimerPower)
+[Manufacturer model documentation](https://docs.m5stack.com/en/stamp/Stamp_Timer_Power)
 
 - **schematic / board**: [Stamp Timer Power Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/571/Sch_StampTimerPower_v1.2.pdf) · [saved document](../../../../library/media/c22d5cd5070f41e2726e86822fdc755305103907511c64cbfd6d2df8d655f2be.pdf)
 - **hardware-guide / board**: [Stamp Timer Power — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamp/Stamp_Timer_Power.pdf) · [saved document](../../../../library/media/32cd89a51f4093d5b33b3c9587b73ff6a5d749d263cbcbe64d8ba50af91a907e.pdf)
+- **hardware-guide / board**: [M5Stack S005 · Stamp Timer Power](https://docs.m5stack.com/en/stamp/Stamp_Timer_Power) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Rear view with SCL at upper left and 5V_IN at upper right. J1 only. Check the input and output directions before using the power control signals.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/stamp/Stamp_Timer_Power)
+
+## J1
+
+J1 only. Check the input and output directions before using the power control signals.
+
+Rear view with SCL at upper left and 5V_IN at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V_IN / 1 | Supply net. Check direction and limits before wiring. |  |
+| GND / 2 | Ground reference |  |
+| HOLD / 3 | Power hold control |  |
+| WAKE / 4 | Wake signal |  |
+| 3V3_EN / 5 | 3.3 V regulator enable |  |
+| BAT_IN / 6 | Battery input |  |
+| GND / 7 | Ground reference |  |
+| GND / 8 | Ground reference |  |
+| BAT_OUT / 9 | Battery output |  |
+| 3V3_OUT / 10 | 3.3 V output |  |
+| GND / 11 | Ground reference |  |
+| 5V_OUT / 12 | 5 V output |  |
+| SDA / 13 | I²C data |  |
+| SCL / 14 | I²C clock |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09.svg) · J1 · contact numbers · Checked Schematic p. 1, J1 and rear silkscreen and M5Stack S005 on 2026-12-16. No electrical test.
+
+## M5Stack Stamp Timer Power · S005 · J1 control and power pads
+
+**pinout image** · Checked Schematic p. 1, J1 and rear silkscreen and M5Stack S005 on 2026-12-16. No electrical test. · SVG
+
+[![Stamp Timer Power reference preview](../../../../library/thumbs/bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09.webp)](../../../../library/media/bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09.svg)
+
+[Open original reference](../../../../library/media/bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09.svg) · [Source 2](https://docs.m5stack.com/en/stamp/Stamp_Timer_Power) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+J1 only. Check the input and output directions before using the power control signals.
+
+Image revision: Stamp Timer Power · S005 · match the cited M5Stack hardware revision
+
+SHA-256: `bd421085d8e387b47dd4902fa58ad56557696a4a22216106c3f4d1d023d3ef09`
 
 ## Dimensions
 

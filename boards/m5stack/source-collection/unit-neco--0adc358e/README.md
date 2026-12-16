@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/Neco%20Unit) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Neco · PORT.B cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Neco reference preview](../../../../library/thumbs/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.webp)](../../../../library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg)
-
-[Open original reference](../../../../library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg) · [Source 2](https://docs.m5stack.com/en/unit/Neco%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U163 · PCB revision unspecified
-
-SHA-256: `5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -107,5 +89,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `9f3df7508654832aba7fc60db9b0151c8ac1f7aa321d5b2a9dccfffd926e79d9`
+
+## Unit Neco · PORT.B cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Neco reference preview](../../../../library/thumbs/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.webp)](../../../../library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg)
+
+[Open original reference](../../../../library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529.svg) · [Source 2](https://docs.m5stack.com/en/unit/Neco%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U163 · PCB revision unspecified
+
+SHA-256: `5a7d07db9f0c6a24c4c06074b9e77eded6c83d83267d1de427a1253871806529`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

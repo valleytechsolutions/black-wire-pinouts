@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit ByteSwitch reference preview](../../../../library/thumbs/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.webp)](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
-
-[Open original reference](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ByteSwitch) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit ByteSwitch · U191 · M5Stack manual 2026-11-13 · match your PCB revision
-
-SHA-256: `a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -75,6 +57,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `ee3e2cc03f7a9dd7c0600f4725e5214f14897f266e8f892b8bd42ee765e7c07d`
+
+## Unit ByteSwitch — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit ByteSwitch reference preview](../../../../library/thumbs/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.webp)](../../../../library/media/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.pdf)
+
+[Open original reference](../../../../library/media/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_ByteSwitch.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20ByteSwitch)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb`
 
 ## Unit ByteSwitch Schematics PDF — schematic
 
@@ -94,22 +94,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `9ebf269e73617b99e7537e96627617d7632e8765d1b121911332e5df559e8fb4`
 
-## Unit ByteSwitch — manufacturer hardware guide
+## HY2.0-4P · PORT.A · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack U191 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Unit ByteSwitch reference preview](../../../../library/thumbs/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.webp)](../../../../library/media/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.pdf)
+[![Unit ByteSwitch reference preview](../../../../library/thumbs/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.webp)](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
 
-[Open original reference](../../../../library/media/3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb.pdf)
+[Open original reference](../../../../library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_ByteSwitch.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit%20ByteSwitch)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_ByteSwitch) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Unit ByteSwitch · U191 · M5Stack manual 2026-11-13 · match your PCB revision
 
-SHA-256: `3a8241952c207fff729213b6cc1fd7b6b67b2dd4d3cdd8ad39c653a19ac8a9fb`
+SHA-256: `a45b608e973d6fa160fb2e033974787b006f490a883f2e4b338238d60de39b61`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

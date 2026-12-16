@@ -43,24 +43,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack K016-P-SE manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.CUSTOM · cable view
-
-**pinout image** · M5Stack K016-P-SE manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![StickC-Plus SE reference preview](../../../../library/thumbs/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.webp)](../../../../library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg)
-
-[Open original reference](../../../../library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg) · [Source 2](https://docs.m5stack.com/en/core/StickC-Plus_SE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: StickC-Plus SE · K016-P-SE · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -78,6 +60,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `7206c92ed69e75c8da54378ad04cd67b78d3edfacd73e3b174e7cf256759ac1f`
+
+## StickC-Plus SE — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![StickC-Plus SE reference preview](../../../../library/thumbs/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.webp)](../../../../library/media/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.pdf)
+
+[Open original reference](../../../../library/media/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickC-Plus_SE.pdf) · [Source 2](https://docs.m5stack.com/en/core/StickC-Plus_SE)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297`
 
 ## StickC-Plus SE Schematics PDF
 
@@ -97,22 +97,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `49be11fda8fa216cdd316a16db4a2eca30b6654f284c0aca52a465cbdea6c46f`
 
-## StickC-Plus SE — manufacturer hardware guide
+## HY2.0-4P · PORT.CUSTOM · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack K016-P-SE manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![StickC-Plus SE reference preview](../../../../library/thumbs/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.webp)](../../../../library/media/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.pdf)
+[![StickC-Plus SE reference preview](../../../../library/thumbs/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.webp)](../../../../library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg)
 
-[Open original reference](../../../../library/media/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.pdf)
+[Open original reference](../../../../library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickC-Plus_SE.pdf) · [Source 2](https://docs.m5stack.com/en/core/StickC-Plus_SE)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg) · [Source 2](https://docs.m5stack.com/en/core/StickC-Plus_SE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: StickC-Plus SE · K016-P-SE · M5Stack manual 2026-12-03 · match your PCB revision
 
-SHA-256: `ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297`
+SHA-256: `82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

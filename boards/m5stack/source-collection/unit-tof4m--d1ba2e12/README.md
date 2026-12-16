@@ -36,24 +36,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/Unit-ToF4M) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit ToF4M · PORT.A cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit ToF4M reference preview](../../../../library/thumbs/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.webp)](../../../../library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg)
-
-[Open original reference](../../../../library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-ToF4M) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U172 · PCB revision unspecified
-
-SHA-256: `8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -107,5 +89,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `97aa841d6ccba1ed4b58621d11e7d3bbb52e5c9fc6de76b4736971532817663a`
+
+## Unit ToF4M · PORT.A cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit ToF4M reference preview](../../../../library/thumbs/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.webp)](../../../../library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg)
+
+[Open original reference](../../../../library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-ToF4M) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.A only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U172 · PCB revision unspecified
+
+SHA-256: `8f9a135568196574eec02ee4de32496551d5a487864d7d8b466904dab46e24b0`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

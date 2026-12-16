@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack U183 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.C · cable view
-
-**pinout image** · M5Stack U183 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit DMX reference preview](../../../../library/thumbs/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.webp)](../../../../library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg)
-
-[Open original reference](../../../../library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_DMX) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. These are the unit’s UART signals. Do not connect DMX bus wires to this port.
-
-Image revision: Unit DMX · U183 · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -92,5 +74,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `0ee94738b5a0b737f61661aedff6224e78547d739cfc4aabb140e4b9717a234c`
+
+## HY2.0-4P · PORT.C · cable view
+
+**connector reference** · M5Stack U183 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit DMX reference preview](../../../../library/thumbs/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.webp)](../../../../library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg)
+
+[Open original reference](../../../../library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_DMX) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. These are the unit’s UART signals. Do not connect DMX bus wires to this port.
+
+Image revision: Unit DMX · U183 · M5Stack manual 2026-12-03 · match your PCB revision
+
+SHA-256: `f3e2435e87f18032dce914ea535ec6862f45f0b79a6341ee54bb9a6e652e9d85`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

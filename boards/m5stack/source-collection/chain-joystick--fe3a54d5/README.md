@@ -56,24 +56,6 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg) · J2 / OUT / HY2.0-4P · cable colors · Checked U205 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain Joystick · U205 · HY2.0-4P pinout
-
-**pinout image** · Checked U205 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
-
-[![Chain Joystick reference preview](../../../../library/thumbs/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.webp)](../../../../library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg)
-
-[Open original reference](../../../../library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Joystick) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
-
-Image revision: Chain Joystick · U205 · match the referenced schematic and PCB revision
-
-SHA-256: `249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -91,6 +73,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `1ae718c7271a71596320c74116ecfde4923e41f930ee4895b8ac481492294ed5`
+
+## Chain Joystick — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Chain Joystick reference preview](../../../../library/thumbs/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.webp)](../../../../library/media/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.pdf)
+
+[Open original reference](../../../../library/media/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/chain/Chain_Joystick.pdf) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Joystick)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705`
 
 ## Chain Joystick Schematics PDF — schematic
 
@@ -110,22 +110,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `69e96e7392b65527f81a4054725e198e4b12d0e2ffe509ed113cf76d07126183`
 
-## Chain Joystick — manufacturer hardware guide
+## M5Stack Chain Joystick · U205 · HY2.0-4P pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Checked U205 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
 
-[![Chain Joystick reference preview](../../../../library/thumbs/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.webp)](../../../../library/media/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.pdf)
+[![Chain Joystick reference preview](../../../../library/thumbs/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.webp)](../../../../library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg)
 
-[Open original reference](../../../../library/media/a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705.pdf)
+[Open original reference](../../../../library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/chain/Chain_Joystick.pdf) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Joystick)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Joystick) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Chain Joystick · U205 · match the referenced schematic and PCB revision
 
-SHA-256: `a8445f40693140a5e045c17b7c25f6c749ab60f5f24e1e73bcdf348c95f66705`
+SHA-256: `249fbbf9de79907d1bdb3d1426e229f14637b3ce65e4aa716978711529f2ad07`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

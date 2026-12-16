@@ -59,24 +59,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K134-V11 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B · cable view
-
-**pinout image** · M5Stack K134-V11 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![DinMeter v1.1 reference preview](../../../../library/thumbs/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.webp)](../../../../library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg)
-
-[Open original reference](../../../../library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg) · [Source 2](https://docs.m5stack.com/en/core/DinMeter_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Match each row to the corresponding connector label on the device.
-
-Image revision: DinMeter v1.1 · K134-V11 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb`
-
 ## DinMeter v1.1 Schematics PDF
 
 **original reference PDF** · Manufacturer source and first-page preview inspected; independent electrical and all-connector completeness review pending. · PDF
@@ -94,5 +76,23 @@ Manufacturer source retained unchanged. Manufacturer source and first-page previ
 Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `03ec335396e4f527119f89f697fca9887505dc1b28077871b2fb361ba6e4c070`
+
+## HY2.0-4P · PORT.A, PORT.B · cable view
+
+**connector reference** · M5Stack K134-V11 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![DinMeter v1.1 reference preview](../../../../library/thumbs/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.webp)](../../../../library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg)
+
+[Open original reference](../../../../library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb.svg) · [Source 2](https://docs.m5stack.com/en/core/DinMeter_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Match each row to the corresponding connector label on the device.
+
+Image revision: DinMeter v1.1 · K134-V11 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `102ce3b5035a0696406cd236efbec21f42676402eb83f418788dfb471b2756fb`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

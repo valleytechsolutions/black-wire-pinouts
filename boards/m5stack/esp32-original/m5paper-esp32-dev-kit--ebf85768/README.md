@@ -71,24 +71,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
-
-**pinout image** · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![M5Paper ESP32 Dev Kit reference preview](../../../../library/thumbs/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.webp)](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
-
-[Open original reference](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · [Source 2](https://docs.m5stack.com/en/core/Paper) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
-
-Image revision: Paper · K049 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f`
-
 ## Paper Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
@@ -106,5 +88,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `885e5b4aed56b3a429096b20892f50f1679efd772e6d6b1729bfd677db57a8c2`
+
+## HY2.0-4P · PORT.A, PORT.B, PORT.C · cable view
+
+**connector reference** · M5Stack K049 manual p. 10 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![M5Paper ESP32 Dev Kit reference preview](../../../../library/thumbs/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.webp)](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
+
+[Open original reference](../../../../library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f.svg) · [Source 2](https://docs.m5stack.com/en/core/Paper) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. The original Paper has its own port map. Check the model before wiring.
+
+Image revision: Paper · K049 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `8ce5a186632316d4b98cbe3576c30270af7ea0fabae46275b7d7c4fa5ff0b08f`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

@@ -39,24 +39,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack U023 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B · cable view
-
-**pinout image** · M5Stack U023 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit Relay reference preview](../../../../library/thumbs/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.webp)](../../../../library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
-
-[Open original reference](../../../../library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Relay) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Control cable only. Leave NC unused. This sheet excludes the switched terminals.
-
-Image revision: Unit Relay · U023 · M5Stack manual 2026-11-18 · match your PCB revision
-
-SHA-256: `4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -92,5 +74,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `76e399f08c30ea15827e4f370cf00c20541da93720e78e067013ee3b6aa28f8c`
+
+## HY2.0-4P · PORT.B · cable view
+
+**connector reference** · M5Stack U023 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit Relay reference preview](../../../../library/thumbs/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.webp)](../../../../library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
+
+[Open original reference](../../../../library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_Relay) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Control cable only. Leave NC unused. This sheet excludes the switched terminals.
+
+Image revision: Unit Relay · U023 · M5Stack manual 2026-11-18 · match your PCB revision
+
+SHA-256: `4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

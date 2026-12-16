@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: XIAO W5500 Ethernet Adapter
 
-Coverage: Source collection; review pending
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-933b042800cc892e4b)
 
@@ -16,9 +16,72 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [XIAO W5500 Ethernet Adapter V30 schematic](https://files.seeedstudio.com/wiki/xiao_w5500_poe/res/XIAO_POE_RJ45_V30_20260803.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_w5500_ethernet_adapter/)
+
+## CN2  /  9-way header
+
+XIAO W5500 Ethernet Adapter. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
+
+Each header runs from pin 1 at the top of its diagram. Match each connector ID and pin 1 mark before counting. Individual headers are shown separately.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| D0 / 2 | Module pad |  |
+| D11 / 3 | I²S SD |  |
+| D12 / 4 | I²S SCK |  |
+| D13 / 5 | I²S WS |  |
+| D14 / 6 | I²S RX1 |  |
+| D15 / 7 | I²S TX1 |  |
+| D2 / 8 | Module pad |  |
+| D3 / 9 | Module pad |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.svg) · CN2  /  9-way header · connector positions · Seeed Studio · XIAO POE RJ45 schematic p. 1 · CN2 and CN3. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## CN3  /  10-way header
+
+XIAO W5500 Ethernet Adapter. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
+
+Each header runs from pin 1 at the top of its diagram. Match each connector ID and pin 1 mark before counting. Individual headers are shown separately.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V / 1 | VDD_5V |  |
+| GND / 2 | Ground |  |
+| 3V3 / 3 | Power rail |  |
+| D17 / 4 | SPI SCK1 |  |
+| D18 / 5 | SPI MISO1 |  |
+| D19 / 6 | SPI MOSI1 |  |
+| D7 / 7 | RX |  |
+| D6 / 8 | TX |  |
+| D4 / 9 | SDA |  |
+| D5 / 10 | SCL |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.svg) · CN3  /  10-way header · connector positions · Seeed Studio · XIAO POE RJ45 schematic p. 1 · CN2 and CN3. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · XIAO W5500 Ethernet Adapter
+
+**pinout image** · Seeed Studio · XIAO POE RJ45 schematic p. 1 · CN2 and CN3. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![XIAO W5500 Ethernet Adapter reference preview](../../../../library/thumbs/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.webp)](../../../../library/media/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.svg)
+
+[Open original reference](../../../../library/media/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4.svg) · [Source 2](https://wiki.seeedstudio.com/xiao_w5500_ethernet_adapter/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+XIAO W5500 Ethernet Adapter. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
+
+Image revision: XIAO W5500 Ethernet Adapter
+
+SHA-256: `fd4f3173f9203e6480bd0d2e1270af680a08e2f1a352e03699d4837fe7a4ebb4`
 
 ## Hardware Overview (Back)
 

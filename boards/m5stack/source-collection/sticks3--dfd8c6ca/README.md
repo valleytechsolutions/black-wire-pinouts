@@ -70,24 +70,6 @@ Use the manufacturer diagram for orientation. Source labels are preserved; physi
 
 [Source evidence](https://docs.m5stack.com/en/core/StickS3) · Hat2-Bus · Transcribed from manufacturer table; independent electrical validation pending
 
-## HY2.0-4P · PORT.CUSTOM · cable view
-
-**pinout image** · M5Stack K150 manual p. 12 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![StickS3 reference preview](../../../../library/thumbs/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.webp)](../../../../library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg)
-
-[Open original reference](../../../../library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg) · [Source 2](https://docs.m5stack.com/en/core/StickS3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The guide heads this section PORT.A and labels the signal row PORT.CUSTOM.
-
-Image revision: StickS3 · K150 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -105,6 +87,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `81b9f54bfc655e1391907ef10ed1e8463138aa53b11ec6cc057ab068c94d15e0`
+
+## StickS3 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![StickS3 reference preview](../../../../library/thumbs/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.webp)](../../../../library/media/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.pdf)
+
+[Open original reference](../../../../library/media/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickS3.pdf) · [Source 2](https://docs.m5stack.com/en/core/StickS3)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3`
 
 ## StickS3 Schematics PDF
 
@@ -124,22 +124,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `e5272c97bbe52d6937bde89c9c85bfddb7d1d076145e4d2b960ff596c20d0226`
 
-## StickS3 — manufacturer hardware guide
+## HY2.0-4P · PORT.CUSTOM · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack K150 manual p. 12 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![StickS3 reference preview](../../../../library/thumbs/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.webp)](../../../../library/media/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.pdf)
+[![StickS3 reference preview](../../../../library/thumbs/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.webp)](../../../../library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg)
 
-[Open original reference](../../../../library/media/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.pdf)
+[Open original reference](../../../../library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickS3.pdf) · [Source 2](https://docs.m5stack.com/en/core/StickS3)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058.svg) · [Source 2](https://docs.m5stack.com/en/core/StickS3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. The guide heads this section PORT.A and labels the signal row PORT.CUSTOM.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: StickS3 · K150 · M5Stack manual 2026-12-04 · match your PCB revision
 
-SHA-256: `31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3`
+SHA-256: `cf0a3d63f7ca4f5f6a55106c1465b4036ef6b7611a3c1044be1bc4829bcf8058`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

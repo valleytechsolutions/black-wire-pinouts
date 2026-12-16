@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: reTerminal E1003 · v1.0
 
-Coverage: Source collection; review pending
+Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. GPIO numbers identify ESP32-S3 nets. Do not infer ADC support or channel numbers from these labels. Confirm shared functions first.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d95572958eb41df8dd)
 
@@ -18,9 +18,48 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [reTerminal E1003 V1.0 schematic](https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/202004522_reTerminal_E1003_V1.0_SCH_251231.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. GPIO numbers identify ESP32-S3 nets. Do not infer ADC support or channel numbers from these labels. Confirm shared functions first.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003/)
+
+## J2  /  Expansion header
+
+reTerminal E1003 · v1.0. GPIO numbers identify ESP32-S3 nets. Do not infer ADC support or channel numbers from these labels. Confirm shared functions first.
+
+Seeed numbers J2 top to bottom. Align pin 1 with HEADER_3V3 and pin 2 with ground.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Header supply |  |
+| GND / 2 | Ground |  |
+| GPIO47 / 3 | ESP32-S3 signal |  |
+| GPIO6 / 4 | ESP32-S3 signal |  |
+| GPIO20 / 5 | I²C0 clock |  |
+| GPIO19 / 6 | I²C0 data |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00.svg) · J2  /  Expansion header · connector positions · Seeed Studio · J2 schematic p. 8 and expansion header table. Connector order and signals reviewed on 2026-12-16. No electrical tests.
+
+## Connector map · reTerminal E1003 · v1.0
+
+**pinout image** · Seeed Studio · J2 schematic p. 8 and expansion header table. Connector order and signals reviewed on 2026-12-16. No electrical tests. · SVG
+
+[![reTerminal E1003 reference preview](../../../../library/thumbs/c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00.webp)](../../../../library/media/c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00.svg)
+
+[Open original reference](../../../../library/media/c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00.svg) · [Source 2](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+reTerminal E1003 · v1.0. GPIO numbers identify ESP32-S3 nets. Do not infer ADC support or channel numbers from these labels. Confirm shared functions first.
+
+Image revision: reTerminal E1003 · v1.0
+
+SHA-256: `c570d9dc02c2841e62ebb256095b3fc366ae76106dc5da53617a2c01f3601e00`
 
 ## Hardware Overview
 

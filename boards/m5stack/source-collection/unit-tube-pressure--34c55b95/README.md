@@ -35,24 +35,6 @@ Wire colors in M5Stack table order. Do not infer socket orientation.
 
 [Source evidence](https://docs.m5stack.com/en/unit/tube_pressure) · PinMap / HY2.0-4P · Manufacturer table checked. Confirm hardware revision.
 
-## Unit Tube Pressure · PORT.B cable pinout
-
-**pinout image** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
-
-[![Unit Tube Pressure reference preview](../../../../library/thumbs/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.webp)](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
-
-[Open original reference](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
-
-**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg) · [Source 2](https://docs.m5stack.com/en/unit/tube_pressure) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
-
-Image revision: U130 · PCB revision unspecified
-
-SHA-256: `c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -88,5 +70,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `b005b2079ddb48a9c7743e01a8e9058f56c1ab471ca86f2b941f20a4dc1b0bfd`
+
+## Unit Tube Pressure · PORT.B cable pinout
+
+**connector reference** · Pin labels compared with the M5Stack connector table. Partial connector scope. Independent electrical verification pending. · SVG
+
+[![Unit Tube Pressure reference preview](../../../../library/thumbs/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.webp)](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
+
+[Open original reference](../../../../library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg)
+
+**Credit and rights:** Original Black Wire artwork © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license covers this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee.svg) · [Source 2](https://docs.m5stack.com/en/unit/tube_pressure) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable colors and signal labels for PORT.B only. Match the marked port. Host GPIO numbers depend on the controller.
+
+Image revision: U130 · PCB revision unspecified
+
+SHA-256: `c04a2237f6f446134e2b94bec6d90a95c8bbc82de3d677e8d8be0c2774bb7dee`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

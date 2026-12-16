@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic CAN Base · A103 · match the cited M5Stack hardware revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. Logic side of the CAN transceiver. The dash marks a position unlabeled in PinMap.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d967181ddc065b5c5b)
 
@@ -14,13 +14,67 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20CAN%20Base)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_CAN_Base)
 
 - **hardware-guide / board**: [Atomic CAN Base — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atomic_CAN_Base.pdf) · [saved document](../../../../library/media/efd870a733c5004db6dec7af4d9619da692f2541560674bc4fafa3c8da247926.pdf)
+- **hardware-guide / board**: [M5Stack A103 · Atomic CAN Base](https://docs.m5stack.com/en/atom/Atomic_CAN_Base) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right. Logic side of the CAN transceiver. The dash marks a position unlabeled in PinMap.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_CAN_Base)
+
+## Atomic header left
+
+Logic side of the CAN transceiver. The dash marks a position unlabeled in PinMap.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| — / 2 | Unspecified by the manufacturer. |  |
+| — / 4 | Unspecified by the manufacturer. |  |
+| 5V / 6 | Supply net. Check direction and limits before wiring. |  |
+| GND / 8 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.svg) · Atomic header left · contact numbers · Checked Schematic P1 and Atomic PinMap and M5Stack A103 on 2026-12-16. No electrical test.
+
+## Atomic header right
+
+Logic side of the CAN transceiver. The dash marks a position unlabeled in PinMap.
+
+Top view, five contacts at right. Numbers follow M5Stack PinMap, starting at upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Supply net. Check direction and limits before wiring. |  |
+| CAN_TX / 3 | Transmit data to CAN transceiver |  |
+| CAN_RX / 5 | Receive data from CAN transceiver |  |
+| — / 7 | Unspecified by the manufacturer. |  |
+| — / 9 | Unspecified by the manufacturer. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.svg) · Atomic header right · contact numbers · Checked Schematic P1 and Atomic PinMap and M5Stack A103 on 2026-12-16. No electrical test.
+
+## M5Stack Atomic CAN Base · A103 · Atomic expansion header
+
+**pinout image** · Checked Schematic P1 and Atomic PinMap and M5Stack A103 on 2026-12-16. No electrical test. · SVG
+
+[![Atomic CAN Base reference preview](../../../../library/thumbs/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.webp)](../../../../library/media/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.svg)
+
+[Open original reference](../../../../library/media/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atomic_CAN_Base) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Logic side of the CAN transceiver. The dash marks a position unlabeled in PinMap.
+
+Image revision: Atomic CAN Base · A103 · match the cited M5Stack hardware revision
+
+SHA-256: `7e67776b8e3978dc5c1a52719a8336dddc42cb55a03f53e98631823529fe7388`
 
 ## Dimensions
 

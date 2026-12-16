@@ -56,24 +56,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack A014 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B, PORT.C · cable view
-
-**pinout image** · M5Stack A014 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Base M5GO Bottom reference preview](../../../../library/thumbs/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.webp)](../../../../library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg)
-
-[Open original reference](../../../../library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Original Core mapping. Other host boards may assign different GPIOs to these ports.
-
-Image revision: Base M5GO Bottom · A014 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -127,5 +109,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `9cec0cb8913cda3220218626895e5a587e2ba55a8d16be14b17a597f72e42908`
+
+## HY2.0-4P · PORT.B, PORT.C · cable view
+
+**connector reference** · M5Stack A014 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Base M5GO Bottom reference preview](../../../../library/thumbs/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.webp)](../../../../library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg)
+
+[Open original reference](../../../../library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_M5GO_Bottom) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Original Core mapping. Other host boards may assign different GPIOs to these ports.
+
+Image revision: Base M5GO Bottom · A014 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `51687134c3388a798585d15578d5b71c05cc1fc108cc4f715e627ea6c7534e07`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

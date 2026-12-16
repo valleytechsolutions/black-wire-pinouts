@@ -654,7 +654,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Grove - Node | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/72f8b865aa62f1388f8e6a2988535d665cca444080714c618bf356ee1bbcb1be.svg) |
 | Grove - Wio-E5 | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove - XBee Carrier | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove AI HAT for Edge Computing | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove AI HAT for Edge Computing | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/a88ab2ac8a77f0a0a6bca6afc4295a2b337325c6b0157518170444bb029a648b.svg) |
 | Grove Basic Kit for Raspberry Pi Pico | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove-Starter-Kit-for-Raspberry-Pi-Pico/) |
 | Grove Beginner Kit for Arduino | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Breakout for LinkIt Smart 7688 Duo | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/3e45453ca053757021a657b9c1b349858ccbe52b877dc78953e3e5689e0c5b38.svg) |
@@ -916,9 +916,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit Ultrasonic | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Ultrasonic-I2C | M5Stack | collection-reference / Source review pending | Identification needed |
 | MinIMU-9 v5 Gyro, Accelerometer, and Compass (LSM6DS33 and LIS3MDL Carrier) | Pololu | product-reference / Manufacturer documentation recorded | [Documentation](https://www.pololu.com/product/2738) |
-| MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/02ffbea0288e21f0926b83e75eee85063546bc5b4b1069256a402357a9ddd522.svg) |
 | SenseCAP A1101 (LoRaWAN Vision AI Sensor) | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| XIAO Soil Moisture Sensor | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| XIAO Soil Moisture Sensor | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/941d0798fbc29ef9c61e65c0103765e7aa6b0dae26f3bb61473d1dd6a49e40bd.svg) |
 | Xadow - Basic Sensors | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Xadow - Multichannel Gas Sensor | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/9fe891c98d5bfd3e761d71dc58c44cb234dc62c28e53ccc16cfbde7672a0ae3a.svg) |
 | mmWave Human Detection Sensor Kit (MR24HPC1) | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/6a76568952b49c7b700864603569bff0db5c1148fe9b9a15e1f7b9972274bd08.svg) |

@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U012-B manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U012-B manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit DAC2 reference preview](../../../../library/thumbs/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.webp)](../../../../library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg)
-
-[Open original reference](../../../../library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-DAC2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Unit DAC2 · U012-B · M5Stack manual 2026-12-03 · match your PCB revision
-
-SHA-256: `59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · JPG
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `607f2d5aff60a15387ee5c0f18023f762927e1b8b083d233c1a8c02125f772b3`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U012-B manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit DAC2 reference preview](../../../../library/thumbs/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.webp)](../../../../library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg)
+
+[Open original reference](../../../../library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit-DAC2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Unit DAC2 · U012-B · M5Stack manual 2026-12-03 · match your PCB revision
+
+SHA-256: `59abebbbf620dd9f2526185da4e45bdb50763e4ea6b13637fd879ca81aca5583`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

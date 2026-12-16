@@ -56,24 +56,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.B, PORT.C · cable view
-
-**pinout image** · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Base Dual 16340 reference preview](../../../../library/thumbs/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.webp)](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
-
-[Open original reference](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_Dual_16340) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. B and C show the manufacturer’s signal labels. Host pin numbers vary.
-
-Image revision: Base Dual 16340 · A179 · M5Stack PinMap · match your PCB revision
-
-SHA-256: `6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -91,6 +73,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `23a9a0a6c07790dd859f7a3f1eebf5a53364fb2406b875f4b29b4e7538ac1d41`
+
+## Base Dual 16340 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Base Dual 16340 reference preview](../../../../library/thumbs/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.webp)](../../../../library/media/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.pdf)
+
+[Open original reference](../../../../library/media/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_Dual_16340.pdf) · [Source 2](https://docs.m5stack.com/en/base/Base_Dual_16340)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a`
 
 ## Base Dual 16340 Schematic PDF
 
@@ -110,22 +110,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `664890a509ac3303383cd074bace46a8637fbdef270a3f06b7564ae5f48c1354`
 
-## Base Dual 16340 — manufacturer hardware guide
+## HY2.0-4P · PORT.B, PORT.C · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack A179 online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Base Dual 16340 reference preview](../../../../library/thumbs/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.webp)](../../../../library/media/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.pdf)
+[![Base Dual 16340 reference preview](../../../../library/thumbs/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.webp)](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
 
-[Open original reference](../../../../library/media/fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a.pdf)
+[Open original reference](../../../../library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_Dual_16340.pdf) · [Source 2](https://docs.m5stack.com/en/base/Base_Dual_16340)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_Dual_16340) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. B and C show the manufacturer’s signal labels. Host pin numbers vary.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Base Dual 16340 · A179 · M5Stack PinMap · match your PCB revision
 
-SHA-256: `fd542e271c73538a92c01e20f265436db01a9e6d46ba5e23e6a34a2008f4700a`
+SHA-256: `6643bfff975d4e426291ba63c1d18bc662b6588c27fad6d092b845325c22786f`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

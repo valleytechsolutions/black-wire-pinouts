@@ -57,24 +57,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack AI-003-Pro online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.C · cable view
-
-**pinout image** · M5Stack AI-003-Pro online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![AI Pyramid-Pro reference preview](../../../../library/thumbs/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.webp)](../../../../library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg)
-
-[Open original reference](../../../../library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg) · [Source 2](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Match each row to the corresponding connector label on the device.
-
-Image revision: AI Pyramid-Pro · AI-003-Pro · M5Stack PinMap · match your PCB revision
-
-SHA-256: `f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8`
-
 ## AI Pyramid-Pro Schematics PDF
 
 **original reference PDF** · Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending. · PDF
@@ -128,5 +110,23 @@ Manufacturer source retained unchanged. Source identity and visual scope inspect
 Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `b7edd2e57275f8f36af5b1464c33709af009c515837c50b009ae8729a697af92`
+
+## HY2.0-4P · PORT.A, PORT.C · cable view
+
+**connector reference** · M5Stack AI-003-Pro online PinMap. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![AI Pyramid-Pro reference preview](../../../../library/thumbs/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.webp)](../../../../library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg)
+
+[Open original reference](../../../../library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8.svg) · [Source 2](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Match each row to the corresponding connector label on the device.
+
+Image revision: AI Pyramid-Pro · AI-003-Pro · M5Stack PinMap · match your PCB revision
+
+SHA-256: `f71a7780687a89a3880d9b88978ee749424fb2e6bc7f44a44e12ef19d769bfc8`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

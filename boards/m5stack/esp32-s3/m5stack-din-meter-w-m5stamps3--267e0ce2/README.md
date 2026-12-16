@@ -56,23 +56,23 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K134 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B · cable view
+## DinMeter — manufacturer hardware guide
 
-**pinout image** · M5Stack K134 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
 
-[![M5Stack Din Meter w/ M5StampS3 reference preview](../../../../library/thumbs/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.webp)](../../../../library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg)
+[![M5Stack Din Meter w/ M5StampS3 reference preview](../../../../library/thumbs/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.webp)](../../../../library/media/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.pdf)
 
-[Open original reference](../../../../library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg)
+[Open original reference](../../../../library/media/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.pdf)
 
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg) · [Source 2](https://docs.m5stack.com/en/core/DinMeter) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/DinMeter.pdf) · [Source 2](https://docs.m5stack.com/en/core/M5DinMeter)
 
-Grove cable contacts only. Match each row to the corresponding connector label on the device.
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
 
-Image revision: DinMeter · K134 · M5Stack manual 2026-12-04 · match your PCB revision
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
-SHA-256: `a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098`
+SHA-256: `57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf`
 
 ## DinMeter Schematics PDF — schematic
 
@@ -92,22 +92,22 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `03ec335396e4f527119f89f697fca9887505dc1b28077871b2fb361ba6e4c070`
 
-## DinMeter — manufacturer hardware guide
+## HY2.0-4P · PORT.A, PORT.B · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack K134 manual p. 6 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![M5Stack Din Meter w/ M5StampS3 reference preview](../../../../library/thumbs/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.webp)](../../../../library/media/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.pdf)
+[![M5Stack Din Meter w/ M5StampS3 reference preview](../../../../library/thumbs/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.webp)](../../../../library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg)
 
-[Open original reference](../../../../library/media/57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf.pdf)
+[Open original reference](../../../../library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/DinMeter.pdf) · [Source 2](https://docs.m5stack.com/en/core/M5DinMeter)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098.svg) · [Source 2](https://docs.m5stack.com/en/core/DinMeter) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. Match each row to the corresponding connector label on the device.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: DinMeter · K134 · M5Stack manual 2026-12-04 · match your PCB revision
 
-SHA-256: `57d9667d5be19534ef492062f6dfa2c49a89dc6222645239b79503536e3e70bf`
+SHA-256: `a6f7b9853e83bce3dd2f36d24abb78881836b646dd3429df5271766036976098`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

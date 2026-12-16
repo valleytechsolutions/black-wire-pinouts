@@ -56,23 +56,23 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg) · J2 / OUT / HY2.0-4P · cable colors · Checked U218 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain RGB · U218 · HY2.0-4P pinout
+## Chain RGB — manufacturer hardware guide
 
-**pinout image** · Checked U218 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
 
-[![Chain RGB reference preview](../../../../library/thumbs/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.webp)](../../../../library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg)
+[![Chain RGB reference preview](../../../../library/thumbs/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.webp)](../../../../library/media/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.pdf)
 
-[Open original reference](../../../../library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg)
+[Open original reference](../../../../library/media/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.pdf)
 
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_RGB) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/chain/Chain_RGB.pdf) · [Source 2](https://docs.m5stack.com/en/chain/Chain_RGB)
 
-HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
 
-Image revision: Chain RGB · U218 · match the referenced schematic and PCB revision
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
-SHA-256: `d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b`
+SHA-256: `f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60`
 
 ## Chain RGB Schematics PDF
 
@@ -92,22 +92,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `35dc35183747dc7da279f05defcac93d7bef282c9df6c3a0cde19c4184cd43fc`
 
-## Chain RGB — manufacturer hardware guide
+## M5Stack Chain RGB · U218 · HY2.0-4P pinout
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · Checked U218 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
 
-[![Chain RGB reference preview](../../../../library/thumbs/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.webp)](../../../../library/media/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.pdf)
+[![Chain RGB reference preview](../../../../library/thumbs/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.webp)](../../../../library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg)
 
-[Open original reference](../../../../library/media/f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60.pdf)
+[Open original reference](../../../../library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/chain/Chain_RGB.pdf) · [Source 2](https://docs.m5stack.com/en/chain/Chain_RGB)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_RGB) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Chain RGB · U218 · match the referenced schematic and PCB revision
 
-SHA-256: `f993d1fac5bb095a672b705a5159d14b2870ba48774430c691b4a02ce8e96f60`
+SHA-256: `d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

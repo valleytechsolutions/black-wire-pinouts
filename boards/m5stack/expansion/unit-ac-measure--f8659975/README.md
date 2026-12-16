@@ -40,24 +40,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg) · PORT.A / HY2.0-4P · cable colors · M5Stack U164 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A · cable view
-
-**pinout image** · M5Stack U164 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit AC Measure reference preview](../../../../library/thumbs/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.webp)](../../../../library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg)
-
-[Open original reference](../../../../library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg) · [Source 2](https://docs.m5stack.com/en/unit/AC%20Measure%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the low-voltage cable assignments are shown. This sheet omits the mains terminals.
-
-Image revision: Unit AC Measure · U164 · M5Stack manual 2026-12-11 · match your PCB revision
-
-SHA-256: `3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36`
-
 ## Pinout
 
 **GPIO reference image** · Reviewed source · PNG
@@ -111,5 +93,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `8189ed3b7a9fbf9e5ea115a035459c2105f064039ae8eab5e8381a84be1019f8`
+
+## HY2.0-4P · PORT.A · cable view
+
+**connector reference** · M5Stack U164 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Unit AC Measure reference preview](../../../../library/thumbs/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.webp)](../../../../library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg)
+
+[Open original reference](../../../../library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36.svg) · [Source 2](https://docs.m5stack.com/en/unit/AC%20Measure%20Unit) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the low-voltage cable assignments are shown. This sheet omits the mains terminals.
+
+Image revision: Unit AC Measure · U164 · M5Stack manual 2026-12-11 · match your PCB revision
+
+SHA-256: `3dae499c2f9339e24f8f4daf430a3da1825c1d7cc00b20c8c2091d80edc3bd36`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

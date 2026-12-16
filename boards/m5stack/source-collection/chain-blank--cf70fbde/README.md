@@ -55,24 +55,6 @@ Cable view. Plug above the leads, black at left and white at right. Do not mirro
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg) · J2 / HY2.0-4P · cable colors · Checked U210 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
 
-## M5Stack Chain Blank · U210 · HY2.0-4P pinout
-
-**pinout image** · Checked U210 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
-
-[![Chain Blank reference preview](../../../../library/thumbs/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.webp)](../../../../library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg)
-
-[Open original reference](../../../../library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Blank) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-HY2.0-4P cable contacts only. Passive bridge. IO1 and IO2 pass through the fitted zero-ohm links R2 and R1, respectively. Check the links and any modifications before use.
-
-Image revision: Chain Blank · U210 · match the referenced schematic and PCB revision
-
-SHA-256: `b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -108,5 +90,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `fd2358da2a6e28870d7834cb93ba61158d2ab82176b08bc5a24bf052bbfc4af9`
+
+## M5Stack Chain Blank · U210 · HY2.0-4P pinout
+
+**connector reference** · Checked U210 Schematic p. 1 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+
+[![Chain Blank reference preview](../../../../library/thumbs/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.webp)](../../../../library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg)
+
+[Open original reference](../../../../library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Blank) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable contacts only. Passive bridge. IO1 and IO2 pass through the fitted zero-ohm links R2 and R1, respectively. Check the links and any modifications before use.
+
+Image revision: Chain Blank · U210 · match the referenced schematic and PCB revision
+
+SHA-256: `b6cdf851a38d529c703c0ead10ee4698e623744930d6985133238308fea8755d`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

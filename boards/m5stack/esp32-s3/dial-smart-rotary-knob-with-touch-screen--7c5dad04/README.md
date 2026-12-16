@@ -58,24 +58,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg) · PORT.B / HY2.0-4P · cable colors · M5Stack K130 manual p. 7 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.B · cable view
-
-**pinout image** · M5Stack K130 manual p. 7 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Dial - Smart Rotary Knob with Touch Screen reference preview](../../../../library/thumbs/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.webp)](../../../../library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg)
-
-[Open original reference](../../../../library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg) · [Source 2](https://docs.m5stack.com/en/core/M5Dial) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Match each row to the corresponding connector label on the device.
-
-Image revision: Dial · K130 · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11`
-
 ## Dial Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
@@ -93,5 +75,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `66be81ef2255363bbac105bffb959c33daad6239a0caa6e17f68660d1f6cd99d`
+
+## HY2.0-4P · PORT.A, PORT.B · cable view
+
+**connector reference** · M5Stack K130 manual p. 7 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Dial - Smart Rotary Knob with Touch Screen reference preview](../../../../library/thumbs/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.webp)](../../../../library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg)
+
+[Open original reference](../../../../library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11.svg) · [Source 2](https://docs.m5stack.com/en/core/M5Dial) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Match each row to the corresponding connector label on the device.
+
+Image revision: Dial · K130 · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `6342876a40c3d0f60675ce62d78424738bc0cc11129ca7034be2af0d7f55ab11`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

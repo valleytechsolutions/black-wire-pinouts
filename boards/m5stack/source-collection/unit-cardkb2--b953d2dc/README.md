@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack U215 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.CUSTOM · cable view
-
-**pinout image** · M5Stack U215 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Unit CardKB2 reference preview](../../../../library/thumbs/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.webp)](../../../../library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
-
-[Open original reference](../../../../library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_CardKB2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. The signal labels are alternatives. Check the keyboard mode before use.
-
-Image revision: Unit CardKB2 · U215 · M5Stack manual 2026-11-16 · match your PCB revision
-
-SHA-256: `626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -76,6 +58,24 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `13739352e9fdb47e194847cec8767d9236fb57b5c02fd4df1d9f5c23ad805f62`
+
+## Unit CardKB2 — manufacturer hardware guide
+
+**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+
+[![Unit CardKB2 reference preview](../../../../library/thumbs/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.webp)](../../../../library/media/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.pdf)
+
+[Open original reference](../../../../library/media/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.pdf)
+
+**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+
+[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_CardKB2.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_CardKB2)
+
+Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+
+Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+
+SHA-256: `a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9`
 
 ## Unit CardKB2 Schematics PDF
 
@@ -95,22 +95,22 @@ Image revision: As supplied in the original; match exact board revision
 
 SHA-256: `9f221a24d12bf9be0135ed339368c171ec5d9200574aba2dd50305416fe718fc`
 
-## Unit CardKB2 — manufacturer hardware guide
+## HY2.0-4P · PORT.CUSTOM · cable view
 
-**reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
+**connector reference** · M5Stack U215 manual p. 4 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
 
-[![Unit CardKB2 reference preview](../../../../library/thumbs/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.webp)](../../../../library/media/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.pdf)
+[![Unit CardKB2 reference preview](../../../../library/thumbs/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.webp)](../../../../library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
 
-[Open original reference](../../../../library/media/a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9.pdf)
+[Open original reference](../../../../library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg)
 
-**Credit and rights:** Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.. Source/manufacturer: M5Stack.
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_CardKB2.pdf) · [Source 2](https://docs.m5stack.com/en/unit/Unit_CardKB2)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_CardKB2) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
-Original document linked from this model’s manufacturer page. Preserve the document’s exact revision and named subassembly scope; a linked accessory schematic is not a whole-device pinout. This is a hardware manual, not a separately classified board datasheet.
+Grove cable contacts only. The signal labels are alternatives. Check the keyboard mode before use.
 
-Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
+Image revision: Unit CardKB2 · U215 · M5Stack manual 2026-11-16 · match your PCB revision
 
-SHA-256: `a25070b122ecbfa4565aed68a10b1f5b24869e82f103da00df47ce0cf336edd9`
+SHA-256: `626b4d6d3f0237291aac81bde22bf968f9625602a0da79e6ad9169c9a1304ae3`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

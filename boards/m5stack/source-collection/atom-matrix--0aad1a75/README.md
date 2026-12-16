@@ -41,24 +41,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack C008-B manual p. 7. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.CUSTOM · cable view
-
-**pinout image** · M5Stack C008-B manual p. 7. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![Atom-Matrix reference preview](../../../../library/thumbs/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.webp)](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
-
-[Open original reference](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
-
-Image revision: Atom-Matrix · C008-B · M5Stack manual 2026-12-04 · match your PCB revision
-
-SHA-256: `20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -94,5 +76,23 @@ Original document linked from this model’s manufacturer page. Preserve the doc
 Image revision: Use the revision printed in the original document; do not assume all hardware revisions are interchangeable
 
 SHA-256: `a0aab04ac5b0dfffef63b2fb4ae35c09b79e5423ae295e133e789a41b5ba88e5`
+
+## HY2.0-4P · PORT.CUSTOM · cable view
+
+**connector reference** · M5Stack C008-B manual p. 7. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![Atom-Matrix reference preview](../../../../library/thumbs/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.webp)](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
+
+[Open original reference](../../../../library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the named Grove connector is shown. Check the exact SKU before use.
+
+Image revision: Atom-Matrix · C008-B · M5Stack manual 2026-12-04 · match your PCB revision
+
+SHA-256: `20aec0b39f8be7303f59224e729b18657058e172b61e4fb386139a9cf7e6db41`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

@@ -54,24 +54,6 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg) · PORT.C / HY2.0-4P · cable colors · M5Stack K141 manual p. 11 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
 
-## HY2.0-4P · PORT.A, PORT.C · cable view
-
-**pinout image** · M5Stack K141 manual p. 11 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
-
-[![StamPLC reference preview](../../../../library/thumbs/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.webp)](../../../../library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg)
-
-[Open original reference](../../../../library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg)
-
-**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
-
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg) · [Source 2](https://docs.m5stack.com/en/core/StamPLC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
-
-Grove cable contacts only. Only the Grove ports are shown. This sheet excludes the control terminals.
-
-Image revision: StamPLC · K141 · M5Stack manual 2026-11-27 · match your PCB revision
-
-SHA-256: `dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d`
-
 ## Dimensions
 
 **source reference** · Unreviewed source · PNG
@@ -89,5 +71,23 @@ Original source index: Dimensions. This file is searchable but has not been prom
 Image revision: Not identified
 
 SHA-256: `be21af8b6868b44a881893ad9c5c321f3917ffbb6c8836d1da107669ba33b6da`
+
+## HY2.0-4P · PORT.A, PORT.C · cable view
+
+**connector reference** · M5Stack K141 manual p. 11 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests. · SVG
+
+[![StamPLC reference preview](../../../../library/thumbs/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.webp)](../../../../library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg)
+
+[Open original reference](../../../../library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d.svg) · [Source 2](https://docs.m5stack.com/en/core/StamPLC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Grove cable contacts only. Only the Grove ports are shown. This sheet excludes the control terminals.
+
+Image revision: StamPLC · K141 · M5Stack manual 2026-11-27 · match your PCB revision
+
+SHA-256: `dd52c58b9f9cec757a8f35fe325356e2135a42f08c9acd6f8b497a1b495b220d`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.
