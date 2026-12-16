@@ -10,7 +10,7 @@ Coverage: Connector views for reComputer Industrial R20xx. Match the indicated b
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/)
 
@@ -39,6 +39,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `80c7578b68f4e97a8637ade2f07b6ba8a863d3229b970ebdd9050d198a27b7e4`
 
 - **hardware-guide / board**: [reComputer Industrial R20xx hardware guide](https://wiki.seeedstudio.com/recomputer_industrial_r20xx_getting_start/) · online
+- **datasheet / board**: [Seeed Studio · R20xx series · R2035-12 only · SKU 100020831 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100020831.pdf) · online
 
 Connector views for reComputer Industrial R20xx. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

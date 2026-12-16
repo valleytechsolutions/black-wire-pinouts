@@ -34,11 +34,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-faces-joystick)
 
-[![Faces Joystick / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Faces Joystick / pinout image](../../library/maker-thumbs/dc3b9987dd753234163c0cb806e5a3e5a17e1d071e79974e3494eca390a7a8d2.webp)](../../library/maker-media/dc3b9987dd753234163c0cb806e5a3e5a17e1d071e79974e3494eca390a7a8d2.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack A007 PinMap   •   Faces Panel Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Faces QWERTY
 
@@ -204,11 +204,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a56f7ffa7285274433)
 
-[![Module 4EncoderMotor v1.1 / source reference](../../library/thumbs/1ba1ed93ccad22f1db507cb14a751e71c29f8e6e484dfc549062ba6a8c38fd09.webp)](../../library/media/1ba1ed93ccad22f1db507cb14a751e71c29f8e6e484dfc549062ba6a8c38fd09.jpg)
+[![Module 4EncoderMotor v1.1 / pinout image](../../library/maker-thumbs/877c20bf437af48bfa442bdd0966b54e2f60f31f58750920d6e1023a914b75a3.webp)](../../library/maker-media/877c20bf437af48bfa442bdd0966b54e2f60f31f58750920d6e1023a914b75a3.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M138-V11 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Modulino Buttons
 
@@ -264,11 +264,11 @@ SparkFun · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-sparkfun-986796aabfec)
 
-[![Qwiic Twist Hookup Guide / source reference](../../library/maker-thumbs/7049d69b25b892cfd292eb082369bc1134b0d25943043efb53d819abb7db9fd4.webp)](../../library/maker-media/7049d69b25b892cfd292eb082369bc1134b0d25943043efb53d819abb7db9fd4.jpg)
+[![Qwiic Twist Hookup Guide / pinout image](../../library/maker-thumbs/4f272d79885ebd2a3365f06ee3e7ebe5a8fbf8ad41f7e31767ca4a898b1a26b9.webp)](../../library/maker-media/4f272d79885ebd2a3365f06ee3e7ebe5a8fbf8ad41f7e31767ca4a898b1a26b9.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to SparkFun.
 
 ## RAK14002 WisBlock Touch Sensor Module
 
@@ -330,11 +330,11 @@ SparkFun · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-sparkfun-6f14efd964ef)
 
-[![SparkFun Qwiic Button Hookup Guide / source reference](../../library/maker-thumbs/fa780f53dfdfa7bebecb6132eb3ad6c5b054e0ea7b654f7a7ea23cf8e722ad9c.webp)](../../library/maker-media/fa780f53dfdfa7bebecb6132eb3ad6c5b054e0ea7b654f7a7ea23cf8e722ad9c.jpg)
+[![SparkFun Qwiic Button Hookup Guide / pinout image](../../library/maker-thumbs/137e613ea06c4e240753ccf47e795085d7a2172d32fbf8299ddb9dddb9b5e4e2.webp)](../../library/maker-media/137e613ea06c4e240753ccf47e795085d7a2172d32fbf8299ddb9dddb9b5e4e2.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to SparkFun.
 
 ## T-Display Keyboard Module
 
@@ -508,8 +508,8 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-3ed41ac2f7590b1856)
 
-[![Xadow - Q Touch Sensor / source reference](../../library/thumbs/dc9bf600cce0416fa45e8b55cbecda146ecfe134599c492eba38801d87587d2d.webp)](../../library/media/dc9bf600cce0416fa45e8b55cbecda146ecfe134599c492eba38801d87587d2d.png)
+[![Xadow - Q Touch Sensor / pinout image](../../library/maker-thumbs/b3d6d66305fa1ed9edb25849b865eb3fe0b9ef35625846e49aaf8f8575b8a09c.webp)](../../library/maker-media/b3d6d66305fa1ed9edb25849b865eb3fe0b9ef35625846e49aaf8f8575b8a09c.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB baa7e446a23a and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.

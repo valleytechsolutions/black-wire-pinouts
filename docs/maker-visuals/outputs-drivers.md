@@ -78,11 +78,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-3c05b617f1ed)
 
-[![Adafruit DRV8833 DC/Stepper Motor Driver Breakout Board / source reference](../../library/maker-thumbs/390b8d4fd3c7955db354f628a95dcae357bb80c08f291b73dc412751b40b8b53.webp)](../../library/maker-media/390b8d4fd3c7955db354f628a95dcae357bb80c08f291b73dc412751b40b8b53.jpg)
+[![Adafruit DRV8833 DC/Stepper Motor Driver Breakout Board / pinout image](../../library/maker-thumbs/1ed65f539f33e32d5c995f5ca69427a7e196a81b4b8f5030505b764ba7393195.webp)](../../library/maker-media/1ed65f539f33e32d5c995f5ca69427a7e196a81b4b8f5030505b764ba7393195.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit PCA9685 16-Channel Servo Driver
 
@@ -90,11 +90,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-f728bed24afd)
 
-[![Adafruit PCA9685 16-Channel Servo Driver / source reference](../../library/maker-thumbs/c3b835deab1c82f023de8b46cc0f739d8f672d7cd6c48f3ab86abc3306373ced.webp)](../../library/maker-media/c3b835deab1c82f023de8b46cc0f739d8f672d7cd6c48f3ab86abc3306373ced.jpg)
+[![Adafruit PCA9685 16-Channel Servo Driver / pinout image](../../library/maker-thumbs/b60dbd04c9854c70910b93bc8d8acdbecb0aab2e533c0b56b571ba9e608dd829.webp)](../../library/maker-media/b60dbd04c9854c70910b93bc8d8acdbecb0aab2e533c0b56b571ba9e608dd829.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit STEMMA Non-Latching Mini Relay
 
@@ -102,11 +102,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-bbff2124b1be)
 
-[![Adafruit STEMMA Non-Latching Mini Relay / source reference](../../library/maker-thumbs/f0ce2acde3ea725a5d82d76ae38fb8d19c32e1838b4375167f2773216f8d53b6.webp)](../../library/maker-media/f0ce2acde3ea725a5d82d76ae38fb8d19c32e1838b4375167f2773216f8d53b6.jpg)
+[![Adafruit STEMMA Non-Latching Mini Relay / pinout image](../../library/maker-thumbs/43310cf74f1b44bd05b2951ce13e6632bcc906de58494ac90dfa715f76acaf88.webp)](../../library/maker-media/43310cf74f1b44bd05b2951ce13e6632bcc906de58494ac90dfa715f76acaf88.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## AMIS-30543 Stepper Motor Driver Carrier
 
@@ -356,11 +356,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-634)
 
-[![Inland 16-channel 12-bit PWM/ Servo Driver / board labeling image](../../library/thumbs/f68875d85d7ef2dde31826a8860072807d0f52339d7b24e78d0b240430faaef8.webp)](../../library/media/f68875d85d7ef2dde31826a8860072807d0f52339d7b24e78d0b240430faaef8.png)
+[![Inland 16-channel 12-bit PWM/ Servo Driver / pinout image](../../library/maker-thumbs/61e18928b145a9905a43f0e67ba7028a94c7e6c2f9a253f1a3ee4591d71637f9.webp)](../../library/maker-media/61e18928b145a9905a43f0e67ba7028a94c7e6c2f9a253f1a3ee4591d71637f9.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland 3D Printer DRV8825 Kit (5PCS)
 
@@ -392,11 +392,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-637)
 
-[![Inland 5V Relay Module / board labeling image](../../library/thumbs/8bf73ca0b4b1c9a47028c6b64287b29e8dfd9c17c322e6094693fe725e44cd14.webp)](../../library/media/8bf73ca0b4b1c9a47028c6b64287b29e8dfd9c17c322e6094693fe725e44cd14.png)
+[![Inland 5V Relay Module / pinout image](../../library/maker-thumbs/92df0f2f09327c72f1cb7d69b328a60a621ce96486908c673a5cc73a49855aed.webp)](../../library/maker-media/92df0f2f09327c72f1cb7d69b328a60a621ce96486908c673a5cc73a49855aed.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland 8-channel 5V Relay Module
 
@@ -592,11 +592,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-dcmotor)
 
-[![Module DCMotor / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Module DCMotor / pinout image](../../library/maker-thumbs/40ecb780ef9e90370c081827bcaae9c9f1f4e3fffa6d83c0bb6296f10aa31a5b.webp)](../../library/maker-media/40ecb780ef9e90370c081827bcaae9c9f1f4e3fffa6d83c0bb6296f10aa31a5b.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack M021 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Servo
 
@@ -604,11 +604,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-servo)
 
-[![Module Servo / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Module Servo / pinout image](../../library/maker-thumbs/f17a5502ceee45345f7cf0bc9d72b0f700e0f6f1a4c6cd37576850a7b20fb0f9.webp)](../../library/maker-media/f17a5502ceee45345f7cf0bc9d72b0f700e0f6f1a4c6cd37576850a7b20fb0f9.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack M014 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Stepmotor
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic GPS Base v2.0 · A134-V2 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d8f1456f5c9d5feb9d)
 
@@ -18,10 +18,53 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Atomic GPS Base v2.0 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atomic_GPS_Base_v2.0.pdf) · [saved document](../../../../library/media/448a2f0f1fb0d06822e1c4f801a39e6e52fa7984fcb5899e377ffe1f35bd3e9a.pdf)
 - **schematic / board**: [Atomic GPS Base v2.0 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1158/SCH-A134-V2.pdf) · [saved document](../../../../library/media/45ba51f77028c8b1671d75a346a08406e6f54ee18687d76ffa4b9f21685f6e2f.pdf)
+- **hardware-guide / board**: [M5Stack A134-V2 · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/atom/Atomic_GPS_Base_v2.0) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_GPS_Base_v2.0)
+
+## Atomic-Bus
+
+Atomic-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Top view. Pin 1 is the lone top contact, on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| NC / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| UART_TX / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| UART_RX / 5 | M5Stack label |  |
+| 5V / 6 | M5Stack label |  |
+| RST / 7 | M5Stack label |  |
+| GND / 8 | M5Stack label |  |
+| NC / 9 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72.svg) · Atomic-Bus · numbered positions · Checked against the M5Stack A134-V2 PinMap   •   Atomic-Bus on 2026-12-15. No bench test.
+
+## M5Stack Atomic GPS Base v2.0 · A134-V2 · Atomic-Bus pinout
+
+**pinout image** · Checked against the M5Stack A134-V2 PinMap   •   Atomic-Bus on 2026-12-15. No bench test. · SVG
+
+[![Atomic GPS Base v2.0 reference preview](../../../../library/thumbs/c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72.webp)](../../../../library/media/c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72.svg)
+
+[Open original reference](../../../../library/media/c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atomic_GPS_Base_v2.0) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Atomic GPS Base v2.0 · A134-V2 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `c14ae58c20534607785a79169a50a5fbee5c6bc40a3791911792de8b71400c72`
 
 ## Dimensions
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: StamPLC IO · A176 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-a59b6e38adee032109)
 
@@ -15,10 +15,60 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/stamplc/StamPLC_IO)
 
 - **schematic / board**: [StamPLC IO Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1257/SCH_StamPLC_IO_SCH_V0.5_20260430_2026_07_02_18_04_04.pdf) · [saved document](../../../../library/media/545abb04745f44eb05fba6cd31121c9fc5ae200e7fe522e0d0003a48927c03d0.pdf)
+- **hardware-guide / board**: [M5Stack A176 · PinMap   •   StamPLC-Bus](https://docs.m5stack.com/en/stamplc/StamPLC_IO) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/stamplc/StamPLC_IO)
+
+## StamPLC-Bus
+
+StamPLC-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| IO_1 / 1 | M5Stack label |  |
+| IO_2 / 2 | M5Stack label |  |
+| IO_3 / 3 | M5Stack label |  |
+| IO_4 / 4 | M5Stack label |  |
+| IO_5 / 5 | M5Stack label |  |
+| IO_6 / 6 | M5Stack label |  |
+| IO_7 / 7 | M5Stack label |  |
+| IO_8 / 8 | M5Stack label |  |
+| USER_SDA / 9 | M5Stack label |  |
+| USER_SCL / 10 | M5Stack label |  |
+| EXT_5V / 11 | M5Stack label |  |
+| GND / 12 | M5Stack label |  |
+| GND / 13 | M5Stack label |  |
+| GND / 14 | M5Stack label |  |
+| GND / 15 | M5Stack label |  |
+| HV_IN / 16 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1.svg) · StamPLC-Bus · numbered positions · Checked against the M5Stack A176 PinMap   •   StamPLC-Bus on 2026-12-15. No bench test.
+
+## M5Stack StamPLC IO · A176 · StamPLC-Bus pinout
+
+**pinout image** · Checked against the M5Stack A176 PinMap   •   StamPLC-Bus on 2026-12-15. No bench test. · SVG
+
+[![StamPLC IO reference preview](../../../../library/thumbs/1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1.webp)](../../../../library/media/1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1.svg)
+
+[Open original reference](../../../../library/media/1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1.svg) · [Source 2](https://docs.m5stack.com/en/stamplc/StamPLC_IO) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+StamPLC-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Image revision: StamPLC IO · A176 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `1646c4cfb0f8ebba590ec41bea889d3f18ab75551a8cfad6f80a954df099b2b1`
 
 ## Dimensions
 

@@ -115,8 +115,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atom Printer](boards/m5stack/gpio-device/atom-printer--5e9e6aa8/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom QRCode v1.1](boards/m5stack/source-collection/atom-qrcode-v1.1--4f85b1c8/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Atom Socket](boards/m5stack/source-collection/atom-socket--492597e4/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atom Switch](boards/m5stack/source-collection/atom-switch--2082c441/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atom TFCard](boards/m5stack/source-collection/atom-tfcard--6ce87675/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Atom Switch](boards/m5stack/source-collection/atom-switch--2082c441/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atom TFCard](boards/m5stack/source-collection/atom-tfcard--6ce87675/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 1 | 5 |
 | M5Stack | [Atom-Lite](boards/m5stack/source-collection/atom-lite--d4513ac7/README.md) | Not recorded | 1 | 3 |
@@ -136,19 +136,19 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [AtomU](boards/m5stack/esp32-original/atomu--45dd178f/README.md) | ESP32 original | 1 | 2 |
 | M5Stack | [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 1 | 1 |
 | M5Stack | [Atomic](boards/m5stack/source-collection/atomic--18909e56/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atomic Audio-3.5 Base](boards/m5stack/source-collection/atomic-audio-3.5-base--28c751d2/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Atomic Audio-3.5 Base](boards/m5stack/source-collection/atomic-audio-3.5-base--28c751d2/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic Battery Base](boards/m5stack/source-collection/atomic-battery-base--66ed689c/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Atomic GPS Base](boards/m5stack/source-collection/atomic-gps-base--50ac30a1/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atomic GPS Base v2.0](boards/m5stack/source-collection/atomic-gps-base-v2.0--eb658755/README.md) | Not recorded | 0 | 3 |
-| M5Stack | [Atomic Motion Base](boards/m5stack/source-collection/atomic-motion-base--6183f6c7/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atomic PoE Base](boards/m5stack/source-collection/atomic-poe-base--8d9eb2f3/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atomic QRCode2 Base](boards/m5stack/source-collection/atomic-qrcode2-base--1ed4204e/README.md) | Not recorded | 0 | 3 |
-| M5Stack | [Atomic SPK Base](boards/m5stack/source-collection/atomic-spk-base--cd092f52/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atomic Stepmotor Base](boards/m5stack/source-collection/atomic-stepmotor-base--b7725769/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atomic ToChain Base](boards/m5stack/source-collection/atomic-tochain-base--073adae5/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [Atomic GPS Base v2.0](boards/m5stack/source-collection/atomic-gps-base-v2.0--eb658755/README.md) | Not recorded | 1 | 4 |
+| M5Stack | [Atomic Motion Base](boards/m5stack/source-collection/atomic-motion-base--6183f6c7/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [Atomic PoE Base](boards/m5stack/source-collection/atomic-poe-base--8d9eb2f3/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atomic QRCode2 Base](boards/m5stack/source-collection/atomic-qrcode2-base--1ed4204e/README.md) | Not recorded | 1 | 4 |
+| M5Stack | [Atomic SPK Base](boards/m5stack/source-collection/atomic-spk-base--cd092f52/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atomic Stepmotor Base](boards/m5stack/source-collection/atomic-stepmotor-base--b7725769/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [Atomic ToChain Base](boards/m5stack/source-collection/atomic-tochain-base--073adae5/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atomic ToUnit Base](boards/m5stack/source-collection/atomic-tounit-base--08d633cb/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [Atomic Voice Base](boards/m5stack/source-collection/atomic-voice-base--3383a8ef/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [Atomic Voice Base](boards/m5stack/source-collection/atomic-voice-base--3383a8ef/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Bala](boards/m5stack/gpio-device/bala--cd67d443/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Basic](boards/m5stack/source-collection/basic--7fa515d0/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Chain Captain](boards/m5stack/esp32-s3r8/chain-captain--82429e82/README.md) | ESP32-S3R8 | 0 | 0 |
@@ -161,7 +161,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Not recorded | 0 | 4 |
+| M5Stack | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Not recorded | 1 | 5 |
 | M5Stack | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 1 | 6 |
 | M5Stack | [CoreS3 ESP32 IoT](boards/m5stack/esp32-s3/cores3-esp32-iot--d3e976ce/README.md) | ESP32-S3 | 1 | 4 |
 | M5Stack | [CoreS3 SE ESP32S3 IoT](boards/m5stack/esp32-s3/cores3-se-esp32s3-iot--28dff493/README.md) | ESP32-S3 | 1 | 1 |

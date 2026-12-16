@@ -2,25 +2,107 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi
 
-Coverage: Source collection; review pending
+Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-06f212159c0fa5b28d)
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
 
 - **datasheet / component**: [MCP2517FD datasheet](https://files.seeedstudio.com/wiki/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/res/MCP2517-datasheet.pdf) · online
 - **datasheet / component**: [MCP2557FD datasheet](https://files.seeedstudio.com/wiki/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/res/MCP2557-datasheet.pdf) · online
 - **schematic / board**: [2-Channel CAN-BUS FD Shield for Raspberry Pi schematic](https://files.seeedstudio.com/wiki/CAN-BUS-FD/CAN-BUS(FD)-HAT-for-Raspberry-Pi_MCP2518FD_SCH.pdf) · online
+- **design-files / board**: [Seeed Studio · PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/res/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi.zip) · online
+- **datasheet / board**: [Seeed Studio · 2-Channel CAN-BUS FD Shield for Raspberry Pi · SKU 103030296 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030296.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/)
+
+## J2
+
+PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J2 and pad 1. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| CAN_0_H / 1 | PCB net label. Confirm direction and function in the module documentation. |  |
+| CAN_0_L / 2 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 3 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg) · J2 · PCB pads · Seeed Studio EAGLE PCB 263fa16713ef and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## J9
+
+PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J9 and pad 1. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| CAN_1_H / 1 | PCB net label. Confirm direction and function in the module documentation. |  |
+| CAN_1_L / 2 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 3 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg) · J9 · PCB pads · Seeed Studio EAGLE PCB 263fa16713ef and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## J3
+
+PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J3 and pad 1. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| SCL_H / 1 | Clock net as labeled on this board. |  |
+| SDA_H / 2 | Data net as labeled on this board. |  |
+| VCC_G / 3 | Rail label only. Verify direction and limits separately. |  |
+| GND / 4 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg) · J3 · PCB pads · Seeed Studio EAGLE PCB 263fa16713ef and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## J4
+
+PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J4 and pad 1. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| SCL_H / 1 | Clock net as labeled on this board. |  |
+| SDA_H / 2 | Data net as labeled on this board. |  |
+| VCC_G / 3 | Rail label only. Verify direction and limits separately. |  |
+| GND / 4 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg) · J4 · PCB pads · Seeed Studio EAGLE PCB 263fa16713ef and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## PCB pad map · PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi
+
+**pinout image** · Seeed Studio EAGLE PCB 263fa16713ef and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests. · SVG
+
+[![2-Channel CAN-BUS FD Shield for Raspberry Pi reference preview](../../../../library/thumbs/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.webp)](../../../../library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg)
+
+[Open original reference](../../../../library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c.svg) · [Source 2](https://wiki.seeedstudio.com/2-Channel-CAN-BUS-FD-Shield-for-Raspberry-Pi/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi. Named PCB contacts only. The maps show individual footprints in top view.
+
+Image revision: PCB revision unspecified · 2-Channel CAN-BUS(FD) Shield for Raspberry Pi
+
+SHA-256: `9f05b4c64a81b5e6c789c9e4ba1b782c754187fee1dce6540daacbdf2245a00c`
 
 ## Block Diagram
 

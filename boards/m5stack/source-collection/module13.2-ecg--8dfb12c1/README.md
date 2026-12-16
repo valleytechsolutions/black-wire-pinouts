@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Module13.2 ECG · M034 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0792da4c3ab81f4173)
 
@@ -12,13 +12,77 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/module/ecg)
+[Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2_ECG)
 
 - **hardware-guide / board**: [Module13.2 ECG — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_ECG.pdf) · [saved document](../../../../library/media/79043ec4d52ff7d2c34ce19e47097bdee4210433b110627c2c22d06f6346512c.pdf)
+- **hardware-guide / board**: [M5Stack M034 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/Module13.2_ECG) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2_ECG)
+
+## M5-Bus
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Bottom view. Match pin 1 at upper left before tracing either column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| GND / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| GND / 5 | M5Stack label |  |
+| Unspecified / 6 | No function listed for this position |  |
+| Unspecified / 7 | No function listed for this position |  |
+| Unspecified / 8 | No function listed for this position |  |
+| Unspecified / 9 | No function listed for this position |  |
+| Unspecified / 10 | No function listed for this position |  |
+| Unspecified / 11 | No function listed for this position |  |
+| 3V3 / 12 | M5Stack label |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+| Unspecified / 17 | No function listed for this position |  |
+| Unspecified / 18 | No function listed for this position |  |
+| Unspecified / 19 | No function listed for this position |  |
+| RXD / 20 | M5Stack label |  |
+| Unspecified / 21 | No function listed for this position |  |
+| TXD / 22 | M5Stack label |  |
+| Unspecified / 23 | No function listed for this position |  |
+| Unspecified / 24 | No function listed for this position |  |
+| HPWR / 25 | M5Stack label |  |
+| Unspecified / 26 | No function listed for this position |  |
+| HPWR / 27 | M5Stack label |  |
+| 5V / 28 | M5Stack label |  |
+| HPWR / 29 | M5Stack label |  |
+| BAT / 30 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a.svg) · M5-Bus · numbered positions · Checked against the M5Stack M034 PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Module13.2 ECG · M034 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M034 PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Module13.2 ECG reference preview](../../../../library/thumbs/fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a.webp)](../../../../library/media/fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a.svg)
+
+[Open original reference](../../../../library/media/fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a.svg) · [Source 2](https://docs.m5stack.com/en/module/Module13.2_ECG) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Module13.2 ECG · M034 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `fd956c4092d53f0bc461bd4a0d94ecedfbcde83a06fcd7b5b5ed059d3157562a`
 
 ## Dimensions
 

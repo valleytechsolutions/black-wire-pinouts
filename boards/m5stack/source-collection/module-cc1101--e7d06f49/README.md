@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Module CC1101 · M146 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-27ec83602a0e893308)
 
@@ -15,10 +15,74 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module_CC1101)
 
 - **schematic / board**: [Module CC1101 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1188/SCH_Module_CC1101_SCH_Main_V0.1_20241230_2025_07_04_19_47_33.pdf) · [saved document](../../../../library/media/5702d2a462606d7d550ccf49dbe54924cbdb66c03af4a69f768cdd5a33a7b57f.pdf)
+- **hardware-guide / board**: [M5Stack M146 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/Module_CC1101) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module_CC1101)
+
+## M5-Bus
+
+M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
+
+Bottom view. Match pin 1 at upper left before tracing either column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| GD00 / GD02 (SW) / 2 | M5Stack label |  |
+| GND / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| GND / 5 | M5Stack label |  |
+| Unspecified / 6 | No function listed for this position |  |
+| MOSI / 7 | M5Stack label |  |
+| CSN (SW) / 8 | M5Stack label |  |
+| MISO / 9 | M5Stack label |  |
+| Unspecified / 10 | No function listed for this position |  |
+| SCK / 11 | M5Stack label |  |
+| Unspecified / 12 | No function listed for this position |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+| Unspecified / 17 | No function listed for this position |  |
+| Unspecified / 18 | No function listed for this position |  |
+| Unspecified / 19 | No function listed for this position |  |
+| GD00 / GD02 (SW) / 20 | M5Stack label |  |
+| CSN (SW) / 21 | M5Stack label |  |
+| GD00 / GD02 (SW) / 22 | M5Stack label |  |
+| CSN (SW) / 23 | M5Stack label |  |
+| CSN (SW) / 24 | M5Stack label |  |
+| HPWR / 25 | M5Stack label |  |
+| Unspecified / 26 | No function listed for this position |  |
+| HPWR / 27 | M5Stack label |  |
+| 5V / 28 | M5Stack label |  |
+| HPWR / 29 | M5Stack label |  |
+| Unspecified / 30 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg) · M5-Bus · numbered positions · Checked against the M5Stack M146 PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Module CC1101 · M146 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M146 PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Module CC1101 reference preview](../../../../library/thumbs/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.webp)](../../../../library/media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg)
+
+[Open original reference](../../../../library/media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg) · [Source 2](https://docs.m5stack.com/en/module/Module_CC1101) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
+
+Image revision: Module CC1101 · M146 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c`
 
 ## Dimensions
 

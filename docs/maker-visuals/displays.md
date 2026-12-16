@@ -946,11 +946,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-ca7cb99c2341)
 
-[![Adafruit LED Backpacks / source reference](../../library/maker-thumbs/7ec0353e716479c9c466ff5d24d1e492ca2f5824f968cfc69389e506dc341ddd.webp)](../../library/maker-media/7ec0353e716479c9c466ff5d24d1e492ca2f5824f968cfc69389e506dc341ddd.jpg)
+[![Adafruit LED Backpacks / pinout image](../../library/maker-thumbs/d1a3b2e6e2b2a046c2428afbb812c22b88a88b2f7c7d946963653aac786aaf43.webp)](../../library/maker-media/d1a3b2e6e2b2a046c2428afbb812c22b88a88b2f7c7d946963653aac786aaf43.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit OLED FeatherWing
 
@@ -958,11 +958,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-bc27aae30369)
 
-[![Adafruit OLED FeatherWing / source reference](../../library/maker-thumbs/76ac6b272efcf99f2064ba3d57588ee0ebbc1d58df6d50e02b2704e85059289d.webp)](../../library/maker-media/76ac6b272efcf99f2064ba3d57588ee0ebbc1d58df6d50e02b2704e85059289d.jpg)
+[![Adafruit OLED FeatherWing / pinout image](../../library/maker-thumbs/5c87979bd2da0109ca014f3b41973330ada7bf643d8729be09e6011aec810c26.webp)](../../library/maker-media/5c87979bd2da0109ca014f3b41973330ada7bf643d8729be09e6011aec810c26.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit Sharp Memory Display Breakout
 
@@ -970,11 +970,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-d7c5159e09e2)
 
-[![Adafruit Sharp Memory Display Breakout / source reference](../../library/maker-thumbs/fc1fd81adbc434a8877b7013bbc1eb9a146f7c9a920cbcfb70fa0694c1a834cb.webp)](../../library/maker-media/fc1fd81adbc434a8877b7013bbc1eb9a146f7c9a920cbcfb70fa0694c1a834cb.jpg)
+[![Adafruit Sharp Memory Display Breakout / pinout image](../../library/maker-thumbs/10c618d6e2c9f89d3bbc893b582e4874d30d1e3524c72c3f230dd4140c794267.webp)](../../library/maker-media/10c618d6e2c9f89d3bbc893b582e4874d30d1e3524c72c3f230dd4140c794267.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Character LCDs
 
@@ -1142,11 +1142,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-649)
 
-[![Inland 1602 I2C Module / board labeling image](../../library/thumbs/8a85fba15dd10b2601270647ee9f075caa628f9480deeb040704786b5834db91.webp)](../../library/media/8a85fba15dd10b2601270647ee9f075caa628f9480deeb040704786b5834db91.png)
+[![Inland 1602 I2C Module / pinout image](../../library/maker-thumbs/d3665c5b3bef3e2f6ae115c6814fb89117b9a49580db8952f67bd613265b22d7.webp)](../../library/maker-media/d3665c5b3bef3e2f6ae115c6814fb89117b9a49580db8952f67bd613265b22d7.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland 2.13 Inch E-Ink LCD Display Screen
 
@@ -1178,11 +1178,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-673)
 
-[![Inland Electronic E-Paper E-Ink Screen Display Module 1.54 Inch for Arduino Raspberry pi / board labeling image](../../library/thumbs/18d9e7c254ca82ab729970c1064174ff4cf468e548168feb7b6e5732e4e6195d.webp)](../../library/media/18d9e7c254ca82ab729970c1064174ff4cf468e548168feb7b6e5732e4e6195d.png)
+[![Inland Electronic E-Paper E-Ink Screen Display Module 1.54 Inch for Arduino Raspberry pi / pinout image](../../library/maker-thumbs/cc9e6363e07d297c41233f5581b7d778a8a5f12b45aaebc8fb1a5e294e37215f.webp)](../../library/maker-media/cc9e6363e07d297c41233f5581b7d778a8a5f12b45aaebc8fb1a5e294e37215f.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland IIC SPI 1.3" 128x64 OLED V2.0 Graphic Display Module for Arduino UNO R3
 
@@ -1580,11 +1580,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-b7a01acf3f960b5f03)
 
-[![Xadow - RGB OLED 96x64 / source reference](../../library/thumbs/712849fcca0f04dac4b0f863b14a6846e877926bf16e1caa482f8174f745189a.webp)](../../library/media/712849fcca0f04dac4b0f863b14a6846e877926bf16e1caa482f8174f745189a.png)
+[![Xadow - RGB OLED 96x64 / pinout image](../../library/maker-thumbs/450493754c6b5cd1ca3cd88f9ba6fd348c124e9b6b55389b691a5365137c60bc.webp)](../../library/maker-media/450493754c6b5cd1ca3cd88f9ba6fd348c124e9b6b55389b691a5365137c60bc.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 5358d89190b3 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## ZX1D30N2424SE09L
 

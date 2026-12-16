@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat Proto · U060 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-370b1f4efeb3ea0a02)
 
@@ -15,10 +15,52 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-proto)
 
 - **schematic / board**: [Hat Proto Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/862/StickHat_PROTO.pdf) · [saved document](../../../../library/media/81bce661de41bd190c4c583d7c009e0623796df31917e3ff554f820af088c1fe.pdf)
+- **hardware-guide / board**: [M5Stack U060 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/hat-proto) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-proto)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| 5V / 2 | M5Stack label |  |
+| G26 / 3 | M5Stack label |  |
+| G36 / 4 | M5Stack label |  |
+| G0 / 5 | M5Stack label |  |
+| BAT / 6 | M5Stack label |  |
+| 3V3 / 7 | M5Stack label |  |
+| 5V_IN / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U060 PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat Proto · U060 · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U060 PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat Proto reference preview](../../../../library/thumbs/64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68.webp)](../../../../library/media/64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68.svg)
+
+[Open original reference](../../../../library/media/64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68.svg) · [Source 2](https://docs.m5stack.com/en/hat/hat-proto) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Image revision: Hat Proto · U060 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `64bbe6998d75831dd3099779c5180d0975bb67729fcd6d24435afb01e6693a68`
 
 ## Dimensions
 

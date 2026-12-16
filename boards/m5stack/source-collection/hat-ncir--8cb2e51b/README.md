@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat NCIR · U061 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-3dd88ccd022a68d8c4)
 
@@ -15,10 +15,52 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-ncir)
 
 - **schematic / board**: [Hat NCIR Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/851/U061-StickHat_NCIR-SCHE.pdf) · [saved document](../../../../library/media/3943614b99e8820aa58ed0ba01e86fbfa5496f1675d326d12eb1425ebd215927.pdf)
+- **hardware-guide / board**: [M5Stack U061 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/hat-ncir) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-ncir)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| I2C_SCL / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| I2C_SDA / 5 | M5Stack label |  |
+| NC / 6 | M5Stack label |  |
+| 3V3 / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U061 PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat NCIR · U061 · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U061 PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat NCIR reference preview](../../../../library/thumbs/5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7.webp)](../../../../library/media/5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7.svg)
+
+[Open original reference](../../../../library/media/5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7.svg) · [Source 2](https://docs.m5stack.com/en/hat/hat-ncir) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat NCIR · U061 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `5f385bc15e02913de57221475608290f91334b0ef0309562373f855f235526b7`
 
 ## Dimensions
 

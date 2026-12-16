@@ -54,11 +54,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-apds9999)
 
-[![Adafruit APDS9999 Proximity / Lux / Color Sensor / reference PDF](../../library/thumbs/ae5d0bce9aa1fd4aaf10033b14169541e13cc15db636868e1588e10f0c5c0cea.webp)](../../library/media/ae5d0bce9aa1fd4aaf10033b14169541e13cc15db636868e1588e10f0c5c0cea.pdf)
+[![Adafruit APDS9999 Proximity / Lux / Color Sensor / pinout image](../../library/maker-thumbs/82ee5d607096eb42e5764e3d40886c0b35fca23bd24ee74b356d8c93123a8210.webp)](../../library/maker-media/82ee5d607096eb42e5764e3d40886c0b35fca23bd24ee74b356d8c93123a8210.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit AS7331 UVA / UVB / UVC Sensor
 
@@ -66,11 +66,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-as7331)
 
-[![Adafruit AS7331 UVA / UVB / UVC Sensor / reference PDF](../../library/thumbs/cac2cf98888600ee8faf63105582413046770a78fde8c7a211828ba63fe23352.webp)](../../library/media/cac2cf98888600ee8faf63105582413046770a78fde8c7a211828ba63fe23352.pdf)
+[![Adafruit AS7331 UVA / UVB / UVC Sensor / pinout image](../../library/maker-thumbs/2fdbc1c7d59908465834d186242f9d15bc1af40ac8017b1f32eddafd4b076b27.webp)](../../library/maker-media/2fdbc1c7d59908465834d186242f9d15bc1af40ac8017b1f32eddafd4b076b27.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit AS7343 14-Channel Light / Color Sensor
 
@@ -78,11 +78,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-as7343)
 
-[![Adafruit AS7343 14-Channel Light / Color Sensor / reference PDF](../../library/thumbs/b25d328c1cebf509dd87dbebbbd89b376b46d2452c441f81c668e60542d61301.webp)](../../library/media/b25d328c1cebf509dd87dbebbbd89b376b46d2452c441f81c668e60542d61301.pdf)
+[![Adafruit AS7343 14-Channel Light / Color Sensor / pinout image](../../library/maker-thumbs/484da4fac8fef2f4b8c08710d87c93ea8375dea98cd78ad0e5f50d53135bb7be.webp)](../../library/maker-media/484da4fac8fef2f4b8c08710d87c93ea8375dea98cd78ad0e5f50d53135bb7be.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit BH1750 Ambient Light Sensor
 
@@ -90,11 +90,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-1e2e6f5dc16e)
 
-[![Adafruit BH1750 Ambient Light Sensor / source reference](../../library/maker-thumbs/49b86e63f5a3ee8dd72563719f330cd44b49adc3f5443e7f3c80da997149b269.webp)](../../library/maker-media/49b86e63f5a3ee8dd72563719f330cd44b49adc3f5443e7f3c80da997149b269.png)
+[![Adafruit BH1750 Ambient Light Sensor / pinout image](../../library/maker-thumbs/e34fa55ce940fe4116287cde93daba4a100a9005a2acdd2e3eb6f68cbe31bdb2.webp)](../../library/maker-media/e34fa55ce940fe4116287cde93daba4a100a9005a2acdd2e3eb6f68cbe31bdb2.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit BME280 Humidity + Barometric Pressure + Temperature Sensor Breakout
 
@@ -186,11 +186,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-max44009)
 
-[![Adafruit MAX44009 Lux Light Sensor / reference PDF](../../library/thumbs/a28caebaf5f98584dc83fda0af3790d02593dba8f8caa0a52307f87d72aa6c26.webp)](../../library/media/a28caebaf5f98584dc83fda0af3790d02593dba8f8caa0a52307f87d72aa6c26.pdf)
+[![Adafruit MAX44009 Lux Light Sensor / pinout image](../../library/maker-thumbs/a1364795ac3365bee158b8fce24a3b165b7b697aeacf162d299c9131ba41c89a.webp)](../../library/maker-media/a1364795ac3365bee158b8fce24a3b165b7b697aeacf162d299c9131ba41c89a.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit SCD-4x - True CO2 Temperature and Humidity Sensors
 
@@ -234,11 +234,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-stcc4)
 
-[![Adafruit STCC4 and SHT41 CO2 / Temperature / Humidity Sensor / reference PDF](../../library/thumbs/082f8196c04cb187666bbc8fd16c3816440ebac7d9039bb058e3269d84888aa3.webp)](../../library/media/082f8196c04cb187666bbc8fd16c3816440ebac7d9039bb058e3269d84888aa3.pdf)
+[![Adafruit STCC4 and SHT41 CO2 / Temperature / Humidity Sensor / pinout image](../../library/maker-thumbs/c02d4d01b98f4e66ca0bf846f5217ccceed41b8329e8871387581ce5e52ef038.webp)](../../library/maker-media/c02d4d01b98f4e66ca0bf846f5217ccceed41b8329e8871387581ce5e52ef038.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TCS3430 / TCS34303 Ambient Tri-Stimulus Color Sensor
 
@@ -246,11 +246,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tcs3430)
 
-[![Adafruit TCS3430 / TCS34303 Ambient Tri-Stimulus Color Sensor / reference PDF](../../library/thumbs/b643b63a5320b310625a1ab1fcda745e13ecab4aa07e436b01ea875da02500df.webp)](../../library/media/b643b63a5320b310625a1ab1fcda745e13ecab4aa07e436b01ea875da02500df.pdf)
+[![Adafruit TCS3430 / TCS34303 Ambient Tri-Stimulus Color Sensor / pinout image](../../library/maker-thumbs/5da4fb04b4f55be104e4bbdbbbd1a003f767ea4ea826d792f1b85cc4413a9b36.webp)](../../library/maker-media/5da4fb04b4f55be104e4bbdbbbd1a003f767ea4ea826d792f1b85cc4413a9b36.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TCS3448 14-Channel Light / Color Sensor
 
@@ -258,11 +258,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tcs3448)
 
-[![Adafruit TCS3448 14-Channel Light / Color Sensor / reference PDF](../../library/thumbs/168b64151ebc4ed12bb5850cfd6abfc5a7dd5fd9464c86e86b090fc23a9d105c.webp)](../../library/media/168b64151ebc4ed12bb5850cfd6abfc5a7dd5fd9464c86e86b090fc23a9d105c.pdf)
+[![Adafruit TCS3448 14-Channel Light / Color Sensor / pinout image](../../library/maker-thumbs/69dd7508b567b6aa527587eec056acff5030ef03f4bd191c78c48ed966423bf8.webp)](../../library/maker-media/69dd7508b567b6aa527587eec056acff5030ef03f4bd191c78c48ed966423bf8.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TMF8801 Time-of-Flight Distance Sensor
 
@@ -270,11 +270,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tmf8801)
 
-[![Adafruit TMF8801 Time-of-Flight Distance Sensor / reference PDF](../../library/thumbs/298490e320db909f06f8663be76395a35bc5b53d4b5a6837a7d29f16f5303748.webp)](../../library/media/298490e320db909f06f8663be76395a35bc5b53d4b5a6837a7d29f16f5303748.pdf)
+[![Adafruit TMF8801 Time-of-Flight Distance Sensor / pinout image](../../library/maker-thumbs/cd683f4ebf00f84fef9777fc54bdef8022d4a708b5e8631c153381a3d4aba744.webp)](../../library/maker-media/cd683f4ebf00f84fef9777fc54bdef8022d4a708b5e8631c153381a3d4aba744.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TMF8806 Time-of-Flight Distance Sensor
 
@@ -282,11 +282,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tmf8806)
 
-[![Adafruit TMF8806 Time-of-Flight Distance Sensor / reference PDF](../../library/thumbs/53463321eb868c96b02d4f7b7bd26a8acfd7310b4e0dffb9441e33092aeb2cdb.webp)](../../library/media/53463321eb868c96b02d4f7b7bd26a8acfd7310b4e0dffb9441e33092aeb2cdb.pdf)
+[![Adafruit TMF8806 Time-of-Flight Distance Sensor / pinout image](../../library/maker-thumbs/d7274a6aadf0d7f2abfffee3aa5e3f49c13ab61ca050e2dee83b983d80544788.webp)](../../library/maker-media/d7274a6aadf0d7f2abfffee3aa5e3f49c13ab61ca050e2dee83b983d80544788.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TMP119 High-Precision Temperature Sensor
 
@@ -294,11 +294,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tmp119)
 
-[![Adafruit TMP119 High-Precision Temperature Sensor / reference PDF](../../library/thumbs/68faf0a68ec554826dd96da629ad0d3774c6e339f4243f6a7068ea079cf2210b.webp)](../../library/media/68faf0a68ec554826dd96da629ad0d3774c6e339f4243f6a7068ea079cf2210b.pdf)
+[![Adafruit TMP119 High-Precision Temperature Sensor / pinout image](../../library/maker-thumbs/40f380d4e1514171bc4bc12c482e185655ff5215bf87b8e0b7f3b03df9613200.webp)](../../library/maker-media/40f380d4e1514171bc4bc12c482e185655ff5215bf87b8e0b7f3b03df9613200.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit TSL2585 Digital UVA and Ambient Light Sensor
 
@@ -306,11 +306,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-tsl2585)
 
-[![Adafruit TSL2585 Digital UVA and Ambient Light Sensor / reference PDF](../../library/thumbs/65aef74edcaf48f437c4f1b80d4ff062890b92fdaa95bd3b2d597fe12fd6ad96.webp)](../../library/media/65aef74edcaf48f437c4f1b80d4ff062890b92fdaa95bd3b2d597fe12fd6ad96.pdf)
+[![Adafruit TSL2585 Digital UVA and Ambient Light Sensor / pinout image](../../library/maker-thumbs/eac1c97aa6635c0be1fedecaf0780586c84c7c9f25f762257f1b877df4617af8.webp)](../../library/maker-media/eac1c97aa6635c0be1fedecaf0780586c84c7c9f25f762257f1b877df4617af8.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit VCNL4030 Proximity and Lux Sensor
 
@@ -318,11 +318,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-vcnl4030)
 
-[![Adafruit VCNL4030 Proximity and Lux Sensor / reference PDF](../../library/thumbs/5eb2cd1413bd1280795a90c2a161762b5830daba9ad41f1b3accbf4a9c509e05.webp)](../../library/media/5eb2cd1413bd1280795a90c2a161762b5830daba9ad41f1b3accbf4a9c509e05.pdf)
+[![Adafruit VCNL4030 Proximity and Lux Sensor / pinout image](../../library/maker-thumbs/f4e868cd1d5ef7bdab9bfda3b2cbd3a808bac2e8f1f79e92fb60de1a3324fbd9.webp)](../../library/maker-media/f4e868cd1d5ef7bdab9bfda3b2cbd3a808bac2e8f1f79e92fb60de1a3324fbd9.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit VL53L0X Time of Flight Micro-LIDAR Distance Sensor Breakout
 
@@ -1190,11 +1190,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-648)
 
-[![Inland CCS811 Carbon Dioxide/Air Quality Sensor / pin function reference](../../library/thumbs/6caa3bf1c10e5356fb9c908455aa9877cc15b12a2830a2c663d354919afcbb08.webp)](../../library/media/6caa3bf1c10e5356fb9c908455aa9877cc15b12a2830a2c663d354919afcbb08.png)
+[![Inland CCS811 Carbon Dioxide/Air Quality Sensor / pinout image](../../library/maker-thumbs/99d5089be6c42cef627084ce08f3d4a27f3e343bf27f569146d5a2bd7fb7c056.webp)](../../library/maker-media/99d5089be6c42cef627084ce08f3d4a27f3e343bf27f569146d5a2bd7fb7c056.svg)
 
-**pin function reference** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland DHT11 Temperature Humidity Moisture Sensor Module
 
@@ -1202,11 +1202,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-sku-078477)
 
-[![Inland DHT11 Temperature Humidity Moisture Sensor Module / board labeling image](../../library/thumbs/56cbe0761283870fefcd6cdfe5b77557aba4a6ea0fef27a33d4ce8472d0333f6.webp)](../../library/media/56cbe0761283870fefcd6cdfe5b77557aba4a6ea0fef27a33d4ce8472d0333f6.jpg)
+[![Inland DHT11 Temperature Humidity Moisture Sensor Module / pinout image](../../library/maker-thumbs/63fa5defdc5dfb208d76f9025ac9e52f56fc215cfab4c02d1562203375a4ac92.webp)](../../library/maker-media/63fa5defdc5dfb208d76f9025ac9e52f56fc215cfab4c02d1562203375a4ac92.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland DS18b20 Temperature Detector Sensor 3Pcs (Black and Eco-friendly)
 
@@ -1226,11 +1226,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-660)
 
-[![Inland HR-SR04 Blue Ultrasonic Module 3PCS / wiring reference](../../library/thumbs/d1357395dd322d90b584a8f080ade9170edfda94da8737fdd9bad8d88f403a6e.webp)](../../library/media/d1357395dd322d90b584a8f080ade9170edfda94da8737fdd9bad8d88f403a6e.png)
+[![Inland HR-SR04 Blue Ultrasonic Module 3PCS / pinout image](../../library/maker-thumbs/5e23151e5dcb956fe08c8f2b95c92558013ba91fbd437aaafb2180ed565a6cc1.webp)](../../library/maker-media/5e23151e5dcb956fe08c8f2b95c92558013ba91fbd437aaafb2180ed565a6cc1.svg)
 
-**wiring reference** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland PIR Motion Sensor
 
@@ -1250,11 +1250,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-sku-078469)
 
-[![Inland PIR Motion Sensor Module / board labeling image](../../library/thumbs/1811efb729543ee7a327f9cb42259c15d16e73c7db77bd25c9ddadebf5a4d0ba.webp)](../../library/media/1811efb729543ee7a327f9cb42259c15d16e73c7db77bd25c9ddadebf5a4d0ba.jpg)
+[![Inland PIR Motion Sensor Module / pinout image](../../library/maker-thumbs/956dc58f8cfe5e536a797688e9f2bec9d3359b3b0074d09bcc9c6629db7b95f5.webp)](../../library/maker-media/956dc58f8cfe5e536a797688e9f2bec9d3359b3b0074d09bcc9c6629db7b95f5.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland Raspberry Pi Wide Angle Infrared Camera
 
@@ -1594,11 +1594,11 @@ SparkFun · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-sparkfun-986cce1a498a)
 
-[![Load Cell Amplifier HX711 Breakout Hookup Guide / source reference](../../library/maker-thumbs/320168145e4f2c400cceb9a5d31339855fa8d6e466aca29e2fb9d95cb8ce7f62.webp)](../../library/maker-media/320168145e4f2c400cceb9a5d31339855fa8d6e466aca29e2fb9d95cb8ce7f62.jpg)
+[![Load Cell Amplifier HX711 Breakout Hookup Guide / pinout image](../../library/maker-thumbs/e14d8ba7d6e1d0ba393fec42c89b9e92d22954ab5d14a826638b50615e5fd1cf.webp)](../../library/maker-media/e14d8ba7d6e1d0ba393fec42c89b9e92d22954ab5d14a826638b50615e5fd1cf.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to SparkFun.
 
 ## LPS28 Pressure Sensor
 
@@ -1684,11 +1684,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-e3199ac49cb857fde7)
 
-[![mmWave Human Detection Sensor Kit (MR24HPC1) / source reference](../../library/thumbs/ac051196f635c80344eb4ce87e9fb8b677a3e0190ada432e7bac40f814d4eea7.webp)](../../library/media/ac051196f635c80344eb4ce87e9fb8b677a3e0190ada432e7bac40f814d4eea7.jpg)
+[![mmWave Human Detection Sensor Kit (MR24HPC1) / pinout image](../../library/maker-thumbs/6a76568952b49c7b700864603569bff0db5c1148fe9b9a15e1f7b9972274bd08.webp)](../../library/maker-media/6a76568952b49c7b700864603569bff0db5c1148fe9b9a15e1f7b9972274bd08.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 652f57eb410c and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Modulino Distance
 
@@ -2616,11 +2616,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-e3a84d91705df46b1d)
 
-[![Xadow - Multichannel Gas Sensor / source reference](../../library/thumbs/f77ed8b3ecbbf9f41c3cae9dd851b1eec28a7a4a17ae1b56be23fb98d74fa2da.webp)](../../library/media/f77ed8b3ecbbf9f41c3cae9dd851b1eec28a7a4a17ae1b56be23fb98d74fa2da.jpg)
+[![Xadow - Multichannel Gas Sensor / pinout image](../../library/maker-thumbs/9fe891c98d5bfd3e761d71dc58c44cb234dc62c28e53ccc16cfbde7672a0ae3a.webp)](../../library/maker-media/9fe891c98d5bfd3e761d71dc58c44cb234dc62c28e53ccc16cfbde7672a0ae3a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 2a62a7552026 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## XIAO Soil Moisture Sensor
 

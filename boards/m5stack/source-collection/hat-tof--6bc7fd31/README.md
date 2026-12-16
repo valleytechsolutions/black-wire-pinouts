@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat ToF · U072 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-6f2f741b0af65afa7a)
 
@@ -12,13 +12,55 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-tof)
+[Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_ToF)
 
 - **hardware-guide / board**: [Hat ToF — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_ToF.pdf) · [saved document](../../../../library/media/dcbee59391e707fbeac11ff475e72d81bdaa4f57fdff6232e9c71b6986f753bd.pdf)
+- **hardware-guide / board**: [M5Stack U072 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/Hat_ToF) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_ToF)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| I2C_SCL / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| I2C_SDA / 5 | M5Stack label |  |
+| NC / 6 | M5Stack label |  |
+| 3V3 / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U072 PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat ToF · U072 · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U072 PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat ToF reference preview](../../../../library/thumbs/c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451.webp)](../../../../library/media/c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451.svg)
+
+[Open original reference](../../../../library/media/c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451.svg) · [Source 2](https://docs.m5stack.com/en/hat/Hat_ToF) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat ToF · U072 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `c325597194a27f19ee2003a667cbeaf9057e49a712ed788fa05814abf71cd451`
 
 ## Dimensions
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic Motion Base · A090 · M5Stack PinMap · match your PCB revision
 
-Coverage: Source collection; review pending
+Coverage: Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-6e44b53e5d49d49550)
 
@@ -14,12 +14,55 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://docs.m5stack.com/en/atom/Atomic%20Motion%20Base)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20Motion%20Base)
 
+- **hardware-guide / board**: [M5Stack A090 · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/atom/Atomic%20Motion%20Base) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20Motion%20Base)
+
+## Atomic-Bus
+
+Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Top view. Pin 1 is the lone top contact, on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | M5Stack label |  |
+| I2C_SCL / 2 | M5Stack label |  |
+| PORT.C / 3 | M5Stack label |  |
+| I2C_SDA / 4 | M5Stack label |  |
+| PORT.C / 5 | M5Stack label |  |
+| 5V / 6 | M5Stack label |  |
+| PORT.B / 7 | M5Stack label |  |
+| GND / 8 | M5Stack label |  |
+| PORT.B / 9 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914.svg) · Atomic-Bus · numbered positions · Checked against the M5Stack A090 PinMap   •   Atomic-Bus on 2026-12-15. No bench test.
+
+## M5Stack Atomic Motion Base · A090 · Atomic-Bus pinout
+
+**pinout image** · Checked against the M5Stack A090 PinMap   •   Atomic-Bus on 2026-12-15. No bench test. · SVG
+
+[![Atomic Motion Base reference preview](../../../../library/thumbs/c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914.webp)](../../../../library/media/c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914.svg)
+
+[Open original reference](../../../../library/media/c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atomic%20Motion%20Base) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Image revision: Atomic Motion Base · A090 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `c7874f485a63d1203e0e20a2e42205237e6b5d82c1c7602378924dc47e36d914`
 
 ## Dimensions
 

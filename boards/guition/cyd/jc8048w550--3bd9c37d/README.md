@@ -12,10 +12,11 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961096474/JC8048W550%20Specifications-EN%20.pdf)
 
+- **datasheet / board**: [Guition · JC8048W550N/R/C_I · module specifications (English)](https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961096474/JC8048W550%20Specifications-EN%20.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

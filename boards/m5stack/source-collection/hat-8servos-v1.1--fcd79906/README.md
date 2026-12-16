@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat 8Servos v1.1 · U076-B · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-105bcbcfa4c4e66ee4)
 
@@ -12,14 +12,56 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat_8servos_1.1)
+[Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_8Servos_v1.1)
 
 - **schematic / board**: [Hat 8Servos v1.1 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/583/Sch_8ServoV1.1.pdf) · [saved document](../../../../library/media/9c62238adc9891bcffc750d450199a525b67c527f870a3ef2519ee4bb1554017.pdf)
 - **hardware-guide / board**: [Hat 8Servos v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_8Servos_v1.1.pdf) · [saved document](../../../../library/media/8b5a055603aee52dc3d1e1407dc8ca0f94920539a76fef8f168ab0ce4274121c.pdf)
+- **hardware-guide / board**: [M5Stack U076-B · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/Hat_8Servos_v1.1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_8Servos_v1.1)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| I2C_SCL / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| I2C_SDA / 5 | M5Stack label |  |
+| BAT / 6 | M5Stack label |  |
+| 3V3 / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U076-B PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat 8Servos v1.1 · U076-B · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U076-B PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat 8Servos v1.1 reference preview](../../../../library/thumbs/534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3.webp)](../../../../library/media/534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3.svg)
+
+[Open original reference](../../../../library/media/534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3.svg) · [Source 2](https://docs.m5stack.com/en/hat/Hat_8Servos_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat 8Servos v1.1 · U076-B · M5Stack PinMap · match your PCB revision
+
+SHA-256: `534366528de9ba52edc57eaa37fa6778539ac74afa3f118f2d5565758b6370c3`
 
 ## Dimensions
 

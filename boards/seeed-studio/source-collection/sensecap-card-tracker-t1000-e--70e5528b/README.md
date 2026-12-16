@@ -12,10 +12,11 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/)
 
+- **datasheet / board**: [Seeed Studio · SenseCAP Card Tracker T1000-E · page 3 · datasheet (PDF)](https://files.seeedstudio.com/wiki/SenseCAP/SenseCAP_T1000-E_General_Datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

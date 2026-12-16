@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_industrial_R21xx_getting_start/)
 
+- **datasheet / board**: [Seeed Studio · R21xx series · R2135-12 only · SKU 100061305 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100061305.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

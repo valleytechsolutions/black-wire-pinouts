@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic ToChain Base · A163 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-bf541458bf93d6b6b1)
 
@@ -18,10 +18,53 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Atomic ToChain Base Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1193/A163-Atom-Chain_SCH_Main_V1.0_20250902.pdf) · [saved document](../../../../library/media/7589d88cb8e4c78d4291facf063d3bc8fb744ffc90459fdb46def6b2dc22e3fc.pdf)
 - **hardware-guide / board**: [Atomic ToChain Base — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/accessory/Atomic_ToChain_Base.pdf) · [saved document](../../../../library/media/2603271ae22ffdef9be52e66c703db292d3b0f2cdafa331240714b0257b7fb71.pdf)
+- **hardware-guide / board**: [M5Stack A163 · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/accessory/Atomic_ToChain_Base) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/accessory/Atomic_ToChain_Base)
+
+## Atomic-Bus
+
+Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Top view. Pin 1 is the lone top contact, on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| IO1 / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| IO2 / 5 | M5Stack label |  |
+| 5V / 6 | M5Stack label |  |
+| Unspecified / 7 | No function listed for this position |  |
+| GND / 8 | M5Stack label |  |
+| Unspecified / 9 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2.svg) · Atomic-Bus · numbered positions · Checked against the M5Stack A163 PinMap   •   Atomic-Bus on 2026-12-15. No bench test.
+
+## M5Stack Atomic ToChain Base · A163 · Atomic-Bus pinout
+
+**pinout image** · Checked against the M5Stack A163 PinMap   •   Atomic-Bus on 2026-12-15. No bench test. · SVG
+
+[![Atomic ToChain Base reference preview](../../../../library/thumbs/e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2.webp)](../../../../library/media/e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2.svg)
+
+[Open original reference](../../../../library/media/e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2.svg) · [Source 2](https://docs.m5stack.com/en/accessory/Atomic_ToChain_Base) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Atomic ToChain Base · A163 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `e27d9eee29df5d2e10370162b521b921222a06c562c3cfacbd5702fd7f99e8b2`
 
 ## Dimensions
 

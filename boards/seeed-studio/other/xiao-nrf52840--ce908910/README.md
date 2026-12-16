@@ -10,12 +10,13 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/XIAO_BLE/)
 
 - **schematic / board**: [XIAO nRF52840 Schematic](https://files.seeedstudio.com/wiki/XIAO-BLE/Res/260828_XIAO_nRF52840.pdf) · [saved document](../../../../library/media/b2a1921c2a67e94996662a3348046ae6c35cb7e36f434d4e5036d018fc4d1cd7.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/XIAO_BLE/) · online
+- **datasheet / board**: [Seeed Studio · XIAO nRF52840 · tape and reel · SKU 101991463 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101991463.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

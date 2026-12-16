@@ -12,12 +12,13 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Original manufacturer documentation](https://wiki.seeedstudio.com/xiao_stm32c5_getting_started/)
 
 - **hardware-guide / board**: [Manufacturer hardware documentation and specifications](https://wiki.seeedstudio.com/xiao_stm32c5_getting_started/) · online
 - **schematic / board**: [XIAO STM32C5 schematic v1.0](https://files.seeedstudio.com/wiki/XIAO_STM32C5/res/Seeed-Studio-XIAO-STM32C5-v1.0.pdf) · [saved document](../../../../library/media/6e32a6515372feb5b5c6e16864d37423c9d938b442907b26ea556fc93f35ce21.pdf)
+- **datasheet / board**: [Seeed Studio · XIAO STM32C5 · SKU 100036669 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100036669.pdf) · online
 
 Separate front and back physical maps. Board schematic v1.0. Match the actual PCB revision; component datasheets do not replace board power limits.
 

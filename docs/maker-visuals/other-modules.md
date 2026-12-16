@@ -58,11 +58,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-faces-calculator)
 
-[![Faces Calculator / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Faces Calculator / pinout image](../../library/maker-thumbs/0daf229ddc53dc063c01b6c9d0e7bfeb70eb5d347173b2bffb9375cd57164fe6.webp)](../../library/maker-media/0daf229ddc53dc063c01b6c9d0e7bfeb70eb5d347173b2bffb9375cd57164fe6.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack A005 PinMap   •   Faces Panel Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Faces Gamepad
 
@@ -70,11 +70,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-faces-gamepad)
 
-[![Faces Gamepad / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Faces Gamepad / pinout image](../../library/maker-thumbs/aad162c6ef698287cd1d6f5abd48fdce285ee35a0e775bc2b1e0e39af1ff7280.webp)](../../library/maker-media/aad162c6ef698287cd1d6f5abd48fdce285ee35a0e775bc2b1e0e39af1ff7280.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack A004 PinMap   •   Faces Panel Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Fermion: SD3031 RTC Module (DFR0998)
 
@@ -104,11 +104,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a17635f8ee434814e3)
 
-[![Grove - Node / source reference](../../library/thumbs/3c087ac662673bb327aaf0c1f1079cb83adea7d11765632810342463c48746a6.webp)](../../library/media/3c087ac662673bb327aaf0c1f1079cb83adea7d11765632810342463c48746a6.png)
+[![Grove - Node / pinout image](../../library/maker-thumbs/72f8b865aa62f1388f8e6a2988535d665cca444080714c618bf356ee1bbcb1be.webp)](../../library/maker-media/72f8b865aa62f1388f8e6a2988535d665cca444080714c618bf356ee1bbcb1be.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB c05d1c26ad64 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove - Wio-E5
 
@@ -176,11 +176,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-fe6e96ae8e667278de)
 
-[![Grove Breakout for LinkIt Smart 7688 Duo / source reference](../../library/thumbs/d7c1e05e30a9669d033f65f5dfe7c6670965ac31baa4b42023b568d27cb7c25b.webp)](../../library/media/d7c1e05e30a9669d033f65f5dfe7c6670965ac31baa4b42023b568d27cb7c25b.jpg)
+[![Grove Breakout for LinkIt Smart 7688 Duo / pinout image](../../library/maker-thumbs/3e45453ca053757021a657b9c1b349858ccbe52b877dc78953e3e5689e0c5b38.webp)](../../library/maker-media/3e45453ca053757021a657b9c1b349858ccbe52b877dc78953e3e5689e0c5b38.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 30120f3a1be4 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Cape for BeagleBone Series
 
@@ -200,11 +200,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-16121f72660f3c5746)
 
-[![Grove Starter Kit for Azure Sphere MT3620 Development Kit / source reference](../../library/thumbs/2351223f684eef6625163d8ccd237bddfd4719f33eed31f79f70c044b809c6fb.webp)](../../library/media/2351223f684eef6625163d8ccd237bddfd4719f33eed31f79f70c044b809c6fb.jpg)
+[![Grove Starter Kit for Azure Sphere MT3620 Development Kit / pinout image](../../library/maker-thumbs/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.webp)](../../library/maker-media/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB ab37390d1251 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove T
 
@@ -272,11 +272,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-2eef993ff78502144a)
 
-[![Grove Vision AI Module / source reference](../../library/thumbs/3f90e3238468ec1b18213545b174df534c2a0b836c85d878fa6e3496be9ecca4.webp)](../../library/media/3f90e3238468ec1b18213545b174df534c2a0b836c85d878fa6e3496be9ecca4.png)
+[![Grove Vision AI Module / pinout image](../../library/maker-thumbs/d1034b4ace97812ab14ad193275eb789c9b9c05c9691c62a4444f724ac6e0c9e.webp)](../../library/maker-media/d1034b4ace97812ab14ad193275eb789c9b9c05c9691c62a4444f724ac6e0c9e.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 7404d317b91d and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Vision AI Module V2
 
@@ -490,11 +490,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-3b299715f598234f5a)
 
-[![Module Air Quality / source reference](../../library/thumbs/12a12c5889cdd9325473e54f758c32ccb3341de048ef226b7c5d951bfaa336a1.webp)](../../library/media/12a12c5889cdd9325473e54f758c32ccb3341de048ef226b7c5d951bfaa336a1.png)
+[![Module Air Quality / pinout image](../../library/maker-thumbs/0cbc16200757ca0758b3be8501bd31146c830072cbecad4c7db08f396b65a919.webp)](../../library/maker-media/0cbc16200757ca0758b3be8501bd31146c830072cbecad4c7db08f396b65a919.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M134 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module ASR
 
@@ -538,11 +538,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-27ec83602a0e893308)
 
-[![Module CC1101 / source reference](../../library/thumbs/af16f081338fa0e8d6a59e537e28cbe7e67ba9c3ddbd9aad7bebb0911987bea7.webp)](../../library/media/af16f081338fa0e8d6a59e537e28cbe7e67ba9c3ddbd9aad7bebb0911987bea7.png)
+[![Module CC1101 / pinout image](../../library/maker-thumbs/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.webp)](../../library/maker-media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M146 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module COMMU
 
@@ -562,11 +562,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-a3728068228391b3e1)
 
-[![Module COMX Cat1 / source reference](../../library/thumbs/2290a740d4736447f1d752e58006b47034a100e41135c15b6745b812b33be4b2.webp)](../../library/media/2290a740d4736447f1d752e58006b47034a100e41135c15b6745b812b33be4b2.png)
+[![Module COMX Cat1 / pinout image](../../library/maker-thumbs/5c07eb04f3147b228957946845649e12be6d3c3b37d6dbdc8a4798aca61293dd.webp)](../../library/maker-media/5c07eb04f3147b228957946845649e12be6d3c3b37d6dbdc8a4798aca61293dd.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M031-H PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module ExtPort For Core2
 
@@ -586,11 +586,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-95f3859b605dab0a85)
 
-[![Module Fan v1.1 / source reference](../../library/thumbs/b0613bbea41701e39f9c5c9dd40d16ca236977b55125c945c1795a8baf1246b1.webp)](../../library/media/b0613bbea41701e39f9c5c9dd40d16ca236977b55125c945c1795a8baf1246b1.png)
+[![Module Fan v1.1 / pinout image](../../library/maker-thumbs/84280de1d14fc3042fd5473c63e483ebb91d2028adc2fe72f2631eca3f59676c.webp)](../../library/maker-media/84280de1d14fc3042fd5473c63e483ebb91d2028adc2fe72f2631eca3f59676c.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M013-V11 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Gateway H2
 
@@ -610,11 +610,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-goplus)
 
-[![Module GoPlus / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Module GoPlus / pinout image](../../library/maker-thumbs/27bc5a0b2cda8e10dc5fb523919d063ac00e4b58b98ae4b21ae79ddb3a8c585d.webp)](../../library/maker-media/27bc5a0b2cda8e10dc5fb523919d063ac00e4b58b98ae4b21ae79ddb3a8c585d.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack M025 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module HMI
 
@@ -694,11 +694,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-usb-v1-2)
 
-[![Module USB v1.2 / GPIO reference image](../../library/thumbs/96cbf04b32462969243a80711a48211248287b7847dcd8e9f68faa3cbbba8f23.webp)](../../library/media/96cbf04b32462969243a80711a48211248287b7847dcd8e9f68faa3cbbba8f23.png)
+[![Module USB v1.2 / pinout image](../../library/maker-thumbs/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.webp)](../../library/maker-media/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked against the M5Stack M020-V12 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module13.2 LAN
 

@@ -266,11 +266,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-636)
 
-[![Inland Bluetooth Transmission Module for Arduino with Bottom hc-05 Master and Slave / board labeling image](../../library/thumbs/25af5988f214357c8dc58ad941dfdc227dc9de854b9c74d23f791fcce0ada073.webp)](../../library/media/25af5988f214357c8dc58ad941dfdc227dc9de854b9c74d23f791fcce0ada073.png)
+[![Inland Bluetooth Transmission Module for Arduino with Bottom hc-05 Master and Slave / pinout image](../../library/maker-thumbs/32e51322460d8d1d6a34341b0de738ecaf1675ba030dc98a507f159f67bf4a91.webp)](../../library/maker-media/32e51322460d8d1d6a34341b0de738ecaf1675ba030dc98a507f159f67bf4a91.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland CAN-BUS Shield (blue and Eco-friendly)
 
@@ -290,11 +290,11 @@ Inland · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=inland-support-655)
 
-[![Inland HM-10 Bluetooth-4.0 V3 Compatible with HC-06 Pins / pin function reference](../../library/thumbs/563e7daff2fb63e631d67dbeebc867b432a3a26b666e6894026434bd7deef52a.webp)](../../library/media/563e7daff2fb63e631d67dbeebc867b432a3a26b666e6894026434bd7deef52a.png)
+[![Inland HM-10 Bluetooth-4.0 V3 Compatible with HC-06 Pins / pinout image](../../library/maker-thumbs/4b6708f163c79e43089cc9d78b7e7dd4ee1f2e530c488ac1e8604759792b79d4.webp)](../../library/maker-media/4b6708f163c79e43089cc9d78b7e7dd4ee1f2e530c488ac1e8604759792b79d4.svg)
 
-**pin function reference** · Reviewed source
+**pinout image** · Read from the published Inland PCB markings. Check revision. No electrical test.
 
-Inland / original artwork contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware labels credited to Inland.
 
 ## Inland RC522 RFID Module for Arduino
 
@@ -370,11 +370,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-44364c1110885a327e)
 
-[![Module GPS v2.1 / source reference](../../library/thumbs/b71dc423f87399de8c846a75cda03f7438d68bab05f12632807551d6d6bbbdcd.webp)](../../library/media/b71dc423f87399de8c846a75cda03f7438d68bab05f12632807551d6d6bbbdcd.png)
+[![Module GPS v2.1 / pinout image](../../library/maker-thumbs/40ae51f87266b3bb2754d871e1dda3230873f15c7012eb05931ce73eba1cb46a.webp)](../../library/maker-media/40ae51f87266b3bb2754d871e1dda3230873f15c7012eb05931ce73eba1cb46a.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M003-V21 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module LoRa433 v1.1
 
@@ -382,11 +382,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-5184d306f94dee5e99)
 
-[![Module LoRa433 v1.1 / source reference](../../library/thumbs/d334136ec454d44f285e138b8add11e649eb1ff9c8896035ae72b37a76828c83.webp)](../../library/media/d334136ec454d44f285e138b8add11e649eb1ff9c8896035ae72b37a76828c83.jpg)
+[![Module LoRa433 v1.1 / pinout image](../../library/maker-thumbs/9ba1913b2ecf344ca620546057037484db7aac0f839ef72dd7173f451cc0dbba.webp)](../../library/maker-media/9ba1913b2ecf344ca620546057037484db7aac0f839ef72dd7173f451cc0dbba.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M005-V11 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module LoRaWAN-EU868
 
@@ -394,11 +394,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-19fedbc3541758cfe4)
 
-[![Module LoRaWAN-EU868 / source reference](../../library/thumbs/001187e66cdec901dd62112d0769aeefd1124ca8dd884d913f7d8b26fdddb6fe.webp)](../../library/media/001187e66cdec901dd62112d0769aeefd1124ca8dd884d913f7d8b26fdddb6fe.png)
+[![Module LoRaWAN-EU868 / pinout image](../../library/maker-thumbs/83dfce36bfd242c6e19a6e8237ea9a9db87d5c5cfb84bc5b37e7727097631383.webp)](../../library/maker-media/83dfce36bfd242c6e19a6e8237ea9a9db87d5c5cfb84bc5b37e7727097631383.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked against the M5Stack M148 PinMap   •   M5-Bus on 2026-12-15. No bench test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module13.2 LoRa-1262
 

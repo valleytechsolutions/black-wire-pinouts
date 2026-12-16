@@ -58,11 +58,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-93c799be9ed6)
 
-[![Adafruit Universal USB / DC / Solar Lithium Ion/Polymer charger - BQ24074 / source reference](../../library/maker-thumbs/f8ffe6e98b241f18b5a870c420c33fbd5453a42dd70516fb4b8a21409078fcda.webp)](../../library/maker-media/f8ffe6e98b241f18b5a870c420c33fbd5453a42dd70516fb4b8a21409078fcda.jpg)
+[![Adafruit Universal USB / DC / Solar Lithium Ion/Polymer charger - BQ24074 / pinout image](../../library/maker-thumbs/e2c398640c066a905909796dc6298896c23326f8f951301d7ef1d93b24fa6c2e.webp)](../../library/maker-media/e2c398640c066a905909796dc6298896c23326f8f951301d7ef1d93b24fa6c2e.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## CN3165 Solar Power Management Module (DFR0559)
 

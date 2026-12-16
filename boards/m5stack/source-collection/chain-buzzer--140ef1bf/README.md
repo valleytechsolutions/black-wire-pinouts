@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Chain Buzzer · U224 · match the referenced schematic and PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Cable view. Plug above the leads, black at left and white at right. Do not mirror this onto a socket face. HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-018197c2ee57fb1b2f)
 
@@ -18,9 +18,61 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/chain/Chain_Buzzer) · online
 - **hardware-guide / board**: [Chain Buzzer — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/chain/Chain_Buzzer.pdf) · [saved document](../../../../library/media/f6d663098ef8652a6f48d360161bff8d60ff583ff25ff774f30803a78d40f9ad.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Cable view. Plug above the leads, black at left and white at right. Do not mirror this onto a socket face. HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/chain/Chain_Buzzer)
+
+## J1 / IN / HY2.0-4P
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Cable view. Plug above the leads, black at left and white at right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| VCC_5V / Red | Supply net. Check direction and limits separately. |  |
+| RXD1 · PB7 / Yellow | Module receives |  |
+| TXD1 · PB6 / White | Module transmits |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.svg) · J1 / IN / HY2.0-4P · cable colors · Checked U224 Schematic p. 2 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
+
+## J2 / OUT / HY2.0-4P
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Cable view. Plug above the leads, black at left and white at right. Do not mirror this onto a socket face.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / Black | Ground reference |  |
+| VCC_5V / Red | Supply net. Check direction and limits separately. |  |
+| TXD2 · PA2 / Yellow | Module transmits |  |
+| RXD2 · PA3 / White | Module receives |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.svg) · J2 / OUT / HY2.0-4P · cable colors · Checked U224 Schematic p. 2 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test.
+
+## M5Stack Chain Buzzer · U224 · HY2.0-4P pinout
+
+**pinout image** · Checked U224 Schematic p. 2 · J1 + J2 against Chain Bridge A155 IO labels and Grove Port p. 2 on 2026-12-15. No bench test. · SVG
+
+[![Chain Buzzer reference preview](../../../../library/thumbs/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.webp)](../../../../library/media/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.svg)
+
+[Open original reference](../../../../library/media/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194.svg) · [Source 2](https://docs.m5stack.com/en/chain/Chain_Buzzer) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+HY2.0-4P cable contacts only. IN and OUT mark the chain direction. Read RX and TX from the module’s perspective. Yellow carries IO1 and white carries IO2. STM32 pin names follow each UART signal.
+
+Image revision: Chain Buzzer · U224 · match the referenced schematic and PCB revision
+
+SHA-256: `47e67015d515a5de8907cb675101d7937131e830e3c93a51082ee6f6cdce4194`
 
 ## Dimensions
 

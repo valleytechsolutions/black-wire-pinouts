@@ -12,10 +12,11 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961091633/ESP32-2432S028%20Specifications-EN.pdf)
 
+- **datasheet / board**: [Guition · ESP32-2432S028R · module specifications (English)](https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961091633/ESP32-2432S028%20Specifications-EN.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

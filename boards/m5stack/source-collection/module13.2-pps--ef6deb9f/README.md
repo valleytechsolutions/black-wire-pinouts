@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Module13.2 PPS · M137 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-c72b7f5c7431b5dc7f)
 
@@ -15,10 +15,74 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2-PPS)
 
 - **schematic / board**: [Module13.2 PPS Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/563/Sch_M5PPS_V1.3.pdf) · [saved document](../../../../library/media/a99a19dc6ad99d3cfe1be98b07c3a02b845dbf9c466042e31c8f5456d711cd1a.pdf)
+- **hardware-guide / board**: [M5Stack M137 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/Module13.2-PPS) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2-PPS)
+
+## M5-Bus
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Bottom view. Match pin 1 at upper left before tracing either column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| GND / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| GND / 5 | M5Stack label |  |
+| Unspecified / 6 | No function listed for this position |  |
+| Unspecified / 7 | No function listed for this position |  |
+| Unspecified / 8 | No function listed for this position |  |
+| Unspecified / 9 | No function listed for this position |  |
+| Unspecified / 10 | No function listed for this position |  |
+| Unspecified / 11 | No function listed for this position |  |
+| 3V3 / 12 | M5Stack label |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+| ISO_SDA / 17 | M5Stack label |  |
+| ISO_SCL / 18 | M5Stack label |  |
+| Unspecified / 19 | No function listed for this position |  |
+| Unspecified / 20 | No function listed for this position |  |
+| Unspecified / 21 | No function listed for this position |  |
+| Unspecified / 22 | No function listed for this position |  |
+| Unspecified / 23 | No function listed for this position |  |
+| Unspecified / 24 | No function listed for this position |  |
+| Unspecified / 25 | No function listed for this position |  |
+| Unspecified / 26 | No function listed for this position |  |
+| Unspecified / 27 | No function listed for this position |  |
+| 5V / 28 | M5Stack label |  |
+| Unspecified / 29 | No function listed for this position |  |
+| Unspecified / 30 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859.svg) · M5-Bus · numbered positions · Checked against the M5Stack M137 PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Module13.2 PPS · M137 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M137 PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Module13.2 PPS reference preview](../../../../library/thumbs/2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859.webp)](../../../../library/media/2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859.svg)
+
+[Open original reference](../../../../library/media/2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859.svg) · [Source 2](https://docs.m5stack.com/en/module/Module13.2-PPS) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Module13.2 PPS · M137 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `2e78799703ca31b6c6825b12bee623e2a5cc153c10882cc07badddb8c5eb0859`
 
 ## Dimensions
 

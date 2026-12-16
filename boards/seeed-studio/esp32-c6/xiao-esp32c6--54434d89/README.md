@@ -10,13 +10,14 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/)
 
 - **schematic / recorded-source**: [XIAO ESP32-C6 Schematic](https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/XIAO_ESP32_C6_v1.0_SCH_260114.pdf) · [saved document](../../../../library/media/510f3f917bcded1201ca5c63374409183457c1ef83a836988517d6802180dad7.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO ESP32C6 · SKU 113991254 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113991254.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

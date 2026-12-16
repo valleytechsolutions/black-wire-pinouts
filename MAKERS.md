@@ -30,9 +30,9 @@ Search by product/controller code first; filter by interface, function, technolo
 | Product or family | Manufacturer | Record status | Source |
 |---|---|---|---|
 | Module GPS v2.0 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Module%20GPS%20v2.0) |
-| Module GPS v2.1 | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module LoRa433 v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module LoRaWAN-EU868 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module GPS v2.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/40ae51f87266b3bb2754d871e1dda3230873f15c7012eb05931ce73eba1cb46a.svg) |
+| Module LoRa433 v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/9ba1913b2ecf344ca620546057037484db7aac0f839ef72dd7173f451cc0dbba.svg) |
+| Module LoRaWAN-EU868 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/83dfce36bfd242c6e19a6e8237ea9a9db87d5c5cfb84bc5b37e7727097631383.svg) |
 | Module13.2 LoRa-1262 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Module13.2_LoRa-1262) |
 | Stamp LoRa-1262 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262) |
 | Stamp LoRa-1262 I | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262) |
@@ -233,7 +233,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Inky pHAT (4 Colour ePaper/E Ink®/EPD) | Pimoroni | manufacturer-family / Manufacturer documentation recorded | [Documentation](https://shop.pimoroni.com/products/inky-phat) |
 | 1.47 inch LCD SPI Display | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/1-47inch_lcd_spi_display/) |
 | 1.69 inch LCD SPI Display | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/1-69inch_lcd_spi_display/) |
-| Xadow - RGB OLED 96x64 | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Xadow - RGB OLED 96x64 | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/450493754c6b5cd1ca3cd88f9ba6fd348c124e9b6b55389b691a5365137c60bc.svg) |
 | 0.91inch OLED Module | Waveshare | product-reference / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/wiki/0.91inch_OLED_Module) |
 | 0.95inch RGB OLED (A) | Waveshare | product-reference / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/wiki/0.95inch_RGB_OLED_(A)) |
 | 0.95inch RGB OLED (B) | Waveshare | product-reference / Manufacturer documentation recorded | [Documentation](https://www.waveshare.com/wiki/0.95inch_RGB_OLED_(B)) |
@@ -391,7 +391,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Faces QWERTY | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/faces_keyboard) |
 | Hat CardKB | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/hat/hat-cardkb) |
 | Module 4EncoderMotor | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module 4EncoderMotor v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module 4EncoderMotor v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/877c20bf437af48bfa442bdd0966b54e2f60f31f58750920d6e1023a914b75a3.svg) |
 | Unit 8Encoder | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Button | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit ByteButton | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -404,7 +404,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit ExtEncoder | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Joystick v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Joystick2 | M5Stack | collection-reference / Source review pending | Identification needed |
-| Xadow - Q Touch Sensor | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Xadow - Q Touch Sensor | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/b3d6d66305fa1ed9edb25849b865eb3fe0b9ef35625846e49aaf8f8575b8a09c.svg) |
 | SparkFun Qwiic Button Hookup Guide | SparkFun | product-reference / Manufacturer documentation recorded | [Documentation](https://learn.sparkfun.com/tutorials/sparkfun-qwiic-button-hookup-guide/all) |
 | Rotary Trinkey | Adafruit | collection-reference / Manufacturer source references collected | [Documentation](https://www.adafruit.com/product/4964) |
 | Slider Trinkey | Adafruit | collection-reference / Manufacturer source references collected | [Documentation](https://www.adafruit.com/product/5021) |
@@ -456,19 +456,19 @@ Search by product/controller code first; filter by interface, function, technolo
 | Grove - Mega Shield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove-Mega_Shield/img/Megashield001.jpg) |
 | Grove - Protoshield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove-Protoshield/img/Grove-Protoshield_Interface_1.jpg) |
 | Grove Base BoosterPack | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_BoosterPack/) |
-| Grove Base Cape for BeagleBone V2 | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Base Cape for BeagleBone V2 | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/0faf81cdafa4170a6cdf2d282d3c03210c081b0606f6d78b270d87a71805639e.svg) |
 | Grove Base HAT | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove_Base_HAT/img/Hardware_overview.jpg) |
 | Grove Base Hat for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/) |
 | Grove Base Hat for Raspberry Pi Zero | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/) |
 | Grove Base Kit for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi/) |
 | Grove Base Shield for NodeMCU V1.0 | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove Base Shield for Photon | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Base Shield for Photon | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/6a8beeb499f8a4e3032be176fd70b8e068f63a87d38502a319d138b1f4bc094d.svg) |
 | Grove Shield for Arduino Nano | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove_Shield_for_Arduino_Nano/) |
 | Grove Shield for Intel Joule | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Shield for Pi Pico V1.0 | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove-Starter-Kit-for-Raspberry-Pi-Pico/) |
 | Grove Shield for Wio Lite | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove-Shield-for-Wio-Lite/) |
 | Grove Shield for XIAO | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Connect-Grove-to-Home-Assistant-ESPHome/) |
-| MT3620 Grove Shield | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| MT3620 Grove Shield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.svg) |
 | RS-232 To TTL Converter (MAX3232IDR) | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/RS-232_To_TTL_Conveter-MAX3232IDR/) |
 | RS-485 Shield for Raspberry Pi | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/RS-485_Shield_for_Raspberry_Pi/) |
 | SD Card Shield | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/SD_Card_Shield/) |
@@ -536,14 +536,14 @@ Search by product/controller code first; filter by interface, function, technolo
 | Grove to PIN | M5Stack | collection-reference / Source review pending | Identification needed |
 | Grove to USBC | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module ASR | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module Air Quality | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module Air Quality | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/0cbc16200757ca0758b3be8501bd31146c830072cbecad4c7db08f396b65a919.svg) |
 | Module Audio | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Module-Audio) |
 | Module Bus | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module CC1101 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module CC1101 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg) |
 | Module COMMU | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module COMX Cat1 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module COMX Cat1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/5c07eb04f3147b228957946845649e12be6d3c3b37d6dbdc8a4798aca61293dd.svg) |
 | Module ExtPort For Core2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) |
-| Module Fan v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module Fan v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/84280de1d14fc3042fd5473c63e483ebb91d2028adc2fe72f2631eca3f59676c.svg) |
 | Module Gateway H2 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module GoPlus | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/goplus) |
 | Module HMI | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -651,16 +651,16 @@ Search by product/controller code first; filter by interface, function, technolo
 | RAK19007 | RAKwireless | collection-reference / Source review pending | [Documentation](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/) |
 | RAK5005-O | RAKwireless | collection-reference / Source review pending | [Documentation](https://docs.rakwireless.com/product-categories/wisblock/rak5005-o/datasheet/) |
 | Grove - Joint V2.0 | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove - Node | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove - Node | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/72f8b865aa62f1388f8e6a2988535d665cca444080714c618bf356ee1bbcb1be.svg) |
 | Grove - Wio-E5 | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove - XBee Carrier | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove AI HAT for Edge Computing | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Grove Basic Kit for Raspberry Pi Pico | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/Grove-Starter-Kit-for-Raspberry-Pi-Pico/) |
 | Grove Beginner Kit for Arduino | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove Breakout for LinkIt Smart 7688 Duo | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Breakout for LinkIt Smart 7688 Duo | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/3e45453ca053757021a657b9c1b349858ccbe52b877dc78953e3e5689e0c5b38.svg) |
 | Grove Cape for BeagleBone Series | Seeed Studio | collection-reference / Source review pending | [Documentation](https://files.seeedstudio.com/wiki/Grove_Cape_for_BeagleBone_Series/img/Grove_Cape_for_BeagleBone_Series.jpg) |
-| Grove Starter Kit for Azure Sphere MT3620 Development Kit | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Grove Vision AI Module | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Grove Starter Kit for Azure Sphere MT3620 Development Kit | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.svg) |
+| Grove Vision AI Module | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d1034b4ace97812ab14ad193275eb789c9b9c05c9691c62a4444f724ac6e0c9e.svg) |
 | Grove Vision AI Module V2 | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | LTE Cat 1 Pi HAT | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/) |
 | MT3620 Grove Breakout | Seeed Studio | collection-reference / Source review pending | [Documentation](https://wiki.seeedstudio.com/MT3620_Grove_Breakout/) |
@@ -920,8 +920,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | SenseCAP A1101 (LoRaWAN Vision AI Sensor) | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | XIAO Soil Moisture Sensor | Seeed Studio | collection-reference / Source review pending | Identification needed |
 | Xadow - Basic Sensors | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| Xadow - Multichannel Gas Sensor | Seeed Studio | collection-reference / Source review pending | Identification needed |
-| mmWave Human Detection Sensor Kit (MR24HPC1) | Seeed Studio | collection-reference / Source review pending | Identification needed |
+| Xadow - Multichannel Gas Sensor | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/9fe891c98d5bfd3e761d71dc58c44cb234dc62c28e53ccc16cfbde7672a0ae3a.svg) |
+| mmWave Human Detection Sensor Kit (MR24HPC1) | Seeed Studio | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/6a76568952b49c7b700864603569bff0db5c1148fe9b9a15e1f7b9972274bd08.svg) |
 | Load Cell Amplifier HX711 Breakout Hookup Guide | SparkFun | product-reference / Manufacturer documentation recorded | [Documentation](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide/all) |
 | SHT45 Trinkey | Adafruit | collection-reference / Manufacturer source references collected | [Documentation](https://www.adafruit.com/product/5896) |
 | Proximity Trinkey | Adafruit | collection-reference / Manufacturer source references collected | [Documentation](https://www.adafruit.com/product/5022) |

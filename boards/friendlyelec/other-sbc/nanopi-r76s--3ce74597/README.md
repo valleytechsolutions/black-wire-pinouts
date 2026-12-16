@@ -2,9 +2,9 @@
 
 **FriendlyELEC** · RK3576
 
-Revision: Multiple source revisions; match each reference filename
+Revision: NanoPi R76S · Match connector and revision to manual
 
-Coverage: Supporting references collected; physical GPIO map still needed
+Coverage: Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Pin 2 is an analog ID line pulled up to a separate rail. Verify signal limits and flex cable orientation.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=friendlyelec-nanopi-r76s)
 
@@ -14,19 +14,59 @@ Architecture: **ARM**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Original manufacturer hardware website](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R76S)
+[Manufacturer model documentation](https://wiki.friendlyelec.com/wiki/images/0/0c/NanoPi_R76S_Gpio.jpg)
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R76S) · online
 - **schematic / board**: [NanoPi_R76S_LP4X_2411_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/6/60/NanoPi_R76S_LP4X_2411_SCH.pdf) · online
 - **schematic / board**: [NanoPi_R76S_LP5_2411_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/9/90/NanoPi_R76S_LP5_2411_SCH.pdf) · online
+- **hardware-guide / board**: [FriendlyELEC   /   NanoPi R76S   ·   CON7 circuit and GPIO table](https://wiki.friendlyelec.com/wiki/images/0/0c/NanoPi_R76S_Gpio.jpg) · online
+- **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/8/8d/NanoPi_R76S_Layout.jpg) · online
 
-Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
+Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Pin 2 is an analog ID line pulled up to a separate rail. Verify signal limits and flex cable orientation.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer specifications & hardware guide](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R76S)
+- [Manufacturer model documentation](https://wiki.friendlyelec.com/wiki/images/0/0c/NanoPi_R76S_Gpio.jpg)
+
+## CON7  /  0.5 mm FPC
+
+Pin 2 is an analog ID line pulled up to a separate rail. Verify signal limits and flex cable orientation.
+
+Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VCC_3V3_S3 / 1 | Supply rail |  |
+| SARADC_VIN6_GPIO_ID / 2 | Signal |  |
+| GPIO4_A3 / 3 | SPI3_CSN0_M2 |  |
+| GPIO4_A4 / 4 | SPI3_MOSI_M2 / I2C4_SCL_M1 / UART6_TX_M0 |  |
+| GPIO4_A5 / 5 | Signal |  |
+| GPIO4_A6 / 6 | SPI3_MISO_M2 / I2C4_SDA_M1 / UART6_RX_M0 |  |
+| GPIO4_A7 / 7 | SPI3_CLK_M2 |  |
+| GND / 8 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786.svg) · FriendlyELEC   /   NanoPi R76S   ·   CON7 circuit and GPIO table · Model and physical connector checked against FriendlyELEC   /   NanoPi R76S   ·   CON7 circuit and GPIO table. Match the printed board revision. No bench test.
+
+## CON7  /  0.5 mm FPC · 8 positions
+
+**pinout image** · Model and physical connector checked against FriendlyELEC   /   NanoPi R76S   ·   CON7 circuit and GPIO table. Match the printed board revision. No bench test. · SVG
+
+[![NanoPi R76S reference preview](../../../../library/thumbs/3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786.webp)](../../../../library/media/3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786.svg)
+
+[Open original reference](../../../../library/media/3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from FriendlyELEC. Applies only to this drawing.. Source/manufacturer: FriendlyELEC.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786.svg) · [Source 2](https://wiki.friendlyelec.com/wiki/images/0/0c/NanoPi_R76S_Gpio.jpg) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Pin 2 is an analog ID line pulled up to a separate rail. Verify signal limits and flex cable orientation.
+
+Image revision: NanoPi R76S · Match connector and revision to manual
+
+SHA-256: `3ba7f190f3fcb7e63843aad6f62734e256bf1d9ce9bea3cb43a3bee25f331786`
 
 ## NanoPi_R76S_Layout.jpg
 

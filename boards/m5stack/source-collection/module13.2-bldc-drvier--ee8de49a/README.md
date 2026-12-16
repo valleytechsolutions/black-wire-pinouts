@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Module13.2 BLDC Driver · M036 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0297d6aa0621cf50c4)
 
@@ -12,13 +12,76 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/module/odrive)
+[Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_BLDC_Drvier.pdf)
 
 - **hardware-guide / board**: [Module13.2 BLDC Drvier — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_BLDC_Drvier.pdf) · [saved document](../../../../library/media/f98cccb721be8c4c097c19f72971cc7235e1ba789ae44a2fc7bfc6d032027c96.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_BLDC_Drvier.pdf)
+
+## M5-Bus
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| GND / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| GND / 5 | M5Stack label |  |
+| RST / 6 | M5Stack label |  |
+| Unspecified / 7 | No function listed for this position |  |
+| Unspecified / 8 | No function listed for this position |  |
+| Unspecified / 9 | No function listed for this position |  |
+| TXD / STEP / 10 | M5Stack label |  |
+| Unspecified / 11 | No function listed for this position |  |
+| Unspecified / 12 | No function listed for this position |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+| Unspecified / 17 | No function listed for this position |  |
+| Unspecified / 18 | No function listed for this position |  |
+| Unspecified / 19 | No function listed for this position |  |
+| RXD / DIR / 20 | M5Stack label |  |
+| TXD / STEP / 21 | M5Stack label |  |
+| TXD / STEP / 22 | M5Stack label |  |
+| RXD / DIR / 23 | M5Stack label |  |
+| RXD / DIR / 24 | M5Stack label |  |
+| Unspecified / 25 | No function listed for this position |  |
+| Unspecified / 26 | No function listed for this position |  |
+| Unspecified / 27 | No function listed for this position |  |
+| 5V / 28 | M5Stack label |  |
+| Unspecified / 29 | No function listed for this position |  |
+| Unspecified / 30 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1.svg) · M5-Bus · numbered positions · Checked against the M5Stack M036 PinMap   •   p. 5   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Module13.2 BLDC Driver · M036 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M036 PinMap   •   p. 5   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Module13.2 BLDC Drvier reference preview](../../../../library/thumbs/2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1.webp)](../../../../library/media/2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1.svg)
+
+[Open original reference](../../../../library/media/2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1.svg) · [Source 2](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_BLDC_Drvier.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Module13.2 BLDC Driver · M036 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `2e809323c4c42fe21686ad21ffec828b8d59ecbb4316c230466907fc247600c1`
 
 ## Dimensions
 

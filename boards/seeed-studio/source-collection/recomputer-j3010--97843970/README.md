@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reComputer_J4012_Flash_Jetpack/)
 
+- **datasheet / board**: [Seeed Studio · J30 series · J3010 with J401 carrier, page 3 · datasheet (PDF)](https://files.seeedstudio.com/wiki/reComputer-Jetson/reComputer-Jetson-J301-w_o-power-adapter-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/WM1302_module/)
 
+- **datasheet / board**: [Seeed Studio · WM1302 SPI EU868 only · SKU 114992549 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114992549.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat ENV-III · U053-D · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-3cedaa892782fc5525)
 
@@ -12,13 +12,55 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat_envIII)
+[Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_ENV-III)
 
 - **hardware-guide / board**: [Hat ENV-III — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_ENV-III.pdf) · [saved document](../../../../library/media/080220cf329a24f313d45b4d92b9ba80fc9fd58e0b12bf87b9229cb0875009f8.pdf)
+- **hardware-guide / board**: [M5Stack U053-D · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/Hat_ENV-III) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_ENV-III)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| I2C_SCL / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| I2C_SDA / 5 | M5Stack label |  |
+| NC / 6 | M5Stack label |  |
+| 3V3 / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U053-D PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat ENV-III · U053-D · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U053-D PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat ENV-III reference preview](../../../../library/thumbs/7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086.webp)](../../../../library/media/7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086.svg)
+
+[Open original reference](../../../../library/media/7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086.svg) · [Source 2](https://docs.m5stack.com/en/hat/Hat_ENV-III) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat ENV-III · U053-D · M5Stack PinMap · match your PCB revision
+
+SHA-256: `7f64bd64ace0e48b8c5b734cfe7a39a0c7786e92e766737076be353220a4e086`
 
 ## Dimensions
 

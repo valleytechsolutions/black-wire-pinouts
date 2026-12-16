@@ -12,9 +12,10 @@ Coverage: Board labels only; pinout needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/e/e24c/README.md)
 
 - **hardware-guide / board**: [Radxa E24C product brief](https://dl.radxa.com/e/e24c/docs/rad-doc-0116_radxa_e24c_product_brief__revision_1.1_gc0fb69b.pdf) · online
+- **schematic / board**: [Radxa E24C v1.2 schematic](https://dl.radxa.com/e/e24c/docs/radxa_e24c_v1200_schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

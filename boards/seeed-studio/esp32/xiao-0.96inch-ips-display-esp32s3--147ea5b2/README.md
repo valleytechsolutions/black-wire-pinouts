@@ -10,7 +10,7 @@ Coverage: The display and controller views locate the JTAG debug pads. The front
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3)
 
@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [XIAO 0.96'' IPS Display (ESP32-S3) Schematic](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%200.96%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf) · online
 - **datasheet / component**: [0.96-inch LCD panel datasheet](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO 0.96inch IPS Display (ESP32S3) · SKU 100037468 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100037468.pdf) · online
 
 The display and controller views locate the JTAG debug pads. The front bottom edge shows the I²S pad group and the other view labels GND, 3V3, SDA and SCL at the lower expansion edge.
 

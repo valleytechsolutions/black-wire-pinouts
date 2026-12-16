@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Faces Calculator3 · A005-V3 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. Faces Panel Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-9eefc93576d6d2e68e)
 
@@ -18,9 +18,64 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/faces/Faces_Calculator3) · online
 - **hardware-guide / board**: [Faces Calculator3 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/faces/Faces_Calculator3.pdf) · [saved document](../../../../library/media/1fc56badd476608c049c503e84c3ebba8da3400ead0d55c1f388bb4c8793a378.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. Faces Panel Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/faces/Faces_Calculator3)
+
+## Faces Panel Bus
+
+Faces Panel Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| INT / 3 | M5Stack label |  |
+| 3V3 / 4 | M5Stack label |  |
+| Unspecified / 5 | No function listed for this position |  |
+| Unspecified / 6 | No function listed for this position |  |
+| Unspecified / 7 | No function listed for this position |  |
+| Unspecified / 8 | No function listed for this position |  |
+| Unspecified / 9 | No function listed for this position |  |
+| Unspecified / 10 | No function listed for this position |  |
+| Unspecified / 11 | No function listed for this position |  |
+| Unspecified / 12 | No function listed for this position |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| SDA / 16 | M5Stack label |  |
+| Unspecified / 17 | No function listed for this position |  |
+| SCL / 18 | M5Stack label |  |
+| Unspecified / 19 | No function listed for this position |  |
+| Unspecified / 20 | No function listed for this position |  |
+| Unspecified / 21 | No function listed for this position |  |
+| Unspecified / 22 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290.svg) · Faces Panel Bus · numbered positions · Checked against the M5Stack A005-V3 PinMap   •   Faces Panel Bus on 2026-12-15. No bench test.
+
+## M5Stack Faces Calculator3 · A005-V3 · Faces Panel Bus pinout
+
+**pinout image** · Checked against the M5Stack A005-V3 PinMap   •   Faces Panel Bus on 2026-12-15. No bench test. · SVG
+
+[![Faces Calculator3 reference preview](../../../../library/thumbs/1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290.webp)](../../../../library/media/1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290.svg)
+
+[Open original reference](../../../../library/media/1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290.svg) · [Source 2](https://docs.m5stack.com/en/faces/Faces_Calculator3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Faces Panel Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Faces Calculator3 · A005-V3 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `1fb4fcbc404acad2f9da32d732d34749ce80665a2d4fbaf6500b2ae75a0d6290`
 
 ## Dimensions
 

@@ -10,7 +10,7 @@ Coverage: Read the rear D0 to D10 and SPI labels together with the separate CANH
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao-can-bus-expansion/)
 
@@ -23,6 +23,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `7355f8645cc7b96c9eefc3207f313238af4aa183ae3c10826dd7b67629b601e5`
 
 - **hardware-guide / board**: [XIAO CAN Bus Expansion Board hardware guide](https://wiki.seeedstudio.com/xiao-can-bus-expansion/) · online
+- **datasheet / board**: [Seeed Studio · XIAO CAN Bus Expansion Board · SKU 105100001 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105100001.pdf) · online
 
 Read the rear D0 to D10 and SPI labels together with the separate CANH, CANL, ground and supply positions.
 

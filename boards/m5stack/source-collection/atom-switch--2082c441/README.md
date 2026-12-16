@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atom Switch · K042 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-d821d9916a24b95388)
 
@@ -14,13 +14,56 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/atomhub_switch)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atom_Switch)
 
 - **hardware-guide / board**: [Atom Switch — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Switch.pdf) · [saved document](../../../../library/media/429d3feca0d02c33a0a1842f723624e6a6459c6f194af2d3f8388ac963335dde.pdf)
+- **hardware-guide / board**: [M5Stack K042 · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/atom/Atom_Switch) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atom_Switch)
+
+## Atomic-Bus
+
+Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Top view. Pin 1 is the lone top contact, on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | M5Stack label |  |
+| PORT.A / 2 | M5Stack label |  |
+| RELAY1 / 3 | M5Stack label |  |
+| PORT.A / 4 | M5Stack label |  |
+| RELAY2 / 5 | M5Stack label |  |
+| 5V / 6 | M5Stack label |  |
+| RS485_RX / 7 | M5Stack label |  |
+| GND / 8 | M5Stack label |  |
+| RS485_TX / 9 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c.svg) · Atomic-Bus · numbered positions · Checked against the M5Stack K042 PinMap   •   Atomic-Bus on 2026-12-15. No bench test.
+
+## M5Stack Atom Switch · K042 · Atomic-Bus pinout
+
+**pinout image** · Checked against the M5Stack K042 PinMap   •   Atomic-Bus on 2026-12-15. No bench test. · SVG
+
+[![Atom Switch reference preview](../../../../library/thumbs/a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c.webp)](../../../../library/media/a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c.svg)
+
+[Open original reference](../../../../library/media/a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atom_Switch) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
+
+Image revision: Atom Switch · K042 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `a42ab76fdbde210d2a234fe3edbb45a3375d8222729c98ce6de7ab6cfb3e6d3c`
 
 ## Dimensions
 

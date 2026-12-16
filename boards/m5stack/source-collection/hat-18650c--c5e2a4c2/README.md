@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat 18650C · U080 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-cf10c114c8ee9a736d)
 
@@ -12,14 +12,56 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/hat/hat-18650)
+[Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_18650C)
 
 - **schematic / board**: [Hat 18650C Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/876/U080-18650C_SCH_V1.3.pdf) · [saved document](../../../../library/media/9c97a1c483d36d22a7f1e938e346ca187558c653189806d9ae9c69b1d6c55e65.pdf)
 - **hardware-guide / board**: [Hat 18650C — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_18650C.pdf) · [saved document](../../../../library/media/279f7e353ff0db7c2239fea751272971e8a9c3e4974419f8562cc5016844144b.pdf)
+- **hardware-guide / board**: [M5Stack U080 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/Hat_18650C) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_18650C)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| NC / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| NC / 5 | M5Stack label |  |
+| BAT / 6 | M5Stack label |  |
+| NC / 7 | M5Stack label |  |
+| 5V_IN / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U080 PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat 18650C · U080 · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U080 PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat 18650C reference preview](../../../../library/thumbs/28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b.webp)](../../../../library/media/28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b.svg)
+
+[Open original reference](../../../../library/media/28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b.svg) · [Source 2](https://docs.m5stack.com/en/hat/Hat_18650C) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat 18650C · U080 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `28c275f85b802210ad489d2d09bf469d9fb09e82f3610dbc783f602ee28feb1b`
 
 ## Dimensions
 

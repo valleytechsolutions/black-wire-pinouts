@@ -12,10 +12,11 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reTerminal-hardware-interfaces-usage/)
 
+- **datasheet / board**: [Seeed Studio · reTerminal 5-inch CM4108064 only · SKU 100077032 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100077032.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

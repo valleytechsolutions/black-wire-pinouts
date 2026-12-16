@@ -4,6 +4,10 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Board layouts and pin labels / 2026.12.11
+
+This update gives 287 existing listings their first physical connector map in the guide. The 267 distinct physical pinout drawings are original Black Wire vector sheets, available offline. Some listings share a drawing and some boards have several connectors. [Browse diagrams and revisions](docs/EXPANSION-2026.12.11.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## Connector maps and board manuals / 2026.12.10
 
 This update adds connector diagrams to 363 existing listings. The 336 distinct physical pinout drawings include 229 original Black Wire sheets available offline and 107 drawings or manual pages at manufacturer sites. Some boards and maker parts share the same drawing. [Browse diagrams and revisions](docs/EXPANSION-2026.12.10.md) · [Read board pin sheets](docs/PIN-SHEETS.md)

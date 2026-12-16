@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260">
+<title>M5Stack Atomic PoE Base · A091 · Atomic-Bus pinout</title>
+<desc>Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.</desc>
+<rect x="0" y="0" width="1600" height="1260" rx="0" fill="#f7f9fb"/>
+<rect x="0" y="0" width="1600" height="156" rx="0" fill="#122339"/>
+<rect x="0" y="156" width="1600" height="6" rx="0" fill="#65e1c4"/>
+<text x="62" y="51" font-size="24" fill="#65e1c4" text-anchor="start" font-family="Arial, sans-serif" font-weight="600" data-pin="0">BLACK WIRE   /   FIRST EDITION     •     M5STACK</text>
+<text x="1538" y="51" font-size="24" fill="white" text-anchor="end" font-family="Arial, sans-serif" font-weight="600" data-pin="0">HARDWARE REFERENCE     /     A091</text>
+<text x="60" y="122" font-size="54" fill="white" text-anchor="start" font-family="Arial, sans-serif" font-weight="600" data-pin="0">Atomic PoE Base</text>
+<text x="1538" y="121" font-size="39" fill="white" text-anchor="end" font-family="Arial, sans-serif" font-weight="600" data-pin="0">Atomic-Bus</text>
+<text x="60" y="220" font-size="31" fill="#162231" text-anchor="start" font-family="Arial, sans-serif" font-weight="600" data-pin="0">TOP VIEW</text>
+<text x="1538" y="219" font-size="24" fill="#36546b" text-anchor="end" font-family="Arial, sans-serif" font-weight="600" data-pin="0">9  CONTACTS</text>
+<rect x="670" y="352" width="260" height="550" rx="16" fill="#122339"/>
+<rect x="816" y="378" width="88" height="74" rx="9" fill="#ffd265"/>
+<text x="860" y="426" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">1</text>
+<rect x="930" y="413" width="97" height="4" rx="0" fill="#b82e3c"/>
+<rect x="1006" y="378" width="494" height="74" rx="9" fill="#b82e3c"/>
+<text x="1253" y="425" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="1">3V3</text>
+<rect x="696" y="484" width="88" height="74" rx="9" fill="white"/>
+<text x="740" y="532" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">2</text>
+<rect x="573" y="519" width="97" height="4" rx="0" fill="#5b677a"/>
+<rect x="100" y="484" width="494" height="74" rx="9" fill="#5b677a"/>
+<text x="347" y="531" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="2">—</text>
+<rect x="816" y="484" width="88" height="74" rx="9" fill="white"/>
+<text x="860" y="532" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">3</text>
+<rect x="930" y="519" width="97" height="4" rx="0" fill="#04745f"/>
+<rect x="1006" y="484" width="494" height="74" rx="9" fill="#04745f"/>
+<text x="1253" y="531" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="3">SPI_CLK</text>
+<rect x="696" y="590" width="88" height="74" rx="9" fill="white"/>
+<text x="740" y="638" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">4</text>
+<rect x="573" y="625" width="97" height="4" rx="0" fill="#5b677a"/>
+<rect x="100" y="590" width="494" height="74" rx="9" fill="#5b677a"/>
+<text x="347" y="637" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="4">—</text>
+<rect x="816" y="590" width="88" height="74" rx="9" fill="white"/>
+<text x="860" y="638" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">5</text>
+<rect x="930" y="625" width="97" height="4" rx="0" fill="#245370"/>
+<rect x="1006" y="590" width="494" height="74" rx="9" fill="#245370"/>
+<text x="1253" y="637" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="5">CS</text>
+<rect x="696" y="696" width="88" height="74" rx="9" fill="white"/>
+<text x="740" y="744" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">6</text>
+<rect x="573" y="731" width="97" height="4" rx="0" fill="#b82e3c"/>
+<rect x="100" y="696" width="494" height="74" rx="9" fill="#b82e3c"/>
+<text x="347" y="743" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="6">5V</text>
+<rect x="816" y="696" width="88" height="74" rx="9" fill="white"/>
+<text x="860" y="744" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">7</text>
+<rect x="930" y="731" width="97" height="4" rx="0" fill="#04745f"/>
+<rect x="1006" y="696" width="494" height="74" rx="9" fill="#04745f"/>
+<text x="1253" y="743" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="7">SPI_MISO</text>
+<rect x="696" y="802" width="88" height="74" rx="9" fill="white"/>
+<text x="740" y="850" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">8</text>
+<rect x="573" y="837" width="97" height="4" rx="0" fill="#162231"/>
+<rect x="100" y="802" width="494" height="74" rx="9" fill="#162231"/>
+<text x="347" y="849" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="8">GND</text>
+<rect x="816" y="802" width="88" height="74" rx="9" fill="white"/>
+<text x="860" y="850" font-size="35" fill="#122339" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="0">9</text>
+<rect x="930" y="837" width="97" height="4" rx="0" fill="#04745f"/>
+<rect x="1006" y="802" width="494" height="74" rx="9" fill="#04745f"/>
+<text x="1253" y="849" font-size="32" fill="white" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" data-pin="9">SPI_MOSI</text>
+<rect x="60" y="1040" width="1480" height="2" rx="0" fill="#dfE8f0"/>
+<rect x="60" y="1067" width="33" height="33" rx="5" fill="#ffd265"/>
+<text x="113" y="1093" font-size="25" fill="#162231" text-anchor="start" font-family="Arial, sans-serif" font-weight="600" data-pin="0">Top view. Pin 1 is the lone top contact, on the right.</text>
+<text x="60" y="1140" font-size="24" fill="#36546b" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" data-pin="0">Dash means unspecified. Check revision and rail direction before wiring.</text>
+<rect x="0" y="1181" width="1600" height="79" rx="0" fill="#122339"/>
+<text x="60" y="1229" font-size="21" fill="white" text-anchor="start" font-family="Arial, sans-serif" font-weight="600" data-pin="0">Pin data  /  M5Stack   •   A091   •   PinMap   •   Atomic-Bus</text>
+<text x="1540" y="1229" font-size="21" fill="#65e1c4" text-anchor="end" font-family="Arial, sans-serif" font-weight="600" data-pin="0">© 2026 Kal / Valleytech Solutions   •   CC BY 4.0</text>
+</svg>

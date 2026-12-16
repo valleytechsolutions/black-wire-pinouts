@@ -1,0 +1,881 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="5877" viewBox="0 0 1800 5877">
+<title>Seeeduino Mega · PCB pad reference</title>
+<rect width="1800" height="5877" fill="#ecf3f7"/>
+<rect x="0.0" y="0.0" width="1800.0" height="149.0" rx="0.0" fill="#142a3c"/>
+<text x="42.0" y="42.0" font-size="23" font-weight="700" fill="#7ceade" text-anchor="start" font-family="Arial,sans-serif">BLACK WIRE     /     SEEED  STUDIO</text>
+<text x="1758.0" y="42.0" font-size="22" font-weight="650" fill="#ffffff" text-anchor="end" font-family="Arial,sans-serif">FIRST EDITION    /    PCB CONTACTS</text>
+<text x="42.0" y="108.0" font-size="50" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">Seeeduino Mega</text>
+<rect x="0.0" y="149.0" width="1800.0" height="114.0" rx="0.0" fill="#dbe9ef"/>
+<text x="42.0" y="190.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="start" font-family="Arial,sans-serif">Mega v3.0 archive only</text>
+<text x="1758.0" y="190.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="end" font-family="Arial,sans-serif">17 groups    /    124 pads</text>
+<text x="42.0" y="237.0" font-size="20" font-weight="600" fill="#3b5266" text-anchor="start" font-family="Arial,sans-serif">PCB top view    •    Align the footprint ID and pad 1 on the board. Read the numbered pad layout against the matching net list.</text>
+<rect x="30.0" y="286.0" width="1740.0" height="223.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="298.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="334.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">J11</text>
+<text x="868.0" y="332.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   6 pads</text>
+<text x="932.0" y="333.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="333.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="359.0" width="844.0" height="138.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="401.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="437.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="666.3" y="401.5" width="53.0" height="53.0" rx="26.5" fill="#293748"/>
+<text x="692.8" y="437.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="514.1" y="401.5" width="53.0" height="53.0" rx="26.5" fill="#293748"/>
+<text x="540.6" y="437.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="361.9" y="401.5" width="53.0" height="53.0" rx="26.5" fill="#9c2548"/>
+<text x="388.4" y="437.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="209.7" y="401.5" width="53.0" height="53.0" rx="26.5" fill="#9c2548"/>
+<text x="236.2" y="437.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="57.5" y="401.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="84.0" y="437.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="913.0" y="359.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="388.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="359.0" width="343.0" height="40.0" rx="6.0" fill="#ffe5ea"/>
+<text x="993.0" y="388.0" font-size="25" font-weight="700" fill="#9c2548" text-anchor="start" font-family="Consolas,monospace">PWR_IN</text>
+<rect x="913.0" y="405.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="434.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="405.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="993.0" y="434.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="913.0" y="451.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="480.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="451.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="993.0" y="480.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="1334.0" y="359.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="388.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="1402.0" y="359.0" width="343.0" height="40.0" rx="6.0" fill="#ffe5ea"/>
+<text x="1414.0" y="388.0" font-size="25" font-weight="700" fill="#9c2548" text-anchor="start" font-family="Consolas,monospace">5V</text>
+<rect x="1334.0" y="405.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="434.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="405.0" width="343.0" height="40.0" rx="6.0" fill="#ffe5ea"/>
+<text x="1414.0" y="434.0" font-size="25" font-weight="700" fill="#9c2548" text-anchor="start" font-family="Consolas,monospace">3V3</text>
+<rect x="1334.0" y="451.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="480.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="451.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="480.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">RESET_1280</text>
+<rect x="30.0" y="524.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="536.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="572.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">J8</text>
+<text x="868.0" y="570.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="571.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="571.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="597.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="616.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="638.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="650.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="671.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="683.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="704.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="716.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="737.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="749.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="770.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="782.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="803.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="815.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="836.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="848.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="870.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="597.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="626.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="597.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="626.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PD4</text>
+<rect x="913.0" y="643.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="672.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="643.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="672.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PD5</text>
+<rect x="913.0" y="689.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="718.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="689.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="718.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PD6</text>
+<rect x="913.0" y="735.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="764.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="735.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="764.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG4</text>
+<rect x="1334.0" y="597.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="626.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="597.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="626.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG3</text>
+<rect x="1334.0" y="643.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="672.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="643.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="672.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE7</text>
+<rect x="1334.0" y="689.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="718.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="689.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="718.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE6</text>
+<rect x="1334.0" y="735.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="764.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="735.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="764.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE2</text>
+<rect x="30.0" y="926.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="938.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="974.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">J9</text>
+<text x="868.0" y="972.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="973.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="973.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="999.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="1018.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="1040.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="1052.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1073.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="1085.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1106.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="1118.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1139.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="1151.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1172.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="1184.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1205.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="1217.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1238.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="1250.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1272.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="999.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="1028.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="999.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1028.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC8</text>
+<rect x="913.0" y="1045.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1074.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="1045.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1074.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC9</text>
+<rect x="913.0" y="1091.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1120.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="1091.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1120.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC10</text>
+<rect x="913.0" y="1137.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1166.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="1137.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1166.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC11</text>
+<rect x="1334.0" y="999.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1028.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="999.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1028.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC12</text>
+<rect x="1334.0" y="1045.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1074.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="1045.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1074.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC13</text>
+<rect x="1334.0" y="1091.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1120.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="1091.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1120.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC14</text>
+<rect x="1334.0" y="1137.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1166.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="1137.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1166.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">ADC15</text>
+<rect x="30.0" y="1328.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="1340.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="1376.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">J10</text>
+<text x="868.0" y="1374.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="1375.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="1375.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="1401.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="1420.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="1442.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="1454.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1475.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="1487.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1508.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="1520.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1541.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="1553.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1574.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="1586.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1607.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="1619.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1640.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="1652.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="1674.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="1401.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="1430.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="1401.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1430.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH2</text>
+<rect x="913.0" y="1447.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1476.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="1447.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1476.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH7</text>
+<rect x="913.0" y="1493.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1522.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="1493.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1522.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ2</text>
+<rect x="913.0" y="1539.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1568.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="1539.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1568.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ3</text>
+<rect x="1334.0" y="1401.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1430.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="1401.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1430.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ4</text>
+<rect x="1334.0" y="1447.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1476.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="1447.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1476.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ5</text>
+<rect x="1334.0" y="1493.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1522.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="1493.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1522.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ6</text>
+<rect x="1334.0" y="1539.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1568.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="1539.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="1568.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PJ7</text>
+<rect x="30.0" y="1730.0" width="1740.0" height="223.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="1742.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="1778.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">ISP</text>
+<text x="868.0" y="1776.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   6 pads</text>
+<text x="932.0" y="1777.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="1777.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="1803.0" width="844.0" height="138.0" rx="8.0" fill="#e3edf2"/>
+<rect x="432.0" y="1822.5" width="30.9" height="30.9" rx="4.0" fill="#ffc857"/>
+<text x="447.5" y="1844.2" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="432.0" y="1856.5" width="30.9" height="30.9" rx="15.5" fill="#3e468b"/>
+<text x="447.5" y="1878.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="432.0" y="1890.5" width="30.9" height="30.9" rx="15.5" fill="#006560"/>
+<text x="447.5" y="1912.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="466.0" y="1890.5" width="30.9" height="30.9" rx="15.5" fill="#293748"/>
+<text x="481.5" y="1912.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="466.0" y="1856.5" width="30.9" height="30.9" rx="15.5" fill="#3e468b"/>
+<text x="481.5" y="1878.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="466.0" y="1822.5" width="30.9" height="30.9" rx="15.5" fill="#9c2548"/>
+<text x="481.5" y="1844.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="913.0" y="1803.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="1832.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="1803.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="1832.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB3/MISO/D50</text>
+<rect x="913.0" y="1849.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1878.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="1849.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="1878.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB1/SCK/D52</text>
+<rect x="913.0" y="1895.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="1924.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="1895.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="1924.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">RESET_1280</text>
+<rect x="1334.0" y="1803.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1832.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="1402.0" y="1803.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="1414.0" y="1832.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="1334.0" y="1849.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1878.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="1849.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="1878.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB2/MOSI/D51</text>
+<rect x="1334.0" y="1895.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="1924.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="1895.0" width="343.0" height="40.0" rx="6.0" fill="#ffe5ea"/>
+<text x="1414.0" y="1924.0" font-size="25" font-weight="700" fill="#9c2548" text-anchor="start" font-family="Consolas,monospace">VCC</text>
+<rect x="30.0" y="1968.0" width="1740.0" height="223.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="1980.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="2016.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">UART</text>
+<text x="868.0" y="2014.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   6 pads</text>
+<text x="932.0" y="2015.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="2015.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="2041.0" width="844.0" height="138.0" rx="8.0" fill="#e3edf2"/>
+<rect x="370.0" y="2117.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="396.5" y="2153.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="438.0" y="2117.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="464.5" y="2153.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="506.0" y="2117.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="532.5" y="2153.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="506.0" y="2049.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="532.5" y="2085.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="438.0" y="2049.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="464.5" y="2085.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="370.0" y="2049.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="396.5" y="2085.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="913.0" y="2041.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="2070.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="2041.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2070.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">RTS</text>
+<rect x="913.0" y="2087.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2116.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="2087.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2116.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">DSR</text>
+<rect x="913.0" y="2133.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2162.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="2133.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2162.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">CTS</text>
+<rect x="1334.0" y="2041.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2070.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="1402.0" y="2041.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2070.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">DCD</text>
+<rect x="1334.0" y="2087.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2116.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="2087.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2116.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">RI</text>
+<rect x="1334.0" y="2133.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2162.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="2133.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2162.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">DTR</text>
+<rect x="30.0" y="2206.0" width="1740.0" height="198.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="2218.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="2254.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">I2C</text>
+<text x="868.0" y="2252.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   4 pads</text>
+<text x="932.0" y="2253.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="2253.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="2279.0" width="844.0" height="113.0" rx="8.0" fill="#e3edf2"/>
+<rect x="57.5" y="2309.0" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="84.0" y="2344.5" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="311.2" y="2309.0" width="53.0" height="53.0" rx="26.5" fill="#293748"/>
+<text x="337.7" y="2344.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="564.8" y="2309.0" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="591.3" y="2344.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="818.5" y="2309.0" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="845.0" y="2344.5" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="913.0" y="2279.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="2308.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="2279.0" width="343.0" height="40.0" rx="6.0" fill="#ffe5ea"/>
+<text x="993.0" y="2308.0" font-size="25" font-weight="700" fill="#9c2548" text-anchor="start" font-family="Consolas,monospace">VCC</text>
+<rect x="913.0" y="2325.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2354.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="2325.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="993.0" y="2354.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="1334.0" y="2279.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2308.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="1402.0" y="2279.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="2308.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PD0/SCL</text>
+<rect x="1334.0" y="2325.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2354.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="1402.0" y="2325.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="2354.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PD1/SDA</text>
+<rect x="30.0" y="2419.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="2431.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="2467.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">D22~</text>
+<text x="868.0" y="2465.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="2466.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="2466.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="2492.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="2511.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="2533.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="2545.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2566.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="2578.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2599.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="2611.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2632.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="2644.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2665.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="2677.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2698.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="2710.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2731.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="2743.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2765.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="2492.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="2521.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="2492.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2521.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA0/D22</text>
+<rect x="913.0" y="2538.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2567.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="2538.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2567.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA1/D23</text>
+<rect x="913.0" y="2584.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2613.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="2584.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2613.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA2/D24</text>
+<rect x="913.0" y="2630.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2659.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="2630.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2659.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA3/D25</text>
+<rect x="1334.0" y="2492.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2521.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="2492.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2521.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA4/D26</text>
+<rect x="1334.0" y="2538.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2567.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="2538.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2567.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA5/D27</text>
+<rect x="1334.0" y="2584.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2613.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="2584.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2613.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA6/D28</text>
+<rect x="1334.0" y="2630.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2659.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="2630.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2659.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PA7/D29</text>
+<rect x="30.0" y="2821.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="2833.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="2869.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">D30~</text>
+<text x="868.0" y="2867.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="2868.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="2868.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="2894.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="2913.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="2935.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="2947.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="2968.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="2980.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3001.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="3013.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3034.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="3046.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3067.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="3079.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3100.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="3112.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3133.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="3145.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3167.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="2894.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="2923.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="2894.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2923.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC7/D30</text>
+<rect x="913.0" y="2940.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="2969.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="2940.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="2969.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC6/D31</text>
+<rect x="913.0" y="2986.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3015.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="2986.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3015.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC5/D32</text>
+<rect x="913.0" y="3032.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3061.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="3032.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3061.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC4/D33</text>
+<rect x="1334.0" y="2894.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2923.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="2894.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2923.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC3/D34</text>
+<rect x="1334.0" y="2940.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="2969.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="2940.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="2969.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC2/D35</text>
+<rect x="1334.0" y="2986.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3015.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="2986.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3015.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC1/D36</text>
+<rect x="1334.0" y="3032.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3061.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="3032.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3061.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PC0/D37</text>
+<rect x="30.0" y="3223.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="3235.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="3271.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">D38~</text>
+<text x="868.0" y="3269.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="3270.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="3270.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="3296.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="3315.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="3337.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="3349.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3370.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="3382.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3403.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="3415.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3436.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="3448.5" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3469.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="3481.6" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3502.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="3514.8" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3535.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="3547.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3569.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="3296.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="3325.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="3296.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3325.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PD7/D38</text>
+<rect x="913.0" y="3342.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3371.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="3342.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3371.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG2/D39</text>
+<rect x="913.0" y="3388.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3417.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="3388.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3417.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG1/D40</text>
+<rect x="913.0" y="3434.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3463.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="3434.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3463.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG0/D41</text>
+<rect x="1334.0" y="3296.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3325.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="3296.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3325.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL7/D42</text>
+<rect x="1334.0" y="3342.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3371.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="3342.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3371.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL6/D43</text>
+<rect x="1334.0" y="3388.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3417.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="3388.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3417.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL5/D44</text>
+<rect x="1334.0" y="3434.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3463.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="3434.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3463.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL4/D45</text>
+<rect x="30.0" y="3625.0" width="1740.0" height="387.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="3637.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="3673.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">D46~</text>
+<text x="868.0" y="3671.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="3672.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="3672.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="3698.0" width="844.0" height="302.0" rx="8.0" fill="#e3edf2"/>
+<rect x="449.4" y="3717.9" width="30.2" height="30.2" rx="4.0" fill="#ffc857"/>
+<text x="464.5" y="3739.0" font-size="17" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="449.4" y="3751.1" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3772.2" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="449.4" y="3784.2" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3805.3" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="449.4" y="3817.3" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3838.5" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="449.4" y="3850.5" width="30.2" height="30.2" rx="15.1" fill="#3e468b"/>
+<text x="464.5" y="3871.6" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="449.4" y="3883.6" width="30.2" height="30.2" rx="15.1" fill="#3e468b"/>
+<text x="464.5" y="3904.7" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="449.4" y="3916.8" width="30.2" height="30.2" rx="15.1" fill="#3e468b"/>
+<text x="464.5" y="3937.9" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="449.4" y="3949.9" width="30.2" height="30.2" rx="15.1" fill="#006560"/>
+<text x="464.5" y="3971.0" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="3698.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="3727.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="3698.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3727.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL3/D46</text>
+<rect x="913.0" y="3744.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3773.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="3744.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3773.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL2/D47</text>
+<rect x="913.0" y="3790.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3819.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="3790.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3819.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL1/D48</text>
+<rect x="913.0" y="3836.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="3865.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="3836.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="3865.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PL0/D49</text>
+<rect x="1334.0" y="3698.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3727.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="3698.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="3727.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB3/MISO/D50</text>
+<rect x="1334.0" y="3744.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3773.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="3744.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="3773.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB2/MOSI/D51</text>
+<rect x="1334.0" y="3790.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3819.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="3790.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="3819.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PB1/SCK/D52</text>
+<rect x="1334.0" y="3836.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="3865.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="3836.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="3865.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB0/D53</text>
+<rect x="30.0" y="4027.0" width="1740.0" height="269.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="4039.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="4075.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">8~13</text>
+<text x="868.0" y="4073.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="4074.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="4074.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="4100.0" width="844.0" height="184.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="4165.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="4201.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="709.8" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="736.3" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="601.1" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="627.6" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="492.4" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="518.9" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="383.6" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="410.1" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="274.9" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="301.4" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="166.2" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#293748"/>
+<text x="192.7" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="57.5" y="4165.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="84.0" y="4201.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="4100.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="4129.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="4100.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4129.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH5/D8</text>
+<rect x="913.0" y="4146.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4175.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="4146.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4175.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH6/D9</text>
+<rect x="913.0" y="4192.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4221.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="4192.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4221.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB4/D10</text>
+<rect x="913.0" y="4238.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4267.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="4238.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4267.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB5/D11</text>
+<rect x="1334.0" y="4100.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4129.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="4100.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4129.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB6/D12</text>
+<rect x="1334.0" y="4146.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4175.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="4146.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4175.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB7/D13</text>
+<rect x="1334.0" y="4192.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4221.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="4192.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="1414.0" y="4221.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="1334.0" y="4238.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4267.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="4238.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4267.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">AREF</text>
+<rect x="30.0" y="4311.0" width="1740.0" height="269.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="4323.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="4359.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">0~7</text>
+<text x="868.0" y="4357.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="4358.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="4358.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="4384.0" width="844.0" height="184.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="4449.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="4485.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="709.8" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="736.3" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="601.1" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="627.6" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="492.4" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="518.9" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="383.6" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="410.1" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="274.9" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="301.4" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="166.2" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="192.7" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="57.5" y="4449.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="84.0" y="4485.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="4384.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="4413.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="4384.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="4413.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PE0/RX0/D0</text>
+<rect x="913.0" y="4430.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4459.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="4430.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="4459.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PE1/TX0/D1</text>
+<rect x="913.0" y="4476.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4505.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="4476.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4505.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE4/D2</text>
+<rect x="913.0" y="4522.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4551.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="4522.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4551.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE5/D3</text>
+<rect x="1334.0" y="4384.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4413.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="4384.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4413.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG5/D4</text>
+<rect x="1334.0" y="4430.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4459.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="4430.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4459.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE3/D5</text>
+<rect x="1334.0" y="4476.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4505.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="4476.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4505.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH3/D6</text>
+<rect x="1334.0" y="4522.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4551.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="4522.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4551.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH4/D7</text>
+<rect x="30.0" y="4595.0" width="1740.0" height="269.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="4607.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="4643.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">8~1</text>
+<text x="868.0" y="4641.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="4642.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="4642.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="4668.0" width="844.0" height="184.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="4733.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="4769.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="709.8" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="736.3" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="601.1" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="627.6" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="492.4" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="518.9" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="383.6" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="410.1" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="274.9" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="301.4" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="166.2" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#293748"/>
+<text x="192.7" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="57.5" y="4733.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="84.0" y="4769.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="4668.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="4697.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="4668.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4697.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH5/D8</text>
+<rect x="913.0" y="4714.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4743.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="4714.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4743.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH6/D9</text>
+<rect x="913.0" y="4760.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4789.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="4760.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4789.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB4/D10</text>
+<rect x="913.0" y="4806.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="4835.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="4806.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="4835.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB5/D11</text>
+<rect x="1334.0" y="4668.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4697.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="4668.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4697.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB6/D12</text>
+<rect x="1334.0" y="4714.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4743.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="4714.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4743.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PB7/D13</text>
+<rect x="1334.0" y="4760.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4789.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="4760.0" width="343.0" height="40.0" rx="6.0" fill="#dbe4ec"/>
+<text x="1414.0" y="4789.0" font-size="25" font-weight="700" fill="#293748" text-anchor="start" font-family="Consolas,monospace">GND</text>
+<rect x="1334.0" y="4806.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4835.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="4806.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4835.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">AREF</text>
+<rect x="30.0" y="4879.0" width="1740.0" height="269.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="4891.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="4927.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">0~1</text>
+<text x="868.0" y="4925.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="4926.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="4926.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="4952.0" width="844.0" height="184.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="5017.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="5053.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="709.8" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="736.3" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="601.1" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="627.6" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="492.4" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="518.9" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="383.6" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="410.1" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="274.9" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="301.4" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="166.2" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="192.7" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="57.5" y="5017.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="84.0" y="5053.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="4952.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="4981.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="4952.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="4981.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PE0/RX0/D0</text>
+<rect x="913.0" y="4998.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5027.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="4998.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="5027.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PE1/TX0/D1</text>
+<rect x="913.0" y="5044.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5073.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="5044.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5073.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE4/D2</text>
+<rect x="913.0" y="5090.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5119.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="5090.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5119.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE5/D3</text>
+<rect x="1334.0" y="4952.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="4981.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="4952.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="4981.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PG5/D4</text>
+<rect x="1334.0" y="4998.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5027.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="4998.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5027.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PE3/D5</text>
+<rect x="1334.0" y="5044.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5073.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="5044.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5073.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH3/D6</text>
+<rect x="1334.0" y="5090.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5119.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="5090.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5119.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PH4/D7</text>
+<rect x="30.0" y="5163.0" width="1740.0" height="269.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="5175.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="5211.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">0~2</text>
+<text x="868.0" y="5209.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   8 pads</text>
+<text x="932.0" y="5210.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="5210.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="5236.0" width="844.0" height="184.0" rx="8.0" fill="#e3edf2"/>
+<rect x="57.5" y="5301.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="84.0" y="5337.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="166.2" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="192.7" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="274.9" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="301.4" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="383.6" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="410.1" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="492.4" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="518.9" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="601.1" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="627.6" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="709.8" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="736.3" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="818.5" y="5301.5" width="53.0" height="53.0" rx="26.5" fill="#006560"/>
+<text x="845.0" y="5337.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="913.0" y="5236.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="5265.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="5236.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5265.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF0/D54</text>
+<rect x="913.0" y="5282.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5311.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="5282.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5311.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF1/D55</text>
+<rect x="913.0" y="5328.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5357.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="5328.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5357.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF2/D56</text>
+<rect x="913.0" y="5374.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5403.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="981.0" y="5374.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="993.0" y="5403.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF3/D57</text>
+<rect x="1334.0" y="5236.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5265.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="5236.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5265.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF4/D58</text>
+<rect x="1334.0" y="5282.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5311.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="5282.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5311.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF5/D59</text>
+<rect x="1334.0" y="5328.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5357.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">7</text>
+<rect x="1402.0" y="5328.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5357.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF6/D60</text>
+<rect x="1334.0" y="5374.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5403.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">8</text>
+<rect x="1402.0" y="5374.0" width="343.0" height="40.0" rx="6.0" fill="#daf3ec"/>
+<text x="1414.0" y="5403.0" font-size="25" font-weight="700" fill="#006560" text-anchor="start" font-family="Consolas,monospace">PF7/D61</text>
+<rect x="30.0" y="5447.0" width="1740.0" height="223.0" rx="14.0" fill="#ffffff"/>
+<rect x="44.0" y="5459.0" width="844.0" height="53.0" rx="8.0" fill="#142a3c"/>
+<text x="64.0" y="5495.0" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start" font-family="Arial,sans-serif">SERIAL</text>
+<text x="868.0" y="5493.0" font-size="22" font-weight="600" fill="#c6e3ed" text-anchor="end" font-family="Arial,sans-serif">Top footprint   /   6 pads</text>
+<text x="932.0" y="5494.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<text x="1344.0" y="5494.0" font-size="22" font-weight="700" fill="#036e70" text-anchor="start" font-family="Arial,sans-serif">PAD     BOARD NET</text>
+<rect x="44.0" y="5520.0" width="844.0" height="138.0" rx="8.0" fill="#e3edf2"/>
+<rect x="818.5" y="5562.5" width="53.0" height="53.0" rx="4.0" fill="#ffc857"/>
+<text x="845.0" y="5598.0" font-size="28" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="666.3" y="5562.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="692.8" y="5598.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="514.1" y="5562.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="540.6" y="5598.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="361.9" y="5562.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="388.4" y="5598.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="209.7" y="5562.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="236.2" y="5598.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="57.5" y="5562.5" width="53.0" height="53.0" rx="26.5" fill="#3e468b"/>
+<text x="84.0" y="5598.0" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="913.0" y="5520.0" width="63.0" height="40.0" rx="6.0" fill="#ffc857"/>
+<text x="944.0" y="5549.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">1</text>
+<rect x="981.0" y="5520.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="5549.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PD2/RX1</text>
+<rect x="913.0" y="5566.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5595.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">2</text>
+<rect x="981.0" y="5566.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="5595.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PD3/TX1</text>
+<rect x="913.0" y="5612.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="944.0" y="5641.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">3</text>
+<rect x="981.0" y="5612.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="993.0" y="5641.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PH0/RXD2</text>
+<rect x="1334.0" y="5520.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5549.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">4</text>
+<rect x="1402.0" y="5520.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="5549.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PH1/TXD2</text>
+<rect x="1334.0" y="5566.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5595.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">5</text>
+<rect x="1402.0" y="5566.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="5595.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PJ0/RXD3</text>
+<rect x="1334.0" y="5612.0" width="63.0" height="40.0" rx="6.0" fill="#dfe9f0"/>
+<text x="1365.0" y="5641.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="middle" font-family="Consolas,monospace">6</text>
+<rect x="1402.0" y="5612.0" width="343.0" height="40.0" rx="6.0" fill="#e9ebff"/>
+<text x="1414.0" y="5641.0" font-size="25" font-weight="700" fill="#3e468b" text-anchor="start" font-family="Consolas,monospace">PJ1/TXD3</text>
+<rect x="30.0" y="5685.0" width="1740.0" height="123.0" rx="8.0" fill="#fff1d4"/>
+<text x="54.0" y="5720.0" font-size="25" font-weight="700" fill="#142a3c" text-anchor="start" font-family="Arial,sans-serif">Gold square = pad 1. Numbers are PCB pad IDs, not GPIO numbers. Check alignment before wiring.</text>
+<text x="54.0" y="5756.0" font-size="24" font-weight="500" fill="#142a3c" text-anchor="start" font-family="Arial,sans-serif">No board net = no connection assigned here. The host pad can still be live. N$ = unnamed net, leave unused.</text>
+<text x="54.0" y="5790.0" font-size="24" font-weight="500" fill="#142a3c" text-anchor="start" font-family="Arial,sans-serif">Only the named footprints are shown. Verify power direction, voltage limits and shared functions separately.</text>
+<text x="45.0" y="5846.0" font-size="22" font-weight="600" fill="#3b5266" text-anchor="start" font-family="Arial,sans-serif">Source   /   Seeed Studio   ·   f649423f18ea   ·   EAGLE PCB and schematic</text>
+<text x="1750.0" y="5846.0" font-size="22" font-weight="600" fill="#3b5266" text-anchor="end" font-family="Arial,sans-serif">© 2026 Kal / Valleytech Solutions    ·    CC BY 4.0</text>
+</svg>

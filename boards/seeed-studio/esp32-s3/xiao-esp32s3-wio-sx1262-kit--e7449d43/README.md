@@ -10,13 +10,14 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/wio_sx1262_with_xiao_esp32s3_kit/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 - **datasheet / component**: [Wio-SX1262 LoRa module v1.1 datasheet](https://files.seeedstudio.com/products/SenseCAP/Wio_SX1262/Wio-SX1262_Module_Datasheet.pdf) · online
 - **schematic / board**: [Wio-SX1262 expansion board schematic](https://files.seeedstudio.com/products/SenseCAP/Wio_SX1262/Schematic_Diagram_Wio-SX1262_for_XIAO.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO ESP32S3 & Wio-SX1262 Kit · SKU 102010611 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010611.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

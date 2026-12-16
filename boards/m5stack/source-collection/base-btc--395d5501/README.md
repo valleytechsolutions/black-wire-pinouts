@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Base BTC · A011/A011-B · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-ebd0730db329290f94)
 
@@ -12,14 +12,78 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/base/btc_base)
+[Manufacturer model documentation](https://docs.m5stack.com/en/base/Base_BTC)
 
 - **schematic / board**: [Base BTC Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1000/A011-Sch_BTC_v2.1.pdf) · [saved document](../../../../library/media/22f8c491c7351db8d4801e5eb40cf628f1d67f51735237b51e21f2a446989781.pdf)
 - **hardware-guide / board**: [Base BTC — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_BTC.pdf) · [saved document](../../../../library/media/c7b07e0dcfb489ee708bfb39cb65a4fa73302179fd27b1356ae27864ab6de13b.pdf)
+- **hardware-guide / board**: [M5Stack A011/A011-B · PinMap   •   M5-Bus](https://docs.m5stack.com/en/base/Base_BTC) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/base/Base_BTC)
+
+## M5-Bus
+
+M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| NC / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| NC / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| NC / 5 | M5Stack label |  |
+| NC / 6 | M5Stack label |  |
+| NC / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+| NC / 9 | M5Stack label |  |
+| NC / 10 | M5Stack label |  |
+| NC / 11 | M5Stack label |  |
+| NC / 12 | M5Stack label |  |
+| NC / 13 | M5Stack label |  |
+| NC / 14 | M5Stack label |  |
+| NC / 15 | M5Stack label |  |
+| NC / 16 | M5Stack label |  |
+| I2C_SDA / 17 | M5Stack label |  |
+| I2C_SCL / 18 | M5Stack label |  |
+| NC / 19 | M5Stack label |  |
+| NC / 20 | M5Stack label |  |
+| NC / 21 | M5Stack label |  |
+| NC / 22 | M5Stack label |  |
+| NC / 23 | M5Stack label |  |
+| NC / 24 | M5Stack label |  |
+| NC / 25 | M5Stack label |  |
+| NC / 26 | M5Stack label |  |
+| NC / 27 | M5Stack label |  |
+| 5V / 28 | M5Stack label |  |
+| NC / 29 | M5Stack label |  |
+| BAT / 30 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb.svg) · M5-Bus · numbered positions · Checked against the M5Stack A011/A011-B PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Base BTC · A011/A011-B · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack A011/A011-B PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Base BTC reference preview](../../../../library/thumbs/fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb.webp)](../../../../library/media/fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb.svg)
+
+[Open original reference](../../../../library/media/fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb.svg) · [Source 2](https://docs.m5stack.com/en/base/Base_BTC) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Base BTC · A011/A011-B · M5Stack PinMap · match your PCB revision
+
+SHA-256: `fffeeb0e3b71371e3c928efe2553853f71f45e1bc2f31e2124bcedbf30d7efcb`
 
 ## Dimensions
 

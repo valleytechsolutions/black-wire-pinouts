@@ -2,9 +2,9 @@
 
 **Seeed Studio** · Source collection
 
-Revision: Unverified source identity
+Revision: PCB v1.0 · Raspberry Pi Breakout Board v1.0
 
-Coverage: Source collection; review pending
+Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-484fb596c42404bf51)
 
@@ -12,12 +12,101 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Raspberry_Pi_Breakout_Board_v1.0/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Raspberry_Pi_Breakout_Board_v1.0/)
 
+- **design-files / board**: [Seeed Studio · PCB v1.0 · Raspberry Pi Breakout Board v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Raspberry_Pi_Breakout_Board_v1.0/res/Raspberry_Pi_Breakout_Board_v1.0_sch_pcb-.zip) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Raspberry_Pi_Breakout_Board_v1.0/)
+
+## J1
+
+PCB v1.0 · Raspberry Pi Breakout Board v1.0. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J1 and pad 1. Bottom footprint shown through the PCB. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | Rail label only. Verify direction and limits separately. |  |
+| 5V / 2 | Rail label only. Verify direction and limits separately. |  |
+| GP2 / 3 | PCB net label. Confirm direction and function in the module documentation. |  |
+| 5V / 4 | Rail label only. Verify direction and limits separately. |  |
+| GP3 / 5 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 6 | Ground reference |  |
+| GP4 / 7 | PCB net label. Confirm direction and function in the module documentation. |  |
+| TXD / 8 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 9 | Ground reference |  |
+| RXD / 10 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP17 / 11 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP18 / 12 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP27 / 13 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 14 | Ground reference |  |
+| GP22 / 15 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP23 / 16 | PCB net label. Confirm direction and function in the module documentation. |  |
+| 3V3 / 17 | Rail label only. Verify direction and limits separately. |  |
+| GP24 / 18 | PCB net label. Confirm direction and function in the module documentation. |  |
+| MOSI / 19 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 20 | Ground reference |  |
+| MISO / 21 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP25 / 22 | PCB net label. Confirm direction and function in the module documentation. |  |
+| SCLK / 23 | Clock net as labeled on this board. |  |
+| CS0 / 24 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 25 | Ground reference |  |
+| CS1 / 26 | PCB net label. Confirm direction and function in the module documentation. |  |
+| SD / 27 | PCB net label. Confirm direction and function in the module documentation. |  |
+| SC / 28 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP5 / 29 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 30 | Ground reference |  |
+| GP6 / 31 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP12 / 32 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP13 / 33 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 34 | Ground reference |  |
+| GP19 / 35 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP16 / 36 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP26 / 37 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GP20 / 38 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 39 | Ground reference |  |
+| GP21 / 40 | PCB net label. Confirm direction and function in the module documentation. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.svg) · J1 · PCB pads · Seeed Studio EAGLE PCB 3c3471fba409 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## J2
+
+PCB v1.0 · Raspberry Pi Breakout Board v1.0. Named PCB contacts only. The maps show individual footprints in top view.
+
+Board top view. Align footprint J2 and pad 1. Positions are pad numbers, not GPIO numbers.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5V / 1 | Rail label only. Verify direction and limits separately. |  |
+| DM / 2 | PCB net label. Confirm direction and function in the module documentation. |  |
+| DP / 3 | PCB net label. Confirm direction and function in the module documentation. |  |
+| GND / 4 | Ground reference |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.svg) · J2 · PCB pads · Seeed Studio EAGLE PCB 3c3471fba409 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
+
+## PCB pad map · PCB v1.0 · Raspberry Pi Breakout Board v1.0
+
+**pinout image** · Seeed Studio EAGLE PCB 3c3471fba409 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests. · SVG
+
+[![Raspberry Pi Breakout Board V1.0 reference preview](../../../../library/thumbs/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.webp)](../../../../library/media/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.svg)
+
+[Open original reference](../../../../library/media/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688.svg) · [Source 2](https://wiki.seeedstudio.com/Raspberry_Pi_Breakout_Board_v1.0/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+PCB v1.0 · Raspberry Pi Breakout Board v1.0. Named PCB contacts only. The maps show individual footprints in top view.
+
+Image revision: PCB v1.0 · Raspberry Pi Breakout Board v1.0
+
+SHA-256: `473b03e44f4a0faeccdc11eea761120baa8547bd18d3b51f137f606ebee43688`
 
 ## Hardware Overview
 

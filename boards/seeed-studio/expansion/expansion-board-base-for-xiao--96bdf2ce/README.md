@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/)
 
 - **schematic / board**: [Expansion Board Base for XIAO schematic](https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/document/Seeeduino%20XIAO%20Expansion%20board_v1.0_SCH_200824.pdf) · online
+- **datasheet / board**: [Seeed Studio · Expansion Board Base for XIAO · SKU 103030356 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030356.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

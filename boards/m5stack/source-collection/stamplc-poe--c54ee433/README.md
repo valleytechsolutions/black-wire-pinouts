@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: StamPLC PoE · A165 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-74eada22f46e8feb79)
 
@@ -18,9 +18,58 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/stamplc/StamPLC_PoE) · online
 - **hardware-guide / board**: [StamPLC PoE — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamplc/StamPLC_PoE.pdf) · [saved document](../../../../library/media/b618cc7655d00df3bd11721687622e81a716e91d4b4b415b54b5d7b4e9a3582c.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/stamplc/StamPLC_PoE)
+
+## StamPLC-Bus
+
+StamPLC-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VIN / 1 | M5Stack label |  |
+| GND / 2 | M5Stack label |  |
+| GND / 3 | M5Stack label |  |
+| GND / 4 | M5Stack label |  |
+| GND / 5 | M5Stack label |  |
+| EXT_5V / 6 | M5Stack label |  |
+| SCL / 7 | M5Stack label |  |
+| SDA / 8 | M5Stack label |  |
+| RST / 9 | M5Stack label |  |
+| INT / 10 | M5Stack label |  |
+| SPI_MISO / 11 | M5Stack label |  |
+| SPI_SCK / 12 | M5Stack label |  |
+| SPI_MOSI / 13 | M5Stack label |  |
+| SPI_CS / 14 | M5Stack label |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443.svg) · StamPLC-Bus · numbered positions · Checked against the M5Stack A165 PinMap   •   StamPLC-Bus on 2026-12-15. No bench test.
+
+## M5Stack StamPLC PoE · A165 · StamPLC-Bus pinout
+
+**pinout image** · Checked against the M5Stack A165 PinMap   •   StamPLC-Bus on 2026-12-15. No bench test. · SVG
+
+[![StamPLC PoE reference preview](../../../../library/thumbs/7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443.webp)](../../../../library/media/7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443.svg)
+
+[Open original reference](../../../../library/media/7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443.svg) · [Source 2](https://docs.m5stack.com/en/stamplc/StamPLC_PoE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+StamPLC-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: StamPLC PoE · A165 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `7c012e9e663fd74e16c09c6f0158f539bcb640c45d360f3615f711d8407b9443`
 
 ## Dimensions
 

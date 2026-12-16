@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Hat Vibrator · U159 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-dd1dfe21c8f7ff15bc)
 
@@ -12,14 +12,56 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/hat/HAT-Vibrator)
+[Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_Vibrator)
 
 - **schematic / board**: [Hat Vibrator Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/614/Sch_HAT-Vibrator.pdf) · [saved document](../../../../library/media/6d1d6d49c88fb5da9cc0e4d604f0a5cb1604efce6686b0a43644bbd48a7e7107.pdf)
 - **hardware-guide / board**: [Hat Vibrator — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_Vibrator.pdf) · [saved document](../../../../library/media/86b6568cd6a0f385c2a74196b5bde2fc8ad875237bc784b5487058464808ca63.pdf)
+- **hardware-guide / board**: [M5Stack U159 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/Hat_Vibrator) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/hat/Hat_Vibrator)
+
+## Hat-Bus
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Front connector view. Count from pin 1 at the right to pin 8 at the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| NC / 2 | M5Stack label |  |
+| MOTOR / 3 | M5Stack label |  |
+| NC / 4 | M5Stack label |  |
+| NC / 5 | M5Stack label |  |
+| BAT / 6 | M5Stack label |  |
+| NC / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369.svg) · Hat-Bus · numbered positions · Checked against the M5Stack U159 PinMap   •   Hat-Bus on 2026-12-15. No bench test.
+
+## M5Stack Hat Vibrator · U159 · Hat-Bus pinout
+
+**pinout image** · Checked against the M5Stack U159 PinMap   •   Hat-Bus on 2026-12-15. No bench test. · SVG
+
+[![Hat Vibrator reference preview](../../../../library/thumbs/8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369.webp)](../../../../library/media/8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369.svg)
+
+[Open original reference](../../../../library/media/8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369.svg) · [Source 2](https://docs.m5stack.com/en/hat/Hat_Vibrator) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: Hat Vibrator · U159 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `8528dc88b5f6a62feb6fd58e947f5981bfab796424606489ec5e46c30d0fc369`
 
 ## Dimensions
 

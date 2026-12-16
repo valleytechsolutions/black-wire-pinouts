@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atomic QRCode2 Base · A133-B · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-2bf34f5de70db40699)
 
@@ -14,14 +14,57 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20QRCode2%20Base)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_QRCode2_Base)
 
 - **hardware-guide / board**: [Atomic QRCode2 Base — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atomic_QRCode2_Base.pdf) · [saved document](../../../../library/media/f62eb59f4f88de0d3e540661305539a05dc3b77105c27222f0e5fc47dd230364.pdf)
 - **schematic / board**: [Atomic QRCode2 Base Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/536/SCH_AtomicQRCode_V2.0pdf.pdf) · [saved document](../../../../library/media/6086898bc96c23e1ae4ca2d4871911a730b419da5b6ca2b6d817fa4bc85fcc1c.pdf)
+- **hardware-guide / board**: [M5Stack A133-B · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/atom/Atomic_QRCode2_Base) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic_QRCode2_Base)
+
+## Atomic-Bus
+
+Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Top view. Pin 1 is the lone top contact, on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | M5Stack label |  |
+| Unspecified / 2 | No function listed for this position |  |
+| UART_RX / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| UART_TX / 5 | M5Stack label |  |
+| 5V / 6 | M5Stack label |  |
+| TRIG / 7 | M5Stack label |  |
+| GND / 8 | M5Stack label |  |
+| Unspecified / 9 | No function listed for this position |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62.svg) · Atomic-Bus · numbered positions · Checked against the M5Stack A133-B PinMap   •   Atomic-Bus on 2026-12-15. No bench test.
+
+## M5Stack Atomic QRCode2 Base · A133-B · Atomic-Bus pinout
+
+**pinout image** · Checked against the M5Stack A133-B PinMap   •   Atomic-Bus on 2026-12-15. No bench test. · SVG
+
+[![Atomic QRCode2 Base reference preview](../../../../library/thumbs/43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62.webp)](../../../../library/media/43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62.svg)
+
+[Open original reference](../../../../library/media/43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atomic_QRCode2_Base) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
+
+Image revision: Atomic QRCode2 Base · A133-B · M5Stack PinMap · match your PCB revision
+
+SHA-256: `43afa26c449d454b60d28ba8d5171b887f343132fae7a74e7b48def173552a62`
 
 ## Dimensions
 

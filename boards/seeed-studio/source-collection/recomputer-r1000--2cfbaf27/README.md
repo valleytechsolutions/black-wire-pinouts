@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_r1000_intro/)
 
+- **datasheet / board**: [Seeed Studio · R1000 series · R1035-10 only · SKU 113991314 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113991314.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

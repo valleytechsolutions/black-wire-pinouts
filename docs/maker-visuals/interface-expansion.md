@@ -68,11 +68,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-ads122c04)
 
-[![Adafruit ADS122C04 24-Bit ADC / reference PDF](../../library/thumbs/b64e6878fc2d8b389f25f3555ddd6352f229e75fb0dc2f678e656085a74210fe.webp)](../../library/media/b64e6878fc2d8b389f25f3555ddd6352f229e75fb0dc2f678e656085a74210fe.pdf)
+[![Adafruit ADS122C04 24-Bit ADC / pinout image](../../library/maker-thumbs/7b4f2a136dfc7d0bf456364a42db47739e444b12344724363ee0f31be26e0d00.webp)](../../library/maker-media/7b4f2a136dfc7d0bf456364a42db47739e444b12344724363ee0f31be26e0d00.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit ADS7128 8-Channel ADC and GPIO Expander
 
@@ -80,11 +80,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-ads7128)
 
-[![Adafruit ADS7128 8-Channel ADC and GPIO Expander / reference PDF](../../library/thumbs/c4c224ed36c7428c89ed13dd837b03eb266cfbeadd89a75e70169b10a8aed51b.webp)](../../library/media/c4c224ed36c7428c89ed13dd837b03eb266cfbeadd89a75e70169b10a8aed51b.pdf)
+[![Adafruit ADS7128 8-Channel ADC and GPIO Expander / pinout image](../../library/maker-thumbs/8dcd4badee4be3f444d3033553efad667b2df659dfd86dde7bfe66423d2fc81f.webp)](../../library/maker-media/8dcd4badee4be3f444d3033553efad667b2df659dfd86dde7bfe66423d2fc81f.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit CP2105 Friend USB to Dual UART
 
@@ -92,11 +92,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-cp2105)
 
-[![Adafruit CP2105 Friend USB to Dual UART / reference PDF](../../library/thumbs/3e1975f24b4034a8b01b9c2e624f377ef236f9937ac561865ce22b5d3ac59c9a.webp)](../../library/media/3e1975f24b4034a8b01b9c2e624f377ef236f9937ac561865ce22b5d3ac59c9a.pdf)
+[![Adafruit CP2105 Friend USB to Dual UART / pinout image](../../library/maker-thumbs/fc86fd80adab43ddbf5e84657caf7e2a5ed292e8ee751754d44493cef78517aa.webp)](../../library/maker-media/fc86fd80adab43ddbf5e84657caf7e2a5ed292e8ee751754d44493cef78517aa.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit DS3231 Precision RTC Breakout
 
@@ -116,11 +116,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-gp8403)
 
-[![Adafruit GP8403 I2C DAC with 12V Booster / reference PDF](../../library/thumbs/aa11d0e86ae9f9d810d6c4865f70a972d054039a26996ae16543add043da9ebb.webp)](../../library/media/aa11d0e86ae9f9d810d6c4865f70a972d054039a26996ae16543add043da9ebb.pdf)
+[![Adafruit GP8403 I2C DAC with 12V Booster / pinout image](../../library/maker-thumbs/7375c7f0ff28a10ceaef4691b200e34aaa3baa18e7d0e5890825242fcb896ce0.webp)](../../library/maker-media/7375c7f0ff28a10ceaef4691b200e34aaa3baa18e7d0e5890825242fcb896ce0.svg)
 
-**reference PDF** · Source identity and visual reference scope reviewed; independent electrical and all-connector completeness review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Original manufacturer/publisher artwork; redistribution and print rights not established. Attribution does not grant a license or relicense the original.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit MCP23017 I2C GPIO Expander
 
@@ -128,11 +128,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-adafruit-0f530fade5b8)
 
-[![Adafruit MCP23017 I2C GPIO Expander / source reference](../../library/maker-thumbs/5437e631ac1d058a1476e70aea58881b494fb8e24dcc0b058087add47b16f34e.webp)](../../library/maker-media/5437e631ac1d058a1476e70aea58881b494fb8e24dcc0b058087add47b16f34e.png)
+[![Adafruit MCP23017 I2C GPIO Expander / pinout image](../../library/maker-thumbs/44e3e6a677f558e93d1a230184053f1605d417599080420b71e0679742cbf1d4.webp)](../../library/maker-media/44e3e6a677f558e93d1a230184053f1605d417599080420b71e0679742cbf1d4.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Compared pad numbers and signals in paired schematic and PCB files. Top view from board coordinates. No electrical test.
 
-Adafruit Industries / original asset contributor. https://creativecommons.org/licenses/by-sa/3.0/; original image unchanged. See linked asset page for creator and terms.
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Board design and signal data credited to Adafruit.
 
 ## Adafruit PCF8523 Real Time Clock
 
@@ -400,11 +400,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-838efa674dcac12fa7)
 
-[![Grove Base Cape for BeagleBone V2 / source reference](../../library/thumbs/8e507e6ff1c77e57f5018fbf942d438eda25a9ba98bc947dfb66cc6b25f28215.webp)](../../library/media/8e507e6ff1c77e57f5018fbf942d438eda25a9ba98bc947dfb66cc6b25f28215.jpg)
+[![Grove Base Cape for BeagleBone V2 / pinout image](../../library/maker-thumbs/0faf81cdafa4170a6cdf2d282d3c03210c081b0606f6d78b270d87a71805639e.webp)](../../library/maker-media/0faf81cdafa4170a6cdf2d282d3c03210c081b0606f6d78b270d87a71805639e.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB a16c5bcae248 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Base HAT
 
@@ -424,11 +424,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-grove-base-hat-for-raspberry-pi)
 
-[![Grove Base Hat for Raspberry Pi / board labeling image](../../library/thumbs/33654fda8f571701973efda985034f50b8204808fe0eb9694461ef488ecb723b.webp)](../../library/media/33654fda8f571701973efda985034f50b8204808fe0eb9694461ef488ecb723b.jpg)
+[![Grove Base Hat for Raspberry Pi / pinout image](../../library/maker-thumbs/03a0918faba209c5b572637ba1faa7096b8fafd9d3df5ce803e18f0ede0cd631.webp)](../../library/maker-media/03a0918faba209c5b572637ba1faa7096b8fafd9d3df5ce803e18f0ede0cd631.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio EAGLE PCB 4f3cbdcf41ee and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Base Hat for Raspberry Pi Zero
 
@@ -436,11 +436,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-grove-base-hat-for-raspberry-pi-zero)
 
-[![Grove Base Hat for Raspberry Pi Zero / board labeling image](../../library/thumbs/40ccae7bcc3a41d5cf83abcf07185d5013c915ae5a063e2a6b49bcd2177de5de.webp)](../../library/media/40ccae7bcc3a41d5cf83abcf07185d5013c915ae5a063e2a6b49bcd2177de5de.jpg)
+[![Grove Base Hat for Raspberry Pi Zero / pinout image](../../library/maker-thumbs/3b6f4eccfc1439c75c3e6c08a0dcce5c07d94a295d39f17fafb84e7f189ec84e.webp)](../../library/maker-media/3b6f4eccfc1439c75c3e6c08a0dcce5c07d94a295d39f17fafb84e7f189ec84e.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio EAGLE PCB 06e3e066e2ed and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Base Kit for Raspberry Pi
 
@@ -448,11 +448,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-grove-base-kit-for-raspberry-pi)
 
-[![Grove Base Kit for Raspberry Pi / board labeling image](../../library/thumbs/33654fda8f571701973efda985034f50b8204808fe0eb9694461ef488ecb723b.webp)](../../library/media/33654fda8f571701973efda985034f50b8204808fe0eb9694461ef488ecb723b.jpg)
+[![Grove Base Kit for Raspberry Pi / pinout image](../../library/maker-thumbs/03a0918faba209c5b572637ba1faa7096b8fafd9d3df5ce803e18f0ede0cd631.webp)](../../library/maker-media/03a0918faba209c5b572637ba1faa7096b8fafd9d3df5ce803e18f0ede0cd631.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio EAGLE PCB 4f3cbdcf41ee and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Base Shield for NodeMCU V1.0
 
@@ -472,11 +472,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-b5a886dc67e44a7a2a)
 
-[![Grove Base Shield for Photon / source reference](../../library/thumbs/3e2c5b92909ba68234541778249491ccfa5c32855f0314e4f030a1f98b245002.webp)](../../library/media/3e2c5b92909ba68234541778249491ccfa5c32855f0314e4f030a1f98b245002.jpg)
+[![Grove Base Shield for Photon / pinout image](../../library/maker-thumbs/6a8beeb499f8a4e3032be176fd70b8e068f63a87d38502a319d138b1f4bc094d.webp)](../../library/maker-media/6a8beeb499f8a4e3032be176fd70b8e068f63a87d38502a319d138b1f4bc094d.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB 8b24f3350957 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Grove Converter
 
@@ -692,11 +692,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-9411f7846292008faf)
 
-[![MT3620 Grove Shield / source reference](../../library/thumbs/1dbc3f22e7f7796f08ff8c9b365ac37c516bd9f6d9859a952cf6a97625c650df.webp)](../../library/media/1dbc3f22e7f7796f08ff8c9b365ac37c516bd9f6d9859a952cf6a97625c650df.png)
+[![MT3620 Grove Shield / pinout image](../../library/maker-thumbs/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.webp)](../../library/maker-media/58fd9d90381fda33a79cb8ec9d0026519a7988fc2f0711abc19aae38a3efa0fe.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Seeed Studio EAGLE PCB ab37390d1251 and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## Multi Function Expansion Board for UNIHIKER K10 and micro:bit (DFR1216)
 
@@ -844,11 +844,11 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-rs-485-shield-for-raspberry-pi)
 
-[![RS-485 Shield for Raspberry Pi / board labeling image](../../library/thumbs/67609d9c81d1e0b8f8c2c06654a03cf97bc4ae50fb78ddb1680f5a7d3d37ec9b.webp)](../../library/media/67609d9c81d1e0b8f8c2c06654a03cf97bc4ae50fb78ddb1680f5a7d3d37ec9b.jpg)
+[![RS-485 Shield for Raspberry Pi / pinout image](../../library/maker-thumbs/c26ffdc25c2c8ea032e9c917177d1fa439bdf5d39db1c67dbe5866806775fe91.webp)](../../library/maker-media/c26ffdc25c2c8ea032e9c917177d1fa439bdf5d39db1c67dbe5866806775fe91.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio EAGLE PCB d4ec9ff1c76c and matching schematic. Pad assignments compared on 2026-12-15. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
 
 ## SD Card Shield
 

@@ -10,13 +10,14 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 
 - **schematic / recorded-source**: [XIAO ESP32-C3 Schematic](https://files.seeedstudio.com/wiki/XIAO_WiFi/Resources/XIAO_ESP32C3_v1.3_SCH_260116.pdf) · [saved document](../../../../library/media/60d7d447d0d37b0c3ff6c50d372a45d50f750070b8b9d68ca7b906df43365081.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) · online
 - **datasheet / component**: [ESP32-C3 silicon datasheet](https://documentation.espressif.com/esp32-c3_datasheet_en.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO ESP32C3 · SKU 113991054 · datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113991054.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

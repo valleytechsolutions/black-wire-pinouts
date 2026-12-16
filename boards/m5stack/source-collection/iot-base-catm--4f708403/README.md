@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: IoT Base CatM · M119 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-9febb1a95664acbbdf)
 
@@ -12,13 +12,77 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/base/iot_base_catm)
+[Manufacturer model documentation](https://docs.m5stack.com/en/base/IoT_Base_CatM)
 
 - **hardware-guide / board**: [IoT Base CatM — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/IoT_Base_CatM.pdf) · [saved document](../../../../library/media/a232e51f62c4bcc5968aeb06c92556075a66704c1dab2564cc923101cece0b4c.pdf)
+- **hardware-guide / board**: [M5Stack M119 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/base/IoT_Base_CatM) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/base/IoT_Base_CatM)
+
+## M5-Bus
+
+M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| SIM7080G_TX / 2 | M5Stack label |  |
+| GND / 3 | M5Stack label |  |
+| PORT.B / 4 | M5Stack label |  |
+| GND / 5 | M5Stack label |  |
+| NC / 6 | M5Stack label |  |
+| NC / 7 | M5Stack label |  |
+| NC / 8 | M5Stack label |  |
+| NC / 9 | M5Stack label |  |
+| PORT.B / 10 | M5Stack label |  |
+| NC / 11 | M5Stack label |  |
+| NC / 12 | M5Stack label |  |
+| NC / 13 | M5Stack label |  |
+| NC / 14 | M5Stack label |  |
+| UART_RX / 15 | M5Stack label |  |
+| UART_TX / 16 | M5Stack label |  |
+| I2C_SDA / 17 | M5Stack label |  |
+| I2C_SCL / 18 | M5Stack label |  |
+| NC / 19 | M5Stack label |  |
+| NC / 20 | M5Stack label |  |
+| MOD PWR / 21 | M5Stack label |  |
+| RS485_TX / 22 | M5Stack label |  |
+| RS485_RX / 23 | M5Stack label |  |
+| SIM7080_RX / 24 | M5Stack label |  |
+| NC / 25 | M5Stack label |  |
+| NC / 26 | M5Stack label |  |
+| NC / 27 | M5Stack label |  |
+| 5V / 28 | M5Stack label |  |
+| NC / 29 | M5Stack label |  |
+| BAT / 30 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3.svg) · M5-Bus · numbered positions · Checked against the M5Stack M119 PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack IoT Base CatM · M119 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M119 PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![IoT Base CatM reference preview](../../../../library/thumbs/7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3.webp)](../../../../library/media/7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3.svg)
+
+[Open original reference](../../../../library/media/7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3.svg) · [Source 2](https://docs.m5stack.com/en/base/IoT_Base_CatM) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
+
+Image revision: IoT Base CatM · M119 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `7ad9145045dd03a1219afe26ccf92936390c24f491a19fc29f2e9e8ca5c393a3`
 
 ## Dimensions
 

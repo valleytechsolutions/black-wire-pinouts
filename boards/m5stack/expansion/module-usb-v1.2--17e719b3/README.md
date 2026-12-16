@@ -2,9 +2,9 @@
 
 **M5Stack** · Expansion
 
-Revision: Not identified
+Revision: Module USB v1.2 · M020-V12 · M5Stack PinMap · match your PCB revision
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=m5stack-expansion-module-usb-v1-2)
 
@@ -15,10 +15,74 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/USB%20v1.2%20Module)
 
 - **schematic / board**: [Module USB v1.2 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/544/SCH_USBHost_V1.2.pdf) · [saved document](../../../../library/media/bfcf7d84c1b873d5a7590f5ab92cd0fbb1d1c5d075aea1a845de066186b6b320.pdf)
+- **hardware-guide / board**: [M5Stack M020-V12 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/USB%20v1.2%20Module) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/USB%20v1.2%20Module)
+
+## M5-Bus
+
+M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
+
+Bottom view. Match pin 1 at upper left before tracing either column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | M5Stack label |  |
+| INT (SW) / 2 | M5Stack label |  |
+| GND / 3 | M5Stack label |  |
+| Unspecified / 4 | No function listed for this position |  |
+| GND / 5 | M5Stack label |  |
+| EN / 6 | M5Stack label |  |
+| SPI_MOSI / 7 | M5Stack label |  |
+| Unspecified / 8 | No function listed for this position |  |
+| SPI_MISO / 9 | M5Stack label |  |
+| Unspecified / 10 | No function listed for this position |  |
+| SPI_SCLK / 11 | M5Stack label |  |
+| 3V3 / 12 | M5Stack label |  |
+| Unspecified / 13 | No function listed for this position |  |
+| Unspecified / 14 | No function listed for this position |  |
+| Unspecified / 15 | No function listed for this position |  |
+| Unspecified / 16 | No function listed for this position |  |
+| Unspecified / 17 | No function listed for this position |  |
+| Unspecified / 18 | No function listed for this position |  |
+| Unspecified / 19 | No function listed for this position |  |
+| SPI_CS (SW) / 20 | M5Stack label |  |
+| Unspecified / 21 | No function listed for this position |  |
+| SPI_CS (SW) / 22 | M5Stack label |  |
+| Unspecified / 23 | No function listed for this position |  |
+| SPI_CS (SW) / 24 | M5Stack label |  |
+| Unspecified / 25 | No function listed for this position |  |
+| INT (SW) / 26 | M5Stack label |  |
+| Unspecified / 27 | No function listed for this position |  |
+| 5V / 28 | M5Stack label |  |
+| Unspecified / 29 | No function listed for this position |  |
+| BAT / 30 | M5Stack label |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.svg) · M5-Bus · numbered positions · Checked against the M5Stack M020-V12 PinMap   •   M5-Bus on 2026-12-15. No bench test.
+
+## M5Stack Module USB v1.2 · M020-V12 · M5-Bus pinout
+
+**pinout image** · Checked against the M5Stack M020-V12 PinMap   •   M5-Bus on 2026-12-15. No bench test. · SVG
+
+[![Module USB v1.2 reference preview](../../../../library/thumbs/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.webp)](../../../../library/media/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.svg)
+
+[Open original reference](../../../../library/media/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51.svg) · [Source 2](https://docs.m5stack.com/en/module/USB%20v1.2%20Module) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus connector contacts only. Dash means unspecified. SW assignments depend on switch settings. Check revision and rail direction before wiring.
+
+Image revision: Module USB v1.2 · M020-V12 · M5Stack PinMap · match your PCB revision
+
+SHA-256: `e3728919e8907c543a43b21d44934b0b88021883d65325ebc2b94c752b8c1f51`
 
 ## Pinout
 
