@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio_Lite_RISC_V_GD32VF103_with_ESP8266/)
 
 - **datasheet / component**: [GD32VF103 datasheet](https://files.seeedstudio.com/wiki/Bazaar_Document/GD32VF103_Datasheet_Rev1.0.pdf) · online
+- **datasheet / board**: [Seeed Studio · Wio Lite RISC-V GD32VF103 with ESP8266 · SKU 102991310 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102991310.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. The third group is a two-column header on the Wio Core. Numbering runs across each pair, then down. GD32 alternate functions require configuration. Check the SD card and debug wiring for conflicts. The print at lower position 3 is unclear. Leave it open.
 

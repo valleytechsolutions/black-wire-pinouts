@@ -12,11 +12,12 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi/)
 
 - **schematic / board**: [reSpeaker 4-Mic Array for Raspberry Pi V1.0 schematic](https://files.seeedstudio.com/wiki/ReSpeaker-4-Mic-Array-for-Raspberry-Pi/src/ReSpeaker%204-Mic%20Array%20for%20Raspberry%20Pi%20%20v1.0.pdf) · online
+- **datasheet / board**: [Seeed Studio · reSpeaker 4-Mic Array for Raspberry Pi · SKU 103030216 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030216.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Host only means no HAT net is shown on this sheet. The 3.3 V labels identify Pi host contacts. Check the fitted board before use.
 

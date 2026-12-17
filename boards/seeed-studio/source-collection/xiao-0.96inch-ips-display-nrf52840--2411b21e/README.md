@@ -10,13 +10,14 @@ Coverage: The display and controller views locate the SWD debug pads. The front 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_0.96_inch_display_nrf52840)
 
 - **hardware-guide / board**: [0.96-inch display carrier hardware and pin map](https://wiki.seeedstudio.com/getting_started_0.96_inch_display_nrf52840) · online
 - **schematic / board**: [XIAO 0.96'' IPS Display (nRF52840) Schematic](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%200.96%27%27%20IPS%20Display%20%28nRF52840%29%20Schematic.pdf) · online
 - **datasheet / component**: [0.96-inch LCD panel datasheet](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/datasheet/0.96%20Inch%20Display%20Datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO 0.96inch IPS Display (nRF52840) · SKU 100063377 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100063377.pdf) · online
 
 The display and controller views locate the SWD debug pads. The front bottom edge shows the I²S pad group and the other view labels GND, 3V3, SDA and SCL at the lower expansion edge.
 

@@ -406,11 +406,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-d604fc30b057)
 
-[![2.13inch Touch e-Paper HAT / identification photo](../../library/maker-thumbs/80940784804251fcda26aa8c954a4bf4cd16e84f373ea5cc715c5cc70e7c441b.webp)](../../library/maker-media/80940784804251fcda26aa8c954a4bf4cd16e84f373ea5cc715c5cc70e7c441b.jpg)
+[![2.13inch Touch e-Paper HAT / pinout image](../../library/maker-thumbs/8c775667f38d88d12af23d2eea106492f9df231ae6cf44521fc60bfac274b159.webp)](../../library/maker-media/8c775667f38d88d12af23d2eea106492f9df231ae6cf44521fc60bfac274b159.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare schematic p. 1 • BCM connections and PCB layout p. 2. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## 2.2" TFT Display
 
@@ -634,11 +634,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-01c68237b637)
 
-[![4.01inch e-Paper Module (F) / source reference](../../library/maker-thumbs/9bb8ddcae9e48ce1eeb64a394fdbd153f26d06fd48b4f0fd8b9b0b8fa263d752.webp)](../../library/maker-media/9bb8ddcae9e48ce1eeb64a394fdbd153f26d06fd48b4f0fd8b9b0b8fa263d752.jpg)
+[![4.01inch e-Paper Module (F) / pinout image](../../library/maker-thumbs/701e66415fc94b870211b42abeb4e7d16faaa4d5e5538f30c369c367b895e445.webp)](../../library/maker-media/701e66415fc94b870211b42abeb4e7d16faaa4d5e5538f30c369c367b895e445.svg)
 
-**source reference** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare schematic p. 1 • BCM connections and PCB layout p. 2. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## 4.2inch e-Paper Cloud Module
 

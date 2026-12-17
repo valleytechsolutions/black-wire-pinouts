@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/BeagleBone_Blue/)
 
+- **datasheet / board**: [Seeed Studio · BeagleBone Blue · SKU 102990827 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102990827.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

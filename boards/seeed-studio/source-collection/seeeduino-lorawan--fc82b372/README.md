@@ -10,10 +10,11 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_LoRAWAN/)
 
+- **datasheet / board**: [Seeed Studio · Seeeduino LoRaWAN · RHF76-052AM · SKU 102010128 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010128.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. A4 and A5 share monitoring circuits and also have ADC and PWM functions. The table lists external interrupts on D0–D3, D5–D13, SDA, SCL and A0–A5. D4 has no IRQ listed. Check the pin multiplexing before use. Power position 8 is unmarked. Leave it open. GPS variant excluded.
 

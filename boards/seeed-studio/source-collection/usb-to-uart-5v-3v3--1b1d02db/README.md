@@ -10,7 +10,7 @@ Coverage: In the illustrated orientation, read J3 from top to bottom as DTR, RX,
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/)
 
@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `39f08987bdd14f8ec58f1f20a883dec12f8fe3837ff78
 
 - **schematic / board**: [USB To Uart 5V-3V3 V1 schematic](https://files.seeedstudio.com/wiki/USB_To_Uart_5V_3V3/res/USB_To_Uart_5V_3V3_v1.pdf) · online
 - **hardware-guide / board**: [USB To Uart 5V-3V3 hardware guide](https://wiki.seeedstudio.com/USB_To_Uart_5V_3V3/) · online
+- **datasheet / board**: [Seeed Studio · USB To Uart 5V-3V3 · SKU 103990049 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103990049.pdf) · online
 
 In the illustrated orientation, read J3 from top to bottom as DTR, RX, TX, VCC, CTS, GND and RTS. Confirm the exact adapter variant and logic level.
 

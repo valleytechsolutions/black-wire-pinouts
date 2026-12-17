@@ -4,7 +4,7 @@
 
 Revision: Atom JoyStick · K137 · K137 · base drawing v0.3
 
-Coverage: Face the base pins. Put P1 on the right with its 3V3 end above P2. AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
+Coverage: Look down at the base pins. The longer P1 strip is on the right, with 3V3 at the top. AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-7f498022d5cd12274a)
 
@@ -19,7 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [M5Stack K137 · Atom JoyStick](https://docs.m5stack.com/en/app/Atom%20JoyStick) · online
 - **schematic / board**: [M5Stack K137 · base P1/P2, AtomS3 socket order and kit PinMap](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/app/Atom%20JoyStick/Sch_AtomJoystick_v0.3.pdf) · online
 
-Face the base pins. Put P1 on the right with its 3V3 end above P2. AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
+Look down at the base pins. The longer P1 strip is on the right, with 3V3 at the top. AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -31,7 +31,7 @@ Face the base pins. Put P1 on the right with its 3V3 end above P2. AtomS3 dock. 
 
 AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
 
-Face the base pins. Put P1 on the right with its 3V3 end above P2.
+Look down at the base pins. The longer P1 strip is on the right, with 3V3 at the top.
 
 | Board label / source position | Purpose | Connection notes |
 |---|---|---|
@@ -45,25 +45,25 @@ Face the base pins. Put P1 on the right with its 3V3 end above P2.
 | 5V / P2.3 | 5 V rail |  |
 | GND / P2.4 | Ground |  |
 
-[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6.svg) · Atomic-Bus · contact numbers · Checked base P1/P2, AtomS3 socket order and kit PinMap and M5Stack K137 on 2026-12-17. No electrical test.
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4.svg) · Atomic-Bus · contact numbers · Checked base P1/P2, AtomS3 socket order and kit PinMap and M5Stack K137 on 2026-12-17. No electrical test.
 
 ## M5Stack Atom JoyStick · K137 · Atomic-Bus
 
 **pinout image** · Checked base P1/P2, AtomS3 socket order and kit PinMap and M5Stack K137 on 2026-12-17. No electrical test. · SVG
 
-[![Atom JoyStick reference preview](../../../../library/thumbs/d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6.webp)](../../../../library/media/d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6.svg)
+[![Atom JoyStick reference preview](../../../../library/thumbs/af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4.webp)](../../../../library/media/af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4.svg)
 
-[Open original reference](../../../../library/media/d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6.svg)
+[Open original reference](../../../../library/media/af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4.svg)
 
 **Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6.svg) · [Source 2](https://docs.m5stack.com/en/app/Atom%20JoyStick) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4.svg) · [Source 2](https://docs.m5stack.com/en/app/Atom%20JoyStick) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
 AtomS3 dock. G39/G38 carry the base controller I²C bus at 0x59. G5 drives the buzzer and G6 drives the RGB LEDs. P1.4 and P1.5 are open on the base. G7 and G8 identify their mating controller contacts.
 
 Image revision: Atom JoyStick · K137 · K137 · base drawing v0.3
 
-SHA-256: `d5373fdb37964a567818d2a303fd6dc6845777f39e4eeaf5005a6a39e106eca6`
+SHA-256: `af1bdfec98ad52ccb1ad8c22f26a0baaa90a28123553f20983a2f513865246c4`
 
 ## Dimensions
 

@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Mega/)
 
 - **design-files / board**: [Seeed Studio · Mega v3.0 archive only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino_Mega/res/Seeeduino_Mega_v3.0.zip) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Mega · SKU 102010007 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010007.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

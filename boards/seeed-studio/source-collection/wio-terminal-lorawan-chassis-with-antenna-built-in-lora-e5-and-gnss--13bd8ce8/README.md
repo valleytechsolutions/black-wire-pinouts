@@ -12,11 +12,12 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wio_Terminal_LoRaWan_Chassis_with_Antenna-built-in_LoRa-E5_and_GNSS_EU868_US915/)
 
 - **datasheet / component**: [STM32WLE5JC datasheet](https://files.seeedstudio.com/products/317990687/res/STM32WLE5JC%20Datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · Wio Terminal LoRaWAN Chassis with Antenna-built-in LoRa-E5 and GNSS · SKU 114992728 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114992728.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

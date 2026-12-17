@@ -12,10 +12,11 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/driving_reterminal_d1001_microphone/)
 
+- **datasheet / board**: [Seeed Studio · reTerminal D1001 · SKU 100058144 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100058144.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

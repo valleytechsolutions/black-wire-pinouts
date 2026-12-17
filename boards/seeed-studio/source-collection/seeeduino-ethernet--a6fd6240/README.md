@@ -10,7 +10,7 @@ Coverage: Component view. Follow the digital and analog edge labels and the sepa
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Ethernet/)
 
@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `9fac522151381ea5ada04d3499ec245900b4721c12d6c
 
 - **schematic / board**: [Seeeduino Ethernet schematic](https://files.seeedstudio.com/wiki/Seeeduino_Ethernet/res/Seeeduino_Ethernet_.pdf) · online
 - **hardware-guide / board**: [Seeeduino Ethernet hardware guide](https://wiki.seeedstudio.com/Seeeduino_Ethernet/) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Ethernet · SKU 102010000 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010000.pdf) · online
 
 Component view. Follow the digital and analog edge labels and the separate Grove UART and IIC contact groups.
 

@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/6_channel_wifi_relay/)
 
 - **schematic / board**: [6-Channel Wi-Fi Relay Module schematic](https://files.seeedstudio.com/wiki/XIAO/Gadgets/6_channel_wifi_relay/202004205_PCBA;6-Channel-Wi-Fi-5V-DC-Relay_SCH_PDF.pdf) · online
+- **datasheet / board**: [Seeed Studio · 6-Channel Wi-Fi Relay Module · SKU 114993588 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993588.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

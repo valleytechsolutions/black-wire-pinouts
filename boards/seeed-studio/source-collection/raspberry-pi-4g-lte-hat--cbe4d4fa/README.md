@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/getting_started_raspberry_pi_4g_lte_hat/)
 
+- **datasheet / board**: [Seeed Studio · Raspberry Pi 4G LTE HAT · CAT4 · EG25 · SKU 114993408 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993408.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

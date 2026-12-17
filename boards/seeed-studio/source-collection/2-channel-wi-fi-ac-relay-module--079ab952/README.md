@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/2_channel_wifi_ac_relay/)
 
 - **schematic / board**: [2-Channel Wi-Fi AC Relay Module schematic](https://files.seeedstudio.com/wiki/XIAO/Gadgets/2_channel_ac_relay/resource/Seeed_Studio_2-Channel_AC_Wi-Fi_Relay_SCH.pdf) · online
+- **datasheet / board**: [Seeed Studio · 2-Channel Wi-Fi AC Relay Module · SKU 114993526 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993526.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

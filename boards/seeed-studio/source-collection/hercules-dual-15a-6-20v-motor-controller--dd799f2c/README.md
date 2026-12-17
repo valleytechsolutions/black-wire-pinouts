@@ -10,12 +10,13 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Hercules_Dual_15A_6-20V_Motor_Controller/)
 
 - **schematic / board**: [Hercules Dual 15A 6-20V Motor Controller schematic](https://files.seeedstudio.com/wiki/Hercules_Dual_15A_6-20V_Motor_Controller/res/4WD_Robot_Controller_Schematic.pdf) · online
 - **design-files / board**: [Seeed Studio · Hercules 4WD v1.0 · EAGLE files (ZIP)](https://files.seeedstudio.com/wiki/Hercules_Dual_15A_6-20V_Motor_Controller/res/Source_file.zip) · online
+- **datasheet / board**: [Seeed Studio · Hercules Dual 15A 6-20V Motor Controller · SKU 105010000 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105010000.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. D2 and D3 repeat on two strips. D11–D13 also reach ICSP. RX and TX share the board UART. Motor supply and outputs are outside this map. Match the v1.0 silkscreen.
 

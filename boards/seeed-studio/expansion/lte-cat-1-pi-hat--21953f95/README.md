@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/LTE_Cat_1_Pi_HAT/)
 
 - **schematic / board**: [LTE Cat 1 Pi HAT V1.0 schematic](https://files.seeedstudio.com/wiki/LTE_Cat_1_Pi_HAT/res/LTE%20CAT.1%20Pi%20HAT%20v1.0.pdf) · online
+- **datasheet / board**: [Seeed Studio · LTE Cat 1 Pi HAT · USA · VZW · SKU 113990454 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113990454.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. HAT signals use Seeed names. GPIO numbers refer to the host. A host pin without a HAT signal is not a guarantee of availability.
 

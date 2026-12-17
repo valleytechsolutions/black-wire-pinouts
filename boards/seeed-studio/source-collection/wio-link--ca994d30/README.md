@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio_Link/)
 
 - **schematic / board**: [Wio Link V1.0 schematic](https://files.seeedstudio.com/wiki/Wio_Link/resource/Wio%20Link%20v1.0%20sch.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB v1.0 · Wio Link v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Wio_Link/resource/202000877%20Wio%20Link%20v1.0%20sch%20pcb.zip) · online
+- **datasheet / board**: [Seeed Studio · Wio Link · SKU 102110037 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110037.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

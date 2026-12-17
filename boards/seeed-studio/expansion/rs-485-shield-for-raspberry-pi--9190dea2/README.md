@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/RS-485_Shield_for_Raspberry_Pi/)
 
 - **design-files / board**: [Seeed Studio · PCB revision unspecified · RS485 Shield for Raspberry Pi · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/RS-485_Shield_for_Raspberry_Pi/res/RS485%20Shield%20for%20Raspberry%20Pi.zip) · online
+- **datasheet / board**: [Seeed Studio · RS-485 Shield for Raspberry Pi · SKU 103030295 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030295.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

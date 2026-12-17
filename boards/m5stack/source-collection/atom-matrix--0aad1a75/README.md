@@ -4,7 +4,7 @@
 
 Revision: Atom-Matrix · C008-B · PCB revision unconfirmed
 
-Coverage: Rear view of Atom-Matrix with its USB-C edge up. Five sockets on the left, four on the right. G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
+Coverage: Rear label upright. USB-C and the white socket face down. Five sockets left, four right. G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-41f8fa131b3051248e)
 
@@ -19,7 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Atom-Matrix — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Atom-Matrix.pdf) · [saved document](../../../../library/media/a0aab04ac5b0dfffef63b2fb4ae35c09b79e5423ae295e133e789a41b5ba88e5.pdf)
 - **hardware-guide / board**: [M5Stack C008-B · Atom-Matrix](https://docs.m5stack.com/en/core/ATOM%20Matrix) · online
 
-Rear view of Atom-Matrix with its USB-C edge up. Five sockets on the left, four on the right. G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
+Rear label upright. USB-C and the white socket face down. Five sockets left, four right. G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -32,7 +32,7 @@ Rear view of Atom-Matrix with its USB-C edge up. Five sockets on the left, four 
 
 G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
 
-Rear view of Atom-Matrix with its USB-C edge up. Five sockets on the left, four on the right.
+Rear label upright. USB-C and the white socket face down. Five sockets left, four right.
 
 | Board label / source position | Purpose | Connection notes |
 |---|---|---|
@@ -46,7 +46,7 @@ Rear view of Atom-Matrix with its USB-C edge up. Five sockets on the left, four 
 | 5V / R3 | 5 V rail |  |
 | GND / R4 | Ground |  |
 
-[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a.svg) · Atomic-Bus · contact numbers · Checked rear PinMap and MPU6886 assignment and M5Stack C008-B on 2026-12-17. No electrical test.
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630.svg) · Atomic-Bus · contact numbers · Checked rear PinMap and MPU6886 assignment and M5Stack C008-B on 2026-12-17. No electrical test.
 
 ## PORT.CUSTOM / HY2.0-4P
 
@@ -67,19 +67,19 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 
 **pinout image** · Checked rear PinMap and MPU6886 assignment and M5Stack C008-B on 2026-12-17. No electrical test. · SVG
 
-[![Atom-Matrix reference preview](../../../../library/thumbs/653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a.webp)](../../../../library/media/653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a.svg)
+[![Atom-Matrix reference preview](../../../../library/thumbs/594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630.webp)](../../../../library/media/594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630.svg)
 
-[Open original reference](../../../../library/media/653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a.svg)
+[Open original reference](../../../../library/media/594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630.svg)
 
 **Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
 
-[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a.svg) · [Source 2](https://docs.m5stack.com/en/core/ATOM%20Matrix) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630.svg) · [Source 2](https://docs.m5stack.com/en/core/ATOM%20Matrix) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
 
 G21/G25 share the MPU6886 I²C bus. G25 can also provide DAC output. SPI labels follow the Atom-Matrix PinMap. G33 also supports analog input.
 
 Image revision: Atom-Matrix · C008-B · PCB revision unconfirmed
 
-SHA-256: `653acecc78631e771ee432c47d0a8bc38d9dc4bf3b614057b25e4ce9a0b2587a`
+SHA-256: `594ea400beecc88b4937693cff0a61a30929f8b120bba0ce6353659f3e9c1630`
 
 ## Dimensions
 

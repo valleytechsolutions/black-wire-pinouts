@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Stalker_V3.1/)
 
 - **schematic / board**: [Seeeduino Stalker V3.1 schematic](https://files.seeedstudio.com/wiki/Seeeduino_Stalker_V3_1/resources/Seeeduino%20Stalker%20v3.1.pdf) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Stalker V3.1 · SKU 102010070 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010070.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

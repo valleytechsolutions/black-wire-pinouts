@@ -12,10 +12,11 @@ Architecture: **ARM**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ODYSSEY-STM32MP157C/)
 
+- **datasheet / board**: [Seeed Studio · ODYSSEY STM32MP157C · SKU 102110319 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110319.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

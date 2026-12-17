@@ -10,13 +10,14 @@ Coverage: Partial connector source collected; full-device review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/CAN-BUS_Shield_V1.2/)
 
 - **datasheet / component**: [MCP2551 datasheet](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/resource/Mcp2551.pdf) · online
 - **datasheet / component**: [MCP2515 datasheet](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/resource/MCP2515.pdf) · online
 - **schematic / board**: [CAN-BUS Shield V1.2 schematic](https://files.seeedstudio.com/wiki/CAN_BUS_Shield/resource/CAN-BUS_Shield_v1.2.pdf) · online
+- **datasheet / board**: [Seeed Studio · CAN-BUS Shield V1.2 · SKU 113030021 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113030021.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

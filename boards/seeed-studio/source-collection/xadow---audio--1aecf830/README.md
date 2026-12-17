@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Xadow_Audio/)
 
+- **datasheet / board**: [Seeed Studio · Xadow - Audio · SKU 107040001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/107040001.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

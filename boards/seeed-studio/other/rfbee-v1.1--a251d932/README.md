@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/RFbee_V1.1-Wireless_Arduino_compatible_node/)
 
 - **hardware-guide / board**: [RFbee V1.1 user manual · pin layout on page 4](https://files.seeedstudio.com/wiki/RFbee_V1.1-Wireless_Arduino_compatible_node/res/rfbee-manual.pdf) · online
+- **datasheet / board**: [Seeed Studio · RFbee V1.1 · SKU 113050002 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113050002.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

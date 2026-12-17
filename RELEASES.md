@@ -4,6 +4,14 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## GPIO headers and board pads / 2026.12.15
+
+56 distinct drawings cover 49 listings across 5 manufacturers. This update adds the first physical pinout to 45 listings and corrects orientation on four M5Stack sheets.
+
+These sheets document 2,203 positions including 36 on corrected drawings. We linked 136 distinct manufacturer datasheets for 155 listings. Of 4,093 listings, 1,215 still need a physical pinout and 3,405 need a board or module datasheet. Some drawings cover only one connector.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.15.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## Exposed pads and expansion headers / 2026.12.14
 
 52 distinct physical pinout drawings cover 44 listings from 4 manufacturers. This closes 40 gaps and adds reverse-side views to 4 listings with existing pinouts.

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: StampFly v1.1 · K138-V11 · v1.1 · Stamp-S3A · carrier drawing v1.0
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Look down on the Stamp label. USB-C at bottom. P1 is the long left strip, P2 starts lower. G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-00671040984b2260ab)
 
@@ -20,9 +20,81 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/app/StampFly_v1.1) · online
 - **hardware-guide / board**: [StampFly v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/app/StampFly_v1.1.pdf) · [saved document](../../../../library/media/2f43ca653b3f080dde4a869a4b3fbdaa65805e06663dcaab93804ea2958f85c9.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Look down on the Stamp label. USB-C at bottom. P1 is the long left strip, P2 starts lower. G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/app/StampFly_v1.1)
+
+## P1
+
+G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
+
+Look down on the Stamp label. USB-C at bottom. P1 is the long left strip, P2 starts lower.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| G1 / 17 | Port input · ADC1_CH0 |  |
+| G2 / 16 | Port output · ADC1_CH1 |  |
+| G3 / 15 | INT_SDA · STRAP · ADC1_CH2 |  |
+| G4 / 14 | INT_SCL · ADC1_CH3 |  |
+| G5 / 13 | L-Up · motor · ADC1_CH4 |  |
+| G6 / 12 | INT_G1 · ADC1_CH5 |  |
+| G7 / 11 | INT_XSHUT · ADC1_CH6 |  |
+| G8 / 10 | EXT_G1 · ADC1_CH7 |  |
+| G9 / 9 | EXT_XSHUT · ADC1_CH8 |  |
+| G10 / 8 | L-Down · motor · ADC1_CH9 |  |
+| GND / 7 | Ground |  |
+| G11 / 6 | BMI270 INT1 · ADC2_CH0 |  |
+| 5V / 5 | M5V |  |
+| G12 / 4 | Flow CS2 · ADC2_CH1 |  |
+| G13 / 3 | Port SDA · ADC2_CH2 |  |
+| G14 / 2 | MOSI · ADC2_CH3 |  |
+| G15 / 1 | Port SCL · ADC2_CH4 |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.svg) · P1 · contact numbers · Checked P1/P2 in the carrier v1.0 drawing and Stamp-S3A label and M5Stack K138-V11 on 2026-12-17. No electrical test.
+
+## P2
+
+G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
+
+Look down on the Stamp label. USB-C at bottom. P1 is the long left strip, P2 starts lower.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 11 | 3.3 V rail |  |
+| G46 / 10 | BMI270 CS · STRAP |  |
+| G43 / 9 | MISO · U0TX |  |
+| G42 / 8 | R-Up · motor · MTMS |  |
+| G44 / 7 | SCK · U0RX |  |
+| G41 / 6 | R-Down · motor · MTDI |  |
+| EN / 5 | RST |  |
+| G40 / 4 | BEEP · MTDO |  |
+| G0 / 3 | USER_A · STRAP |  |
+| G39 / 2 | RGB · MTCK |  |
+| GND / 1 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.svg) · P2 · contact numbers · Checked P1/P2 in the carrier v1.0 drawing and Stamp-S3A label and M5Stack K138-V11 on 2026-12-17. No electrical test.
+
+## M5Stack StampFly v1.1 · K138-V11 · Flight controller headers
+
+**pinout image** · Checked P1/P2 in the carrier v1.0 drawing and Stamp-S3A label and M5Stack K138-V11 on 2026-12-17. No electrical test. · SVG
+
+[![StampFly v1.1 reference preview](../../../../library/thumbs/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.webp)](../../../../library/media/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.svg)
+
+[Open original reference](../../../../library/media/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f.svg) · [Source 2](https://docs.m5stack.com/en/app/StampFly_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
+
+Image revision: StampFly v1.1 · K138-V11 · v1.1 · Stamp-S3A · carrier drawing v1.0
+
+SHA-256: `c49239cd2c79c03be775346cfc669d76232fcc8f6e1b07805799b637ee0fc37f`
 
 ## Dimensions
 

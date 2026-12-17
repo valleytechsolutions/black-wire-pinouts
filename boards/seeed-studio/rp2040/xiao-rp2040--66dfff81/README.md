@@ -10,12 +10,13 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/XIAO-RP2040/)
 
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 - **schematic / board**: [XIAO RP2040 V1.3 schematic](https://files.seeedstudio.com/wiki/XIAO-RP2040/res/Seeed-Studio-XIAO-RP2040-v1.3.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO RP2040 · SKU 102010428 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010428.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

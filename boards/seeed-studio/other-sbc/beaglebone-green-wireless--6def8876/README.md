@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/BeagleBone_Green_Wireless/)
 
 - **design-files / board**: [BeagleBone Green Wireless assembly drawing](https://files.seeedstudio.com/wiki/BeagleBone_Green_Wireless/resources/BBGW-PCBA.pdf) · online
+- **datasheet / board**: [Seeed Studio · BeagleBone Green Wireless · SKU 102010048 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010048.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -10,11 +10,12 @@ Coverage: Partial connector source collected; full-device review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/4-Channel_16-Bit_ADC_for_Raspberry_Pi-ADS1115/)
 
 - **datasheet / component**: [ADS1115 datasheet](https://files.seeedstudio.com/wiki/4-Channel_16-Bit_ADC_for_Raspberry_Pi-ADS1115/res/ADS1115.pdf) · online
+- **datasheet / board**: [Seeed Studio · 4-Channel 16-Bit ADC for Raspberry Pi (ADS1115) · SKU 103030279 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030279.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

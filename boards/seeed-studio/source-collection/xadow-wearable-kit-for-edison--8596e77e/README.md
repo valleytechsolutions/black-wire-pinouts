@@ -10,7 +10,7 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_Edison_Kit/)
 
@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Xadow Edison programmer schematic](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow_-_Edision_Programmer_sch_v1.0.pdf) · online
 - **schematic / board**: [Xadow Edison SD schematic](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow_-_Edison_SD_sch_v1.0.pdf) · online
 - **design-files / board**: [Seeed Studio · Edison main board v1.0 only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Xadow_Edison_Kit/res/Xadow-Edison_v1.0_sch%26pcb.zip) · online
+- **datasheet / board**: [Seeed Studio · Xadow Wearable Kit for Edison · SKU 110040001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/110040001.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

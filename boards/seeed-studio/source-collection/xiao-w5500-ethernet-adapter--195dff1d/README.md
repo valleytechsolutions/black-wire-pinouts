@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_w5500_ethernet_adapter/)
 
 - **schematic / board**: [XIAO W5500 Ethernet Adapter V30 schematic](https://files.seeedstudio.com/wiki/xiao_w5500_poe/res/XIAO_POE_RJ45_V30_20260803.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO W5500 Ethernet Adapter · V1.2 only · SKU 113100042 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113100042.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use only the schematic version with the nine and ten contact expansion headers. The D numbers refer to XIAO pads. Confirm alternate functions first.
 

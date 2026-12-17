@@ -10,7 +10,7 @@ Coverage: Use the labeled host rows and SPI positions in the shield drawing. The
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/)
 
@@ -26,6 +26,7 @@ SHA-256 of manufacturer original: `c69c4e9d3a6ead96d4a424b6094d288b77785efa7dce1
 
 - **schematic / board**: [CAN-BUS Shield V2.0 schematic](https://files.seeedstudio.com/wiki/CAN-BUS-Shield-V2.0/res/CAN-BUS%20Shield%20%20v2.0.pdf) · online
 - **hardware-guide / board**: [CAN-BUS Shield V2.0 hardware guide](https://wiki.seeedstudio.com/CAN-BUS_Shield_V2.0/) · online
+- **datasheet / board**: [Seeed Studio · CAN-BUS Shield V2.0 · SKU 103030215 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030215.pdf) · online
 
 Use the labeled host rows and SPI positions in the shield drawing. The DB9 contact order is outside this view.
 

@@ -10,12 +10,13 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/xiao_nrf54lm20a_getting_started/)
 
 - **schematic / board**: [XIAO nRF54LM20A Sense Schematic](https://files.seeedstudio.com/wiki/XIAO_nRF54LM20A/getting_start/RES/XIAO_nRF54LM20A_Schematic.pdf) · [saved document](../../../../library/media/f877501a6ff64b1fd9da15eb7df643c339f426869e8cf81ca4c727ec97260da3.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_nrf54lm20a_getting_started/) · online
+- **datasheet / board**: [Seeed Studio · XIAO nRF54LM20A Sense · SKU 100018440 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100018440.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

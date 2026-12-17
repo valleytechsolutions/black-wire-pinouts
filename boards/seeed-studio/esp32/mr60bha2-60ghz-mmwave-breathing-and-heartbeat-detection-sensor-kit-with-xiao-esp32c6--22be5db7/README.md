@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_mr60bha2_mmwave_kit/)
 
 - **schematic / board**: [MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 schematic](https://files.seeedstudio.com/wiki/mmwave-for-xiao/mr60/sch/mmWave_Sensor_SCH_V1.0.pdf) · online
+- **datasheet / board**: [Seeed Studio · MR60BHA2 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 · SKU 114993387 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993387.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Carrier header numbering only. The radar connector and internal XIAO signals are outside this map. Check the revision and shared lines.
 

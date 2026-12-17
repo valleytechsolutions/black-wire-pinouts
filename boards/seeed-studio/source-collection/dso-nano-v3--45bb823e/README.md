@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/DSO_Nano_v3/)
 
 - **hardware-guide / board**: [DSO Nano V3 user manual](https://files.seeedstudio.com/wiki/DSO_Nano_v3/res/DSO_Nano_V3_User_Manual.pdf) · online
+- **datasheet / board**: [Seeed Studio · DSO Nano V3 · SKU 109990013 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/109990013.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

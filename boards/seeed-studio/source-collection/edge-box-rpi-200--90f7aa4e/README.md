@@ -10,7 +10,7 @@ Coverage: Connector views for Edge Box RPi-200. Match the indicated board revisi
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Edge_Box_introduction/)
 
@@ -40,6 +40,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `58b7e2c71ff6a29839dd1ca6948b9d80bdc576ab1aea466e18c49e6b74a7d92f`
 
 - **hardware-guide / board**: [Edge Box RPi-200 hardware guide](https://wiki.seeedstudio.com/Edge_Box_introduction/) · online
+- **datasheet / board**: [Seeed Studio · Edge Box RPi-200 · SKU 114110227 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114110227.pdf) · online
 
 Connector views for Edge Box RPi-200. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

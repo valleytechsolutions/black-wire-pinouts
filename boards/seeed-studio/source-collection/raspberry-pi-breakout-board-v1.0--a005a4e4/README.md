@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Raspberry_Pi_Breakout_Board_v1.0/)
 
 - **design-files / board**: [Seeed Studio · PCB v1.0 · Raspberry Pi Breakout Board v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Raspberry_Pi_Breakout_Board_v1.0/res/Raspberry_Pi_Breakout_Board_v1.0_sch_pcb-.zip) · online
+- **datasheet / board**: [Seeed Studio · Raspberry Pi Breakout Board V1.0 · SKU 103030030 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030030.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

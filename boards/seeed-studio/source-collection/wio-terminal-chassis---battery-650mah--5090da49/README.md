@@ -12,7 +12,7 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/)
 
@@ -25,6 +25,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `794907b18c15ef4815a27db7947ca568ab7981011407d9aaabd44862eb48608f`
 
 - **hardware-guide / board**: [Wio Terminal Chassis - Battery (650mAh) hardware guide](https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/) · online
+- **datasheet / board**: [Seeed Studio · Wio Terminal Chassis - Battery (650mAh) · SKU 103990564 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103990564.pdf) · online
 
 Use the 650 mAh chassis diagram with position 2 at upper left and position 1 at upper right. Check the mating side before reading down the rows.
 

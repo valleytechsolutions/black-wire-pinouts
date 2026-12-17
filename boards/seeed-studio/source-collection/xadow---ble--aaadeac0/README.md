@@ -10,7 +10,7 @@ Coverage: Match the two 12-position flat cable connectors to the left and right 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_BLE/)
 
@@ -23,6 +23,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `808518dfd9ac90475dca7ba981fc668742c1c4d6fd8f8c198aa5ef7100d2b14d`
 
 - **hardware-guide / board**: [Xadow - BLE hardware guide](https://wiki.seeedstudio.com/Xadow_BLE/) · online
+- **datasheet / board**: [Seeed Studio · Xadow - BLE · HM11 · SKU 113040002 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113040002.pdf) · online
 
 Match the two 12-position flat cable connectors to the left and right labels in the board view.
 

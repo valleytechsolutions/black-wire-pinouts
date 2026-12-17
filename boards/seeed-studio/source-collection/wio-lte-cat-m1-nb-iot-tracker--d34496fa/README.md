@@ -1,10 +1,10 @@
 # Wio LTE Cat M1-NB-IoT Tracker
 
-**Seeed Studio** · Source collection
+**Seeed Studio** · STM32F4
 
-Revision: Unverified source identity
+Revision: Wio LTE Cat M1/NB-IoT   /   v1.02
 
-Coverage: Source collection; review pending
+Coverage: Check the connector, pin 1, PCB revision and voltage before wiring. For matching boards with exposed pads only. Match the five 2 mm pads before use. This drawing shows copper contacts only. The debug signals depend on the two zero-ohm links shown. Do not feed power into the reference pad.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5d61cf770f4b2e3207)
 
@@ -12,12 +12,51 @@ Coverage: Source collection; review pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wio_LTE_Cat_M1_NB-IoT_Tracker/)
+[Manufacturer model documentation](https://wiki.seeedstudio.com/Wio_LTE_Cat_M1_NB-IoT_Tracker/)
 
+- **design-files / board**: [Seeed Studio · Wio LTE Cat NB1 v1.02 · board and schematic (ZIP)](https://files.seeedstudio.com/wiki/Wio_LTE_Cat_M1_NB-IoT_Tracker/res/WioLTE_Cat_NB1_Eagle-master.zip) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Check the connector, pin 1, PCB revision and voltage before wiring. For matching boards with exposed pads only. Match the five 2 mm pads before use. This drawing shows copper contacts only. The debug signals depend on the two zero-ohm links shown. Do not feed power into the reference pad.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio_LTE_Cat_M1_NB-IoT_Tracker/)
+
+## J8   /   Rear test pads
+
+Wio LTE Cat M1/NB-IoT   /   v1.02. For matching boards with exposed pads only. Match the five 2 mm pads before use. This drawing shows copper contacts only. The debug signals depend on the two zero-ohm links shown. Do not feed power into the reference pad.
+
+Rear side. Micro USB edge at bottom. Find five unpopulated test pads near the upper right. Read down from the square-ended pad. Pitch is 2 mm.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | VDD reference |  |
+| GND / 2 | Ground |  |
+| SWCLK / 3 | Clock via R78 |  |
+| SWDIO / 4 | Data via R79 |  |
+| NRST / 5 | Reset · low |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe.svg) · J8   /   Rear test pads · connector positions · Seeed Studio · Wio LTE Cat NB1 v1.02 EAGLE board and schematic · J8. Contact order and signals reviewed on 2026-12-17. No electrical tests.
+
+## Pinout · Wio LTE Cat M1/NB-IoT   /   v1.02
+
+**pinout image** · Seeed Studio · Wio LTE Cat NB1 v1.02 EAGLE board and schematic · J8. Contact order and signals reviewed on 2026-12-17. No electrical tests. · SVG
+
+[![Wio LTE Cat M1-NB-IoT Tracker reference preview](../../../../library/thumbs/09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe.webp)](../../../../library/media/09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe.svg)
+
+[Open original reference](../../../../library/media/09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.. Source/manufacturer: Seeed Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe.svg) · [Source 2](https://wiki.seeedstudio.com/Wio_LTE_Cat_M1_NB-IoT_Tracker/) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Wio LTE Cat M1/NB-IoT   /   v1.02. For matching boards with exposed pads only. Match the five 2 mm pads before use. This drawing shows copper contacts only. The debug signals depend on the two zero-ohm links shown. Do not feed power into the reference pad.
+
+Image revision: Wio LTE Cat M1/NB-IoT   /   v1.02
+
+SHA-256: `09bce58e2f73b27badeeb92e141684d8cda0cc82e9ae603c634a3ed874319ffe`
 
 ## Dimensions
 

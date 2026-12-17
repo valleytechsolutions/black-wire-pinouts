@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_mg24_getting_started/)
 
 - **schematic / board**: [XIAO MG24 schematic](https://files.seeedstudio.com/wiki/XIAO_MG24/Getting_Start/XIAO_MGM240S_KICAD_Prj.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO MG24 · SKU 102010590 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010590.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

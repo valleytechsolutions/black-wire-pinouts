@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Motor_Shield_V2.0/)
 
 - **schematic / board**: [Motor Shield V2.0 schematic](https://files.seeedstudio.com/wiki/Motor_Shield_V2.0/resource/Motor_shield_2.0.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB revision unspecified · Motor shield 2.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Motor_Shield_V2.0/resource/Motor_Shield_Eagle_File.zip) · online
+- **datasheet / board**: [Seeed Studio · Motor Shield V2.0 · SKU 105030001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105030001.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

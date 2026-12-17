@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/bus_servo_driver_board/)
 
 - **schematic / board**: [Bus Servo Driver Board schematic](https://files.seeedstudio.com/wiki/bus_servo_driver_board/202004237_Servo_Driver_Board_for_Seeed_Studio_XIAO_SCH_PDF_250225.pdf) · online
+- **datasheet / board**: [Seeed Studio · Bus Servo Driver Board · SKU 105990190 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105990190.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

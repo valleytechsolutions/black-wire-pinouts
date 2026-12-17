@@ -954,11 +954,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-aac83aba13e5a6ef0c)
 
-[![Unit 8Servos / source reference](../../library/thumbs/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.webp)](../../library/media/23ba85d8d34eafb9deb7259b7d68ceab34712820c1d47676c671a1c319fd8252.jpg)
+[![Unit 8Servos / pinout image](../../library/maker-thumbs/89e34c1f141a59031969b2f0bcc5cdbb0085b942d1eff0a9bf65c3f5373f2b6d.webp)](../../library/maker-media/89e34c1f141a59031969b2f0bcc5cdbb0085b942d1eff0a9bf65c3f5373f2b6d.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked channel order and P1–P4 and U3 and M5Stack U165 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit 8Servos2-Chain
 
@@ -966,11 +966,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-1236d859c33d2398ca)
 
-[![Unit 8Servos2-Chain / source reference](../../library/thumbs/c7f8a0c439f92f38b80ba718159c01852545af2ad5de26895fbb19a6f1b7534c.webp)](../../library/media/c7f8a0c439f92f38b80ba718159c01852545af2ad5de26895fbb19a6f1b7534c.png)
+[![Unit 8Servos2-Chain / pinout image](../../library/maker-thumbs/d4fafe0c26976a01bfcaa795691edc2784ff64e5abde98bd50ae095fbc9d7d9d.webp)](../../library/maker-media/d4fafe0c26976a01bfcaa795691edc2784ff64e5abde98bd50ae095fbc9d7d9d.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked channel order and JP4, JP5, JP1, JP6 and M5Stack U223 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit 8Servos2-I2C
 

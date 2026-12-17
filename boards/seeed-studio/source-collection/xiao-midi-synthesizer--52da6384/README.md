@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_midi_synthesizer/)
 
 - **schematic / board**: [XIAO MIDI Synthesizer V1.0 schematic](https://files.seeedstudio.com/wiki/xiao_midi_synthesizer/res/202004281_XIAO_MIDI_Synthesizer_v1.0_SCH&PDF_250421.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO MIDI Synthesizer · SKU 107990333 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/107990333.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Use the two separate 7-position connector numbers. The U4 symbol has a different numbering scheme. Do not assume unlisted functions.
 

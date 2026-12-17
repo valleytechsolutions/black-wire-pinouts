@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wio_RP2040_Module_Build-in_Wireless_2.4G/)
 
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · Wio RP2040 Module · SKU 102991556 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102991556.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

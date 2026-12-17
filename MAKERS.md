@@ -621,8 +621,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Unit OP180 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit OP90 | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit PIR | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/616f8fb4833b6331152a02a60592c3630fd74a5efee67c749c787e6fc022b894.svg) |
-| Unit PoE CAM-W | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit PoE CAM-W v1.1 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit PoE CAM-W | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f98c397025c9936bf1d5ce899f82d393dff863c2726441647a65465494c32250.svg) |
+| Unit PoE CAM-W v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg) |
 | Unit Proto | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Proto Case | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Puzzle | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -728,8 +728,8 @@ Search by product/controller code first; filter by interface, function, technolo
 | Module13.2 Stepmotor Driver v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Stepmotor%20Driver%20Module13.2%20v1.1) |
 | Unit 2Relay | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f07a19ab0b6072eda9b588307a539f408366498d122ac9a08db065665ad428b3.svg) |
 | Unit 4Relay | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit 8Servos | M5Stack | collection-reference / Source review pending | Identification needed |
-| Unit 8Servos2-Chain | M5Stack | collection-reference / Source review pending | Identification needed |
+| Unit 8Servos | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/89e34c1f141a59031969b2f0bcc5cdbb0085b942d1eff0a9bf65c3f5373f2b6d.svg) |
+| Unit 8Servos2-Chain | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d4fafe0c26976a01bfcaa795691edc2784ff64e5abde98bd50ae095fbc9d7d9d.svg) |
 | Unit 8Servos2-I2C | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/unit/Unit_8Servos2-I2C) |
 | Unit Buzzer | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Relay | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/4b9a17796738f1ced1a0f8363714e3cd06a77f6cd3b76b4f3809ea4b499cb42d.svg) |

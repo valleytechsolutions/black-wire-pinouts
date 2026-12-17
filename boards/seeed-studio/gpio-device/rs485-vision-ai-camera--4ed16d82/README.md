@@ -12,11 +12,12 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_rs485_vision_ai_cam/)
 
 - **schematic / board**: [RS485 Vision AI Camera schematic](https://files.seeedstudio.com/wiki/A1102/SenseCraft_AI_With_A1102/SenseCraft_APP/SenseCAP_RS485_Vision_AI_Sensor_SCH.pdf) · online
+- **datasheet / board**: [Seeed Studio · RS485 Vision AI Camera · SKU 110992084 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/110992084.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

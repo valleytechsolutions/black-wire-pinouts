@@ -10,13 +10,14 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/)
 
 - **schematic / board**: [XIAO nRF54L15 Schematic](https://files.seeedstudio.com/wiki/XIAO_nRF54L15/Getting_Start/nRF54L15_Schematic.pdf) · [saved document](../../../../library/media/d747f0aaa001dde088d13ce76e4bc9b7b46de26a54cc12805bd21248bee55d23.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/) · online
 - **schematic / board**: [XIAO nRF54L15 V1.2 schematic](https://files.seeedstudio.com/wiki/XIAO_nRF54L15/res/202004629_XIAO_nRF54L15_V1.2_SCH_260605.pdf.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO nRF54L15 · SKU 101991421 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101991421.pdf) · online
 
 Earlier hardware. V1.2 moves the 3V3, RST2, SWCLK2 and SWDIO2 rear pads. Use the separate V1.2 listing when the back of your PCB is marked v1.2.
 

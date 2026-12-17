@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/GPS_Bee_kit/)
 
 - **datasheet / component**: [NEO-6 datasheet](https://files.seeedstudio.com/wiki/GPS_Bee_kit/res/NEO-6_DataSheet-GPS.G6-HW-09005-.pdf) · online
+- **datasheet / board**: [Seeed Studio · GPS Bee Kit · SKU 113050003 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113050003.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

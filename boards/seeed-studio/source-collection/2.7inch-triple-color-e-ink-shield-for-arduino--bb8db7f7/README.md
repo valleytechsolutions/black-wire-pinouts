@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/2.7inch-Triple-Color-E-Ink-Shield-for-Arduino/)
 
 - **design-files / board**: [Seeed Studio · PCB revision unspecified · 2.7'' Triple-Color E-Ink Display for Arduino · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/2.7-Triple-Color-E-Ink-Shield-for-Arduino/res/2.7-Triple-Color-E-Ink-Display-for-Arduino.zip) · online
+- **datasheet / board**: [Seeed Studio · 2.7inch Triple-Color E-Ink Shield for Arduino · SKU 104030067 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/104030067.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

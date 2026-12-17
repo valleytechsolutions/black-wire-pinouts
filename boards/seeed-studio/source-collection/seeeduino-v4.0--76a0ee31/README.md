@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_v4.0/)
 
 - **schematic / board**: [Seeeduino V4.0 schematic](https://files.seeedstudio.com/wiki/Seeeduino_v4.0/res/Seeeduino_v4.0_pdf.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB v4.0 · Seeeduino v4.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino_v4.0/res/Seeeduino_v4.0_Eagle.zip) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino V4.0 · SKU 102010004 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010004.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

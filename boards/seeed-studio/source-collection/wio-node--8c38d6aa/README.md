@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio_Node/)
 
 - **schematic / board**: [Wio Node V1.0 schematic](https://files.seeedstudio.com/wiki/Wio_Node/Recources/Wio%20Node%20v1.0.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB v1.0 · Wio Node v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Wio_Node/Recources/Wio_Node_Schematics.zip) · online
+- **datasheet / board**: [Seeed Studio · Wio Node · SKU 102110057 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110057.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

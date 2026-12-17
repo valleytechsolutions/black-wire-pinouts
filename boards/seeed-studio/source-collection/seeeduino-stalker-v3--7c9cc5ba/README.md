@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino-Stalker_v3/)
 
 - **schematic / board**: [Seeeduino Stalker V3 schematic](https://files.seeedstudio.com/wiki/Seeeduino-Stalker_v3/res/Seeeduino%20Stalker%20v3.0.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB v3.0 · Seeeduino Stalker v3.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino-Stalker_v3/res/Seeeduino_Stalker_v3.0.zip) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Stalker V3 · SKU 102010017 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010017.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

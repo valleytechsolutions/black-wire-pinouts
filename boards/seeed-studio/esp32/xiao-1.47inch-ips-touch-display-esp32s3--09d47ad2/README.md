@@ -10,7 +10,7 @@ Coverage: The controller-side view identifies the JTAG debug and I²S pad groups
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3)
 
@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [XIAO 1.47'' IPS Display (ESP32-S3) Schematic](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28ESP32-S3%29%20Schematic.pdf) · online
 - **datasheet / component**: [1.47-inch LCD panel datasheet](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/datasheet/1.47%20Inch%20Display%20Datasheet.pdf) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO 1.47inch IPS Touch Display (ESP32S3) · SKU 100069905 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100069905.pdf) · online
 
 The controller-side view identifies the JTAG debug and I²S pad groups. The lower-left I²C pads are marked GND, 3V3, SDA and SCL. USR1 and USR2 are labeled beside the microSD slot.
 

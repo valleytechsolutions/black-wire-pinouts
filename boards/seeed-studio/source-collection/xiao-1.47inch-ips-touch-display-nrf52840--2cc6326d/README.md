@@ -10,7 +10,7 @@ Coverage: The controller-side view identifies the SWD debug and I²S pad groups.
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_nrf52840/)
 
@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **specifications / board**: [Seeed Studio display carrier product page](https://www.seeedstudio.com/1-47-Inch-Touch-Display-Powered-by-XIAO-nRF52840-Plus-p-6995.html) · online
 - **schematic / board**: [XIAO 1.47'' IPS Display (nRF52840) Schematic](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/schematic/XIAO%201.47%27%27%20IPS%20Display%20%28nRF52840%29%20Schematic.pdf) · online
 - **datasheet / component**: [1.47-inch LCD panel datasheet](https://files.seeedstudio.com/wiki/Display_Gadgets/resources/datasheet/1.47%20Inch%20Display%20Datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO 1.47inch IPS Touch Display (nRF52840) · SKU 100004242 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100004242.pdf) · online
 
 The controller-side view identifies the SWD debug and I²S pad groups. The lower-left I²C pads are marked GND, 3V3, SDA and SCL. USR1 and USR2 are labeled beside the microSD slot.
 

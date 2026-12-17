@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino-Crypto-ATmega4809-ECC608/)
 
 - **design-files / board**: [Seeed Studio · PCB v1 · Seeeduino Crypto (ATmega4809 & ECC608)_v1.0_190725 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino-Crypto-ATmega4809-ECC608-/res/Seeeduino-Crypto-%28ATmega4809%26ECC608%29.zip) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Crypto (ATmega4809 ECC608) · SKU 102010288 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010288.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

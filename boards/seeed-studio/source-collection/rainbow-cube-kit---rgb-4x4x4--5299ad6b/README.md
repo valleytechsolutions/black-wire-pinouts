@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Rainbow_Cube_kit_RGB_4_4_4_Rainbowduino_Compatible/)
 
+- **datasheet / board**: [Seeed Studio · Rainbow Cube Kit - RGB 4x4x4 · SKU 110060007 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/110060007.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

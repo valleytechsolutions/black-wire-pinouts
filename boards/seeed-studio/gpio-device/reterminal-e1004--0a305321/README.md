@@ -12,11 +12,12 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/)
 
 - **schematic / board**: [reTerminal E1004 schematic](https://files.seeedstudio.com/wiki/reterminal_e10xx/res/202004523_reTerminal%20E1004_V1.0_SCH_260105.pdf) · online
+- **datasheet / board**: [Seeed Studio · reTerminal E1004 · SKU 100064156 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100064156.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

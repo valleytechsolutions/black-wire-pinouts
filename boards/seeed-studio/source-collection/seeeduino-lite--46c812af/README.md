@@ -10,7 +10,7 @@ Coverage: Match the digital and analog rows and the serial socket to the compone
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_Lite/)
 
@@ -23,6 +23,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `6d12e7810d844b2327e548751a97d3400d59f2a42f7c3ca274861d92b0ad3adb`
 
 - **hardware-guide / board**: [Seeeduino Lite hardware guide](https://wiki.seeedstudio.com/Seeeduino_Lite/) · online
+- **datasheet / board**: [Seeed Studio · Seeeduino Lite · SKU 102010008 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010008.pdf) · online
 
 Match the digital and analog rows and the serial socket to the component-side markings.
 

@@ -10,7 +10,7 @@ Coverage: Match the front and rear terminal labels to the fitted COB driver. The
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/)
 
@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `5ab2e9b8b0f3db86048fc8f2a94633a265a28fb984dc2
 
 - **schematic / board**: [COB LED Driver Board for XIAO V1.2 schematic](https://files.seeedstudio.com/wiki/COBLED_Driver_Board_for_XIAO/SCH_Sch_V1.2_2025-11-21.pdf) · online
 - **hardware-guide / board**: [COB LED Driver Board for XIAO hardware guide](https://wiki.seeedstudio.com/getting_started_with_cob_led_dirver_board/) · online
+- **datasheet / board**: [Seeed Studio · COB LED Driver Board for XIAO · SKU 100079172 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100079172.pdf) · online
 
 Match the front and rear terminal labels to the fitted COB driver. The illustrated contacts do not establish the allowable load.
 

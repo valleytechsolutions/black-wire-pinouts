@@ -12,7 +12,7 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_Core_v2.0/)
 
@@ -26,6 +26,7 @@ SHA-256 of manufacturer original: `1664e304c5619a8a5f88b71a92d3e59adfd8c62fc3893
 
 - **hardware-guide / board**: [reSpeaker Core V2.0 hardware guide](https://files.seeedstudio.com/wiki/Respeaker_V2/res/ReSpeaker_Core_v2.pdf) · online
 - **design-files / board**: [reSpeaker Core V2.0 dimensions](https://files.seeedstudio.com/wiki/Respeaker_V2/res/ReSpeaker_Core_v2_Demensions.pdf) · online
+- **datasheet / board**: [Seeed Studio · reSpeaker Core V2.0 · SKU 102990883 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102990883.pdf) · online
 
 Match the illustrated GPIO rows to the ground markings on the right. Read the even GPIO labels on top and odd labels below.
 

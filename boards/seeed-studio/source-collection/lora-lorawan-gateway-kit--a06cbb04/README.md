@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/LoRa_LoRaWan_Gateway_Kit/)
 
+- **datasheet / board**: [Seeed Studio · LoRa-LoRaWAN Gateway Kit · 868 MHz kit · SKU 110060622 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/110060622.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

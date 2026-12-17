@@ -12,13 +12,14 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/)
 
 - **design-files / board**: [reSpeaker 2-Mics Pi HAT PCB](https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_PCB.pdf) · online
 - **schematic / board**: [reSpeaker 2-Mics Pi HAT original schematic](https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf) · online
 - **schematic / board**: [reSpeaker 2-Mics Pi HAT V2.0 schematic](https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf) · online
+- **datasheet / board**: [Seeed Studio · reSpeaker 2-Mics Pi HAT · V2.0 only · SKU 107100001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/107100001.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Revision 2.0 only. The earlier Pi HAT uses different nets. No connection means the HAT marks this host pin unused.
 

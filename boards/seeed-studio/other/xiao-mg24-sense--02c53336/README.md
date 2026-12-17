@@ -10,12 +10,13 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/xiao_mg24_getting_started/)
 
 - **schematic / board**: [XIAO MG24 Sense Schematic](https://files.seeedstudio.com/wiki/XIAO_MG24/Getting_Start/XIAO_MGM240S_KICAD_Prj.pdf) · [saved document](../../../../library/media/9061b13e67add7d567629a264517d04af2dfa71df156d3e27b188f21becc088f.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_mg24_getting_started/) · online
+- **datasheet / board**: [Seeed Studio · XIAO MG24 Sense · SKU 102010610 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010610.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/led_driver_board/)
 
 - **schematic / board**: [LED Driver Board for XIAO schematic](https://files.seeedstudio.com/wiki/LED_Driver_Board_for_XIAO/LED_Driver_Board_for_Seeed_Studio_XIAO_SCH_PDF_20250417.pdf) · online
+- **datasheet / board**: [Seeed Studio · LED Driver Board for XIAO · SKU 105100021 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105100021.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Only the numbered XIAO footprint is shown. D labels refer to the socket. Confirm the installed module and carrier routing before using any signal.
 

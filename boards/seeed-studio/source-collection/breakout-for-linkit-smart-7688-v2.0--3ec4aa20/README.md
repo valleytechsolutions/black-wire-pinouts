@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Breakout_for_LinkIt_Smart_7688_v2.0/)
 
 - **design-files / board**: [Seeed Studio · Breakout v2.0 only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Breakout_for_LinkIt_Smart_7688_v2_0/resource/Breakout_for_LinkIt_Smart_7688_v2.0_schematic_files.zip) · online
+- **datasheet / board**: [Seeed Studio · Breakout for LinkIt Smart 7688 V2.0 · SKU 103100022 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103100022.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/sound_event_detection_module/)
 
+- **datasheet / board**: [Seeed Studio · Sound Event Detection Module · D1 · SKU 100049596 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100049596.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

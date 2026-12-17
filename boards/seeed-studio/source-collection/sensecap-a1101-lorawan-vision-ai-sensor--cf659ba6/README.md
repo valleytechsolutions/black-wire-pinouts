@@ -12,11 +12,12 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **still needed**.
+Board datasheet: **recorded**. Visual reference: **still needed**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/SenseCAP-Vision-AI-Get-Started/)
 
 - **specifications / board**: [SenseCAP A1101 specifications and dimensions](https://files.seeedstudio.com/wiki/SenseCAP-A1101/SenseCAP_A1101_spec.pdf) · online
+- **datasheet / board**: [Seeed Studio · SenseCAP A1101 (LoRaWAN Vision AI Sensor) · SKU 101990962 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101990962.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

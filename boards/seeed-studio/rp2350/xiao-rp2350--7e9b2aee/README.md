@@ -10,13 +10,14 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://wiki.seeedstudio.com/xiao_rp2350_arduino/)
 
 - **schematic / board**: [XIAO RP2350 Schematic](https://files.seeedstudio.com/wiki/XIAO-RP2350/res/Seeed-Studio-XIAO-RP2350-v1.0.pdf) · [saved document](../../../../library/media/bd1c16ac32eb65bc1c389afbfea3ee90e321ba4b7e1804a6505d646774490bdd.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://wiki.seeedstudio.com/xiao_rp2350_arduino/) · online
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · XIAO RP2350 · SKU 102010550 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010550.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

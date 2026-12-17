@@ -10,10 +10,11 @@ Coverage: Partial pinout collected; full reference still needed
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/1-47inch_lcd_spi_display/)
 
+- **datasheet / board**: [Seeed Studio · 1.47 inch LCD SPI Display · SKU 104990803 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/104990803.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

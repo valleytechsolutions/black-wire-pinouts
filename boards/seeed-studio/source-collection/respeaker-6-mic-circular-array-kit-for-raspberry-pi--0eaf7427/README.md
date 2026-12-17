@@ -12,10 +12,11 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ReSpeaker_6-Mic_Circular_Array_kit_for_Raspberry_Pi/)
 
+- **datasheet / board**: [Seeed Studio · reSpeaker 6-Mic Circular Array Kit for Raspberry Pi · SKU 107990055 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/107990055.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

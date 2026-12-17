@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Linkstar_Datasheet/)
 
 - **hardware-guide / board**: [LinkStar H68K • hardware overview](https://wiki.seeedstudio.com/Linkstar_Datasheet/) · online
+- **datasheet / board**: [Seeed Studio · LinkStar H68K · H68K-0232 · SKU 102110775 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110775.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -1678,11 +1678,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-f995d7ef19a31f3d9a)
 
-[![Unit PoE CAM-W / source reference](../../library/thumbs/f935fceba76d2d63379f6f5eb48a04213091b7b39523af4d3f89828842058059.webp)](../../library/media/f935fceba76d2d63379f6f5eb48a04213091b7b39523af4d3f89828842058059.png)
+[![Unit PoE CAM-W / pinout image](../../library/maker-thumbs/f98c397025c9936bf1d5ce899f82d393dff863c2726441647a65465494c32250.webp)](../../library/maker-media/f98c397025c9936bf1d5ce899f82d393dff863c2726441647a65465494c32250.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked P3, P2 and the camera rear legend and M5Stack U121-B on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit PoE CAM-W v1.1
 
@@ -1690,11 +1690,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-2477653d0c88e3be88)
 
-[![Unit PoE CAM-W v1.1 / source reference](../../library/thumbs/1031551255b3fa9b751454c6eadea1248c74b1e6b26ba5781e4050681e0f1ab8.webp)](../../library/media/1031551255b3fa9b751454c6eadea1248c74b1e6b26ba5781e4050681e0f1ab8.png)
+[![Unit PoE CAM-W v1.1 / pinout image](../../library/maker-thumbs/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.webp)](../../library/maker-media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked P3, P2 and the camera rear legend and M5Stack U121-B-V11 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Unit Proto
 

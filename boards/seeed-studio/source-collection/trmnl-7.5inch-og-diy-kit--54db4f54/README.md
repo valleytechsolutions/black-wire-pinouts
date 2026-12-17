@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/trmnl_7inch5_diy_kit_main_page/)
 
 - **schematic / board**: [XIAO ePaper driver board in the TRMNL kit schematic](https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/XIAO_ePaper_driver_board_sch.pdf) · online
+- **datasheet / board**: [Seeed Studio · TRMNL 7.5inch (OG) DIY Kit · SKU 104991005 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/104991005.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Side pads only. D labels are module positions and the outer labels are carrier signals. Verify fitted links. Underside contacts are excluded.
 

@@ -12,10 +12,11 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/respeaker_xvf3800_introduction/)
 
+- **datasheet / board**: [Seeed Studio · reSpeaker XVF3800 USB 4-Mic Array · SKU 101991441 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101991441.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -12,11 +12,12 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1003/)
 
 - **schematic / board**: [reTerminal E1003 V1.0 schematic](https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/202004522_reTerminal_E1003_V1.0_SCH_251231.pdf) · online
+- **datasheet / board**: [Seeed Studio · reTerminal E1003 · SKU 100090602 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100090602.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. GPIO numbers identify ESP32-S3 nets. Do not infer ADC support or channel numbers from these labels. Confirm shared functions first.
 

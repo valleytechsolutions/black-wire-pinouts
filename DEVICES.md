@@ -108,17 +108,17 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [ATOM Matrix ESP32](boards/m5stack/esp32-original/atom-matrix-esp32--9c80ed51/README.md) | ESP32 original | 1 | 1 |
 | M5Stack | [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [Atom Hub Proto](boards/m5stack/source-collection/atom-hub-proto--c0a82a47/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Atom Hub Proto](boards/m5stack/source-collection/atom-hub-proto--c0a82a47/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom JoyStick](boards/m5stack/source-collection/atom-joystick--98bf203b/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom JoyStick v1.1](boards/m5stack/source-collection/atom-joystick-v1.1--96a823e3/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [Atom Mate](boards/m5stack/source-collection/atom-mate--9ce2ae76/README.md) | Not recorded | 0 | 2 |
-| M5Stack | [Atom Printer](boards/m5stack/gpio-device/atom-printer--5e9e6aa8/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Atom Mate](boards/m5stack/source-collection/atom-mate--9ce2ae76/README.md) | Not recorded | 1 | 3 |
+| M5Stack | [Atom Printer](boards/m5stack/gpio-device/atom-printer--5e9e6aa8/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom QRCode v1.1](boards/m5stack/source-collection/atom-qrcode-v1.1--4f85b1c8/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom Socket](boards/m5stack/source-collection/atom-socket--492597e4/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom Switch](boards/m5stack/source-collection/atom-switch--2082c441/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom TFCard](boards/m5stack/source-collection/atom-tfcard--6ce87675/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 0 | 5 |
+| M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 1 | 6 |
 | M5Stack | [Atom-Lite](boards/m5stack/source-collection/atom-lite--d4513ac7/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom-Matrix v1.1](boards/m5stack/esp32-original/atom-matrix-v1.1--62c5695c/README.md) | ESP32 original | 1 | 3 |
@@ -135,7 +135,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [AtomS3U ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3u-esp32s3-dev-kit--f872b2e8/README.md) | ESP32-S3 | 1 | 2 |
 | M5Stack | [AtomU](boards/m5stack/esp32-original/atomu--45dd178f/README.md) | ESP32 original | 1 | 2 |
 | M5Stack | [AtomU ESP32](boards/m5stack/esp32-original/atomu-esp32--9fbdcfcc/README.md) | ESP32 original | 1 | 2 |
-| M5Stack | [Atomic](boards/m5stack/source-collection/atomic--18909e56/README.md) | Not recorded | 0 | 1 |
+| M5Stack | [Atomic](boards/m5stack/source-collection/atomic--18909e56/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic Audio-3.5 Base](boards/m5stack/source-collection/atomic-audio-3.5-base--28c751d2/README.md) | Not recorded | 1 | 2 |
 | M5Stack | [Atomic Battery Base](boards/m5stack/source-collection/atomic-battery-base--66ed689c/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Atomic CAN Base](boards/m5stack/source-collection/atomic-can-base--3864bf5a/README.md) | Not recorded | 1 | 3 |

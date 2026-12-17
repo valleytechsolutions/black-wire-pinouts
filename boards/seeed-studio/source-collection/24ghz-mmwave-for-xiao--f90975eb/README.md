@@ -10,7 +10,7 @@ Coverage: Use the matching face of the module to identify the GPIO edge contacts
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/mmwave_for_xiao/)
 
@@ -25,6 +25,7 @@ SHA-256 of manufacturer original: `1ae5943dac898008d64e47a476b8749aa7293ea54f621
 - **hardware-guide / board**: [24GHz mmWave for XIAO user manual · pin definitions on page 7](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz_mmWave_for_XIAO-Datasheet-V1.00.pdf) · online
 - **hardware-guide / board**: [24GHz mmWave for XIAO protocol manual V1.00](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz_mmWave_for_XIAO-Usermanual-V1.00.pdf) · online
 - **schematic / board**: [24GHz mmWave for XIAO schematic](https://files.seeedstudio.com/wiki/mmwave-for-xiao/24GHz-mmWave-for-xiao-SCH.pdf) · online
+- **datasheet / board**: [Seeed Studio · 24GHz mmWave for XIAO · SKU 101010001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101010001.pdf) · online
 
 Use the matching face of the module to identify the GPIO edge contacts and underside test pads. The two views are mirrored.
 

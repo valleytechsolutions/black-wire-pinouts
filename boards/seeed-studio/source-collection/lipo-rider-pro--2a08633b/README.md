@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Lipo_Rider_Pro/)
 
 - **schematic / board**: [Lipo Rider Pro V0.9b schematic](https://files.seeedstudio.com/wiki/Lipo_Rider_Pro/res/LiPo_Rider_Pro_v0.9b.pdf) · online
+- **datasheet / board**: [Seeed Studio · Lipo Rider Pro · SKU 106990008 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/106990008.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

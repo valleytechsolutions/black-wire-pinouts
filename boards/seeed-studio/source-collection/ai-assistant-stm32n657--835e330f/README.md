@@ -10,7 +10,7 @@ Coverage: Match the connector callout to the two rows of seven positions. Use th
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/ai_assistant_getting_started/)
 
@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `9f1dceddd77b34eececff81926b7a350552e5370a4736
 
 - **schematic / board**: [AI Assistant (STM32N657) V1.1 schematic](https://files.seeedstudio.com/wiki/AI_Assistant_V1.1/res/SCH_AI%20ASSISTANT_V1-1%20RELEASE_20250314.pdf) · online
 - **hardware-guide / board**: [AI Assistant (STM32N657) hardware guide](https://wiki.seeedstudio.com/ai_assistant_getting_started/) · online
+- **datasheet / board**: [Seeed Studio · AI Assistant (STM32N657) · SKU 114993645 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993645.pdf) · online
 
 Match the connector callout to the two rows of seven positions. Use the SPI2, I2C and ground labels for this expansion port only.
 

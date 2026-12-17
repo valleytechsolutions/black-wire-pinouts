@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/xiao_075inch_epaper_panel/)
 
+- **datasheet / board**: [Seeed Studio · XIAO 7.5inch ePaper Panel · SKU 114993635 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993635.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

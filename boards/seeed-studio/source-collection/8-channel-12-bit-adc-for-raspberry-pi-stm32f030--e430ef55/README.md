@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/8-Channel_12-Bit_ADC_for_Raspberry_Pi-STM32F030/)
 
 - **datasheet / component**: [MM32F031xx datasheet](https://files.seeedstudio.com/wiki/8-Channel_12-Bit_ADC_for_Raspberry_Pi-STM32F030/res/MM32F031F6P6_Datasheet.pdf) · online
 - **design-files / board**: [Seeed Studio · STM32F030 version only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/8-Channel_12-Bit_ADC_for_Raspberry_Pi-STM32F030/res/8-Channel%2012-Bit%20ADC%20for%20Raspberry%20Pi%20%28STM32F030%29.zip) · online
+- **datasheet / board**: [Seeed Studio · 8-Channel 12-Bit ADC for Raspberry Pi (STM32F030) · SKU 103030280 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030280.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

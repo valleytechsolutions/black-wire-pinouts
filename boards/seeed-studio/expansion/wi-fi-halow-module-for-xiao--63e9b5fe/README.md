@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/getting_started_with_wifi_halow_module_for_xiao/)
 
 - **schematic / board**: [Wi-Fi HaLow Module for XIAO schematic](https://files.seeedstudio.com/wiki/wifi_halow/res/WI-FI_HALOW_FGH100M_EXT01_V30_SCH_20241107.pdf) · online
+- **datasheet / board**: [Seeed Studio · Wi-Fi HaLow Module for XIAO · SKU 109100041 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/109100041.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. R10 and R17 are marked DNP. Their wake and busy paths are open unless fitted. Verify the actual assembly. The XIAO socket labels are not MCU GPIO numbers.
 

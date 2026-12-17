@@ -10,13 +10,14 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/BeagleBone-Green-Gateway/)
 
 - **hardware-guide / board**: [Seeed Studio BeagleBone Green Gateway hardware reference](https://wiki.seeedstudio.com/BeagleBone-Green-Gateway/) · online
 - **schematic / board**: [Seeed Studio BeagleBone Green Gateway schematic](https://files.seeedstudio.com/wiki/BeagleBone-Green-Gateway/SeeedStudio-BeagleBoneGreemGateway-SCH.pdf) · online
 - **datasheet / component**: [Texas Instruments Sitara AM335x datasheet](https://files.seeedstudio.com/wiki/Bazaar_file/102010027/AM335x.pdf) · online
+- **datasheet / board**: [Seeed Studio · BeagleBone Green Gateway · SKU 102110381 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110381.pdf) · online
 
 Six numbered connector maps accompany the Green Gateway model page. Read the map for the active peripheral mode. Seeed specifies a maximum of 1.8 V at the analog inputs.
 

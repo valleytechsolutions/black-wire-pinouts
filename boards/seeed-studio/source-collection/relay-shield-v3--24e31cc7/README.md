@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Relay_Shield_v3/)
 
 - **design-files / board**: [Seeed Studio · PCB v3.0 · Relay Shield v3.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Relay_Shield_v3.0/res/Relay_Shield_v3.0.zip) · online
+- **datasheet / board**: [Seeed Studio · Relay Shield V3 · SKU 103030009 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103030009.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

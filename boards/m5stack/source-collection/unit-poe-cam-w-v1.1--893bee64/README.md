@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Unit PoE CAM-W v1.1 · U121-B-V11 · v1.1 · OV3660
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Read the rear label upright, with the network socket at the bottom. Count down each strip. G1 and G3 carry the ESP32 programming console. TX and RX directions refer to the camera. G0 shares the blue LED and participates in boot selection. Pulling EN low resets the processor.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-2477653d0c88e3be88)
 
@@ -12,14 +12,65 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/unit/M5PoECAM-W%20V1.1)
+[Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W_v1.1)
 
 - **schematic / board**: [Unit PoE CAM-W v1.1 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/595/Sch_M5PoECAM-W.pdf) · [saved document](../../../../library/media/5bd4b163b7d731e6203e7e2b6846855486daf8ff3cb696627944616bdf6d5aec.pdf)
 - **hardware-guide / board**: [Unit PoE CAM-W v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_PoE_CAM-W_v1.1.pdf) · [saved document](../../../../library/media/abe3b4598bd7ce1634188dc48c48f99168e7e53c61d5662223d059eb44255ce7.pdf)
+- **hardware-guide / board**: [M5Stack U121-B-V11 · Unit PoE CAM-W v1.1](https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W_v1.1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read the rear label upright, with the network socket at the bottom. Count down each strip. G1 and G3 carry the ESP32 programming console. TX and RX directions refer to the camera. G0 shares the blue LED and participates in boot selection. Pulling EN low resets the processor.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W_v1.1)
+
+## P3
+
+G1 and G3 carry the ESP32 programming console. TX and RX directions refer to the camera. G0 shares the blue LED and participates in boot selection. Pulling EN low resets the processor.
+
+Read the rear label upright, with the network socket at the bottom. Count down each strip.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / L1 | 3.3 V rail |  |
+| G1 / L2 | UART0 TX · U0TX |  |
+| G3 / L3 | UART0 RX · U0RX |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg) · P3 · contact numbers · Checked P3, P2 and the camera rear legend and M5Stack U121-B-V11 on 2026-12-17. No electrical test.
+
+## P2
+
+G1 and G3 carry the ESP32 programming console. TX and RX directions refer to the camera. G0 shares the blue LED and participates in boot selection. Pulling EN low resets the processor.
+
+Read the rear label upright, with the network socket at the bottom. Count down each strip.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / R1 | Ground |  |
+| G0 / R2 | LED · STRAP · ADC2_CH1 |  |
+| EN / R3 | Chip enable |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg) · P2 · contact numbers · Checked P3, P2 and the camera rear legend and M5Stack U121-B-V11 on 2026-12-17. No electrical test.
+
+## M5Stack Unit PoE CAM-W v1.1 · U121-B-V11 · Programming headers
+
+**pinout image** · Checked P3, P2 and the camera rear legend and M5Stack U121-B-V11 on 2026-12-17. No electrical test. · SVG
+
+[![Unit PoE CAM-W v1.1 reference preview](../../../../library/thumbs/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.webp)](../../../../library/media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg)
+
+[Open original reference](../../../../library/media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503.svg) · [Source 2](https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+G1 and G3 carry the ESP32 programming console. TX and RX directions refer to the camera. G0 shares the blue LED and participates in boot selection. Pulling EN low resets the processor.
+
+Image revision: Unit PoE CAM-W v1.1 · U121-B-V11 · v1.1 · OV3660
+
+SHA-256: `dc758210183a6920aec49563b74fc76245086ceb1416ee145e8361688ca32503`
 
 ## Dimensions
 

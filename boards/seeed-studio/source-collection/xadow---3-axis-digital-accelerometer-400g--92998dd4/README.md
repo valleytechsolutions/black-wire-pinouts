@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Xadow_3_Aixs_Digital_Accelerometer_plusandminus_400g/)
 
 - **design-files / board**: [Seeed Studio · ±400g version only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Xadow_3_Aixs_Digital_Accelerometer_plusandminus_400g/res/Xadow-3-Axis_Digital_Accelerometer%28%C2%B1400g%29v1.0_sch_pcb.zip) · online
+- **datasheet / board**: [Seeed Studio · Xadow - 3-Axis Digital Accelerometer (±400g) · SKU 101040002 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/101040002.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

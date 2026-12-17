@@ -10,11 +10,12 @@ Coverage: Partial pinout collected; full reference still needed
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/3D-Gesture-Tracking-Shield-for-Raspberry-Pi-MGC3130/)
 
 - **datasheet / component**: [MGC3030 / MGC3130 datasheet](https://files.seeedstudio.com/wiki/3D-Gesture-Tracking-Shield-for-Raspberry-Pi-MGC3130/res/MGC3030-3130-datasheet.pdf) · online
+- **datasheet / board**: [Seeed Studio · 3D Gesture Tracking Shield for Raspberry Pi (MGC3130) · SKU 103100083 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103100083.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

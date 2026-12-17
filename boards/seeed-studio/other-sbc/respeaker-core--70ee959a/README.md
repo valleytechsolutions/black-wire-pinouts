@@ -12,10 +12,11 @@ Device category: **Cameras & audio**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ReSpeaker_Core/)
 
+- **datasheet / board**: [Seeed Studio · reSpeaker Core · SKU 102010088 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010088.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

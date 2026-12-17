@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Arch_BLE/)
 
 - **schematic / board**: [Arch BLE V1.0 schematic](https://files.seeedstudio.com/wiki/Arch_BLE/res/Arch_BLE_v1.0_pdf.pdf) · online
+- **datasheet / board**: [Seeed Studio · Arch BLE · SKU 113010002 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113010002.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

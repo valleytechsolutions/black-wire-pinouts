@@ -10,11 +10,12 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Wio-Lite-W600/)
 
 - **design-files / board**: [Seeed Studio · PCB v1.0 · Wio Lite W600 v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Wio-Lite-W600/res/Wio-Lite-W600.zip) · online
+- **datasheet / board**: [Seeed Studio · Wio Lite W600 · SKU 102991180 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102991180.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

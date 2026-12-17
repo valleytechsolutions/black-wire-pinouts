@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1370" viewBox="0 0 1800 1370" role="img"><title>Unit 8Servos2-Chain · 8 channels   /   24 pins</title>
+<rect x="0" y="0" width="1800" height="1370" rx="0" fill="#f2f6fa" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1800" height="158" rx="0" fill="#162c41" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="17" height="158" rx="0" fill="#44d9b7" stroke="none" stroke-width="2"/>
+<text x="58" y="56" font-family="Arial, sans-serif" font-weight="700" font-size="26" text-anchor="start" fill="#75e5ce">M5STACK    /    U223</text>
+<text x="54" y="124" font-family="Arial, sans-serif" font-weight="700" font-size="57" text-anchor="start" fill="white">Unit 8Servos2-Chain</text>
+<text x="1740" y="58" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="end" fill="#aad2de">BLACK WIRE     /     GPIO REFERENCE</text>
+<text x="1740" y="120" font-family="Arial, sans-serif" font-weight="700" font-size="37" text-anchor="end" fill="white">8 channels   /   24 pins</text>
+<text x="60" y="218" font-family="Arial, sans-serif" font-weight="700" font-size="29" text-anchor="start" fill="#162c41">HEADER FACE</text>
+<text x="400" y="218" font-family="Arial, sans-serif" font-weight="500" font-size="27" text-anchor="start" fill="#485b71">Header face upright. CH0 is at the top. Read G, V and S from left to right.</text>
+<rect x="47" y="256" width="1706" height="792" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="64" y="1067" width="156" height="43" rx="7" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="142" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">Power</text>
+<rect x="232" y="1067" width="156" height="43" rx="7" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="310" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="400" y="1067" width="156" height="43" rx="7" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="478" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#006350">Digital</text>
+<rect x="568" y="1067" width="156" height="43" rx="7" fill="#ffe8c7" stroke="none" stroke-width="2"/>
+<text x="646" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#86410b">Analog</text>
+<rect x="736" y="1067" width="156" height="43" rx="7" fill="#f2e3ff" stroke="none" stroke-width="2"/>
+<text x="814" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#6f3099">UART</text>
+<rect x="904" y="1067" width="156" height="43" rx="7" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="982" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">I²C</text>
+<rect x="1072" y="1067" width="156" height="43" rx="7" fill="#f9deef" stroke="none" stroke-width="2"/>
+<text x="1150" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#933267">SPI</text>
+<rect x="1240" y="1067" width="156" height="43" rx="7" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1318" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#283f90">Audio</text>
+<rect x="1408" y="1067" width="156" height="43" rx="7" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1486" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">Control</text>
+<rect x="1576" y="1067" width="156" height="43" rx="7" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1654" y="1096" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="484" y="339" width="736" height="657" rx="31" fill="#162c41" stroke="none" stroke-width="2"/>
+<text x="245" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">Schematic header</text>
+<text x="626" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">G  /  Ground</text>
+<text x="846" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">V  /  Servo rail</text>
+<text x="1066" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">S  /  Signal</text>
+<text x="1468" y="310" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">Controller pin</text>
+<rect x="127.0" y="376" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP4</text>
+<rect x="312.0" y="376" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH0</text>
+<rect x="1252.0" y="376" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM2_CH1</text>
+<rect x="1532.5" y="376" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA0</text>
+<rect x="524.5" y="376" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">5 GND</text>
+<rect x="744.5" y="376" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">3 SERVOS_5V</text>
+<rect x="964.5" y="376" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="405" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">1 CH0</text>
+<rect x="127.0" y="454" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP4</text>
+<rect x="312.0" y="454" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH1</text>
+<rect x="1252.0" y="454" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM2_CH2</text>
+<rect x="1532.5" y="454" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA1</text>
+<rect x="524.5" y="454" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">6 GND</text>
+<rect x="744.5" y="454" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">4 SERVOS_5V</text>
+<rect x="964.5" y="454" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="483" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">2 CH1</text>
+<rect x="127.0" y="532" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP5</text>
+<rect x="312.0" y="532" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH2</text>
+<rect x="1252.0" y="532" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM2_CH3</text>
+<rect x="1532.5" y="532" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA2</text>
+<rect x="524.5" y="532" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">5 GND</text>
+<rect x="744.5" y="532" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">3 SERVOS_5V</text>
+<rect x="964.5" y="532" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="561" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">1 CH2</text>
+<rect x="127.0" y="610" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP5</text>
+<rect x="312.0" y="610" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH3</text>
+<rect x="1252.0" y="610" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM2_CH4</text>
+<rect x="1532.5" y="610" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA3</text>
+<rect x="524.5" y="610" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">6 GND</text>
+<rect x="744.5" y="610" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">4 SERVOS_5V</text>
+<rect x="964.5" y="610" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="639" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">2 CH3</text>
+<rect x="127.0" y="688" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP1</text>
+<rect x="312.0" y="688" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH4</text>
+<rect x="1252.0" y="688" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM3_CH1</text>
+<rect x="1532.5" y="688" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA6</text>
+<rect x="524.5" y="688" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">5 GND</text>
+<rect x="744.5" y="688" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">3 SERVOS_5V</text>
+<rect x="964.5" y="688" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="717" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">1 CH4</text>
+<rect x="127.0" y="766" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP1</text>
+<rect x="312.0" y="766" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH5</text>
+<rect x="1252.0" y="766" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM3_CH2</text>
+<rect x="1532.5" y="766" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PA7</text>
+<rect x="524.5" y="766" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">6 GND</text>
+<rect x="744.5" y="766" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">4 SERVOS_5V</text>
+<rect x="964.5" y="766" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="795" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">2 CH5</text>
+<rect x="127.0" y="844" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP6</text>
+<rect x="312.0" y="844" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH6</text>
+<rect x="1252.0" y="844" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM3_CH3</text>
+<rect x="1532.5" y="844" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PB0</text>
+<rect x="524.5" y="844" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">5 GND</text>
+<rect x="744.5" y="844" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">3 SERVOS_5V</text>
+<rect x="964.5" y="844" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="873" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">1 CH6</text>
+<rect x="127.0" y="922" width="150" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="202" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#536574">JP6</text>
+<rect x="312.0" y="922" width="142" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="383" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="25" text-anchor="middle" fill="#006350">CH7</text>
+<rect x="1252.0" y="922" width="260" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1382" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#50419f">TIM3_CH4</text>
+<rect x="1532.5" y="922" width="151" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1608" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="24" text-anchor="middle" fill="#006350">PB1</text>
+<rect x="524.5" y="922" width="203" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="626" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">6 GND</text>
+<rect x="744.5" y="922" width="203" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="846" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">4 SERVOS_5V</text>
+<rect x="964.5" y="922" width="203" height="42" rx="6" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="1066" y="951" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="22" text-anchor="middle" fill="#006350">2 CH7</text>
+<rect x="58" y="1131" width="10" height="34" rx="3" fill="#138473" stroke="none" stroke-width="2"/>
+<text x="85" y="1156" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#162c41">The first digit in each colored cell is the pin number on that two-channel header. S is the signal contact.</text>
+<rect x="58" y="1176" width="10" height="34" rx="3" fill="#526b85" stroke="none" stroke-width="2"/>
+<text x="85" y="1201" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#162c41">Channel modes include servo, digital I/O, ADC, RGB and PWM. Timer labels describe the schematic paths.</text>
+<rect x="58" y="1221" width="10" height="34" rx="3" fill="#df8a2a" stroke="none" stroke-width="2"/>
+<text x="85" y="1246" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#8a4903">The 5 V supply is shared across onboard loads. Keep the DC input off the signal and servo pins.</text>
+<text x="58" y="1292" font-family="Arial, sans-serif" font-weight="600" font-size="21" text-anchor="start" fill="#485b71">M5Stack   /   U223   ·   V1.0 label · JP drawing V0.4   ·   Manufacturer documentation   ·   Checked 2026-12-17   ·   No bench test</text>
+<text x="58" y="1340" font-family="Arial, sans-serif" font-weight="500" font-size="21" text-anchor="start" fill="#485b71">Verify orientation and hardware version before connecting power.</text>
+<text x="1740" y="1340" font-family="Arial, sans-serif" font-weight="500" font-size="21" text-anchor="end" fill="#485b71">© 2026 Kal / Valleytech Solutions    ·    CC BY 4.0</text>
+</svg>

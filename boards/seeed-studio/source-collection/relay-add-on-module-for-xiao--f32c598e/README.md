@@ -10,11 +10,12 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/relay_add_on_module_for_xiao/)
 
 - **schematic / board**: [Relay Add On Module for XIAO schematic](https://files.seeedstudio.com/wiki/XIAO/Gadgets/relay_module_for_xiao/relay_SCH.pdf) · online
+- **datasheet / board**: [Seeed Studio · Relay Add On Module for XIAO · SKU 114993555 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993555.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Logic contacts only. The occupied D1 pad controls the relay. SD labels are net names. This diagram does not cover external loads or switching terminals.
 

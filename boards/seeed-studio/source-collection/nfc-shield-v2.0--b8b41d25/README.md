@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/NFC_Shield_V2.0/)
 
 - **schematic / board**: [NFC Shield V2.0 schematic](https://files.seeedstudio.com/wiki/NFC_Shield_V2.0/res/NFC_Shield_Schematic.pdf) · online
 - **design-files / board**: [Seeed Studio · NFC Shield v2.0b CAD only · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/NFC_Shield_V2.0/res/NFC_Shield_V2.0b_Eagle_files.zip) · online
+- **datasheet / board**: [Seeed Studio · NFC Shield V2.0 · SKU 113030001 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/113030001.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 

@@ -1,0 +1,483 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2740" viewBox="0 0 1800 2740" role="img"><title>LLM630 Compute Kit · M.2 base   /   69 contacts</title>
+<rect x="0" y="0" width="1800" height="2740" rx="0" fill="#f2f6fa" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1800" height="158" rx="0" fill="#162c41" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="17" height="158" rx="0" fill="#44d9b7" stroke="none" stroke-width="2"/>
+<text x="58" y="56" font-family="Arial, sans-serif" font-weight="700" font-size="26" text-anchor="start" fill="#75e5ce">M5STACK    /    K143</text>
+<text x="54" y="124" font-family="Arial, sans-serif" font-weight="700" font-size="57" text-anchor="start" fill="white">LLM630 Compute Kit</text>
+<text x="1740" y="58" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="end" fill="#aad2de">BLACK WIRE     /     GPIO REFERENCE</text>
+<text x="1740" y="120" font-family="Arial, sans-serif" font-weight="700" font-size="37" text-anchor="end" fill="white">M.2 base   /   69 contacts</text>
+<text x="60" y="218" font-family="Arial, sans-serif" font-weight="700" font-size="29" text-anchor="start" fill="#162c41">TOP VIEW</text>
+<text x="400" y="218" font-family="Arial, sans-serif" font-weight="500" font-size="27" text-anchor="start" fill="#485b71">Component face, Ethernet at top. Pin 1 is at the bottom of each connector in this view.</text>
+<rect x="47" y="256" width="1706" height="2162" rx="20" fill="white" stroke="none" stroke-width="2"/>
+<rect x="64" y="2437" width="156" height="43" rx="7" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="142" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">Power</text>
+<rect x="232" y="2437" width="156" height="43" rx="7" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="310" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="400" y="2437" width="156" height="43" rx="7" fill="#ccf2e9" stroke="none" stroke-width="2"/>
+<text x="478" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#006350">Digital</text>
+<rect x="568" y="2437" width="156" height="43" rx="7" fill="#ffe8c7" stroke="none" stroke-width="2"/>
+<text x="646" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#86410b">Analog</text>
+<rect x="736" y="2437" width="156" height="43" rx="7" fill="#f2e3ff" stroke="none" stroke-width="2"/>
+<text x="814" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#6f3099">UART</text>
+<rect x="904" y="2437" width="156" height="43" rx="7" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="982" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">I²C</text>
+<rect x="1072" y="2437" width="156" height="43" rx="7" fill="#f9deef" stroke="none" stroke-width="2"/>
+<text x="1150" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#933267">SPI</text>
+<rect x="1240" y="2437" width="156" height="43" rx="7" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1318" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#283f90">Audio</text>
+<rect x="1408" y="2437" width="156" height="43" rx="7" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1486" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">Control</text>
+<rect x="1576" y="2437" width="156" height="43" rx="7" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1654" y="2466" font-family="Arial, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="778" y="313" width="244" height="1585" rx="26" fill="#203953" stroke="none" stroke-width="2"/>
+<rect x="801" y="272" width="122" height="86" rx="8" fill="#a3bdcd" stroke="none" stroke-width="2"/>
+<text x="862" y="326" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162c41">LAN</text>
+<text x="900" y="429" font-family="Arial, sans-serif" font-weight="700" font-size="28" text-anchor="middle" fill="white">AX630C</text>
+<text x="900" y="475" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#7febd0">BASE</text>
+<text x="840" y="553" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="white">J11</text>
+<text x="960" y="553" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="white">J1</text>
+<text x="840" y="1024" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="white">J3</text>
+<text x="960" y="1024" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="white">J12</text>
+<text x="960" y="1233" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="white">J2</text>
+<rect x="801" y="1848" width="92" height="63" rx="9" fill="#b5cadc" stroke="none" stroke-width="2"/>
+<text x="848" y="1887" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162c41">USB</text>
+<rect x="907" y="1848" width="92" height="63" rx="9" fill="#b5cadc" stroke="none" stroke-width="2"/>
+<text x="954" y="1887" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#162c41">USB</text>
+<text x="432" y="309" font-family="Arial, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="#162c41">J11   /   Display and touch</text>
+<rect x="682" y="333" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="363" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">24</text>
+<rect x="401.5" y="333" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="362" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="333" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="362" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="385" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="415" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">23</text>
+<rect x="401.5" y="385" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="414" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">SOC_3.3V</text>
+<rect x="133.5" y="385" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="414" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">SoC rail</text>
+<rect x="682" y="437" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="467" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">22</text>
+<rect x="401.5" y="437" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="466" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">SOC_3.3V</text>
+<rect x="133.5" y="437" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="466" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">SoC rail</text>
+<rect x="682" y="489" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="519" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">21</text>
+<rect x="401.5" y="489" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="518" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">LCD_RST</text>
+<rect x="133.5" y="489" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="518" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">Expander P2</text>
+<rect x="682" y="541" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="571" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">20</text>
+<rect x="401.5" y="541" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="570" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="541" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="570" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="593" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="623" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">19</text>
+<rect x="401.5" y="593" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="622" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX1_P</text>
+<rect x="133.5" y="593" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="622" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A13</text>
+<rect x="682" y="645" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="675" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">18</text>
+<rect x="401.5" y="645" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="674" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX1_N</text>
+<rect x="133.5" y="645" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="674" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A12</text>
+<rect x="682" y="697" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="727" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">17</text>
+<rect x="401.5" y="697" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="726" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="697" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="726" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="749" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="779" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">16</text>
+<rect x="401.5" y="749" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="778" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX2_P</text>
+<rect x="133.5" y="749" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="778" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A15</text>
+<rect x="682" y="801" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="831" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">15</text>
+<rect x="401.5" y="801" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="830" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX2_N</text>
+<rect x="133.5" y="801" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="830" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A14</text>
+<rect x="682" y="853" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="883" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">14</text>
+<rect x="401.5" y="853" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="882" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="853" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="882" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="905" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="935" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">13</text>
+<rect x="401.5" y="905" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="934" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX0_P</text>
+<rect x="133.5" y="905" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="934" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A11</text>
+<rect x="682" y="957" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="987" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">12</text>
+<rect x="401.5" y="957" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="986" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_TX0_N</text>
+<rect x="133.5" y="957" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="986" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO2_A10</text>
+<rect x="682" y="1009" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1039" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">11</text>
+<rect x="401.5" y="1009" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="1038" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="1009" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="1038" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="1061" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1091" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">10</text>
+<rect x="401.5" y="1061" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="524" y="1090" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">SYS_I2C_SCL</text>
+<rect x="133.5" y="1061" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="253" y="1090" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">GPIO0_A26</text>
+<rect x="682" y="1113" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1143" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">9</text>
+<rect x="401.5" y="1113" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="524" y="1142" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">SYS_I2C_SDA</text>
+<rect x="133.5" y="1113" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="253" y="1142" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">GPIO0_A27</text>
+<rect x="682" y="1165" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1195" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">8</text>
+<rect x="401.5" y="1165" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="1194" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">TP_INT</text>
+<rect x="133.5" y="1165" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="1194" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO0_A2</text>
+<rect x="682" y="1217" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1247" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">7</text>
+<rect x="401.5" y="1217" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="1246" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">TP_RST</text>
+<rect x="133.5" y="1217" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="1246" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">Expander P1</text>
+<rect x="682" y="1269" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1299" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">6</text>
+<rect x="401.5" y="1269" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1298" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">SOC_3.3V</text>
+<rect x="133.5" y="1269" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1298" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">SoC rail</text>
+<rect x="682" y="1321" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1351" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">5</text>
+<rect x="401.5" y="1321" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="1350" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="1321" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="1350" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="1373" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1403" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">4</text>
+<rect x="401.5" y="1373" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1402" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">LCD_LEDA</text>
+<rect x="133.5" y="1373" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1402" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">LED anode</text>
+<rect x="682" y="1425" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1455" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">3</text>
+<rect x="401.5" y="1425" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1454" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">LCD_LEDA</text>
+<rect x="133.5" y="1425" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1454" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">LED anode</text>
+<rect x="682" y="1477" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1507" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">2</text>
+<rect x="401.5" y="1477" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1506" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">LCD_LEDK</text>
+<rect x="133.5" y="1477" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1506" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">LED cathode</text>
+<rect x="682" y="1529" width="64" height="42" rx="7" fill="#ffb46d" stroke="none" stroke-width="2"/>
+<text x="714" y="1559" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">1</text>
+<rect x="401.5" y="1529" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1558" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">LCD_LEDK</text>
+<rect x="133.5" y="1529" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1558" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">LED cathode</text>
+<text x="432" y="1633" font-family="Arial, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="#162c41">J12   /   Wake and power</text>
+<rect x="682" y="1657" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1687" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">8</text>
+<rect x="401.5" y="1657" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="1686" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="133.5" y="1657" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="1686" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="682" y="1709" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1739" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">7</text>
+<rect x="401.5" y="1709" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1738" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">5VIN</text>
+<rect x="133.5" y="1709" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1738" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">SYS_VIN</text>
+<rect x="682" y="1761" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1791" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">6</text>
+<rect x="401.5" y="1761" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="1790" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">5VOUT</text>
+<rect x="133.5" y="1761" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="1790" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">SOC_VIN</text>
+<rect x="682" y="1813" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1843" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">5</text>
+<rect x="401.5" y="1813" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="524" y="1842" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">SCL</text>
+<rect x="133.5" y="1813" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="253" y="1842" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">GPIO0_A26</text>
+<rect x="682" y="1865" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1895" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">4</text>
+<rect x="401.5" y="1865" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="524" y="1894" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">SDA</text>
+<rect x="133.5" y="1865" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="253" y="1894" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">GPIO0_A27</text>
+<rect x="682" y="1917" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1947" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">3</text>
+<rect x="401.5" y="1917" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="1946" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">LED</text>
+<rect x="133.5" y="1917" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="1946" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">Expander P7</text>
+<rect x="682" y="1969" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="1999" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">2</text>
+<rect x="401.5" y="1969" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="1998" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">PWR</text>
+<rect x="133.5" y="1969" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="1998" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">PMS150G PA4</text>
+<rect x="682" y="2021" width="64" height="42" rx="7" fill="#ffb46d" stroke="none" stroke-width="2"/>
+<text x="714" y="2051" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">1</text>
+<rect x="401.5" y="2021" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="524" y="2050" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">TRG</text>
+<rect x="133.5" y="2021" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="253" y="2050" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">PMS150G PA6</text>
+<text x="1378" y="309" font-family="Arial, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="#162c41">J3   /   Camera</text>
+<rect x="1069" y="333" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="363" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">30</text>
+<rect x="1144.5" y="333" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="362" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="333" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="362" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="385" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="415" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">29</text>
+<rect x="1144.5" y="385" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="414" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX4_P</text>
+<rect x="1399.5" y="385" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="414" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD4_P</text>
+<rect x="1069" y="437" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="467" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">28</text>
+<rect x="1144.5" y="437" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="466" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX4_N</text>
+<rect x="1399.5" y="437" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="466" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD4_N</text>
+<rect x="1069" y="489" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="519" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">27</text>
+<rect x="1144.5" y="489" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="518" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="489" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="518" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="541" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="571" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">26</text>
+<rect x="1144.5" y="541" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="570" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX3_P</text>
+<rect x="1399.5" y="541" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="570" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD3_P</text>
+<rect x="1069" y="593" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="623" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">25</text>
+<rect x="1144.5" y="593" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="622" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX3_N</text>
+<rect x="1399.5" y="593" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="622" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD3_N</text>
+<rect x="1069" y="645" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="675" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">24</text>
+<rect x="1144.5" y="645" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="674" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="645" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="674" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="697" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="727" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">23</text>
+<rect x="1144.5" y="697" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="726" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX2_P</text>
+<rect x="1399.5" y="697" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="726" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD2_P</text>
+<rect x="1069" y="749" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="779" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">22</text>
+<rect x="1144.5" y="749" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="778" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX2_N</text>
+<rect x="1399.5" y="749" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="778" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD2_N</text>
+<rect x="1069" y="801" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="831" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">21</text>
+<rect x="1144.5" y="801" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="830" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="801" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="830" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="853" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="883" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">20</text>
+<rect x="1144.5" y="853" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="882" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX1_P</text>
+<rect x="1399.5" y="853" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="882" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD1_P</text>
+<rect x="1069" y="905" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="935" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">19</text>
+<rect x="1144.5" y="905" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="934" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX1_N</text>
+<rect x="1399.5" y="905" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="934" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD1_N</text>
+<rect x="1069" y="957" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="987" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">18</text>
+<rect x="1144.5" y="957" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="986" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="957" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="986" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="1009" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1039" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">17</text>
+<rect x="1144.5" y="1009" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="1038" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX0_P</text>
+<rect x="1399.5" y="1009" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="1038" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD0_P</text>
+<rect x="1069" y="1061" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1091" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">16</text>
+<rect x="1144.5" y="1061" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="1090" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">MIPI_RX0_N</text>
+<rect x="1399.5" y="1061" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="1090" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">RX_CD0_N</text>
+<rect x="1069" y="1113" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1143" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">15</text>
+<rect x="1144.5" y="1113" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="1142" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="1113" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="1142" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="1165" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1195" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">14</text>
+<rect x="1144.5" y="1165" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="1194" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">CAM_MCLK</text>
+<rect x="1399.5" y="1165" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="1194" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO0_A18</text>
+<rect x="1069" y="1217" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1247" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">13</text>
+<rect x="1144.5" y="1217" width="245" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="1246" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#50419f">CAM_RSTN</text>
+<rect x="1399.5" y="1217" width="239" height="42" rx="6" fill="#e8e6ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="1246" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#50419f">GPIO3_A1</text>
+<rect x="1069" y="1269" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1299" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">12</text>
+<rect x="1144.5" y="1269" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="1267" y="1298" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">CAM_SCL_1V8</text>
+<rect x="1399.5" y="1269" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="1519" y="1298" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">1.8 V clock</text>
+<rect x="1069" y="1321" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1351" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">11</text>
+<rect x="1144.5" y="1321" width="245" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="1267" y="1350" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#005e7b">CAM_SDA_1V8</text>
+<rect x="1399.5" y="1321" width="239" height="42" rx="6" fill="#d5f1f9" stroke="none" stroke-width="2"/>
+<text x="1519" y="1350" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#005e7b">1.8 V data</text>
+<rect x="1069" y="1373" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1403" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">10</text>
+<rect x="1144.5" y="1373" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="1402" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="1373" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="1402" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="1425" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1455" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">9</text>
+<rect x="1144.5" y="1425" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1267" y="1454" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">CAM_2.8V</text>
+<rect x="1399.5" y="1425" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1519" y="1454" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">Camera rail</text>
+<rect x="1069" y="1477" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1507" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">8</text>
+<rect x="1144.5" y="1477" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1267" y="1506" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">CAM_1.8V</text>
+<rect x="1399.5" y="1477" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1519" y="1506" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">Camera rail</text>
+<rect x="1069" y="1529" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1559" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">7</text>
+<rect x="1144.5" y="1529" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1267" y="1558" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">CAM_1.2V</text>
+<rect x="1399.5" y="1529" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1519" y="1558" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">Camera rail</text>
+<rect x="1069" y="1581" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1611" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">6</text>
+<rect x="1144.5" y="1581" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="1610" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">GND</text>
+<rect x="1399.5" y="1581" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="1610" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Ground</text>
+<rect x="1069" y="1633" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1663" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">5</text>
+<rect x="1144.5" y="1633" width="245" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1267" y="1662" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="1399.5" y="1633" width="239" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1519" y="1662" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#536574">No net shown</text>
+<rect x="1069" y="1685" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1715" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">4</text>
+<rect x="1144.5" y="1685" width="245" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1267" y="1714" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="1399.5" y="1685" width="239" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1519" y="1714" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#536574">No net shown</text>
+<rect x="1069" y="1737" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1767" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">3</text>
+<rect x="1144.5" y="1737" width="245" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1267" y="1766" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="1399.5" y="1737" width="239" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1519" y="1766" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#536574">No net shown</text>
+<rect x="1069" y="1789" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="1819" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">2</text>
+<rect x="1144.5" y="1789" width="245" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1267" y="1818" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="1399.5" y="1789" width="239" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1519" y="1818" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#536574">No net shown</text>
+<rect x="1069" y="1841" width="64" height="42" rx="7" fill="#ffb46d" stroke="none" stroke-width="2"/>
+<text x="1101" y="1871" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">1</text>
+<rect x="1144.5" y="1841" width="245" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1267" y="1870" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#536574">NC</text>
+<rect x="1399.5" y="1841" width="239" height="42" rx="6" fill="#eef1f4" stroke="none" stroke-width="2"/>
+<text x="1519" y="1870" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#536574">No net shown</text>
+<text x="1378" y="1952" font-family="Arial, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="#162c41">J1   /   Audio</text>
+<rect x="1069" y="1976" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="2006" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">5</text>
+<rect x="1144.5" y="1976" width="245" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="2005" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283f90">SPK_N</text>
+<rect x="1399.5" y="1976" width="239" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="2005" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283f90">Amp VON</text>
+<rect x="1069" y="2028" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="2058" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">4</text>
+<rect x="1144.5" y="2028" width="245" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="2057" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283f90">SPK_P</text>
+<rect x="1399.5" y="2028" width="239" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="2057" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283f90">Amp VOP</text>
+<rect x="1069" y="2080" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="2110" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">3</text>
+<rect x="1144.5" y="2080" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1267" y="2109" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">AGND</text>
+<rect x="1399.5" y="2080" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="1519" y="2109" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Analog ground</text>
+<rect x="1069" y="2132" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="1101" y="2162" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">2</text>
+<rect x="1144.5" y="2132" width="245" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1267" y="2161" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283f90">MIC_P</text>
+<rect x="1399.5" y="2132" width="239" height="42" rx="6" fill="#e0e8ff" stroke="none" stroke-width="2"/>
+<text x="1519" y="2161" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283f90">GPIO1_A4</text>
+<rect x="1069" y="2184" width="64" height="42" rx="7" fill="#ffb46d" stroke="none" stroke-width="2"/>
+<text x="1101" y="2214" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">1</text>
+<rect x="1144.5" y="2184" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1267" y="2213" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">A3V3</text>
+<rect x="1399.5" y="2184" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="1519" y="2213" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">APWR via R51</text>
+<text x="432" y="2145" font-family="Arial, sans-serif" font-weight="700" font-size="27" text-anchor="middle" fill="#162c41">J2   /   Battery</text>
+<rect x="682" y="2169" width="64" height="42" rx="7" fill="#e3ecf3" stroke="none" stroke-width="2"/>
+<text x="714" y="2199" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">2</text>
+<rect x="401.5" y="2169" width="245" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="524" y="2198" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#a42336">BAT+</text>
+<rect x="133.5" y="2169" width="239" height="42" rx="6" fill="#ffe1e5" stroke="none" stroke-width="2"/>
+<text x="253" y="2198" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#a42336">Battery +</text>
+<rect x="682" y="2221" width="64" height="42" rx="7" fill="#ffb46d" stroke="none" stroke-width="2"/>
+<text x="714" y="2251" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="26" text-anchor="middle" fill="#162c41">1</text>
+<rect x="401.5" y="2221" width="245" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="524" y="2250" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23" text-anchor="middle" fill="#283747">BAT−</text>
+<rect x="133.5" y="2221" width="239" height="42" rx="6" fill="#d6dee7" stroke="none" stroke-width="2"/>
+<text x="253" y="2250" font-family="Arial, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#283747">Battery return</text>
+<rect x="778" y="580" width="36" height="286" rx="5" fill="#9fd6cd" stroke="none" stroke-width="2"/>
+<rect x="778" y="1052" width="36" height="425" rx="5" fill="#9fd6cd" stroke="none" stroke-width="2"/>
+<rect x="986" y="580" width="36" height="166" rx="5" fill="#9fd6cd" stroke="none" stroke-width="2"/>
+<rect x="986" y="1052" width="36" height="106" rx="5" fill="#9fd6cd" stroke="none" stroke-width="2"/>
+<rect x="986" y="1262" width="36" height="62" rx="5" fill="#9fd6cd" stroke="none" stroke-width="2"/>
+<text x="900" y="1553" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#b5cadc">Pin 1 ↓</text>
+<text x="900" y="1595" font-family="Arial, sans-serif" font-weight="700" font-size="21" text-anchor="middle" fill="#b5cadc">at lower end</text>
+<text x="900" y="2110" font-family="Arial, sans-serif" font-weight="700" font-size="26" text-anchor="middle" fill="#485b71">K143</text>
+<text x="900" y="2347" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#485b71">Locate each connector on the center board first. Match its J number to the corresponding table.</text>
+<rect x="58" y="2501" width="10" height="34" rx="3" fill="#138473" stroke="none" stroke-width="2"/>
+<text x="85" y="2526" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#162c41">J11 and J12 share SYS_I2C clock and data. The camera bus uses level translation to its 1.8 V side.</text>
+<rect x="58" y="2546" width="10" height="34" rx="3" fill="#526b85" stroke="none" stroke-width="2"/>
+<text x="85" y="2571" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#162c41">J3 contacts 1–5 have no assigned net in the drawing. Keep them clear. APWR feeds the microphone circuit.</text>
+<rect x="58" y="2591" width="10" height="34" rx="3" fill="#df8a2a" stroke="none" stroke-width="2"/>
+<text x="85" y="2616" font-family="Arial, sans-serif" font-weight="600" font-size="24" text-anchor="start" fill="#8a4903">Do not ground either speaker output. Keep 5VIN and 5VOUT distinct and observe the battery polarity.</text>
+<text x="58" y="2662" font-family="Arial, sans-serif" font-weight="600" font-size="21" text-anchor="start" fill="#485b71">M5Stack   /   K143   ·   M.2 base b03   ·   Manufacturer documentation   ·   Checked 2026-12-17   ·   No bench test</text>
+<text x="58" y="2710" font-family="Arial, sans-serif" font-weight="500" font-size="21" text-anchor="start" fill="#485b71">Verify orientation and hardware version before connecting power.</text>
+<text x="1740" y="2710" font-family="Arial, sans-serif" font-weight="500" font-size="21" text-anchor="end" fill="#485b71">© 2026 Kal / Valleytech Solutions    ·    CC BY 4.0</text>
+</svg>
