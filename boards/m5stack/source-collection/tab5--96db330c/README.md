@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Tab5 · C145/K145 · M5Stack manual 2026-12-04 · match your PCB revision
+Revision: Tab5 · C145/K145 · PCB revision unconfirmed
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The external 5 V rail is switched. Verify the Tab5 power and port settings. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. G31/G32 share the camera, touch, sensors and audio I²C bus. EXT5V_EN controls the common 5 V output. HVIN, 5V and BAT have distinct roles. Follow the Tab5 power guide. This view covers the rear bus only. STRAP affects reset. Check shared nets before assigning secondary functions.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-f638cdc063642c1013)
 
@@ -18,13 +18,54 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Tab5) · online
 - **hardware-guide / board**: [Tab5 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tab5.pdf) · [saved document](../../../../library/media/2a88b67625415045207cf6dc9be29728686a51831a4d718ccf4e2e519f3b0f44.pdf)
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The external 5 V rail is switched. Verify the Tab5 power and port settings. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. G31/G32 share the camera, touch, sensors and audio I²C bus. EXT5V_EN controls the common 5 V output. HVIN, 5V and BAT have distinct roles. Follow the Tab5 power guide. This view covers the rear bus only. STRAP affects reset. Check shared nets before assigning secondary functions.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/core/Tab5)
+
+## M5-Bus
+
+M5-Bus header only. G31/G32 share the camera, touch, sensors and audio I²C bus. EXT5V_EN controls the common 5 V output. HVIN, 5V and BAT have distinct roles. Follow the Tab5 power guide. This view covers the rear bus only. STRAP affects reset. Check shared nets before assigning secondary functions.
+
+M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| G16 / 2 | GPIO · Digital I/O · ADC1_CH0 |  |
+| GND / 3 | Ground |  |
+| G17 / 4 | PB_IN · Port B input · ADC1_CH1 |  |
+| GND / 5 | Ground |  |
+| RST / 6 | EN · Enable / reset |  |
+| G18 / 7 | MOSI · SPI data out · ADC1_CH2 |  |
+| G45 / 8 | GPIO · Digital I/O |  |
+| G19 / 9 | MISO · SPI data in · ADC1_CH3 |  |
+| G52 / 10 | PB_OUT · Port B output · ADC2_CH3 |  |
+| G5 / 11 | SCK · SPI clock · TOUCH3 |  |
+| 3V3 / 12 | 3.3 V rail |  |
+| G38 / 13 | RXD0 · UART0 receive · STRAP |  |
+| G37 / 14 | TXD0 · UART0 transmit · STRAP |  |
+| G7 / 15 | PC_RX · Port C receive · TOUCH5 |  |
+| G6 / 16 | PC_TX · Port C transmit · TOUCH4 |  |
+| G31 / 17 | Int SDA · Internal I²C data |  |
+| G32 / 18 | Int SCL · Internal I²C clock |  |
+| G3 / 19 | GPIO · Digital I/O · TOUCH1 |  |
+| G4 / 20 | GPIO · Digital I/O · TOUCH2 |  |
+| G2 / 21 | GPIO · Digital I/O · TOUCH0 |  |
+| G48 / 22 | GPIO · Digital I/O |  |
+| G47 / 23 | GPIO · Digital I/O |  |
+| G35 / 24 | GPIO · Digital I/O · STRAP |  |
+| HVIN / 25 | Power contact |  |
+| G51 / 26 | GPIO · Digital I/O · ADC2_CH2 |  |
+| HVIN / 27 | Power contact |  |
+| 5V / 28 | 5 V rail |  |
+| HVIN / 29 | Power contact |  |
+| BAT / 30 | Battery rail |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac.svg) · M5-Bus · contact numbers · Checked PinMap • M5-Bus, bottom view and Espressif GPIO table, Boot Configurations §3 and M5Stack C145/K145 on 2026-12-17. No electrical test.
 
 ## PORT.A / HY2.0-4P
 
@@ -40,6 +81,24 @@ Use the manufacturer diagram for orientation. Source labels are preserved; physi
 | G54 / White | Configurable GPIO 54 | Wire color from manufacturer table. Confirm voltage, configured function and orientation in source. |
 
 [Source evidence](https://docs.m5stack.com/en/core/Tab5) · HY2.0-4P / PORT.A · Transcribed from manufacturer table; independent electrical validation pending
+
+## M5Stack Tab5 · C145/K145 · M5-Bus header
+
+**pinout image** · Checked PinMap • M5-Bus, bottom view and Espressif GPIO table, Boot Configurations §3 and M5Stack C145/K145 on 2026-12-17. No electrical test. · SVG
+
+[![Tab5 reference preview](../../../../library/thumbs/a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac.webp)](../../../../library/media/a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac.svg)
+
+[Open original reference](../../../../library/media/a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac.svg) · [Source 2](https://docs.m5stack.com/en/core/Tab5) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus header only. G31/G32 share the camera, touch, sensors and audio I²C bus. EXT5V_EN controls the common 5 V output. HVIN, 5V and BAT have distinct roles. Follow the Tab5 power guide. This view covers the rear bus only. STRAP affects reset. Check shared nets before assigning secondary functions.
+
+Image revision: Tab5 · C145/K145 · PCB revision unconfirmed
+
+SHA-256: `a12121c73928dcf08b9c627ef2ab15bb3bcc373bccffcd570c614b8817546cac`
 
 ## Tab5 Board PinMap Overview
 

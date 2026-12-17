@@ -616,11 +616,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-stepmotor)
 
-[![Module Stepmotor / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Module Stepmotor / pinout image](../../library/maker-thumbs/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.webp)](../../library/maker-media/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and M5Stack M012 on 2026-12-17. No electrical test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module13.2 Stepmotor Driver v1.1
 

@@ -192,11 +192,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-6e3dc9690edea8068a)
 
-[![Module 4EncoderMotor / source reference](../../library/thumbs/4c06c743519c55041f9b57233bb9526a89b7e91e2ab9943e531b12a910b894be.webp)](../../library/media/4c06c743519c55041f9b57233bb9526a89b7e91e2ab9943e531b12a910b894be.jpg)
+[![Module 4EncoderMotor / pinout image](../../library/maker-thumbs/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.webp)](../../library/maker-media/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and schematic J2, v1.0 and M5Stack M138 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module 4EncoderMotor v1.1
 

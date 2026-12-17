@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-C6
 
-Revision: Not identified
+Revision: ESP32-C6-Touch-AMOLED-2.16 · Revision not stated
 
-Coverage: Manufacturer references reviewed by scope; independent electrical and all-connector review pending
+Coverage: USB-C at bottom, microSD at right. Read down the left notch. Keep GPIO8 at the required boot level. Check IMU interrupt routing before UART use. USB and I²C are shared.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-c6-touch-amoled-2-16)
 
@@ -12,15 +12,57 @@ Coverage: Manufacturer references reviewed by scope; independent electrical and 
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer hardware documentation](https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16)
 
 - **schematic / board**: [ESP32-C6-Touch-AMOLED-2.16 Schematic Diagram](https://files.waveshare.com/wiki/ESP32-C6-Touch-AMOLED-2.16/ESP32-C6-Touch-AMOLED-2.16-Schematic.pdf) · [saved document](../../../../library/media/6918d8e87cbf6b5bd7193957571992958f08e6a0621a5a5d78cec6049b88bd22.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+USB-C at bottom, microSD at right. Read down the left notch. Keep GPIO8 at the required boot level. Check IMU interrupt routing before UART use. USB and I²C are shared.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16)
+
+## Left edge • nine pads
+
+Keep GPIO8 at the required boot level. Check IMU interrupt routing before UART use. USB and I²C are shared.
+
+USB-C at bottom, microSD at right. Read down the left notch.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VBUS / TP2 | USB power rail |  |
+| 3V3 / TP10 | Regulated supply rail |  |
+| GND / TP3 | Ground |  |
+| GPIO12 / TP1 | USB D−  ·  shared with USB-C |  |
+| GPIO13 / TP9 | USB D+  ·  shared with USB-C |  |
+| GPIO7 / TP7 | I²C SCL  ·  shared  /  MTDO |  |
+| GPIO8 / TP8 | I²C SDA  ·  shared  /  boot strap |  |
+| GPIO16 / TP6 | UART0 TX  ·  IMU INT1 via R4 |  |
+| GPIO17 / TP11 | UART0 RX  ·  IMU INT2 via R5 |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961.svg) · Waveshare schematic p. 1 and PCB p. 2 + Espressif chip datasheet §2 · Model and physical connector checked against Waveshare schematic p. 1 and PCB p. 2 + Espressif chip datasheet §2. Match the printed board revision. No bench test.
+
+## Left edge • nine pads · 9 positions
+
+**pinout image** · Model and physical connector checked against Waveshare schematic p. 1 and PCB p. 2 + Espressif chip datasheet §2. Match the printed board revision. No bench test. · SVG
+
+[![ESP32-C6-Touch-AMOLED-2.16 reference preview](../../../../library/thumbs/91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961.webp)](../../../../library/media/91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961.svg)
+
+[Open original reference](../../../../library/media/91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961.svg) · [Source 2](https://docs.waveshare.com/ESP32-C6-Touch-AMOLED-2.16) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+USB-C at bottom, microSD at right. Read down the left notch. Keep GPIO8 at the required boot level. Check IMU interrupt routing before UART use. USB and I²C are shared.
+
+Image revision: ESP32-C6-Touch-AMOLED-2.16 · Revision not stated
+
+SHA-256: `91a10176632c6d3d22dae0de7c857693be71fa191cf782d6d6b8ae0add81c961`
 
 ## Onboard Resources ​
 

@@ -502,11 +502,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-30d9237b1f6dcddf5c)
 
-[![Module ASR / source reference](../../library/thumbs/09421f07c61775d09c061c0cb00dc0029dde8fcc8af7f83d5a7fed0056bf0e16.webp)](../../library/media/09421f07c61775d09c061c0cb00dc0029dde8fcc8af7f83d5a7fed0056bf0e16.png)
+[![Module ASR / pinout image](../../library/maker-thumbs/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.webp)](../../library/maker-media/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and M5Stack M147 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Audio
 
@@ -550,11 +550,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-83e8ae5da6a0f34206)
 
-[![Module COMMU / source reference](../../library/thumbs/a2e01fab409126dc4d82195e6373d4f879b8bc4ddad4425817e974e47b394243.webp)](../../library/media/a2e01fab409126dc4d82195e6373d4f879b8bc4ddad4425817e974e47b394243.png)
+[![Module COMMU / pinout image](../../library/maker-thumbs/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.webp)](../../library/maker-media/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and schematic J1 and M5Stack M011 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module COMX Cat1
 
@@ -598,11 +598,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-c6c79d67f42fa85245)
 
-[![Module Gateway H2 / source reference](../../library/thumbs/c38efe0889125ed86ec98d316920655f141facc936a50666c46aeb527092227c.webp)](../../library/media/c38efe0889125ed86ec98d316920655f141facc936a50666c46aeb527092227c.png)
+[![Module Gateway H2 / pinout image](../../library/maker-thumbs/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.webp)](../../library/maker-media/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and schematic J3/J4, v0.4 and M5Stack M141 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module GoPlus
 
@@ -658,11 +658,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-m5stack-expansion-module-plus)
 
-[![Module Plus / GPIO reference image](../../library/thumbs/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.webp)](../../library/media/b4d54e2c19d4d31bd8dd28671a8b5ca6540502456486ad74358e884c4906a8c4.png)
+[![Module Plus / pinout image](../../library/maker-thumbs/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.webp)](../../library/maker-media/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.svg)
 
-**GPIO reference image** · Reviewed source
+**pinout image** · Checked PinMap • M5-Bus, bottom view and M5Stack M019 on 2026-12-17. No electrical test.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Proto
 

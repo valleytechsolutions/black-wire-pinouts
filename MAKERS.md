@@ -390,7 +390,7 @@ Search by product/controller code first; filter by interface, function, technolo
 | Faces Joystick | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/joystick) |
 | Faces QWERTY | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/faces_keyboard) |
 | Hat CardKB | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/hat/hat-cardkb) |
-| Module 4EncoderMotor | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module 4EncoderMotor | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.svg) |
 | Module 4EncoderMotor v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/877c20bf437af48bfa442bdd0966b54e2f60f31f58750920d6e1023a914b75a3.svg) |
 | Unit 8Encoder | M5Stack | collection-reference / Source review pending | Identification needed |
 | Unit Button | M5Stack | collection-reference / Source review pending | Identification needed |
@@ -535,16 +535,16 @@ Search by product/controller code first; filter by interface, function, technolo
 | Grove to Grove | M5Stack | collection-reference / Source review pending | Identification needed |
 | Grove to PIN | M5Stack | collection-reference / Source review pending | Identification needed |
 | Grove to USBC | M5Stack | collection-reference / Source review pending | Identification needed |
-| Module ASR | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module ASR | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.svg) |
 | Module Air Quality | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/0cbc16200757ca0758b3be8501bd31146c830072cbecad4c7db08f396b65a919.svg) |
 | Module Audio | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Module-Audio) |
 | Module Bus | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module CC1101 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg) |
-| Module COMMU | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module COMMU | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.svg) |
 | Module COMX Cat1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/5c07eb04f3147b228957946845649e12be6d3c3b37d6dbdc8a4798aca61293dd.svg) |
 | Module ExtPort For Core2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f7435995a22cf2c3fde0bca8d0809cd5530b2e8549526135d497943163f55ad1.svg) |
 | Module Fan v1.1 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/84280de1d14fc3042fd5473c63e483ebb91d2028adc2fe72f2631eca3f59676c.svg) |
-| Module Gateway H2 | M5Stack | collection-reference / Source review pending | Identification needed |
+| Module Gateway H2 | M5Stack | collection-reference / Source review pending | [Documentation](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.svg) |
 | Module GoPlus | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/goplus) |
 | Module HMI | M5Stack | collection-reference / Source review pending | Identification needed |
 | Module LLM | M5Stack | collection-reference / Source review pending | [Documentation](https://docs.m5stack.com/en/module/Module-LLM) |

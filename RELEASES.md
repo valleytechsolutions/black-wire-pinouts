@@ -4,6 +4,14 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## GPIO headers and signal functions / 2026.12.13
+
+48 distinct physical pinout drawings cover 52 listings from 4 manufacturers. Find M5Stack expansion buses, Seeeduino headers, Waveshare solder pads and Espressif development kits by model. Check the labels marked reserved, shared or open before wiring.
+
+The sheets identify 1,668 positions across 87 tables, counting each listing separately. Of 4,093 listings, 1,300 still need a physical reference and 3,585 need a board or module datasheet. Cable diagrams remain supplementary.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.13.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## Pin functions and connector layouts / 2026.12.12
 
 Find the board first. Device pinouts now take priority over cable diagrams. This update adds 138 distinct physical pinout drawings across 97 listings from Seeed Studio, M5Stack and Waveshare. Each Black Wire sheet is available offline.

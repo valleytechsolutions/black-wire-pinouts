@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Module13.2 AIN4-20mA · M133 · PCB revision unconfirmed
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. The measurement controller uses I²C. The four current channels are separate from this header. Check the jumper configuration and channel power wiring in the manufacturer guide. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-0b4a243a3290908eda)
 
@@ -12,14 +12,78 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/module/AIN4-20mA%20Module%2013.2)
+[Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2_AIN4-20mA)
 
 - **hardware-guide / board**: [Module13.2 AIN4-20mA — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_AIN4-20mA.pdf) · [saved document](../../../../library/media/2cfc7be57b0199d9c3e72d00f97ecc81b0d18827ce71a03b4ba717c8d43ba015.pdf)
 - **schematic / board**: [Module13.2 AIN4-20mA Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/560/SCH_Module13.2_AIN4-20mA_V1.0.pdf) · [saved document](../../../../library/media/9d6f89325bb0e4b2994597c02492edcd5f0984885623da9ced873eb404e0a25e.pdf)
+- **hardware-guide / board**: [M5Stack M133 · Module13.2 AIN4-20mA](https://docs.m5stack.com/en/module/Module13.2_AIN4-20mA) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. The measurement controller uses I²C. The four current channels are separate from this header. Check the jumper configuration and channel power wiring in the manufacturer guide. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module13.2_AIN4-20mA)
+
+## M5-Bus
+
+M5-Bus header only. The measurement controller uses I²C. The four current channels are separate from this header. Check the jumper configuration and channel power wiring in the manufacturer guide. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
+
+M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| — / 2 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| GND / 3 | Ground |  |
+| — / 4 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| GND / 5 | Ground |  |
+| — / 6 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 7 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 8 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 9 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 10 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 11 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 12 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 13 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 14 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 15 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 16 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| SDA / 17 | I²C data |  |
+| SCL / 18 | I²C clock |  |
+| — / 19 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 20 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 21 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 22 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 23 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| — / 24 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| HPWR / 25 | Power contact |  |
+| — / 26 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+| HPWR / 27 | Power contact |  |
+| BUS_5V / 28 | Bus supply |  |
+| HPWR / 29 | Power contact |  |
+| — / 30 | No signal specified in the module PinMap. Do not assume this contact is unused. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22.svg) · M5-Bus · contact numbers · Checked PinMap • M5-Bus, bottom view and M5Stack M133 on 2026-12-17. No electrical test.
+
+## M5Stack Module13.2 AIN4-20mA · M133 · M5-Bus header
+
+**pinout image** · Checked PinMap • M5-Bus, bottom view and M5Stack M133 on 2026-12-17. No electrical test. · SVG
+
+[![Module13.2 AIN4-20mA reference preview](../../../../library/thumbs/145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22.webp)](../../../../library/media/145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22.svg)
+
+[Open original reference](../../../../library/media/145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22.svg) · [Source 2](https://docs.m5stack.com/en/module/Module13.2_AIN4-20mA) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+M5-Bus header only. The measurement controller uses I²C. The four current channels are separate from this header. Check the jumper configuration and channel power wiring in the manufacturer guide. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
+
+Image revision: Module13.2 AIN4-20mA · M133 · PCB revision unconfirmed
+
+SHA-256: `145e17ccf9fbe60c2b9571566b8a9495fe90917b279a1d6b640e3df0f7962c22`
 
 ## Dimensions
 

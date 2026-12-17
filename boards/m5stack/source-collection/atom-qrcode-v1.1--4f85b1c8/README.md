@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Atom QRCode v1.1 · K041-B · v1.1
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: M5Stack Atomic-Bus, top view of the base. Place the five-contact column on the right. Pin 1 is alone at the upper right. Atomic-Bus header only. The Atom Lite plugs into this base. TRIG and DONE are separate from the UART pair. Use the K041-B map. This drawing covers the scanner base connector. A dash means unspecified. Confirm the host PinMap and signal directions before connecting another device.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-4f4a1ccca28f3161bc)
 
@@ -14,13 +14,67 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/atom/ATOM%20QR-CODE%20Kit)
+[Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atom_QRCode_v1.1)
 
 - **hardware-guide / board**: [Atom QRCode v1.1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_QRCode_v1.1.pdf) · [saved document](../../../../library/media/6473e59935af519f4093d60ccf349ef102addeb1c0b348e5e5f2537da9eec287.pdf)
+- **hardware-guide / board**: [M5Stack K041-B · Atom QRCode v1.1](https://docs.m5stack.com/en/atom/Atom_QRCode_v1.1) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+M5Stack Atomic-Bus, top view of the base. Place the five-contact column on the right. Pin 1 is alone at the upper right. Atomic-Bus header only. The Atom Lite plugs into this base. TRIG and DONE are separate from the UART pair. Use the K041-B map. This drawing covers the scanner base connector. A dash means unspecified. Confirm the host PinMap and signal directions before connecting another device.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atom_QRCode_v1.1)
+
+## Atomic-Bus left
+
+Atomic-Bus header only. The Atom Lite plugs into this base. TRIG and DONE are separate from the UART pair. Use the K041-B map. This drawing covers the scanner base connector. A dash means unspecified. Confirm the host PinMap and signal directions before connecting another device.
+
+M5Stack Atomic-Bus, top view of the base. Place the five-contact column on the right. Pin 1 is alone at the upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| — / 2 | Unspecified |  |
+| — / 4 | Unspecified |  |
+| 5V / 6 | 5 V rail |  |
+| GND / 8 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.svg) · Atomic-Bus left · contact numbers · Checked PinMap • Atomic-Bus, top view and M5Stack K041-B on 2026-12-17. No electrical test.
+
+## Atomic-Bus right
+
+Atomic-Bus header only. The Atom Lite plugs into this base. TRIG and DONE are separate from the UART pair. Use the K041-B map. This drawing covers the scanner base connector. A dash means unspecified. Confirm the host PinMap and signal directions before connecting another device.
+
+M5Stack Atomic-Bus, top view of the base. Place the five-contact column on the right. Pin 1 is alone at the upper right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | 3.3 V rail |  |
+| UART_RX / 3 | UART receive |  |
+| UART_TX / 5 | UART transmit |  |
+| TRIG / 7 | Trigger |  |
+| DONE / 9 | Scan complete |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.svg) · Atomic-Bus right · contact numbers · Checked PinMap • Atomic-Bus, top view and M5Stack K041-B on 2026-12-17. No electrical test.
+
+## M5Stack Atom QRCode v1.1 · K041-B · Atomic-Bus header
+
+**pinout image** · Checked PinMap • Atomic-Bus, top view and M5Stack K041-B on 2026-12-17. No electrical test. · SVG
+
+[![Atom QRCode v1.1 reference preview](../../../../library/thumbs/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.webp)](../../../../library/media/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.svg)
+
+[Open original reference](../../../../library/media/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c.svg) · [Source 2](https://docs.m5stack.com/en/atom/Atom_QRCode_v1.1) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Atomic-Bus header only. The Atom Lite plugs into this base. TRIG and DONE are separate from the UART pair. Use the K041-B map. This drawing covers the scanner base connector. A dash means unspecified. Confirm the host PinMap and signal directions before connecting another device.
+
+Image revision: Atom QRCode v1.1 · K041-B · v1.1
+
+SHA-256: `382252c91464e6ba943c34b389348dec826448bb3015054b92b974e6c301b76c`
 
 ## Dimensions
 

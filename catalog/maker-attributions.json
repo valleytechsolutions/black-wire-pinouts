@@ -7265,6 +7265,43 @@
     "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
+    "partId": "maker-existing-source-board-6e3dc9690edea8068a",
+    "part": "Module 4EncoderMotor",
+    "brand": "M5Stack",
+    "id": "gpio-f955dabf989e4f250560",
+    "label": "M5Stack Module 4EncoderMotor · M138 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62",
+    "file": "maker-media/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.svg",
+    "extension": "svg",
+    "bytes": 32431,
+    "thumb": "maker-thumbs/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.webp",
+    "partial": true,
+    "revision": "Module 4EncoderMotor · M138 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and schematic J2, v1.0 and M5Stack M138 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module_4EncoderMotor",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. SDA and SCL carry the encoder motor controller bus. Check the address before stacking. * Pins 12 and 30 use J2 net labels from the v1.0 schematic. Verify the revision and power source. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module_4EncoderMotor",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62.svg",
+      "sourceSha256": "bdbbaadda9285af41075d43d8f0ba5f5fa0d1f28275fb3fa6080802927d12e62",
+      "reviewed": "2026-12-17"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
     "partId": "maker-existing-source-board-a56f7ffa7285274433",
     "part": "Module 4EncoderMotor v1.1",
     "brand": "M5Stack",
@@ -9023,6 +9060,43 @@
     "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
+    "partId": "maker-existing-source-board-30d9237b1f6dcddf5c",
+    "part": "Module ASR",
+    "brand": "M5Stack",
+    "id": "gpio-c01f5ea5bcacd5c1b523",
+    "label": "M5Stack Module ASR · M147 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d",
+    "file": "maker-media/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.svg",
+    "extension": "svg",
+    "bytes": 32481,
+    "thumb": "maker-thumbs/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.webp",
+    "partial": true,
+    "revision": "Module ASR · M147 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and M5Stack M147 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module_ASR",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. SW indicates selectable UART routing. Check switch positions and serial conflicts before stacking. The labeled TX and RX options are alternative paths. HPWR marks power contacts. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module_ASR",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d.svg",
+      "sourceSha256": "eea2aee180965980f67d260ca69ef5e8b826bc835016c6265b241d17167a376d",
+      "reviewed": "2026-12-17"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
     "partId": "maker-existing-source-board-3b299715f598234f5a",
     "part": "Module Air Quality",
     "brand": "M5Stack",
@@ -9092,6 +9166,43 @@
       "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c.svg",
       "sourceSha256": "2c8a6f20c259153a7e91e80d86b9f2917383f7b6e755863d523ec7c1d636544c",
       "reviewed": "2026-12-15"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "partId": "maker-existing-source-board-83e8ae5da6a0f34206",
+    "part": "Module COMMU",
+    "brand": "M5Stack",
+    "id": "gpio-80dd5aeda2c4502ea3ca",
+    "label": "M5Stack Module COMMU · M011 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af",
+    "file": "maker-media/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.svg",
+    "extension": "svg",
+    "bytes": 32481,
+    "thumb": "maker-thumbs/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.webp",
+    "partial": true,
+    "revision": "Module COMMU · M011 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and schematic J1 and M5Stack M011 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module_COMMU",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. CAN_CS and CAN_INT are controller signals. Use the field connector for the CAN differential pair. J1 uses host labels RX on 13/15 and TX on 14/16, opposite the module labels. Check jumper routing. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module_COMMU",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af.svg",
+      "sourceSha256": "43ab94ca0fc8c841041d6133b7cee0831dab57caca47aa856c5e92ee2feb90af",
+      "reviewed": "2026-12-17"
     },
     "editorial": true,
     "license": "https://creativecommons.org/licenses/by/4.0/"
@@ -9208,6 +9319,43 @@
     "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
+    "partId": "maker-existing-source-board-c6c79d67f42fa85245",
+    "part": "Module Gateway H2",
+    "brand": "M5Stack",
+    "id": "gpio-9dbe3364ff255bbe3606",
+    "label": "M5Stack Module Gateway H2 · M141 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8",
+    "file": "maker-media/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.svg",
+    "extension": "svg",
+    "bytes": 32513,
+    "thumb": "maker-thumbs/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.webp",
+    "partial": true,
+    "revision": "Module Gateway H2 · M141 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and schematic J3/J4, v0.4 and M5Stack M141 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module%20Gateway%20H2",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. Check DIP routing. RXD/TXD use host directions. G9 is an H2 signal. BT/WL indicate radio coexistence. * J3/J4 in the v0.4 schematic show IN+, 5V and BAT. Check the revision before connecting power. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module%20Gateway%20H2",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8.svg",
+      "sourceSha256": "d1aacba46f1a8c938854e6bfc4be928d67fec3f861260e031cbbc074c87a69d8",
+      "reviewed": "2026-12-17"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
     "partId": "maker-existing-m5stack-expansion-module-goplus",
     "part": "Module GoPlus",
     "brand": "M5Stack",
@@ -9240,6 +9388,43 @@
       "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/27bc5a0b2cda8e10dc5fb523919d063ac00e4b58b98ae4b21ae79ddb3a8c585d.svg",
       "sourceSha256": "27bc5a0b2cda8e10dc5fb523919d063ac00e4b58b98ae4b21ae79ddb3a8c585d",
       "reviewed": "2026-12-15"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "partId": "maker-existing-m5stack-expansion-module-plus",
+    "part": "Module Plus",
+    "brand": "M5Stack",
+    "id": "gpio-e6930b2fae2c673d0617",
+    "label": "M5Stack Module Plus · M019 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60",
+    "file": "maker-media/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.svg",
+    "extension": "svg",
+    "bytes": 32397,
+    "thumb": "maker-thumbs/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.webp",
+    "partial": true,
+    "revision": "Module Plus · M019 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and M5Stack M019 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module_Plus",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. Port B and Port C share header contacts. Check the host adapter before assigning them. SDA and SCL form the I²C bus. IR_TX identifies the infrared emitter route. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module_Plus",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60.svg",
+      "sourceSha256": "8998619f84913d809854577dc1f05b8a0a9015b01174e03db224777a0b77da60",
+      "reviewed": "2026-12-17"
     },
     "editorial": true,
     "license": "https://creativecommons.org/licenses/by/4.0/"
@@ -11153,6 +11338,43 @@
       "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/f17a5502ceee45345f7cf0bc9d72b0f700e0f6f1a4c6cd37576850a7b20fb0f9.svg",
       "sourceSha256": "f17a5502ceee45345f7cf0bc9d72b0f700e0f6f1a4c6cd37576850a7b20fb0f9",
       "reviewed": "2026-12-15"
+    },
+    "editorial": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+    "partId": "maker-existing-m5stack-expansion-module-stepmotor",
+    "part": "Module Stepmotor",
+    "brand": "M5Stack",
+    "id": "gpio-08b0b88e39d591ee88e4",
+    "label": "M5Stack Module Stepmotor · M012 · M5-Bus header",
+    "type": "pinout image",
+    "hash": "841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405",
+    "file": "maker-media/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.svg",
+    "extension": "svg",
+    "bytes": 32417,
+    "thumb": "maker-thumbs/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.webp",
+    "partial": true,
+    "revision": "Module Stepmotor · M012 · PCB revision unconfirmed",
+    "review": "Checked PinMap • M5-Bus, bottom view and M5Stack M012 on 2026-12-17. No electrical test.",
+    "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "creator": "Kal / Valleytech Solutions",
+    "sources": [
+      "https://docs.m5stack.com/en/module/Module_Stepmotor",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "url": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.svg",
+    "collected": "2026-12-17",
+    "originals": [],
+    "notes": "M5-Bus header only. The GRBL controller communicates over I²C at address 0x70. TXD and RXD identify serial routes. This drawing covers the stack connector only. Use the motor guide for power and motor outputs. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.",
+    "width": 1800,
+    "height": 1630,
+    "provenance": {
+      "kind": "original-editorial",
+      "sourcePage": "https://docs.m5stack.com/en/module/Module_Stepmotor",
+      "sourceUrl": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/maker-media/841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405.svg",
+      "sourceSha256": "841780f44117df98121034ce3fa9ead583b2445ea9b8f806d312a75499029405",
+      "reviewed": "2026-12-17"
     },
     "editorial": true,
     "license": "https://creativecommons.org/licenses/by/4.0/"

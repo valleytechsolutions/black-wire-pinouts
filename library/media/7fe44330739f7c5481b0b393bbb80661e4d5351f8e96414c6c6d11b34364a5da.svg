@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1210" viewBox="0 0 1480 1210" font-family="Arial, sans-serif" role="img"><title>HM-11   /   Bluetooth 4.0 · PCB rev. unspecified</title><rect width="1480" height="100%" fill="#ffffff"/>
+<rect x="0" y="0" width="1480" height="135" fill="#102a42" rx="0"/>
+<rect x="0" y="0" width="12" height="135" fill="#26c9ac" rx="0"/>
+<text x="48" y="45" font-size="22" fill="#85f4d2" text-anchor="start" font-weight="600">BLACK WIRE   /   SEEED STUDIO</text>
+<text x="1430" y="45" font-size="22" fill="#d7f2f1" text-anchor="end" font-weight="600">PHYSICAL PINOUT</text>
+<text x="48" y="103" font-size="42" fill="white" text-anchor="start" font-weight="600">HM-11   /   Bluetooth 4.0 · PCB rev. unspecified</text>
+<text x="48" y="182" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Top view of the bare module. Keep the long unplated end at the top. Pin 1 is the first contact on the</text>
+<text x="48" y="218" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">left. Excludes breakout carriers.</text>
+<rect x="502" y="269" width="476" height="646" fill="#113946" rx="32"/>
+<text x="740" y="322" font-size="24" fill="#a2f0db" text-anchor="middle" font-weight="600">UNPLATED END</text>
+<rect x="516" y="350" width="52" height="48" fill="#ffc34b" rx="6"/>
+<text x="542" y="383" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">1</text>
+<rect x="263" y="350" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="383" font-size="26" fill="white" text-anchor="middle" font-weight="600">UART_RTS</text>
+<text x="243" y="382" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Request to send</text>
+<rect x="912" y="350" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="383" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">16</text>
+<rect x="981" y="350" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="383" font-size="26" fill="white" text-anchor="middle" font-weight="600">PIO0</text>
+<text x="1237" y="382" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Button</text>
+<rect x="516" y="416" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="449" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">2</text>
+<rect x="263" y="416" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="449" font-size="26" fill="white" text-anchor="middle" font-weight="600">UART_TX</text>
+<text x="243" y="448" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Transmit</text>
+<rect x="912" y="416" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="449" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">15</text>
+<rect x="981" y="416" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="449" font-size="26" fill="white" text-anchor="middle" font-weight="600">PIO1</text>
+<text x="1237" y="448" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">LED indicator</text>
+<rect x="516" y="482" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="515" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">3</text>
+<rect x="263" y="482" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="515" font-size="26" fill="white" text-anchor="middle" font-weight="600">UART_CTS</text>
+<text x="243" y="514" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Clear to send</text>
+<rect x="912" y="482" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="515" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">14</text>
+<rect x="981" y="482" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="515" font-size="26" fill="white" text-anchor="middle" font-weight="600">PIO2</text>
+<text x="1237" y="514" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Digital I/O</text>
+<rect x="516" y="548" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="581" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">4</text>
+<rect x="263" y="548" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="581" font-size="26" fill="white" text-anchor="middle" font-weight="600">UART_RX</text>
+<text x="243" y="580" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Receive</text>
+<rect x="912" y="548" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="581" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">13</text>
+<rect x="981" y="548" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="581" font-size="26" fill="white" text-anchor="middle" font-weight="600">PIO3</text>
+<text x="1237" y="580" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Sensor data</text>
+<rect x="516" y="614" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="647" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">5</text>
+<rect x="263" y="614" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="647" font-size="26" fill="white" text-anchor="middle" font-weight="600">NC</text>
+<text x="243" y="646" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Leave open</text>
+<rect x="912" y="614" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="647" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">12</text>
+<rect x="981" y="614" width="236" height="48" fill="#364350" rx="8"/>
+<text x="1099" y="647" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="1237" y="646" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Ground</text>
+<rect x="516" y="680" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="713" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">6</text>
+<rect x="263" y="680" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="713" font-size="26" fill="white" text-anchor="middle" font-weight="600">NC</text>
+<text x="243" y="712" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Leave open</text>
+<rect x="912" y="680" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="713" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">11</text>
+<rect x="981" y="680" width="236" height="48" fill="#805064" rx="8"/>
+<text x="1099" y="713" font-size="26" fill="white" text-anchor="middle" font-weight="600">RESETB</text>
+<text x="1237" y="712" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Active low</text>
+<rect x="516" y="746" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="779" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">7</text>
+<rect x="263" y="746" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="779" font-size="26" fill="white" text-anchor="middle" font-weight="600">NV</text>
+<text x="243" y="778" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Leave open</text>
+<rect x="912" y="746" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="779" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">10</text>
+<rect x="981" y="746" width="236" height="48" fill="#364350" rx="8"/>
+<text x="1099" y="779" font-size="26" fill="white" text-anchor="middle" font-weight="600">NC</text>
+<text x="1237" y="778" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Leave open</text>
+<rect x="516" y="812" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="845" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">8</text>
+<rect x="263" y="812" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="845" font-size="26" fill="white" text-anchor="middle" font-weight="600">NV</text>
+<text x="243" y="844" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Leave open</text>
+<rect x="912" y="812" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="845" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">9</text>
+<rect x="981" y="812" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="1099" y="845" font-size="26" fill="white" text-anchor="middle" font-weight="600">VCC</text>
+<text x="1237" y="844" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">3.3 V supply</text>
+<text x="740" y="643" font-size="45" fill="#fff" text-anchor="middle" font-weight="600">HM-11</text>
+<text x="740" y="685" font-size="23" fill="#a2f0db" text-anchor="middle" font-weight="600">TOP VIEW</text>
+<rect x="48" y="952" width="1384" height="3" fill="#d7e6e9" rx="0"/>
+<text x="48" y="999" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Seeed marks pads 7 and 8 NV without specifying their function. Leave them open. PIO3 is documented for</text>
+<text x="48" y="1035" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">DHT11 or DS18B20 data. Check the firmware assignments for PIO0 and PIO1.</text>
+<text x="48" y="1088" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Source   /   Seeed Studio · Bluetooth V4.0 HM-11 BLE Module · top-view drawing and pin table</text>
+<desc>Module   /   perimeter contacts</desc>
+<desc>Request to send</desc>
+<desc>Transmit</desc>
+<desc>Clear to send</desc>
+<desc>Receive</desc>
+<desc>Leave open</desc>
+<desc>Leave open</desc>
+<desc>Leave open</desc>
+<desc>Leave open</desc>
+<desc>3.3 V supply</desc>
+<desc>Leave open</desc>
+<desc>Active low</desc>
+<desc>Ground</desc>
+<desc>Sensor data</desc>
+<desc>Digital I/O</desc>
+<desc>LED indicator</desc>
+<desc>Button</desc>
+<rect x="0" y="1136" width="1480" height="74" fill="#102a42" rx="0"/>
+<text x="48" y="1182" font-size="22" fill="#deeef1" text-anchor="start" font-weight="600">Drawing © 2026 Kal / Valleytech Solutions   ·   CC BY 4.0</text>
+<text x="1430" y="1182" font-size="22" fill="#94e7d1" text-anchor="end" font-weight="600">Document review   /   No bench test</text>
+</svg>

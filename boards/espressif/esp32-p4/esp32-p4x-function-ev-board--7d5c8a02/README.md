@@ -2,9 +2,9 @@
 
 **Espressif** · ESP32-P4
 
-Revision: V1.6; back illustration reused from V1.5.2
+Revision: V1.6
 
-Coverage: Supporting documentation; physical pinout still needed
+Coverage: Component side. Rotate USB ports to the left. Pin 1 is top left. Even contacts run along the outer edge. J1 only. Pins 22, 23 and 40 ship open. Shared I²C and audio PA. LCD labels assume the 7-inch kit. Check C6 wiring before use.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=espressif-esp32-esp32-p4x-function-ev)
 
@@ -14,18 +14,69 @@ Architecture: **RISC-V**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Original manufacturer hardware documentation](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html)
+[Manufacturer model documentation](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html)
 
 - **hardware-guide / board**: [ESP32-P4X-Function-EV-Board hardware guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html) · online
 - **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
 
-Match the PCB revision and connector. Hardware guides, board datasheets, schematics and component data have different scopes.
+Component side. Rotate USB ports to the left. Pin 1 is top left. Even contacts run along the outer edge. J1 only. Pins 22, 23 and 40 ship open. Shared I²C and audio PA. LCD labels assume the 7-inch kit. Check C6 wiring before use.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer hardware documentation](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html)
+
+## J1
+
+J1 only. Pins 22, 23 and 40 ship open. Shared I²C and audio PA. LCD labels assume the 7-inch kit. Check C6 wiring before use.
+
+Component side. Rotate USB ports to the left. Pin 1 is top left. Even contacts run along the outer edge.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / 1 | 3.3 V power supply |  |
+| 5V / 2 | 5 V power supply |  |
+| GPIO7 / 3 | SPI2_CS, I2C SDA |  |
+| 5V / 4 | 5 V power supply |  |
+| GPIO8 / 5 | U0RTS, SPI2_D, I2C SCL |  |
+| GND / 6 | Ground |  |
+| GPIO23 / 7 | REF_50M_CLK, ADC1_CH7 |  |
+| GPIO37 / 8 | U0TXD, SPI2_IO7, STRAP. Sampled during reset |  |
+| GND / 9 | Ground |  |
+| GPIO38 / 10 | U0RXD, SPI2_DQS, STRAP. Sampled during reset |  |
+| GPIO21 / 11 | ADC1_CH5 |  |
+| GPIO22 / 12 | ADC1_CH6 |  |
+| GPIO20 / 13 | ADC1_CH4 |  |
+| GND / 14 | Ground |  |
+| GPIO6 / 15 | SPI2_HOLD, CHECK C6 |  |
+| GPIO5 / 16 | MTDO |  |
+| 3V3 / 17 | 3.3 V power supply |  |
+| GPIO4 / 18 | MTMS |  |
+| GPIO3 / 19 | MTDI |  |
+| GND / 20 | Ground |  |
+| GPIO2 / 21 | MTCK |  |
+| NC / 22 | Disconnected by default. GPIO1 requires resistor changes and disabling XTAL_32K. |  |
+| NC / 23 | Disconnected by default. GPIO0 requires resistor changes and disabling XTAL_32K. |  |
+| GPIO36 / 24 | SPI2_IO6, PHY_TXER, STRAP. Sampled during reset |  |
+| GND / 25 | Ground |  |
+| GPIO32 / 26 | SPI2_HOLD, RMII_CLK |  |
+| NC / 27 | No connection |  |
+| NC / 28 | No connection |  |
+| GPIO33 / 29 | SPI2_WP, PHY_TXEN |  |
+| GND / 30 | Ground |  |
+| GPIO26 / 31 | LCD PWM |  |
+| GPIO54 / 32 | PHY_RXER, ADC2_CH5, CHECK C6 |  |
+| GPIO48 / 33 | SD1_DATA7, PHY_RXER |  |
+| GND / 34 | Ground |  |
+| GPIO53 / 35 | PHY_RXD1, ADC2_CH4, PA CTRL |  |
+| GPIO46 / 36 | SD1_DATA5, PHY_RXD0 |  |
+| GPIO47 / 37 | SD1_DATA6, PHY_RXD1 |  |
+| GPIO27 / 38 | LCD RST |  |
+| GND / 39 | Ground |  |
+| NC / 40 | Disconnected by default. GPIO45 requires resistor changes and disabling SD_PWRn. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9.svg) · ESP32-P4X-Function-EV-Board · J1 · Checked against the Espressif Header Block tables, physical layout and chip restrictions. Confirm the PCB and module markings. No bench test.
 
 ## J1
 
@@ -77,6 +128,24 @@ Use the manufacturer connector drawing to establish pin 1 and viewing side; tabl
 | NC(45) / Pin 40 | I/O/T; GPIO45 [4] | Match hardware revision and connector orientation before wiring. |
 
 [Source evidence](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html) · J1, HTML table 5 · Review status unrecorded. Verify against the source before wiring.
+
+## ESP32-P4X-Function-EV-Board · V1.6 · header positions
+
+**pinout image** · Checked against the Espressif Header Block tables, physical layout and chip restrictions. Confirm the PCB and module markings. No bench test. · SVG
+
+[![ESP32-P4X-Function-EV-Board reference preview](../../../../library/thumbs/c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9.webp)](../../../../library/media/c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9.svg)
+
+[Open original reference](../../../../library/media/c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware facts credited to Espressif.. Source/manufacturer: Espressif.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9.svg) · [Source 2](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-function-ev-board/user_guide.html) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Rotate USB ports to the left. Pin 1 is top left. Even contacts run along the outer edge. J1 only. Pins 22, 23 and 40 ship open. Shared I²C and audio PA. LCD labels assume the 7-inch kit. Check C6 wiring before use.
+
+Image revision: V1.6
+
+SHA-256: `c0bbcd1e0f3e6aa37ce1a4bb27997e6eef163650972bbcfa8b78f0120d8672d9`
 
 ## esp32-p4x-function-ev-board-annotated-photo-front v1.6
 
