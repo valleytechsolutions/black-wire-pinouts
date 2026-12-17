@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [StamPLC IO Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1257/SCH_StamPLC_IO_SCH_V0.5_20260430_2026_07_02_18_04_04.pdf) · [saved document](../../../../library/media/545abb04745f44eb05fba6cd31121c9fc5ae200e7fe522e0d0003a48927c03d0.pdf)
 - **hardware-guide / board**: [M5Stack A176 · PinMap   •   StamPLC-Bus](https://docs.m5stack.com/en/stamplc/StamPLC_IO) · online
+- **hardware-guide / board**: [M5Stack A176 · StamPLC IO · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamplc/StamPLC_IO.pdf) · online
 
 Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Check revision and rail direction before wiring.
 

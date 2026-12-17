@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Faces Bottom3 Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1273/A168_Faces_Bottom3_Sche.pdf) · [saved document](../../../../library/media/ced9ea58601b29e25e2f800d38915da57d15457ff22f8ccd167d8c7cb31e5e27.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/faces/Faces_Bottom3) · online
+- **hardware-guide / board**: [M5Stack A168 · Faces Bottom3 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/faces/Faces_Bottom3.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

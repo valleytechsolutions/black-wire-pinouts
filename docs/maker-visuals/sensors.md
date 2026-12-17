@@ -20,9 +20,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2453-acs711kexlt-31ab-t)
 
-[ACS711KEXLT-31AB-T · Pololu 2453 physical pinout](https://a.pololu-files.com/picture/0J4599.1200.jpg?6416eb3b92eac9b63d88b1c90462a045) · manufacturer-hosted
+[![ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A / pinout image](../../library/maker-thumbs/7f2cee41026ce0747a2131f24ef01b363ea0a04b5b4e53ceea78498b5115ddf6.webp)](../../library/maker-media/7f2cee41026ce0747a2131f24ef01b363ea0a04b5b4e53ceea78498b5115ddf6.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu ACS711KEXLT-31AB-T · Pololu 2453 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## Adafruit AHT20 Temperature & Humidity Sensor
 
@@ -416,9 +418,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2477-gp2y0a60szlf)
 
-[GP2Y0A60SZLF · Pololu 2477 physical pinout](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) · manufacturer-hosted
+[![Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V / pinout image](../../library/maker-thumbs/1476275fc374d6197b624c8d0c7aac61e941d212c811e73ea7eb4d21beb387e5.webp)](../../library/maker-media/1476275fc374d6197b624c8d0c7aac61e941d212c811e73ea7eb4d21beb387e5.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu GP2Y0A60SZLF · Pololu 2477 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V
 
@@ -426,9 +430,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2475-gp2y0a60szlf)
 
-[GP2Y0A60SZLF · Pololu 2475 physical pinout](https://a.pololu-files.com/picture/0J5785.1200.jpg?3d921f2a9d2b676d542f4e3011299b3a) · manufacturer-hosted
+[![Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V / pinout image](../../library/maker-thumbs/b45c989b4ee47d2c84bdbd8d4893a089d052708bfbd6b911852775547a6e85c4.webp)](../../library/maker-media/b45c989b4ee47d2c84bdbd8d4893a089d052708bfbd6b911852775547a6e85c4.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu GP2Y0A60SZLF · Pololu 2475 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## CCS811 Air Quality Sensor
 
@@ -1628,9 +1634,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-max31856-3263)
 
-[MAX31856 · Screw terminal · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/103/588/original/sensors_MAX31856_fab_print.png?1627310999) · manufacturer-hosted
+[![MAX31856 Universal Thermocouple Amplifier Breakout / pinout image](../../library/maker-thumbs/029b71a61d79d962cb4e2f63a71731265cac63e59810793253fa96b3f2b765ec.webp)](../../library/maker-media/029b71a61d79d962cb4e2f63a71731265cac63e59810793253fa96b3f2b765ec.svg)
 
-Kattni Rembor / Adafruit. No specific artwork license shown. Linked at source only.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## MCP9808 Precision I2C Temperature Sensor
 
@@ -2270,9 +2278,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sgp40-4829)
 
-[SGP40 · STEMMA QT · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/099/596/original/sensors_SGP40_fab_print.png?1613597171) · manufacturer-hosted
+[![SGP40 Air Quality Sensor Breakout / pinout image](../../library/maker-thumbs/02971b502a4937d6e040dbd24d1b06b72cb253ac6193fd667029c3d1b9c35497.webp)](../../library/maker-media/02971b502a4937d6e040dbd24d1b06b72cb253ac6193fd667029c3d1b9c35497.svg)
 
-Kattni Rembor / Adafruit. No specific artwork license shown. Linked at source only.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## SGP41 Multi-Pixel Gas Sensor Breakout
 
@@ -2280,9 +2290,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-sgp41-6455)
 
-[SGP41 · STEMMA QT · labeled PCB layout](https://cdn-learn.adafruit.com/assets/assets/000/142/345/original/sensors_fab.png?1770918749) · manufacturer-hosted
+[![SGP41 Multi-Pixel Gas Sensor Breakout / pinout image](../../library/maker-thumbs/0f5489e9e35ffe2e1018492a35429ee01a30022fc65c5f3f86c8f926ba661fb6.webp)](../../library/maker-media/0f5489e9e35ffe2e1018492a35429ee01a30022fc65c5f3f86c8f926ba661fb6.svg)
 
-Liz Clark / Adafruit. CC BY-NC-SA 3.0. Linked at source only. https://creativecommons.org/licenses/by-nc-sa/3.0/
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## SHT45 Trinkey
 
@@ -2544,9 +2556,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-vcnl4040-breakout)
 
-[VCNL4040 labeled breakout header and PCB dimensions](https://cdn-learn.adafruit.com/assets/assets/000/078/736/original/adafruit_products_fab_print.png?1564449904) · manufacturer-hosted
+[![VCNL4040 Proximity Sensor / pinout image](../../library/maker-thumbs/fbae6d3175865f82415af3c9a0644948d4bf3e8ad4c09f88ccec7fb43a9ab40f.webp)](../../library/maker-media/fbae6d3175865f82415af3c9a0644948d4bf3e8ad4c09f88ccec7fb43a9ab40f.svg)
 
-Adafruit manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Kattni Rembor for Adafruit Industries.
 
 ## VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max
 
@@ -2554,9 +2568,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2490-vl53l0x)
 
-[VL53L0X · Pololu 2490 physical pinout](https://a.pololu-files.com/picture/0J7226.1200.jpg?3489fa335a7cb10a1b78c158c1543192) · manufacturer-hosted
+[![VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max / pinout image](../../library/maker-thumbs/4482e5ad8aa8d40d5e5e2578bf1f96ce9bf9b3f7ac20262a5a7ac634cb40b399.webp)](../../library/maker-media/4482e5ad8aa8d40d5e5e2578bf1f96ce9bf9b3f7ac20262a5a7ac634cb40b399.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu VL53L0X · Pololu 2490 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera
 
@@ -2564,9 +2580,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-vl53l5cx-6503)
 
-[VL53L5CX fabrication drawing and six-position breakout header](https://cdn-learn.adafruit.com/assets/assets/000/147/754/original/adafruit_products_fab.png?1795116174) · manufacturer-hosted
+[![VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera / pinout image](../../library/maker-thumbs/af5131fa1f82bac36f0e4821bb16cbd7284f5e4dce57bbdcc0f13d6ab654083b.webp)](../../library/maker-media/af5131fa1f82bac36f0e4821bb16cbd7284f5e4dce57bbdcc0f13d6ab654083b.svg)
 
-Artwork specifically licensed CC BY-NC-SA 3.0. Source link for the public store guide.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max
 
@@ -2574,9 +2592,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-2489-vl6180x)
 
-[VL6180X · Pololu 2489 physical pinout](https://a.pololu-files.com/picture/0J6786.1200.jpg?b64023d6f8b4b16894f49e99debbf8c9) · manufacturer-hosted
+[![VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max / pinout image](../../library/maker-thumbs/cf68d8d0acd32514313d380ef6a5427ebbeefd0e44964936b78bd33ef1437dd8.webp)](../../library/maker-media/cf68d8d0acd32514313d380ef6a5427ebbeefd0e44964936b78bd33ef1437dd8.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu VL6180X · Pololu 2489 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## VLS-H5 Underwater 360° Single-Line Scanning LiDAR (SEN0756)
 

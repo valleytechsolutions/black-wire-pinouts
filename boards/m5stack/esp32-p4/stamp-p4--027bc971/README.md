@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Stamp-P4 Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1218/SCH_Stamp-P4_2026_03_16_17_23_06.pdf) · [saved document](../../../../library/media/896d1560b734f310e9f33578337aec0a9534f19aaccd22f1054930fabda15b63.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/Stamp-P4) · online
 - **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
+- **hardware-guide / board**: [M5Stack S013 · Stamp-P4 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Stamp-P4.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

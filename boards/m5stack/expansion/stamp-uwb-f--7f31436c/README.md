@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Stamp UWB F Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1262/SCH_UWB_MODULE_SCH_main_V0.2_20251128_2026_06_01_11_54_35.pdf) · [saved document](../../../../library/media/a2fec54b4c0285b5b2a35f3f9a06c8bbcf6cd8b17629a5def822c327f79878a8.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/stamp/Stamp_UWB_F) · online
+- **hardware-guide / board**: [M5Stack S017-F · Stamp UWB F · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamp/Stamp_UWB_F.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

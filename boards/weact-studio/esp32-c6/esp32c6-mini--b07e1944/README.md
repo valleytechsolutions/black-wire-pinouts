@@ -4,7 +4,7 @@
 
 Revision: ESP32C6-N4 MINI V1.0
 
-Coverage: One USB-C connector. In the dimensioned drawing, USB is on the left. Turn USB down to read the two rows from the antenna. The dual USB-C C6-A is a different board.
+Coverage: Component side. Antenna up, USB down. Count both rows from the antenna end. Single USB-C MINI V1.0 layout. Two ground contacts end each row. Check the board marking. GPIO12 and GPIO13 share USB. GPIO8 serves RGB. GPIO9 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32c6-mini)
 
@@ -25,7 +25,7 @@ SHA-256 of manufacturer original: `c4bcb4903511e0877688dec54ec39c7a25b7c5388d16c
 - **schematic / board**: [ESP32C6-MINI · header schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C6-MINI/cf594b8412b8683d17b2666c905668f68bd1152d/Hardware/ESP32_C6_MINI_Sch.pdf) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
-One USB-C connector. In the dimensioned drawing, USB is on the left. Turn USB down to read the two rows from the antenna. The dual USB-C C6-A is a different board.
+Component side. Antenna up, USB down. Count both rows from the antenna end. Single USB-C MINI V1.0 layout. Two ground contacts end each row. Check the board marking. GPIO12 and GPIO13 share USB. GPIO8 serves RGB. GPIO9 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -84,5 +84,23 @@ Component side, antenna up and USB down. Count from the top of each header.
 | GND / 15 | Ground | From top. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32C6-MINI/cf594b8412b8683d17b2666c905668f68bd1152d/Hardware/ESP32_C6_MINI_Sch.pdf) · Page 1 · Right header · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## ESP32C6-MINI · Physical GPIO headers
+
+**pinout image** · Cross-checked with WeAct Studio Page 1 · Left header and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![ESP32C6-MINI reference preview](../../../../library/thumbs/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.webp)](../../../../library/media/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.svg)
+
+[Open original reference](../../../../library/media/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI/tree/cf594b8412b8683d17b2666c905668f68bd1152d) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Antenna up, USB down. Count both rows from the antenna end. Single USB-C MINI V1.0 layout. Two ground contacts end each row. Check the board marking. GPIO12 and GPIO13 share USB. GPIO8 serves RGB. GPIO9 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
+
+Image revision: ESP32C6-N4 MINI V1.0
+
+SHA-256: `c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

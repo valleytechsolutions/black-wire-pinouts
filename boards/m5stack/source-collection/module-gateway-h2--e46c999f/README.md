@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module%20Gateway%20H2)
 
 - **hardware-guide / board**: [M5Stack M141 · Module Gateway H2](https://docs.m5stack.com/en/module/Module%20Gateway%20H2) · online
+- **hardware-guide / board**: [M5Stack M141 · Module Gateway H2 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_Gateway_H2.pdf) · online
 
 M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. Check DIP routing. RXD/TXD use host directions. G9 is an H2 signal. BT/WL indicate radio coexistence. * J3/J4 in the v0.4 schematic show IN+, 5V and BAT. Check the revision before connecting power. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
 

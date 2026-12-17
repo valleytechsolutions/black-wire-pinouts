@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/atom/Atomic%20Stepmotor%20Base)
 
 - **hardware-guide / board**: [M5Stack A132 · PinMap   •   Atomic-Bus](https://docs.m5stack.com/en/atom/Atomic%20Stepmotor%20Base) · online
+- **hardware-guide / board**: [M5Stack A132 · Atomic Stepmotor Base · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atomic_Stepmotor_Base.pdf) · online
 
 Top view. Pin 1 is the lone top contact, on the right. Atomic-Bus connector contacts only. Check revision and rail direction before wiring.
 

@@ -806,6 +806,32 @@
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32-S2/Adafruit/Adafruit QT Py ESP32-S2 (including uFL version)/Reference Sheets/Adafruit QT Py ESP32-S2 (including uFL version) - Physical board pinout - MFG-036.pdf"
   },
   {
+    "asset_id": "gpio-63437d7e243c15655c0c",
+    "board": "Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM",
+    "manufacturer": "Adafruit",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+    "file": "media/a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e.pdf",
+    "sha256": "a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e",
+    "source_urls": "https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit_QT_Py_ESP32-S3_Pinout.pdf | https://www.adafruit.com/product/5700 | https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/license.txt",
+    "rights_status": "Adafruit PCB repository · CC BY-SA 3.0 · original PDF unchanged, thumbnail rendered from page 1. See Adafruit-QT-Py-ESP32-S3-PCB notices.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-a88dd2f468be5be434da",
+    "board": "Adafruit QT Py ESP32-S3 8MB Flash No PSRAM",
+    "manufacturer": "Adafruit",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.",
+    "file": "media/a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e.pdf",
+    "sha256": "a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e",
+    "source_urls": "https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit_QT_Py_ESP32-S3_Pinout.pdf | https://www.adafruit.com/product/5426 | https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/license.txt",
+    "rights_status": "Adafruit PCB repository · CC BY-SA 3.0 · original PDF unchanged, thumbnail rendered from page 1. See Adafruit-QT-Py-ESP32-S3-PCB notices.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "PDF-MFG-038-p01",
     "board": "Adafruit Sparkle Motion",
     "manufacturer": "Adafruit",
@@ -5252,6 +5278,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-9492b75cdb60d3314165",
+    "board": "Dial - Smart Rotary Knob with Touch Screen",
+    "manufacturer": "M5Stack",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Checked P2, P4 and M1 on sheet 2, Stamp-S3 pin map and product PinMap and M5Stack K130 on 2026-12-17. No electrical test.",
+    "file": "media/f4d69a6d4490c07fe3d7f5da4ef74a2db38fd2bca670c81688ba8167654ed82b.svg",
+    "sha256": "f4d69a6d4490c07fe3d7f5da4ef74a2db38fd2bca670c81688ba8167654ed82b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f4d69a6d4490c07fe3d7f5da4ef74a2db38fd2bca670c81688ba8167654ed82b.svg | https://docs.m5stack.com/en/core/M5Dial | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "docs-5e88ba98ba7da95e2c17",
     "board": "Dial - Smart Rotary Knob with Touch Screen",
     "manufacturer": "M5Stack",
@@ -5405,6 +5444,19 @@
     "sha256": "6d92e1aef6577838b9abffcf1adf6c86e1b0c8374fcd372af451bb58ef19eb94",
     "source_urls": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/522/Sch_M5StampS3_v0.2.pdf | https://docs.m5stack.com/en/core/Cardputer",
     "rights_status": "Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-2e9e0f685591c4c04fae",
+    "board": "M5Stack Din Meter w/ M5StampS3",
+    "manufacturer": "M5Stack",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Checked M1 and R9/R10, Stamp-S3 pin map and product PinMap and M5Stack K134 on 2026-12-17. No electrical test.",
+    "file": "media/63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0.svg",
+    "sha256": "63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0.svg | https://docs.m5stack.com/en/core/DinMeter | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -11193,6 +11245,45 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-d82bbfabd73211f8a315",
+    "board": "ESP32-S3-POE-ETH-8DI-8DO",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare 8DI-8DO • GPIO assignment table and PCB markings. Match the printed board revision. No bench test.",
+    "file": "media/78dceff4ae1db7e1ca3fc261455113f295e057e55d9073bed75c9f7fedf64cfd.svg",
+    "sha256": "78dceff4ae1db7e1ca3fc261455113f295e057e55d9073bed75c9f7fedf64cfd",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/78dceff4ae1db7e1ca3fc261455113f295e057e55d9073bed75c9f7fedf64cfd.svg | https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-683a8c9fa38e524b9658",
+    "board": "ESP32-S3-POE-ETH-8DI-8DO",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare 8DI-8DO • GPIO assignment table and PCB markings. Match the printed board revision. No bench test.",
+    "file": "media/0e3fa43505a8ec65d3a2fcea0fc00671ab234135dac0472c528ba7627a04868c.svg",
+    "sha256": "0e3fa43505a8ec65d3a2fcea0fc00671ab234135dac0472c528ba7627a04868c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0e3fa43505a8ec65d3a2fcea0fc00671ab234135dac0472c528ba7627a04868c.svg | https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-95d013481a6c1f178f08",
+    "board": "ESP32-S3-POE-ETH-8DI-8DO",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare 8DI-8DO • GPIO assignment table and PCB markings. Match the printed board revision. No bench test.",
+    "file": "media/cc89f81873e12e8c63aaf64be2502d661f8991ca1aa652ce81cd29ae5b071c03.svg",
+    "sha256": "cc89f81873e12e8c63aaf64be2502d661f8991ca1aa652ce81cd29ae5b071c03",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cc89f81873e12e8c63aaf64be2502d661f8991ca1aa652ce81cd29ae5b071c03.svg | https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "WS-421",
     "board": "ESP32-S3-Relay-1CH",
     "manufacturer": "Waveshare",
@@ -12987,6 +13078,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-303339d647f265fc5a03",
+    "board": "ESP32-S3-Touch-LCD-7C-BOX",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare 7C schematic • P1 and CH32 • 7C-BOX rear view. Match the printed board revision. No bench test.",
+    "file": "media/195096a5c57ede617089e83616f07674ebe979b5e27f350a44451bf969422d9c.svg",
+    "sha256": "195096a5c57ede617089e83616f07674ebe979b5e27f350a44451bf969422d9c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/195096a5c57ede617089e83616f07674ebe979b5e27f350a44451bf969422d9c.svg | https://docs.waveshare.com/ESP32-S3-Touch-LCD-7C-BOX | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "vendor-821b9e7689d27140bf1e",
     "board": "ESP32-S3-Touch-LCD-7C-BOX",
     "manufacturer": "Waveshare",
@@ -13182,6 +13286,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-4d84b6352f0fb511d411",
+    "board": "ESP32S3-TOUCH-LCD-2.8",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare 2.8 schematic • J8, J6 and J5 • rear layout. Match the printed board revision. No bench test.",
+    "file": "media/74e556d779a91902dee609a1b92913d1155e194947aeb3c08133617d701c1a1d.svg",
+    "sha256": "74e556d779a91902dee609a1b92913d1155e194947aeb3c08133617d701c1a1d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/74e556d779a91902dee609a1b92913d1155e194947aeb3c08133617d701c1a1d.svg | https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "gpio-4f61512b5114d1a3ca1f",
     "board": "Servo Driver with ESP32",
     "manufacturer": "Waveshare",
@@ -13234,6 +13351,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-f3b68d8344c0e0876e71",
+    "board": "CAN485DevBoardV1 ESP32",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32 original",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Pinout / FPC-18Pin-0.5mm Connector and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.svg",
+    "sha256": "6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.svg | https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "compact-repo-f3498bff8b60",
     "board": "CAN485DevBoardV1 ESP32",
     "manufacturer": "WeAct Studio",
@@ -13258,6 +13388,19 @@
     "source_urls": "https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/0865d397b931602d10bc740aa135b3a2c782340a/Images/1_new.png | https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/blob/0865d397b931602d10bc740aa135b3a2c782340a/Images/1_new.png",
     "rights_status": "Not established; source attribution retained",
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32 original/WeAct Studio/CAN485DevBoardV1 ESP32/Board Labels/CAN485DevBoardV1 ESP32 - Board silkscreen and component labels - compact-repo-fd0065c68a25.png"
+  },
+  {
+    "asset_id": "gpio-03e5adb344e7af584540",
+    "board": "ESP32 Core Board",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32 original",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · P1 and P2 and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.svg",
+    "sha256": "b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.svg | https://github.com/WeActStudio/WeActStudio.ESP32CoreBoard/tree/823ee8f58643343854460c12e5730fa75b4ae17f | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
   },
   {
     "asset_id": "compact-repo-1dfdd2713c0f",
@@ -13286,6 +13429,19 @@
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32-C5/WeAct Studio/ESP32-C5-A/Pinout Images/ESP32-C5-A - Board pinout - C5X-008.png"
   },
   {
+    "asset_id": "gpio-ea51d38f93dad602fdab",
+    "board": "ESP32-C6-A",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-C6",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · H1 · left and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.svg",
+    "sha256": "e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.svg | https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "compact-creator-28950d058353",
     "board": "ESP32C3 Core Board",
     "manufacturer": "WeAct Studio",
@@ -13312,6 +13468,32 @@
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32-C3/WeAct Studio/ESP32C3 Core Board/Board Labels/ESP32C3 Core Board - Board silkscreen and component labels - compact-repo-6cb8c89b9dc1.png"
   },
   {
+    "asset_id": "gpio-955c5cca9525f2b12375",
+    "board": "ESP32C6-MINI",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-C6",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · Left header and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.svg",
+    "sha256": "c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c74ae6d8b9b01293ee837ae1019e1b7a7c59d47d83be1624b00e9c7b680ae76c.svg | https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI/tree/cf594b8412b8683d17b2666c905668f68bd1152d | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-a2098ebb8433dcce14a2",
+    "board": "ESP32H2-A",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-H2",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · H1 · left and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/4295b07cdc832b1056d817a31ac1997aa83e7929ba476fd038804e1a1cf46d33.svg",
+    "sha256": "4295b07cdc832b1056d817a31ac1997aa83e7929ba476fd038804e1a1cf46d33",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4295b07cdc832b1056d817a31ac1997aa83e7929ba476fd038804e1a1cf46d33.svg | https://github.com/WeActStudio/WeActStudio.ESP32H2-A/tree/c53418dd9ca43a7e8243c68474f27160b4a60666 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "compact-creator-2e6c891e9794",
     "board": "ESP32S3-A",
     "manufacturer": "WeAct Studio",
@@ -13323,6 +13505,58 @@
     "source_urls": "https://mischianti.org/wp-content/uploads/2023/08/WeAct-esp32-S3-DevKitC-1-pinout-mischianti-low-1.jpg | https://mischianti.org/weact-esp32-s3-a-devkitc-1-high-resolution-pinout-datasheet-and-specs/",
     "rights_status": "CC BY-NC-ND marking visible on image; exact license version and publication permissions not established",
     "original_collection_paths": "Pinouts and Reference Sheets/03 ESP32 and ESP8266/ESP32-S3/WeAct Studio/ESP32S3-A/Pinout Images/ESP32S3-A - Pinout - Renzo Mischianti - compact-creator-2e6c891e9794.jpg"
+  },
+  {
+    "asset_id": "gpio-3954adf370ef1f9e5349",
+    "board": "ESP32S3-B",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · Left header and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.svg",
+    "sha256": "511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.svg | https://github.com/WeActStudio/WeActStudio.ESP32S3-AorB/tree/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-29b6730e36d8c54f1eee",
+    "board": "ESP32S3-MINI",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · H1 · left bank and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.svg",
+    "sha256": "6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.svg | https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI/tree/1cc6095a4f8e867c43b59497f444ac8a94b6808c | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-f4b3ee77f1fe60168b02",
+    "board": "WeAct Studio ESP32-C6 N4",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-C6",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · H1 · left and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/869f249f05c45076b6f9af16a3edd2aa9b8b6fbd3207cbb740998c1d8a241515.svg",
+    "sha256": "869f249f05c45076b6f9af16a3edd2aa9b8b6fbd3207cbb740998c1d8a241515",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/869f249f05c45076b6f9af16a3edd2aa9b8b6fbd3207cbb740998c1d8a241515.svg | https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-835508107c06c0ff778e",
+    "board": "WeAct Studio ESP32-C6 N8",
+    "manufacturer": "WeAct Studio",
+    "processor": "ESP32-C6",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with WeAct Studio Page 1 · H1 · left and manufacturer layout. Confirm hardware revision. No bench test.",
+    "file": "media/b7b44bc56d6b5297407dac7d8ff0ed80d9b17caecb087a84b23d57f6ebed3f05.svg",
+    "sha256": "b7b44bc56d6b5297407dac7d8ff0ed80d9b17caecb087a84b23d57f6ebed3f05",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b7b44bc56d6b5297407dac7d8ff0ed80d9b17caecb087a84b23d57f6ebed3f05.svg | https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.",
+    "original_collection_paths": ""
   },
   {
     "asset_id": "compact-creator-65720fd06630",
@@ -17833,6 +18067,19 @@
     "sha256": "2f9610aecc5a5d2ee51b33c75df31cf90c7639d2997e7a2bb147ba8d46b46966",
     "source_urls": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf | https://docs.m5stack.com/en/core/Cardputer-Adv",
     "rights_status": "Manufacturer artwork; reuse and print rights not established. Inclusion does not relicense the original.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-36deb0fd155071c96a7a",
+    "board": "CardputerZero",
+    "manufacturer": "M5Stack",
+    "processor": "Raspberry Pi CM0",
+    "reference_type": "pinout image",
+    "review": "Cross-checked with M5Stack PinMap, photo 11, usage §9 and schematic v0.6.1 p. 7. Confirm hardware revision. No bench test.",
+    "file": "media/a7b7ce4e2b13c2fcb9c5f98928b96b53cac8cd9d5192cfa49606ed2847cc3589.svg",
+    "sha256": "a7b7ce4e2b13c2fcb9c5f98928b96b53cac8cd9d5192cfa49606ed2847cc3589",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a7b7ce4e2b13c2fcb9c5f98928b96b53cac8cd9d5192cfa49606ed2847cc3589.svg | https://docs.m5stack.com/en/CardputerZero | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from M5Stack.",
     "original_collection_paths": ""
   },
   {
@@ -27144,6 +27391,32 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-8828ecbb4edf08cde057",
+    "board": "Core4337",
+    "manufacturer": "Waveshare",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare Core4337 schematic p. 1 • P1 and U1 • NXP LPC435x/3x/2x/1x Rev. 5.4 table 3. Match the printed board revision. No bench test.",
+    "file": "media/ee2b98a0afa86e200da4ecb1c16d88140a997c12ce33028c33e75790d06d25f4.svg",
+    "sha256": "ee2b98a0afa86e200da4ecb1c16d88140a997c12ce33028c33e75790d06d25f4",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ee2b98a0afa86e200da4ecb1c16d88140a997c12ce33028c33e75790d06d25f4.svg | https://www.waveshare.com/core4337.htm | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-6df375c92a7028f337de",
+    "board": "Core4337",
+    "manufacturer": "Waveshare",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare Core4337 schematic p. 1 • P2 and U1 • NXP LPC435x/3x/2x/1x Rev. 5.4 table 3. Match the printed board revision. No bench test.",
+    "file": "media/2002164919b0fb5cb9471402e4f57b7dbb89984a19400dd9a725d620f02e35d4.svg",
+    "sha256": "2002164919b0fb5cb9471402e4f57b7dbb89984a19400dd9a725d620f02e35d4",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2002164919b0fb5cb9471402e4f57b7dbb89984a19400dd9a725d620f02e35d4.svg | https://www.waveshare.com/core4337.htm | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "gpio-311a31fb09be37246dc1",
     "board": "Core4357",
     "manufacturer": "Waveshare",
@@ -27335,6 +27608,32 @@
     "file": "media/2ddfb88756b6b98f6b4f54239c1be32de4c01e9b2895553abe2ec9fff38ab93c.svg",
     "sha256": "2ddfb88756b6b98f6b4f54239c1be32de4c01e9b2895553abe2ec9fff38ab93c",
     "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2ddfb88756b6b98f6b4f54239c1be32de4c01e9b2895553abe2ec9fff38ab93c.svg | https://www.waveshare.com/wiki/EVK407I | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-25f094718836ed6bf869",
+    "board": "EX-STM8-Q48A-105",
+    "manufacturer": "Waveshare",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare board photos and jumper notes • ST DS5855 Rev 16, p. 23. Match the printed board revision. No bench test.",
+    "file": "media/a2b50f6a739b8d87a784acc03b11a0a27278e3be1b78d7fab82b8c1541ca686e.svg",
+    "sha256": "a2b50f6a739b8d87a784acc03b11a0a27278e3be1b78d7fab82b8c1541ca686e",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a2b50f6a739b8d87a784acc03b11a0a27278e3be1b78d7fab82b8c1541ca686e.svg | https://www.waveshare.com/ex-stm8-q48a-105-standard.htm | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-c5c424a2e193ee5341e1",
+    "board": "EX-STM8-Q64A-207",
+    "manufacturer": "Waveshare",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare board photos and jumper notes • ST DocID14733 Rev 13, p. 24. Match the printed board revision. No bench test.",
+    "file": "media/3c1e069625a42efe5426322310ef43f53485b06e510cb0c820c5083eee2586b7.svg",
+    "sha256": "3c1e069625a42efe5426322310ef43f53485b06e510cb0c820c5083eee2586b7",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3c1e069625a42efe5426322310ef43f53485b06e510cb0c820c5083eee2586b7.svg | https://www.waveshare.com/ex-stm8-q64a-207-premium.htm | https://creativecommons.org/licenses/by/4.0/",
     "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
     "original_collection_paths": ""
   },
@@ -28455,6 +28754,19 @@
     "source_urls": "https://www.waveshare.com/wiki/upload/d/d1/Xnucleo-UserManual.pdf",
     "rights_status": "Not recorded by source",
     "original_collection_paths": "Pinouts and Reference Sheets/06 Other Development Boards/Waveshare/XNUCLEO-F103RB/Pinout Images/XNUCLEO-F103RB - Arduino and Morpho headers - WS-1008.png | Waveshare Board Reference/04 STM32 and STM8/XNUCLEO-F103RB/XNUCLEO-F103RB - Pinout - Arduino and Morpho headers.png"
+  },
+  {
+    "asset_id": "gpio-36948cb0edffd0853b67",
+    "board": "XNUCLEO-F302R8",
+    "manufacturer": "Waveshare",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against XNUCLEO V2.6.2 pp. 11–12, 19 • F302R8 data only • p. 14 figure 3 caption says F302RC. Match the printed board revision. No bench test.",
+    "file": "media/e111547f1c6c803c6ca2280823f9280ebccd1439c73d650148de82439bd592f4.svg",
+    "sha256": "e111547f1c6c803c6ca2280823f9280ebccd1439c73d650148de82439bd592f4",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e111547f1c6c803c6ca2280823f9280ebccd1439c73d650148de82439bd592f4.svg | https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
   },
   {
     "asset_id": "WS-1009",
@@ -39871,6 +40183,19 @@
     "original_collection_paths": "M5Stack Board Reference/Bases/IoT Base Thermal Online CatM/IoT Base Thermal Online CatM - Dimensions.png"
   },
   {
+    "asset_id": "gpio-0339ffda4eb54edc246e",
+    "board": "StackChan Body",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked CoreS3 U5 and BUS1, C156 underside label, CoreS3 manual p.15, body Power BUS1 and StackChan PinMap and M5Stack A180 on 2026-12-17. No electrical test.",
+    "file": "media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg",
+    "sha256": "91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg | https://docs.m5stack.com/en/base/StackChan_Body | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-b927159c0fb61840bd",
     "board": "StackChan Body",
     "manufacturer": "M5Stack",
@@ -39946,6 +40271,19 @@
     "sha256": "56f67a002fc9ccd62e8881809cfefd3af7feb2b481ebd19a1ea64182d24bf0d3",
     "source_urls": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/StackChan_Body.pdf | https://docs.m5stack.com/en/base/StackChan_Body",
     "rights_status": "Original publisher/manufacturer artwork; redistribution and print rights not established. Attribution is not a license grant.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-459131d7f8fb9e5ddba0",
+    "board": "Cap CC1101",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked U219 manual 2026-12-12 p.6, V0.3 P1 and Cardputer-Adv EXT.14 and M5Stack U219 on 2026-12-17. No electrical test.",
+    "file": "media/f390d4aa799a060077cfc68193bb87b6b7aabe3d9b77c43bd7a0b3bf95bcc85b.svg",
+    "sha256": "f390d4aa799a060077cfc68193bb87b6b7aabe3d9b77c43bd7a0b3bf95bcc85b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f390d4aa799a060077cfc68193bb87b6b7aabe3d9b77c43bd7a0b3bf95bcc85b.svg | https://docs.m5stack.com/en/products/sku/U219 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
   {
@@ -41063,6 +41401,19 @@
     "file": "media/a64d673c7390aaf16f6621b8c7381426c9db98aae2dd959ba29f0dfe8a823507.svg",
     "sha256": "a64d673c7390aaf16f6621b8c7381426c9db98aae2dd959ba29f0dfe8a823507",
     "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a64d673c7390aaf16f6621b8c7381426c9db98aae2dd959ba29f0dfe8a823507.svg | https://docs.m5stack.com/en/core/fire | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-e6edba37001c835109f1",
+    "board": "StackChan",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked CoreS3 U5 and BUS1, C156 underside label, CoreS3 manual p.15, body Power BUS1 and StackChan PinMap and M5Stack K151/K151-R on 2026-12-17. No electrical test.",
+    "file": "media/115f7006a7ae5f625b848c00bbbb6f8f72d77af136abfb35841a04a5fc441a2b.svg",
+    "sha256": "115f7006a7ae5f625b848c00bbbb6f8f72d77af136abfb35841a04a5fc441a2b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/115f7006a7ae5f625b848c00bbbb6f8f72d77af136abfb35841a04a5fc441a2b.svg | https://docs.m5stack.com/en/StackChan | https://creativecommons.org/licenses/by/4.0/",
     "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
@@ -42874,6 +43225,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-e71c78aa93f70087d627",
+    "board": "Module ExtPort For Core2",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked CN6, SW1–SW4, J1 and Core2 M5-Bus chart and M5Stack M123 on 2026-12-17. No electrical test.",
+    "file": "media/6b769e8fc86353f560e4503ed374a5468196572d3d175503b50d67257b19e017.svg",
+    "sha256": "6b769e8fc86353f560e4503ed374a5468196572d3d175503b50d67257b19e017",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6b769e8fc86353f560e4503ed374a5468196572d3d175503b50d67257b19e017.svg | https://docs.m5stack.com/en/module/extport_for_core2 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-e369cb8c36e8979f70",
     "board": "Module ExtPort For Core2",
     "manufacturer": "M5Stack",
@@ -44200,6 +44564,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-c4fd893cc8516d3eab08",
+    "board": "Dial v1.1",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked P2, P4 and M1 on sheet 2, Stamp-S3A pin map and product PinMap and M5Stack K130-V11 on 2026-12-17. No electrical test.",
+    "file": "media/d8ca83facf7f459e476d5370fae5c247a2f1f1fae1edd22fa39478857116f529.svg",
+    "sha256": "d8ca83facf7f459e476d5370fae5c247a2f1f1fae1edd22fa39478857116f529",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d8ca83facf7f459e476d5370fae5c247a2f1f1fae1edd22fa39478857116f529.svg | https://docs.m5stack.com/en/core/Dial_v1.1 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-b65eafc053aeab419f",
     "board": "Dial v1.1",
     "manufacturer": "M5Stack",
@@ -44248,6 +44625,19 @@
     "file": "media/dbcafa0b4987ddebf7d41b63bf179e3bfd7b6f7426cbab59ceee1f58976d95e7.svg",
     "sha256": "dbcafa0b4987ddebf7d41b63bf179e3bfd7b6f7426cbab59ceee1f58976d95e7",
     "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dbcafa0b4987ddebf7d41b63bf179e3bfd7b6f7426cbab59ceee1f58976d95e7.svg | https://docs.m5stack.com/en/core/Dial_v1.1 | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-6d6a998a78a68a76381e",
+    "board": "DinMeter",
+    "manufacturer": "M5Stack",
+    "processor": "",
+    "reference_type": "pinout image",
+    "review": "Checked M1 and R9/R10, Stamp-S3 pin map and product PinMap and M5Stack K134 on 2026-12-17. No electrical test.",
+    "file": "media/63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0.svg",
+    "sha256": "63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/63f6e0b214cf499cb7b330e8bdae0542a4c97e7574493c80e6618c499d2bb2d0.svg | https://docs.m5stack.com/en/core/DinMeter | https://creativecommons.org/licenses/by/4.0/",
     "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
@@ -51870,10 +52260,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Arduino Shields/XBee Shield V2.0/XBee Shield V2.0 - Hardware Overview.png"
   },
   {
+    "asset_id": "gpio-7a77875a56d6df371664",
+    "board": "BeagleBone Blue",
+    "manufacturer": "Seeed Studio",
+    "processor": "AM335x",
+    "reference_type": "pinout image",
+    "review": "BeagleBoard.org · A2 schematic pp. 1–2, Blue pinout illustration PDF pp. 6–7. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/3a8406a42be71b60055f5a0bc8a9d8a270c44f1663fecd1ce9578d2150af1d4d.svg",
+    "sha256": "3a8406a42be71b60055f5a0bc8a9d8a270c44f1663fecd1ce9578d2150af1d4d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3a8406a42be71b60055f5a0bc8a9d8a270c44f1663fecd1ce9578d2150af1d4d.svg | https://wiki.seeedstudio.com/BeagleBone_Blue/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from BeagleBoard.org. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-fa35a31bedc4ad6658",
     "board": "BeagleBone Blue",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM335x",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/b732ff71fd9ce1dfca5fa6fb76447a2bd15310dcb1f08de9aef3401352db94b1.png",
@@ -52000,10 +52403,49 @@
     "original_collection_paths": "Seeed Studio Board Reference/BeagleBone/BeagleBone Green/BeagleBone Green - Pin Multiplexing (UART).png | Seeed Studio Board Reference/BeagleBone/BeagleBone Green Gateway/BeagleBone Green Gateway - Pin Multiplexing (UART).png"
   },
   {
+    "asset_id": "gpio-8b0ebe905f3a5b594dca",
+    "board": "BeagleBone Green Eco",
+    "manufacturer": "Seeed Studio",
+    "processor": "AM3358",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Green Eco schematic pp. 4–5, 7, 9, 11 and Seeed header definition and GPIO tables. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/ec1cb00c885cc07b4f7ac9e887477ae719425d29305aa318cc5711278d17b5d2.svg",
+    "sha256": "ec1cb00c885cc07b4f7ac9e887477ae719425d29305aa318cc5711278d17b5d2",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ec1cb00c885cc07b4f7ac9e887477ae719425d29305aa318cc5711278d17b5d2.svg | https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-93d03f2d23399f7a42e9",
+    "board": "BeagleBone Green Eco",
+    "manufacturer": "Seeed Studio",
+    "processor": "AM3358",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Green Eco schematic pp. 4–5, 7, 9, 11 and Seeed header definition and GPIO tables. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/9ab1e4a6305d1c8bd4c6b488e8fda27050cbbe2de76d1f949c68f84b5e59d19b.svg",
+    "sha256": "9ab1e4a6305d1c8bd4c6b488e8fda27050cbbe2de76d1f949c68f84b5e59d19b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9ab1e4a6305d1c8bd4c6b488e8fda27050cbbe2de76d1f949c68f84b5e59d19b.svg | https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-f70c0357e295b61ce936",
+    "board": "BeagleBone Green Eco",
+    "manufacturer": "Seeed Studio",
+    "processor": "AM3358",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Green Eco schematic sheet 5, J1 silk instructions and UART0 buffer. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/d8c45c2c0a32f51592f986f2fe6122b40a1c97dbceae70707b83a9888fc17b2d.svg",
+    "sha256": "d8c45c2c0a32f51592f986f2fe6122b40a1c97dbceae70707b83a9888fc17b2d",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d8c45c2c0a32f51592f986f2fe6122b40a1c97dbceae70707b83a9888fc17b2d.svg | https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-bc9f7227bf9e2e454f",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/066a174e0874393699f4f1c57f25f7cff65568219546156d52e7e801cf7e47a9.png",
@@ -52016,7 +52458,7 @@
     "asset_id": "source-3c7bd723b106a6c535",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/a78ee2f448e2394780b52278bf0d08482105556a662e4b74f26f067fd24b671e.pdf",
@@ -52029,7 +52471,7 @@
     "asset_id": "source-2cfe3bc74b499f3c3e",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/784fc6ca04504fa2eaf963e60ba9d10b099107658edf41a197e8583c0865d11b.png",
@@ -52042,7 +52484,7 @@
     "asset_id": "source-c86cf9033cbf3d1a7b",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/f13c2a46a20ef0ddfa81232079c53deb5f152eaf8dc54007fe51b762e1d07aea.png",
@@ -52055,7 +52497,7 @@
     "asset_id": "source-8881868c0a6ec2b2eb",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/08d478d793e833f5da282072bcd6c009d91719c1e9a3f116e49d28edb71057bd.png",
@@ -52068,7 +52510,7 @@
     "asset_id": "source-94ac0c2cc5cdcaf8ae",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/310a2b3e8db5ee09b987cace755858f60fa891e3011c5726b4c18846f039361f.png",
@@ -52081,7 +52523,7 @@
     "asset_id": "source-8e842d0acc1bf7f8eb",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/8d78c85887d25119bbcf44b1c87557a723c91cf980ac27e1fb79a222d9540290.png",
@@ -52094,7 +52536,7 @@
     "asset_id": "source-2325a03958f1a3dbda",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/63cc2042efaecb8e62cfdd27a0283d9c04530b07406f2c8f5d0720fe1404948a.png",
@@ -52107,7 +52549,7 @@
     "asset_id": "source-cd27b321a5915dc7a7",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/d1fb6f010ba9476e66ce3086aa3ed5adcaa638537b3c80f48d725d0ae6e3ad7a.png",
@@ -52120,7 +52562,7 @@
     "asset_id": "source-a6e57212e35b55411f",
     "board": "BeagleBone Green Eco",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "AM3358",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/0f434e4ae965280062f72ee903ac46fa97b29ee662af4c8ebfc2d501c954cbbe.png",
@@ -53274,10 +53716,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Linux SBCs & SoMs (Other)/Quantum Mini Linux Development Kit/Quantum Mini Linux Development Kit - Hardware Overview.png"
   },
   {
+    "asset_id": "gpio-bdc8986bd04c23efeaf5",
+    "board": "reComputer RK3576 Module Dev Kit",
+    "manufacturer": "Seeed Studio",
+    "processor": "RK3576",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · reComputer RK3576 I/O board V1.0 schematic sheet 10, J4 · expansion GPIO. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/8127431aa5c4144aa28d3f876f4155223cd7591461803369b7db88d19e2e76f8.svg",
+    "sha256": "8127431aa5c4144aa28d3f876f4155223cd7591461803369b7db88d19e2e76f8",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8127431aa5c4144aa28d3f876f4155223cd7591461803369b7db88d19e2e76f8.svg | https://www.seeedstudio.com/reComputer-RK3576-Module-Dev-Kit-p-6952.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-d2d7eb2ada90c62e6c",
     "board": "reComputer RK3576 Module Dev Kit",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/c53303991d89f30f5ae0bce4345a71f0c07f3934bd4ce0b8a752d2f6bdd9f172.jpg",
@@ -53290,7 +53745,7 @@
     "asset_id": "source-ed13abe774a7e0cd0c",
     "board": "reComputer RK3576 Module Dev Kit",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/bec60964d393421fcff664c3489a1d460dd1402d160ec0845971754174dac5b5.jpg",
@@ -53300,10 +53755,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Linux SBCs & SoMs (Other)/reComputer RK3576 Module Dev Kit/reComputer RK3576 Module Dev Kit - Hardware Overview (Top).jpg"
   },
   {
+    "asset_id": "gpio-6304bcaf1412013ed4b7",
+    "board": "reComputer RK3576-20",
+    "manufacturer": "Seeed Studio",
+    "processor": "RK3576",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · RK3576 V1.0 reference schematic pp. 9, 16–17, 35 and 38, J3 and level shifters. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/e5f2c9c7498258533509059bb80ec22e0ed0bd03a57e29770380e63c2794fcbb.svg",
+    "sha256": "e5f2c9c7498258533509059bb80ec22e0ed0bd03a57e29770380e63c2794fcbb",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e5f2c9c7498258533509059bb80ec22e0ed0bd03a57e29770380e63c2794fcbb.svg | https://www.seeedstudio.com/reComputer-RK3576-20-p-6816.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-55684d4e837ad8d10c",
     "board": "reComputer RK3576-20",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/8b65677b1cd638d7f7d35348266b3b8754eb8e36f0919f7ee202f1b27d4a9300.jpg",
@@ -53316,7 +53784,7 @@
     "asset_id": "source-01217d883e9c81cf0d",
     "board": "reComputer RK3576-20",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/bac1dca95ba34ab6eb186d2be2d5cd89a6ec9add7475673067f06f3d6a95463f.jpg",
@@ -53329,7 +53797,7 @@
     "asset_id": "source-847c7d7ea35f3e5ada",
     "board": "reComputer RK3576-20",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/4bdc82a3adc695b226976e45a2a0af0489a15acf1728098c635cf986afd8772b.jpg",
@@ -53342,7 +53810,7 @@
     "asset_id": "source-41e573cfe59c67bcb1",
     "board": "reComputer RK3576-20",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/68a5fda5054dcb7679a823257b93cbf3fdbca4a372cbd941ff0aaa7004e163c9.jpg",
@@ -53352,10 +53820,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Linux SBCs & SoMs (Other)/reComputer RK3576-20/reComputer RK3576-20 - Interfaces.jpg"
   },
   {
+    "asset_id": "gpio-0ab6d09b606ba4bbb70b",
+    "board": "reComputer RK3576-30",
+    "manufacturer": "Seeed Studio",
+    "processor": "RK3576",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · RK3576 V1.0 reference schematic pp. 9, 16–17, 35 and 38, J3 and level shifters. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/b7cd8f2f702837eddedafa5f752dcaef395059d4c4cee94b79d24f8313b3ebfc.svg",
+    "sha256": "b7cd8f2f702837eddedafa5f752dcaef395059d4c4cee94b79d24f8313b3ebfc",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b7cd8f2f702837eddedafa5f752dcaef395059d4c4cee94b79d24f8313b3ebfc.svg | https://www.seeedstudio.com/reComputer-RK3576-30-p-6815.html | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-5087c44a8d78e9cf7d",
     "board": "reComputer RK3576-30",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/15ee9687a73b5b07a4431ab877853d65c62611240ee9c24eb1f2b09541435212.jpg",
@@ -53368,7 +53849,7 @@
     "asset_id": "source-d5ce81b31919eeb87f",
     "board": "reComputer RK3576-30",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "RK3576",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/1f26705cd4e232d488332c805bb60561ef8da728dd02fb9d0caa08882dfcc841.jpg",
@@ -55406,10 +55887,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/A205 Carrier Board/A205 Carrier Board - Hardware Overview.jpg"
   },
   {
+    "asset_id": "gpio-8b76245110dbfc800239",
+    "board": "A205E Carrier Board",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson Xavier NX",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · A205E carrier datasheet pp. 4–5, 8 and Seeed A205E Mini PC front-panel numbering. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/e3b11d47b09b487c74642e04a9252e7d72e2785c351c8827a0c64b1dfed36574.svg",
+    "sha256": "e3b11d47b09b487c74642e04a9252e7d72e2785c351c8827a0c64b1dfed36574",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3b11d47b09b487c74642e04a9252e7d72e2785c351c8827a0c64b1dfed36574.svg | https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-874215de6479781603",
     "board": "A205E Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Xavier NX",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/6480702de4a4bfa1782ff7f73612d07745cb20838d0a0c138b36a4e68e560a88.png",
@@ -55419,10 +55913,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/A205E Carrier Board/A205E Carrier Board - Hardware Overview.png"
   },
   {
+    "asset_id": "gpio-4d856f4fdbff89ba4291",
+    "board": "A205E Mini PC",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson Xavier NX",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · A205E carrier datasheet pp. 4–5, 8 and Seeed A205E Mini PC front-panel numbering. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/572d81e87481b0dea998702ef16ca8daf36dcf46d8f8b4089b33d651d6fcc26c.svg",
+    "sha256": "572d81e87481b0dea998702ef16ca8daf36dcf46d8f8b4089b33d651d6fcc26c",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/572d81e87481b0dea998702ef16ca8daf36dcf46d8f8b4089b33d651d6fcc26c.svg | https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-5ba9057e4733885615",
     "board": "A205E Mini PC",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Xavier NX",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/9c4e42387f388f76bfa62927a1baf63292ca3e519339ccc462d4df5364a538b1.png",
@@ -55744,10 +56251,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/J501 Carrier Board/J501 Carrier Board - Pin Definition Table (DI-DO-CAN).jpg"
   },
   {
+    "asset_id": "gpio-561045f09039f12ee6c9",
+    "board": "Jetson Mate",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson Nano",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Jetson Mate V1.0 schematic sheet 25, J12 and the Seeed hardware overview. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/80ea30260633db053db83be0faacee711d8d1721ed15e178745a61f149cc9713.svg",
+    "sha256": "80ea30260633db053db83be0faacee711d8d1721ed15e178745a61f149cc9713",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/80ea30260633db053db83be0faacee711d8d1721ed15e178745a61f149cc9713.svg | https://wiki.seeedstudio.com/Jetson-Mate/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-a9fc477e3803f9b31e",
     "board": "Jetson Mate",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Nano",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/848466020eb647eb984a583bf7ba3c3cdcad9c84869fc8cc3a14dd62e686e0a5.png",
@@ -55760,7 +56280,7 @@
     "asset_id": "source-f9d5d993a456d01a22",
     "board": "Jetson Mate",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Nano",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/0cf16e49150acc84e2a6a66fc7c74805b4de300022cfd1c136d18fe529180e5b.png",
@@ -55822,10 +56342,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/Mini J501 Carrier Board/Mini J501 Carrier Board - Hardware Overview (Top).png"
   },
   {
+    "asset_id": "gpio-f23530a2ad9d313dfe54",
+    "board": "reComputer Industrial J2011",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson Xavier NX",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · J201 V1.2 schematic sheets 3 and 20 and J20 series DI / DO / CAN usage table. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/10a210f52a0157aca0203b2c9542d5125eaf829a8f6f04ed59af4a68fac98b59.svg",
+    "sha256": "10a210f52a0157aca0203b2c9542d5125eaf829a8f6f04ed59af4a68fac98b59",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/10a210f52a0157aca0203b2c9542d5125eaf829a8f6f04ed59af4a68fac98b59.svg | https://wiki.seeedstudio.com/reComputer_Industrial_J20_Hardware_Interfaces_Usage/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-d9b67c7ce36a165044",
     "board": "reComputer Industrial J2011",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Xavier NX",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/29ed06a86870f5cbb2b973e5d9411e9d72c21c09becaa06b4b2a68e780e1061c.png",
@@ -55838,7 +56371,7 @@
     "asset_id": "source-69b70acccd7e3ccdf7",
     "board": "reComputer Industrial J2011",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson Xavier NX",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/76953265c758ed44001879e538fe850c024401b2311c9fa3598a5c213a57ea1d.jpg",
@@ -56420,10 +56953,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/reComputer Robotics J501/reComputer Robotics J501 - Pin Definition Table (RTC Header).png"
   },
   {
+    "asset_id": "gpio-57eab0bf1283e9f284b1",
+    "board": "reComputer Robotics J601",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson AGX Thor",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · J601 Hardware & I/O GPIO table, V1.0 schematic p. 33 and carrier datasheet pp. 50–51. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/64bda8b2354c78294c85370afea9bed825813831530882e9a0f65000a5cca1fd.svg",
+    "sha256": "64bda8b2354c78294c85370afea9bed825813831530882e9a0f65000a5cca1fd",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/64bda8b2354c78294c85370afea9bed825813831530882e9a0f65000a5cca1fd.svg | https://wiki.seeedstudio.com/jetson/recomputer_robotics_j601/hardware_and_interface_usage/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-2f13bc9c08c30cb721",
     "board": "reComputer Robotics J601",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Thor",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/fbd93ca6587e94ceaae2d4c3fb702044841b97ba3dbd31a2f4b095d8e4a84426.jpg",
@@ -56436,7 +56982,7 @@
     "asset_id": "source-f987b21141a5e967bd",
     "board": "reComputer Robotics J601",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Thor",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/41073a28131edd3b7e95f5651e56c5bc20e95699244c0ea8795acf5acb3a6b43.png",
@@ -56449,7 +56995,7 @@
     "asset_id": "source-2ce7dfc5a697d5c1ce",
     "board": "reComputer Robotics J601",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Thor",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/f48d8020075822243205bae2389f195ae1a1e0bb44518ece1030f4e9c7abc894.png",
@@ -56563,10 +57109,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/reServer Industrial J2011/reServer Industrial J2011 - Hardware Overview.jpg"
   },
   {
+    "asset_id": "gpio-0f898e860447ee560a42",
+    "board": "reServer J501",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson AGX Orin",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · J501 v1.0 schematic sheets 5 and 22, J25 and output transistors. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/b3e9b0d0d6eed5191c14e5e90873621faacdc2eb5e580919dcd29ef7d6c2b307.svg",
+    "sha256": "b3e9b0d0d6eed5191c14e5e90873621faacdc2eb5e580919dcd29ef7d6c2b307",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3e9b0d0d6eed5191c14e5e90873621faacdc2eb5e580919dcd29ef7d6c2b307.svg | https://wiki.seeedstudio.com/reserver_j501_getting_started/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-220d5acc223cf74f13",
     "board": "reServer J501",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Orin",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/553214bbf3fdd68edd2f8b9a94c3cfae2d78f3070b177d7a02db37288471e274.jpg",
@@ -56654,10 +57213,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/reComputer Jetson (NVIDIA)/Robotics J401 Carrier Board/Robotics J401 Carrier Board - Pin Definition Table (CAN1 Header).png"
   },
   {
+    "asset_id": "gpio-062b0caab540b3e96e21",
+    "board": "Robotics J601 Carrier Board",
+    "manufacturer": "Seeed Studio",
+    "processor": "NVIDIA Jetson AGX Thor",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · J601 Hardware & I/O GPIO table, V1.0 schematic p. 33 and carrier datasheet pp. 50–51. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/fc449d2b8b23bf1e73d13a456a6280da0246aeeaaf5d7d78dd2494ab852ecd04.svg",
+    "sha256": "fc449d2b8b23bf1e73d13a456a6280da0246aeeaaf5d7d78dd2494ab852ecd04",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fc449d2b8b23bf1e73d13a456a6280da0246aeeaaf5d7d78dd2494ab852ecd04.svg | https://wiki.seeedstudio.com/jetson/recomputer_robotics_j601/hardware_and_interface_usage/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-8f1bdfac987f4e3cbc",
     "board": "Robotics J601 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Thor",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/47113be38d8fe05f4f8e4861086d0ec3f0a2eaa9240371adf19db19a380cbaa4.png",
@@ -56670,7 +57242,7 @@
     "asset_id": "source-6c251b015da8c4d7fb",
     "board": "Robotics J601 Carrier Board",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "NVIDIA Jetson AGX Thor",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/bcdcd9936ea1246fe6134512ddce2d75f4b88959874f547df101d7e7ef7e2f9b.png",
@@ -57447,10 +58019,23 @@
     "original_collection_paths": "Seeed Studio Board Reference/Seeeduino (Arduino-Compatible)/Seeeduino V4.0/Seeeduino V4.0 - Hardware Overview.png"
   },
   {
+    "asset_id": "gpio-13cb2cace7f3d4029638",
+    "board": "IoT Button",
+    "manufacturer": "Seeed Studio",
+    "processor": "ESP32-C6",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · IoT Button-C6 V2.0 · schematic sheet 5 and KiCad B.Cu footprints TP11–TP20. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/aea3ce0a580cdda5255ee0790a8739feb840d16e875378bb75ad615fecb0615b.svg",
+    "sha256": "aea3ce0a580cdda5255ee0790a8739feb840d16e875378bb75ad615fecb0615b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/aea3ce0a580cdda5255ee0790a8739feb840d16e875378bb75ad615fecb0615b.svg | https://wiki.seeedstudio.com/getting_started_with_seeed_iot_button/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-5662b47a63e5bc29c8",
     "board": "IoT Button",
     "manufacturer": "Seeed Studio",
-    "processor": "",
+    "processor": "ESP32-C6",
     "reference_type": "source reference",
     "review": "Unreviewed source",
     "file": "media/9226012a7eb18bb6639588d0e01f20f8d589a141d0ecd4d11d695245ebf301d1.png",
@@ -58045,6 +58630,19 @@
     "original_collection_paths": "Seeed Studio Board Reference/Wio (IoT Dev Boards)/Wio Tracker - GPS, BT3.0, GSM/Wio Tracker - GPS, BT3.0, GSM - Hardware Overview (Top).png"
   },
   {
+    "asset_id": "gpio-75c1f21f762035e49eb0",
+    "board": "Wio Tracker L1",
+    "manufacturer": "Seeed Studio",
+    "processor": "nRF52840",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Seeed Wio Tracker L1 Hardware Overview · OLED board silkscreen and interface specifications. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/4c4326586f0674c552d13e6a69ded04f393b719f4872d9d2de78b47132fcd76b.svg",
+    "sha256": "4c4326586f0674c552d13e6a69ded04f393b719f4872d9d2de78b47132fcd76b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4c4326586f0674c552d13e6a69ded04f393b719f4872d9d2de78b47132fcd76b.svg | https://wiki.seeedstudio.com/wio_tracker_l1_node/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "source-47678ee4ef6d7afdfb",
     "board": "Wio Tracker L1",
     "manufacturer": "Seeed Studio",
@@ -58082,6 +58680,19 @@
     "source_urls": "https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/wio_tracker-l1.png | https://wiki.seeedstudio.com/wio_tracker_l1_node/",
     "rights_status": "Source rights not yet established",
     "original_collection_paths": "Seeed Studio Board Reference/Wio (IoT Dev Boards)/Wio Tracker L1/Wio Tracker L1 - Hardware Overview.png"
+  },
+  {
+    "asset_id": "gpio-e9c72563a7b01bfb6aa9",
+    "board": "Wio Tracker L1 E-Ink",
+    "manufacturer": "Seeed Studio",
+    "processor": "nRF52840",
+    "reference_type": "pinout image",
+    "review": "Seeed Studio · Wio Tracker L1 E-Ink SKU 114993654 · Hardware Overview, PDF p. 5 · board silkscreen. Contact order and signals reviewed on 2026-12-17. No electrical tests.",
+    "file": "media/abccaca2f45d78e2c19dc0c2e7aaaa29a618f7c403e926b83d7fc9e9016b8f39.svg",
+    "sha256": "abccaca2f45d78e2c19dc0c2e7aaaa29a618f7c403e926b83d7fc9e9016b8f39",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/abccaca2f45d78e2c19dc0c2e7aaaa29a618f7c403e926b83d7fc9e9016b8f39.svg | https://wiki.seeedstudio.com/wio_tracker_l1_node/ | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.",
+    "original_collection_paths": ""
   },
   {
     "asset_id": "source-593685a78e80dd51a5",
@@ -68549,6 +69160,19 @@
     "original_collection_paths": ""
   },
   {
+    "asset_id": "gpio-80f61e504fefa73161b5",
+    "board": "StackChan Core",
+    "manufacturer": "M5Stack",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Checked CoreS3 U5 and BUS1, C156 underside label, CoreS3 manual p.15 and M5Stack C156 on 2026-12-17. No electrical test.",
+    "file": "media/742f1693c883e6a78c9ca8d3f556dd6b0bf4932626361fd9062c533d4376aa6b.svg",
+    "sha256": "742f1693c883e6a78c9ca8d3f556dd6b0bf4932626361fd9062c533d4376aa6b",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/742f1693c883e6a78c9ca8d3f556dd6b0bf4932626361fd9062c533d4376aa6b.svg | https://docs.m5stack.com/en/core/StackChan_Core | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
     "asset_id": "vendor-8e149e06674e26b42c2f",
     "board": "StackChan Core",
     "manufacturer": "M5Stack",
@@ -68597,6 +69221,19 @@
     "file": "media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg",
     "sha256": "d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b",
     "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d480fd06317b6c944d2b787f9186b4c7b8b595dbb6ed2aa3d5c643854747908b.svg | https://docs.m5stack.com/en/chain/Chain_RGB | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-bd3d55480eb0a1611bfc",
+    "board": "DinMeter v1.1",
+    "manufacturer": "M5Stack",
+    "processor": "ESP32-S3FN8",
+    "reference_type": "pinout image",
+    "review": "Checked M1 and R9/R10, Stamp-S3A pin map and product PinMap and M5Stack K134-V11 on 2026-12-17. No electrical test.",
+    "file": "media/c5502cf0fd2c2bad5f0a8469e54f7610ccc29e7a89b9a6916f21e6c43b25ddfa.svg",
+    "sha256": "c5502cf0fd2c2bad5f0a8469e54f7610ccc29e7a89b9a6916f21e6c43b25ddfa",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c5502cf0fd2c2bad5f0a8469e54f7610ccc29e7a89b9a6916f21e6c43b25ddfa.svg | https://docs.m5stack.com/en/core/DinMeter_v1.1 | https://creativecommons.org/licenses/by/4.0/",
     "rights_status": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.",
     "original_collection_paths": ""
   },
@@ -68845,6 +69482,32 @@
     "sha256": "6d351a8893c71686602c1b53ddbcee1ea32d2ea7760d35855ae09bf03664eb19",
     "source_urls": "https://raw.githubusercontent.com/waveshareteam/esp32-s3-lr1121-oled-1.54/de469df0b7157b0b02bd9048d8e80b7abc07f5dc/hardware/schematics/esp32-s3-lr1121-oled-1_54_schematics.pdf | https://docs.waveshare.com/ESP32-S3-LR1121-OLED-1.54",
     "rights_status": "Manufacturer artwork; reuse and print rights not established. Inclusion does not relicense the original.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-3ace041501b624e6de4e",
+    "board": "ESP32-S3-RS485-WLED",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare WLED PCB markings • Espressif ESP32-S3 pin functions. Match the printed board revision. No bench test.",
+    "file": "media/5ef42bf706b625aa1afd81c98089b4cddc0d562dd2ec16da05c1553cdc47085a.svg",
+    "sha256": "5ef42bf706b625aa1afd81c98089b4cddc0d562dd2ec16da05c1553cdc47085a",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5ef42bf706b625aa1afd81c98089b4cddc0d562dd2ec16da05c1553cdc47085a.svg | https://docs.waveshare.com/ESP32-S3-RS485-WLED | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
+    "original_collection_paths": ""
+  },
+  {
+    "asset_id": "gpio-3d570c45c68f1df9b870",
+    "board": "ESP32-S3-RS485-WLED",
+    "manufacturer": "Waveshare",
+    "processor": "ESP32-S3",
+    "reference_type": "pinout image",
+    "review": "Model and physical connector checked against Waveshare WLED PCB markings • Espressif ESP32-S3 pin functions. Match the printed board revision. No bench test.",
+    "file": "media/af5121e14d1ce0030e564b1f0223088ebde68c84cdfb0a8164d348bfedc734ab.svg",
+    "sha256": "af5121e14d1ce0030e564b1f0223088ebde68c84cdfb0a8164d348bfedc734ab",
+    "source_urls": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/af5121e14d1ce0030e564b1f0223088ebde68c84cdfb0a8164d348bfedc734ab.svg | https://docs.waveshare.com/ESP32-S3-RS485-WLED | https://creativecommons.org/licenses/by/4.0/",
+    "rights_status": "Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.",
     "original_collection_paths": ""
   },
   {

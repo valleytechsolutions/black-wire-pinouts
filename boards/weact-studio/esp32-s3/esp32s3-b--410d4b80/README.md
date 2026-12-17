@@ -4,7 +4,7 @@
 
 Revision: ESP32S3-B · PCB revision unspecified
 
-Coverage: B layout with ESP32-S3-R8. Treat IO35 through IO37 as reserved for octal PSRAM. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.
+Coverage: Component side. Antenna up, USB down. Count both rows from the antenna end. B layout with ESP32-S3-R8. Leave GPIO35, 36 and 37 to octal PSRAM. GPIO48 serves RGB. GPIO19 and GPIO20 overlap USB. GPIO39–42 overlap JTAG. GPIO0 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32s3-b)
 
@@ -25,7 +25,7 @@ SHA-256 of manufacturer original: `6015b6b34a8207da483c3b0cc72c3d408a236c8adfb68
 - **schematic / board**: [ESP32S3-B · header schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-B/Hardware/ESP32_S3_B_Sch%20.pdf) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
-B layout with ESP32-S3-R8. Treat IO35 through IO37 as reserved for octal PSRAM. Turn USB down. Count both rows from the antenna. The labels show physical nets. Check the fitted memory configuration before using IO35 through IO37.
+Component side. Antenna up, USB down. Count both rows from the antenna end. B layout with ESP32-S3-R8. Leave GPIO35, 36 and 37 to octal PSRAM. GPIO48 serves RGB. GPIO19 and GPIO20 overlap USB. GPIO39–42 overlap JTAG. GPIO0 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -98,5 +98,23 @@ Component side, antenna up and USB down. Count from the top of each header.
 | GND / 22 | Ground | From top. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-AorB/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e/ESP32S3-B/Hardware/ESP32_S3_B_Sch%20.pdf) · Page 1 · Right header · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## ESP32S3-B · Physical GPIO headers
+
+**pinout image** · Cross-checked with WeAct Studio Page 1 · Left header and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![ESP32S3-B reference preview](../../../../library/thumbs/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.webp)](../../../../library/media/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.svg)
+
+[Open original reference](../../../../library/media/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.ESP32S3-AorB/tree/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Antenna up, USB down. Count both rows from the antenna end. B layout with ESP32-S3-R8. Leave GPIO35, 36 and 37 to octal PSRAM. GPIO48 serves RGB. GPIO19 and GPIO20 overlap USB. GPIO39–42 overlap JTAG. GPIO0 also serves BOOT. Alternate functions depend on configuration. Check occupied nets before driving pins.
+
+Image revision: ESP32S3-B · PCB revision unspecified
+
+SHA-256: `511189d59382c8310a638051b17c46179d277018013d94b768ab2a46c58c9c90`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

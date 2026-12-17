@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 - **hardware-guide / board**: [M5Stack S007 · M5Stamp S3](https://docs.m5stack.com/en/core/StampS3) · online
+- **hardware-guide / board**: [M5Stack S007 · Stamp-S3 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Stamp-S3.pdf) · online
 
 Component side up. Antenna at the top, USB at the bottom. Read each edge from top to bottom. Edge pads only. L and R positions are reading aids. The diagram omits underside contacts and alternate functions.
 

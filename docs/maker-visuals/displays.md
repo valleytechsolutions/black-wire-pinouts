@@ -382,11 +382,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-9c3c662ef20d)
 
-[![2.13inch e-Paper HAT (C) / identification photo](../../library/maker-thumbs/0aa222d714760fdd968c9d36e45e1cccb23c3f1166cab7b816193543b1a67098.webp)](../../library/maker-media/0aa222d714760fdd968c9d36e45e1cccb23c3f1166cab7b816193543b1a67098.jpg)
+[![2.13inch e-Paper HAT (C) / pinout image](../../library/maker-thumbs/874673fa2202c39648e30a40436ac10f1427d5fd10465d5a01e13f8790a7ae58.webp)](../../library/maker-media/874673fa2202c39648e30a40436ac10f1427d5fd10465d5a01e13f8790a7ae58.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare HAT (C) • Rev2.1 silkscreen and product view. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## 2.13inch e-Paper HAT (D)
 
@@ -694,11 +694,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-ca6ff85d88cc)
 
-[![4.3inch e-Paper UART Module / identification photo](../../library/maker-thumbs/ffa7cb60474412e5e42b652ed35bb7c28f66ac4715e65f9a64f2680ded8b6995.webp)](../../library/maker-media/ffa7cb60474412e5e42b652ed35bb7c28f66ac4715e65f9a64f2680ded8b6995.jpg)
+[![4.3inch e-Paper UART Module / pinout image](../../library/maker-thumbs/375c419e742b8ec3ebb5fe984d7fc4d128411d1d764036f06d78ca38a45db151.webp)](../../library/maker-media/375c419e742b8ec3ebb5fe984d7fc4d128411d1d764036f06d78ca38a45db151.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare 4.3 inch UART module • rear silkscreen and module manual. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## 5.65inch e-Paper Module (F)
 
@@ -1028,9 +1028,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-fruit-jam-touch-deck-rev-a)
 
-[Rev A 32-pin Fruit Jam expansion header](https://circuit.adafruit-playground.com/b/fruit-jam-touchdeck-rev-a.png) · manufacturer-hosted
+[![Fruit Jam Touch Deck Rev A / pinout image](../../library/maker-thumbs/08d56963b60bca17ffdecde3f5ef5571d90ba8ed50ea1b24a481c96e829ea276.webp)](../../library/maker-media/08d56963b60bca17ffdecde3f5ef5571d90ba8ed50ea1b24a481c96e829ea276.svg)
 
-Adafruit manufacturer artwork. Redistribution and print permission for this image have not been established. The guide links to the original.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## GC9A01 round TFT modules
 

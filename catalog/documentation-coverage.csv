@@ -66,8 +66,8 @@ adafruit-esp32-mini-sparkle-motion,Adafruit Mini Sparkle Motion,Adafruit,board,0
 adafruit-esp32-p4-gpio,Adafruit P4 GPIO,Adafruit,board,0,0,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://github.com/adafruit/circuitpython/tree/main/ports/espressif/boards/adafruit_p4gpio
 adafruit-esp32-qt-py-esp32-pico,Adafruit QT Py ESP32 Pico,Adafruit,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5395
 adafruit-esp32-qt-py-esp32-s2-including-ufl-version,Adafruit QT Py ESP32-S2 (including uFL version),Adafruit,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-qt-py-esp32-s2/pinouts
-adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,Adafruit,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5700
-adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,Adafruit,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.adafruit.com/product/5426
+adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,Adafruit,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.adafruit.com/product/5700
+adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,Adafruit,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.adafruit.com/product/5426
 adafruit-esp32-sparkle-motion,Adafruit Sparkle Motion,Adafruit,board,0,1,0,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sparkle-motion/pinouts
 adafruit-esp32-vindie-s2,Adafruit Vindie S2,Adafruit,board,0,0,0,1,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
 adafruit-esp32-esp32-s2-reverse-tft-feather,ESP32-S2 Reverse TFT Feather,Adafruit,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/esp32-s2-reverse-tft-feather/pinouts
@@ -377,7 +377,7 @@ luatos-esp32-core-esp32c3,Luatos Core ESP32C3,Luatos,board,0,0,0,1,1,missing,Boa
 luatos-esp32-esp32-c3-core-board-ch343-usb-uart,Luatos ESP32-C3 Core Board – CH343 USB UART,Luatos,board,0,2,0,1,1,checked-model-page,Board datasheet not yet recorded,https://wiki.luatos.org/chips/esp32c3/board.html
 m5stack-esp32-atom-echo-smart-speaker,ATOM Echo Smart Speaker,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Voice.pdf
 m5stack-esp32-atom-lite-esp32-iot,ATOM Lite ESP32 IoT,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/ATOM%20Lite
-m5stack-esp32-atom-matrix-esp32,ATOM Matrix ESP32,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/atom_matrix
+m5stack-esp32-atom-matrix-esp32,ATOM Matrix ESP32,M5Stack,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/atom_matrix
 m5stack-esp32-atoms3-dev-kit-w-0-85-inch-screen,AtomS3 Dev Kit w/ 0.85-inch Screen,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3
 m5stack-esp32-atoms3-lite-esp32s3-dev-kit,AtomS3 Lite ESP32S3 Dev Kit,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3%20Lite
 m5stack-esp32-atoms3r,AtomS3R,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R
@@ -387,35 +387,35 @@ m5stack-esp32-core2-esp32-iot,Core2 ESP32 IoT,M5Stack,board,0,1,1,1,4,checked-mo
 m5stack-esp32-cores3,CoreS3,M5Stack,board,0,1,2,1,7,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf
 m5stack-esp32-cores3-esp32-iot,CoreS3 ESP32 IoT,M5Stack,board,0,1,2,1,5,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreS3.pdf
 m5stack-esp32-cores3-se-esp32s3-iot,CoreS3 SE ESP32S3 IoT,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreS3-SE
-m5stack-esp32-dial-smart-rotary-knob-with-touch-screen,Dial - Smart Rotary Knob with Touch Screen,M5Stack,board,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5Dial
-m5stack-esp32-esp32-basic-core-iot,ESP32 Basic Core IoT,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/basic_v2.6
+m5stack-esp32-dial-smart-rotary-knob-with-touch-screen,Dial - Smart Rotary Knob with Touch Screen,M5Stack,board,0,2,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5Dial
+m5stack-esp32-esp32-basic-core-iot,ESP32 Basic Core IoT,M5Stack,board,0,2,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/basic_v2.6
 m5stack-esp32-m5paper-esp32-dev-kit,M5Paper ESP32 Dev Kit,M5Stack,board,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Paper
 m5stack-esp32-cardputer-m5stamps3-powered-mini-computer,M5Stack CardPuter - M5StampS3 powered mini computer,M5Stack,board,0,1,2,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Cardputer
 m5stack-esp32-cardputer-m5stamps3-powered-mini-computer-microros,M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS),M5Stack,board,0,1,2,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Cardputer
-m5stack-esp32-din-meter-w-m5stamps3,M5Stack Din Meter w/ M5StampS3,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter
+m5stack-esp32-din-meter-w-m5stamps3,M5Stack Din Meter w/ M5StampS3,M5Stack,board,0,2,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter
 m5stack-esp32-fire-iot,M5Stack FIRE IoT,M5Stack,board,0,1,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Fire_v2.6
 m5stack-esp32-tab5-iot-development-kit,M5Stack Tab5 IoT Development Kit,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Tab5
 m5stack-esp32-timer-camera-x,M5Stack Timer Camera X,M5Stack,board,0,0,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://docs.m5stack.com/en/unit/timercam_x
 m5stack-esp32-m5stamp-c3,M5Stamp C3,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3
-m5stack-esp32-m5stamp-s3,M5Stamp S3,M5Stack,board,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StampS3
+m5stack-esp32-m5stamp-s3,M5Stamp S3,M5Stack,board,0,2,0,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StampS3
 m5stack-esp32-m5stickc-esp32-pico-mini-iot,M5StickC ESP32-PICO Mini IoT,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickC.pdf
 m5stack-esp32-m5stickc-plus-esp32-pico-mini-iot,M5StickC PLUS ESP32-PICO Mini IoT,M5Stack,board,0,1,0,1,3,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickC-Plus.pdf
 m5stack-esp32-stamp-c6lora,Stamp C6LoRa,M5Stack,board,0,2,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp_C6LoRa
-m5stack-esp32-stamp-c3-mate,Stamp-C3 Mate,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3_mate
-m5stack-esp32-stamp-c3u,Stamp-C3U,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3u
+m5stack-esp32-stamp-c3-mate,Stamp-C3 Mate,M5Stack,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3_mate
+m5stack-esp32-stamp-c3u,Stamp-C3U,M5Stack,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3u
 m5stack-esp32-stamp-c3u-mate,Stamp-C3U Mate,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_c3u_mate
 m5stack-esp32-stamp-c5,Stamp-C5,M5Stack,board,0,2,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-C5
-m5stack-esp32-stamp-c5-dip,Stamp-C5 DIP,M5Stack,board,0,1,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-C5_DIP
-m5stack-esp32-stamp-p4,Stamp-P4,M5Stack,board,0,1,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-P4
+m5stack-esp32-stamp-c5-dip,Stamp-C5 DIP,M5Stack,board,0,2,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-C5_DIP
+m5stack-esp32-stamp-p4,Stamp-P4,M5Stack,board,0,2,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-P4
 m5stack-esp32-stamp-pico,Stamp-Pico,M5Stack,board,0,1,0,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_pico
 m5stack-esp32-stamp-pico-diy-kit,Stamp-Pico DIY Kit,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_pico_diy_kit
 m5stack-esp32-stamp-pico-mate,Stamp-Pico Mate,M5Stack,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/stamp_pico_mate
-m5stack-esp32-stamp-s3,Stamp-S3,M5Stack,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StampS3
-m5stack-esp32-stamp-s3-pin1-27,Stamp-S3 PIN1.27,M5Stack,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5StampS3%20PIN1.27
+m5stack-esp32-stamp-s3,Stamp-S3,M5Stack,board,0,1,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StampS3
+m5stack-esp32-stamp-s3-pin1-27,Stamp-S3 PIN1.27,M5Stack,board,0,1,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5StampS3%20PIN1.27
 m5stack-esp32-stamp-s3-pin2-54,Stamp-S3 PIN2.54,M5Stack,board,0,1,0,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5StampS3%20PIN2.54
 m5stack-esp32-stamp-s3a,Stamp-S3A,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3A
 m5stack-esp32-stamp-s3bat,Stamp-S3Bat,M5Stack,board,0,1,0,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3Bat
-m5stack-esp32-stamp-s3bat-dip,Stamp-S3Bat DIP,M5Stack,board,0,1,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3Bat_DIP
+m5stack-esp32-stamp-s3bat-dip,Stamp-S3Bat DIP,M5Stack,board,0,2,1,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3Bat_DIP
 maker-go-esp32-esp32c3-supermini,Maker Go ESP32C3 Supermini,Maker Go,board,0,0,0,1,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
 maker-go-esp32-esp32c6-supermini,Maker Go ESP32C6 Supermini,Maker Go,board,0,0,0,1,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 makerfabs-esp32-matouch-esp32-s3-parallel-tft-with-touch-7,MaTouch ESP32-S3 Parallel TFT with Touch 7“,Makerfabs,board,0,0,0,1,0,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified; Board/device visual reference still needed,
@@ -646,7 +646,7 @@ waveshare-esp32-esp32-s3-matrix-development-board,ESP32-S3-Matrix Development Bo
 waveshare-esp32-esp32-s3-nano,ESP32-S3-Nano,Waveshare,board,0,0,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Nano/Resources-And-Documents
 waveshare-esp32-esp32-s3-photopainter,ESP32-S3-PhotoPainter,Waveshare,board,0,1,1,3,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/ESP32-S3-PhotoPainter
 waveshare-esp32-esp32-s3-pico,ESP32-S3-Pico,Waveshare,board,0,0,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Pico/Resources-And-Documents
-waveshare-esp32-esp32-s3-poe-eth-8di-8do,ESP32-S3-POE-ETH-8DI-8DO,Waveshare,board,0,0,0,2,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/ESP32-S3-POE-ETH-8DI-8DO
+waveshare-esp32-esp32-s3-poe-eth-8di-8do,ESP32-S3-POE-ETH-8DI-8DO,Waveshare,board,0,2,0,2,3,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-POE-ETH-8DI-8DO
 waveshare-esp32-esp32-s3-relay-1ch,ESP32-S3-Relay-1CH,Waveshare,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/esp32-s3-relay-1ch.htm
 waveshare-esp32-esp32-s3-relay-6ch,ESP32-S3-Relay-6CH,Waveshare,board,0,0,1,2,3,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/ESP32-S3-Relay-6CH
 waveshare-esp32-esp32-s3-rgb-matrix,ESP32-S3-RGB-Matrix,Waveshare,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-RGB-Matrix
@@ -690,26 +690,26 @@ waveshare-esp32-esp32-s3-touch-lcd-4b,ESP32-S3-Touch-LCD-4B,Waveshare,board,0,2,
 waveshare-esp32-esp32-s3-touch-lcd-5,ESP32-S3-Touch-LCD-5,Waveshare,board,0,0,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Touch-LCD-5
 waveshare-esp32-esp32-s3-touch-lcd-7,ESP32-S3-Touch-LCD-7,Waveshare,board,0,1,1,4,3,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-7
 waveshare-esp32-esp32-s3-touch-lcd-7b,ESP32-S3-Touch-LCD-7B,Waveshare,board,0,1,1,4,3,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/ESP32-S3-Touch-LCD-7B
-waveshare-esp32-esp32-s3-touch-lcd-7c-box,ESP32-S3-Touch-LCD-7C-BOX,Waveshare,board,0,1,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Touch-LCD-7C-BOX/Resources-And-Documents
+waveshare-esp32-esp32-s3-touch-lcd-7c-box,ESP32-S3-Touch-LCD-7C-BOX,Waveshare,board,0,2,2,1,5,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Touch-LCD-7C-BOX
 waveshare-esp32-esp32-s3-zero,ESP32-S3-Zero,Waveshare,board,0,0,1,1,5,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Zero/Resources-And-Documents
 waveshare-esp32-esp32-touch-lcd-3-5,ESP32-Touch-LCD-3.5,Waveshare,board,0,0,0,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/esp32-touch-lcd-3.5.htm
 waveshare-esp32-esp32s3-lcd-1-28,ESP32S3-LCD-1.28,Waveshare,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/esp32-s3-lcd-1.28.htm
 waveshare-esp32-esp32s3-touch-lcd-2,ESP32S3-TOUCH-LCD-2,Waveshare,board,0,0,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/esp32-s3-touch-lcd-2.htm
-waveshare-esp32-esp32s3-touch-lcd-2-8,ESP32S3-TOUCH-LCD-2.8,Waveshare,board,0,0,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm
+waveshare-esp32-esp32s3-touch-lcd-2-8,ESP32S3-TOUCH-LCD-2.8,Waveshare,board,0,2,1,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-Touch-LCD-2.8
 waveshare-esp32-servo-driver-with-esp32,Servo Driver with ESP32,Waveshare,board,0,1,2,0,3,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Servo_Driver_with_ESP32
 waveshare-esp32-esp32-s3-tiny-n8r8,Waveshare ESP32-S3-Tiny-N8R8,Waveshare,board,0,0,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/esp32-s3-tiny.htm?sku=33914
-weact-studio-esp32-can485devboardv1-esp32,CAN485DevBoardV1 ESP32,WeAct Studio,board,0,1,2,1,4,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc
-weact-studio-esp32-esp32-core-board,ESP32 Core Board,WeAct Studio,board,0,0,2,1,3,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32CoreBoard/tree/823ee8f58643343854460c12e5730fa75b4ae17f
+weact-studio-esp32-can485devboardv1-esp32,CAN485DevBoardV1 ESP32,WeAct Studio,board,0,1,2,1,5,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc
+weact-studio-esp32-esp32-core-board,ESP32 Core Board,WeAct Studio,board,0,0,2,1,4,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32CoreBoard/tree/823ee8f58643343854460c12e5730fa75b4ae17f
 weact-studio-esp32-esp32-c5-a,ESP32-C5-A,WeAct Studio,board,0,0,1,2,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C5-A/tree/d5019f79805606326918815032a26809b035a5ae
-weact-studio-esp32-esp32-c6-a,ESP32-C6-A,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
+weact-studio-esp32-esp32-c6-a,ESP32-C6-A,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
 weact-studio-esp32-esp32c3-core-board,ESP32C3 Core Board,WeAct Studio,board,0,0,1,1,3,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32C3CoreBoard/tree/957546eca41e4e312f231b69cf42512b97bba3e5
-weact-studio-esp32-esp32c6-mini,ESP32C6-MINI,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI/tree/cf594b8412b8683d17b2666c905668f68bd1152d
-weact-studio-esp32-esp32h2-a,ESP32H2-A,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32H2-A/tree/c53418dd9ca43a7e8243c68474f27160b4a60666
+weact-studio-esp32-esp32c6-mini,ESP32C6-MINI,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32C6-MINI/tree/cf594b8412b8683d17b2666c905668f68bd1152d
+weact-studio-esp32-esp32h2-a,ESP32H2-A,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32H2-A/tree/c53418dd9ca43a7e8243c68474f27160b4a60666
 weact-studio-esp32-esp32s3-a,ESP32S3-A,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32S3-AorB/tree/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e
-weact-studio-esp32-esp32s3-b,ESP32S3-B,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32S3-AorB/tree/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e
-weact-studio-esp32-esp32s3-mini,ESP32S3-MINI,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI/tree/1cc6095a4f8e867c43b59497f444ac8a94b6808c
-weact-studio-esp32-esp32-c6-n4,WeAct Studio ESP32-C6 N4,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
-weact-studio-esp32-esp32-c6-n8,WeAct Studio ESP32-C6 N8,WeAct Studio,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
+weact-studio-esp32-esp32s3-b,ESP32S3-B,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32S3-AorB/tree/c53183ea4aa96c6b7abf2b1dc153bafa22d2b96e
+weact-studio-esp32-esp32s3-mini,ESP32S3-MINI,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI/tree/1cc6095a4f8e867c43b59497f444ac8a94b6808c
+weact-studio-esp32-esp32-c6-n4,WeAct Studio ESP32-C6 N4,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
+weact-studio-esp32-esp32-c6-n8,WeAct Studio ESP32-C6 N8,WeAct Studio,board,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944
 wemos-esp32-lolin-c3-mini,LOLIN C3 Mini,Wemos,board,0,0,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.wemos.cc/en/latest/c3/c3_mini.html
 wemos-esp32-lolin-c3-mini-v1-0,LOLIN C3 Mini v1.0,Wemos,board,0,0,0,1,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 wemos-esp32-lolin-c3-mini-v2-1,LOLIN C3 Mini v2.1,Wemos,board,0,0,0,1,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
@@ -734,17 +734,17 @@ m5stack-expansion-atomic-port-abc-base,Atomic Port ABC Base,M5Stack,board,0,0,0,
 m5stack-expansion-base-bottom,Base Bottom,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/core_bottom
 m5stack-expansion-butterfly-launcher,Butterfly Launcher,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/butterfly
 m5stack-expansion-display-1-14-for-sticks3,Display 1.14 For StickS3,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/display/Display_1.14_For_StickS3
-m5stack-expansion-faces-calculator,Faces Calculator,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Calculator
+m5stack-expansion-faces-calculator,Faces Calculator,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Calculator
 m5stack-expansion-faces-encoder,Faces Encoder,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/encoder
-m5stack-expansion-faces-gamepad,Faces Gamepad,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_gameboy
+m5stack-expansion-faces-gamepad,Faces Gamepad,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_gameboy
 m5stack-expansion-faces-joystick,Faces Joystick,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Joystick
 m5stack-expansion-faces-qwerty,Faces QWERTY,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_keyboard
-m5stack-expansion-hat-8servos,Hat 8Servos,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-8servos
+m5stack-expansion-hat-8servos,Hat 8Servos,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-8servos
 m5stack-expansion-hat-cardkb,Hat CardKB,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-cardkb
 m5stack-expansion-module-audio,Module Audio,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module-Audio
-m5stack-expansion-module-dcmotor,Module DCMotor,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/lego_plus
+m5stack-expansion-module-dcmotor,Module DCMotor,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/lego_plus
 m5stack-expansion-module-goplus,Module GoPlus,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GoPlus
-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,board,0,0,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
+m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
 m5stack-expansion-module-llm,Module LLM,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module-LLM
 m5stack-expansion-module-llm-kit,Module LLM Kit,M5Stack,board,0,0,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20LLM%20Kit
 m5stack-expansion-module-plus,Module Plus,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Plus
@@ -755,11 +755,11 @@ m5stack-expansion-module13-2-lan,Module13.2 LAN,M5Stack,board,0,1,1,0,4,checked-
 m5stack-expansion-module13-2-lora-1262,Module13.2 LoRa-1262,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_LoRa-1262
 m5stack-expansion-module13-2-pwrcan,Module13.2 PwrCAN,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2-PwrCAN
 m5stack-expansion-module13-2-stepmotor-driver-v1-1,Module13.2 Stepmotor Driver v1.1,M5Stack,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Stepmotor%20Driver%20Module13.2%20v1.1
-m5stack-expansion-stamp-lora-1262,Stamp LoRa-1262,M5Stack,board,0,1,1,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
-m5stack-expansion-stamp-lora-1262-i,Stamp LoRa-1262 I,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
-m5stack-expansion-stamp-lora-1262-if,Stamp LoRa-1262 IF,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+m5stack-expansion-stamp-lora-1262,Stamp LoRa-1262,M5Stack,board,0,2,1,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+m5stack-expansion-stamp-lora-1262-i,Stamp LoRa-1262 I,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+m5stack-expansion-stamp-lora-1262-if,Stamp LoRa-1262 IF,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
 m5stack-expansion-stamp-uwb,Stamp UWB,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB
-m5stack-expansion-stamp-uwb-f,Stamp UWB F,M5Stack,board,0,1,1,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB_F
+m5stack-expansion-stamp-uwb-f,Stamp UWB F,M5Stack,board,0,2,1,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB_F
 m5stack-expansion-stamp-addon-c6-for-p4,Stamp-AddOn C6 For P4,M5Stack,board,0,2,1,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_C6_For_P4
 m5stack-expansion-stamp-addon-cam0308,Stamp-AddOn Cam0308,M5Stack,board,0,1,1,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_Cam0308
 m5stack-expansion-stamp-addon-cam3660,Stamp-AddOn Cam3660,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_Cam3660
@@ -855,20 +855,20 @@ lilygo-gpio-device-t-watch-block-ultrasonic,T-Watch Block Ultrasonic,LILYGO,boar
 lilygo-gpio-device-t-watch-s3,T-Watch S3,LILYGO,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-watch-series/t-watch-s3/
 lilygo-gpio-device-t-watch-s3-plus,T-Watch S3 Plus,LILYGO,board,0,0,0,2,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-watch-series/t-watch-s3-plus/
 lilygo-gpio-device-t-watch-ultra,T-Watch Ultra,LILYGO,board,0,0,0,3,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.lilygo.cc/products/t-watch-series/t-watch-ultra/
-m5stack-gpio-device-atom-printer,Atom Printer,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/atom_printer
+m5stack-gpio-device-atom-printer,Atom Printer,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/atom_printer
 m5stack-gpio-device-atom-matrix-v1-1,Atom-Matrix v1.1,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Atom-Matrix_v1.1
 m5stack-gpio-device-atoms3r-cam,AtomS3R-CAM,M5Stack,board,0,1,2,1,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R%20Cam
 m5stack-gpio-device-atoms3r-cam-ai-chatbot,AtomS3R-CAM AI Chatbot,M5Stack,board,0,0,2,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R-CAM%20AI%20Chatbot
-m5stack-gpio-device-atoms3r-ext,AtomS3R-Ext,M5Stack,board,0,0,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R%20Cam
+m5stack-gpio-device-atoms3r-ext,AtomS3R-Ext,M5Stack,board,0,0,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R-Ext
 m5stack-gpio-device-atoms3r-m12,AtomS3R-M12,M5Stack,board,0,1,2,1,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R-M12
 m5stack-gpio-device-atoms3r-m12-volcengine-kit,AtomS3R-M12 Volcengine Kit,M5Stack,board,0,0,2,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3R-M12%20Volcengine%20Kit
-m5stack-gpio-device-atoms3u,AtomS3U,M5Stack,board,0,0,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3U
+m5stack-gpio-device-atoms3u,AtomS3U,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3U
 m5stack-gpio-device-atomu,AtomU,M5Stack,board,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/ATOM%20U
 m5stack-gpio-device-bala,Bala,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/bala
-m5stack-gpio-device-capsule,Capsule,M5Stack,board,0,0,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5Capsule
+m5stack-gpio-device-capsule,Capsule,M5Stack,board,0,1,1,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5Capsule
 m5stack-gpio-device-capsule-v1-1,Capsule v1.1,M5Stack,board,0,2,2,1,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Capsule_v1.1
 m5stack-gpio-device-cardputer-adv,Cardputer-Adv,M5Stack,board,0,1,2,1,5,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Cardputer-Adv
-m5stack-gpio-device-cardputerzero,CardputerZero,M5Stack,board,0,1,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/CardputerZero
+m5stack-gpio-device-cardputerzero,CardputerZero,M5Stack,board,0,3,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/CardputerZero
 m5stack-gpio-device-core2,Core2,M5Stack,board,0,2,1,1,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Core2
 m5stack-gpio-device-core2-v1-1,Core2 v1.1,M5Stack,board,0,2,0,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Core2_v1.1
 m5stack-gpio-device-cores3-lite,CoreS3-Lite,M5Stack,board,0,2,0,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreS3-Lite
@@ -882,7 +882,7 @@ m5stack-gpio-device-stickc-plus,StickC-Plus,M5Stack,board,0,0,0,1,2,recorded-not
 m5stack-gpio-device-unit-poe-p4,Unit PoE-P4,M5Stack,board,0,2,3,1,7,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_PoE-P4
 m5stack-gpio-device-unitv-ov2640,UnitV-OV2640,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/unitv
 m5stack-gpio-device-unitv-ov7740,UnitV-OV7740,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/unitv_ov7740
-m5stack-gpio-device-xiaozhi-card-kit,Xiaozhi Card Kit,M5Stack,board,0,0,0,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Xiaozhi_Card_Kit
+m5stack-gpio-device-xiaozhi-card-kit,Xiaozhi Card Kit,M5Stack,board,0,1,0,1,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Xiaozhi_Card_Kit
 seeed-studio-gpio-device-recamera-hq-poe,reCamera HQ PoE,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reCamera_hq_poe_hardware_and_specs/
 seeed-studio-gpio-device-respeaker-flex-with-xiao-esp32s3,reSpeaker Flex with XIAO ESP32S3,Seeed Studio,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/respeaker_flex_introduction/
 seeed-studio-gpio-device-respeaker-lite-voice-assistant-kit,reSpeaker Lite Voice Assistant Kit,Seeed Studio,board,0,0,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reSpeaker_usb_v3/
@@ -1215,7 +1215,7 @@ waveshare-other-core407i,Core407I,Waveshare,board,0,1,1,0,1,checked-model-page,B
 waveshare-other-core407v,Core407V,Waveshare,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Core407V
 waveshare-other-core407z,Core407Z,Waveshare,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Core407Z
 waveshare-other-core429i,Core429I,Waveshare,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Core429I
-waveshare-other-core4337,Core4337,Waveshare,board,0,0,1,0,0,checked-model-page,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/Core4337
+waveshare-other-core4337,Core4337,Waveshare,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/core4337.htm
 waveshare-other-core4357,Core4357,Waveshare,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Core4357
 waveshare-other-core51822,Core51822,Waveshare,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/core51822.htm
 waveshare-other-core51822-b,Core51822 (B),Waveshare,board,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Core51822_(B)
@@ -1224,14 +1224,14 @@ waveshare-other-core746i,Core746I,Waveshare,board,0,1,1,0,1,checked-model-page,B
 waveshare-other-coreep4ce10,CoreEP4CE10,Waveshare,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/CoreEP4CE10
 waveshare-other-coreep4ce6,CoreEP4CE6,Waveshare,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/CoreEP4CE6
 waveshare-other-evk407i,EVK407I,Waveshare,board,0,1,2,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/EVK407I
-waveshare-other-ex-stm8-q48a-105,EX-STM8-Q48A-105,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/ex-stm8-q48a-105-standard.htm
-waveshare-other-ex-stm8-q64a-207,EX-STM8-Q64A-207,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/ex-stm8-q64a-207-premium.htm
+waveshare-other-ex-stm8-q48a-105,EX-STM8-Q48A-105,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/ex-stm8-q48a-105-standard.htm
+waveshare-other-ex-stm8-q64a-207,EX-STM8-Q64A-207,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/ex-stm8-q64a-207-premium.htm
 waveshare-other-jetson-nano-mini,JETSON NANO MINI,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/JETSON_NANO_MINI
-waveshare-other-jetson-nano-dev-kit,JETSON-NANO-DEV-KIT,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-DEV-KIT
-waveshare-other-jetson-nano-dev-kit-a,JETSON-NANO-DEV-KIT-A,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-DEV-KIT-A
-waveshare-other-jetson-nano-lite-dev-kit,JETSON-NANO-LITE-DEV-KIT,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-LITE-DEV-KIT
-waveshare-other-jetson-orin-nx-16g-dev-kit,JETSON-ORIN-NX-16G-DEV-KIT,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-ORIN-NX-16G-DEV-KIT
-waveshare-other-jetson-tx2-nx-dev-kit,JETSON-TX2-NX-DEV-KIT,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-TX2-NX-DEV-KIT
+waveshare-other-jetson-nano-dev-kit,JETSON-NANO-DEV-KIT,Waveshare,board,0,1,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-DEV-KIT
+waveshare-other-jetson-nano-dev-kit-a,JETSON-NANO-DEV-KIT-A,Waveshare,board,0,1,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-DEV-KIT-A
+waveshare-other-jetson-nano-lite-dev-kit,JETSON-NANO-LITE-DEV-KIT,Waveshare,board,0,1,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-NANO-LITE-DEV-KIT
+waveshare-other-jetson-orin-nx-16g-dev-kit,JETSON-ORIN-NX-16G-DEV-KIT,Waveshare,board,0,1,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-ORIN-NX-16G-DEV-KIT
+waveshare-other-jetson-tx2-nx-dev-kit,JETSON-TX2-NX-DEV-KIT,Waveshare,board,0,1,0,1,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-TX2-NX-DEV-KIT
 waveshare-other-jetson-xavier-nx-dev-kit,JETSON-XAVIER-NX-DEV-KIT,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/JETSON-XAVIER-NX-DEV-KIT
 waveshare-other-nrf51822-eval-kit,NRF51822 Eval Kit,Waveshare,board,0,0,2,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/NRF51822_Eval_Kit
 waveshare-other-nrf52840-eval-kit,NRF52840 Eval Kit,Waveshare,board,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/NRF52840_Eval_Kit
@@ -1269,11 +1269,11 @@ waveshare-other-port407z,Port407Z,Waveshare,board,0,1,1,0,4,checked-model-page,B
 waveshare-other-r3-plus,R3 PLUS,Waveshare,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/R3_PLUS
 waveshare-other-uno-plus,UNO PLUS,Waveshare,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/UNO_PLUS
 waveshare-other-xcore407i,XCore407I,Waveshare,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/XCore407I
-waveshare-other-xnucleo-f030r8,XNUCLEO-F030R8,Waveshare,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/XNUCLEO-F030R8
-waveshare-other-xnucleo-f103rb,XNUCLEO-F103RB,Waveshare,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/XNUCLEO-F103RB
-waveshare-other-xnucleo-f302r8,XNUCLEO-F302R8,Waveshare,board,0,0,0,0,0,recorded-not-rechecked,Board datasheet not yet recorded; Board/device visual reference still needed,https://www.waveshare.com/wiki/XNUCLEO-F302R8
-waveshare-other-xnucleo-f401re,XNUCLEO-F401RE,Waveshare,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/XNUCLEO-F401RE
-waveshare-other-xnucleo-f411re,XNUCLEO-F411RE,Waveshare,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/XNUCLEO-F411RE
+waveshare-other-xnucleo-f030r8,XNUCLEO-F030R8,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf
+waveshare-other-xnucleo-f103rb,XNUCLEO-F103RB,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf
+waveshare-other-xnucleo-f302r8,XNUCLEO-F302R8,Waveshare,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf
+waveshare-other-xnucleo-f401re,XNUCLEO-F401RE,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf
+waveshare-other-xnucleo-f411re,XNUCLEO-F411RE,Waveshare,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://files.waveshare.com/upload/d/d1/Xnucleo-UserManual.pdf
 weact-studio-other-at32f405-48pin-core-board,AT32F405 48Pin Core Board,WeAct Studio,board,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.AT32F405_48Pin_CoreBoard/tree/2423b9b12d2b708957bde1acb83f225cfb0b879c
 weact-studio-other-atmega328p-core-board,ATMEGA328P Core Board,WeAct Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.ATMEGA328P_CoreBoard
 weact-studio-other-ch32v003-core-board,CH32V003 Core Board,WeAct Studio,board,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.CH32V003CoreBoard/tree/8637641ec18374d4e5ee16a38fbe8a7a6922287e
@@ -1652,7 +1652,7 @@ waveshare-rp2350-rp2350-can,RP2350-CAN,Waveshare,board,0,0,2,1,4,checked-model-p
 waveshare-rp2350-rp2350-eth,RP2350-ETH,Waveshare,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/rp2350-eth.htm
 waveshare-rp2350-rp2350-eth-8di-8ro,RP2350-ETH-8DI-8RO,Waveshare,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/rp2350-eth-8di-8ro.htm
 waveshare-rp2350-rp2350-geek,RP2350-GEEK,Waveshare,board,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/RP2350-GEEK
-waveshare-rp2350-rp2350-lcd-0-85,RP2350-LCD-0.85,Waveshare,board,0,1,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/RP2350-Touch-LCD-1.54/Resources-And-Documents
+waveshare-rp2350-rp2350-lcd-0-85,RP2350-LCD-0.85,Waveshare,board,0,1,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/RP2350-LCD-0.85
 waveshare-rp2350-rp2350-lcd-0-96,RP2350-LCD-0.96,Waveshare,board,0,0,0,2,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/RP2350-LCD-0.96
 waveshare-rp2350-rp2350-lcd-1-28,RP2350-LCD-1.28,Waveshare,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/rp2350-lcd-1.28.htm
 waveshare-rp2350-rp2350-lcd-1-47-a,RP2350-LCD-1.47-A,Waveshare,board,0,0,0,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/rp2350-lcd-1.47-a.htm
@@ -1791,7 +1791,7 @@ source-board-6e44b53e5d49d49550,Atomic Motion Base,M5Stack,board,0,1,0,0,2,check
 source-board-0e99ed6e4a3fa9eed5,Atomic PoE Base,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic_PoE_Base
 source-board-2bf34f5de70db40699,Atomic QRCode2 Base,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic_QRCode2_Base
 source-board-631525883d75f9b024,Atomic SPK Base,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic_SPK_Base
-source-board-06fe25e5fc818123d1,Atomic Stepmotor Base,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic%20Stepmotor%20Base
+source-board-06fe25e5fc818123d1,Atomic Stepmotor Base,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic%20Stepmotor%20Base
 source-board-0faecc933796bd04ba,Atomic Voice Base,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/Atomic_Voice_Base
 source-board-db00a56414b9489bd5,AtomS3,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/AtomS3
 source-board-016709a97c893351b5,Tail Bat,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/tailbat
@@ -1805,19 +1805,19 @@ source-board-776cf248a085c91f5b,Base DIN,M5Stack,board,0,2,1,0,4,checked-model-p
 source-board-e3736b3da12836828d,Base DMX,M5Stack,board,0,2,2,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_DMX
 source-board-b06551639f7a523f9f,Base Dual 16340,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_Dual_16340
 source-board-1765fafdbeffdee8ac,Base LAN,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_LAN
-source-board-595c083ddc9277addb,Base LAN PoE v1.2,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/lan_poe_v12
+source-board-595c083ddc9277addb,Base LAN PoE v1.2,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/lan_poe_v12
 source-board-8db6b3a7d82af5e109,Base M5GO Bottom,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_M5GO_Bottom
 source-board-f7de86290aace08049,Base M5GO Bottom2 v1.3,M5Stack,board,0,2,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_M5GO_Bottom2_v1.3
 source-board-51455af15d25dddd34,Base M5GO Charger,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_M5GO_Charger.pdf
 source-board-94cf55d3384002471a,Base PLC-M12,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_PLC-M12
 source-board-fddbe7e2c2e3a86e03,Base X,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_X
 source-board-b3ff3fa15c5e1dc487,Base15,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base15
-source-board-78096def53a41357fa,Base26,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/base26
+source-board-78096def53a41357fa,Base26,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/base26
 source-board-9febb1a95664acbbdf,IoT Base CatM,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/IoT_Base_CatM
 source-board-91f67729d0cbe1a390,IoT Base NBIoT-CN,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/iot_base_nb_cn
-source-board-4387171815548b2ff4,IoT Base Thermal Online CatM,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/thermalonline_catm
-source-board-5ecba9322a25331bc8,StackChan Body,M5Stack,board,0,2,4,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/StackChan_Body
-source-board-c9149fec7e585fb545,Cap CC1101,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/cap/Cap_CC1101.pdf
+source-board-4387171815548b2ff4,IoT Base Thermal Online CatM,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/thermalonline_catm
+source-board-5ecba9322a25331bc8,StackChan Body,M5Stack,board,0,2,4,0,7,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/StackChan_Body
+source-board-c9149fec7e585fb545,Cap CC1101,M5Stack,board,0,3,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/U219
 source-board-58b723a0e6d0c4f9f5,Cap LoRa-1262,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/cap/Cap_LoRa-1262
 source-board-6feafee61eb3334d5e,Cap LoRa868,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/cap/Cap_LoRa868
 source-board-b1a05b454e3b933e4e,Cardputer,M5Stack,board,0,1,2,1,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Cardputer
@@ -1833,9 +1833,9 @@ source-board-f3beadd48f89c7cd3e,Chain Mono,M5Stack,board,0,1,1,0,3,checked-model
 source-board-43452e19ccc479c268,Chain Mount,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_Mount
 source-board-9a4821dd6b3132ad0e,Chain PIR,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_PIR
 source-board-f7a61346daa4a5d9d1,Chain ToF,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_ToF
-source-board-b5d19cbbec5a5c8ee7,AI Pyramid,M5Stack,board,0,1,3,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/AI_Pyramid
-source-board-df22717fc35261a7fc,LLM-8850 Card,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/LLM-8850_Card
-source-board-7636669ce880cc63ca,LLM-8850 Kit,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/LLM-8850_Kit
+source-board-b5d19cbbec5a5c8ee7,AI Pyramid,M5Stack,board,0,2,3,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/AI_Pyramid
+source-board-df22717fc35261a7fc,LLM-8850 Card,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/LLM-8850_Card
+source-board-7636669ce880cc63ca,LLM-8850 Kit,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/LLM-8850_Kit
 source-board-b39a307feb2956657f,Basic,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/basic
 source-board-7248f9fc326a4d6853,Core Metal,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Core_Metal
 source-board-d43cf2169f45b52c21,Core2 For AWS,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/core2_for_aws
@@ -1843,16 +1843,16 @@ source-board-e26c1d94097665811a,Core2 For AWS v1.3,M5Stack,board,0,2,2,0,6,check
 source-board-4bb8e8491bfda69bc4,Core2 v1.3,M5Stack,board,0,2,2,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Core2_v1.3
 source-board-9a155c0d44af0ff70d,CoreS3 Thread BR,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreS3_Thread_BR
 source-board-5b49f71851046f66df,Fire,M5Stack,board,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/fire
-source-board-4cc4250cd910efda18,StackChan,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/StackChan
+source-board-4cc4250cd910efda18,StackChan,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/StackChan
 source-board-16add3f5d8350cb185,Tough,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Tough.pdf
-source-board-b565ce3b072df52f79,Faces Bottom3,M5Stack,board,0,1,1,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Bottom3
+source-board-b565ce3b072df52f79,Faces Bottom3,M5Stack,board,0,2,1,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Bottom3
 source-board-9eefc93576d6d2e68e,Faces Calculator3,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Calculator3
 source-board-84312f51f4f10bbd1a,Faces Gamepad3,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Gamepad3
 source-board-a390fe2249279e4af6,Faces Keyboard3,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Keyboard3
 source-board-cf10c114c8ee9a736d,Hat 18650C,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_18650C
 source-board-105bcbcfa4c4e66ee4,Hat 8Servos v1.1,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_8Servos_v1.1
 source-board-4877090d95c8cc8f2d,Hat ADC,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_ADC
-source-board-ee823cc0c739cc68a9,Hat CBack Driver,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/c_back_driver
+source-board-ee823cc0c739cc68a9,Hat CBack Driver,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/c_back_driver
 source-board-3555cd753818111656,Hat CBack NBIoT,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_CBack_NBIoT
 source-board-1d0ea8ec55f0a394ad,Hat DAC2,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_DAC2
 source-board-399ef10be4806ce3ed,Hat DLight,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_DLight
@@ -1862,7 +1862,7 @@ source-board-d2d3f4c368230182e4,Hat JoyC,M5Stack,board,0,1,0,0,2,checked-model-p
 source-board-e6b5d24c07beacbcef,Hat Joystick,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_Joystick
 source-board-649edcf48a6fd38ddc,Hat Mini EncoderC,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_Mini_EncoderC
 source-board-dc2d1e6efbc6a3aec1,Hat Mini JoyC,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/MiniJoyC
-source-board-3dd88ccd022a68d8c4,Hat NCIR,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-ncir
+source-board-3dd88ccd022a68d8c4,Hat NCIR,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-ncir
 source-board-58e701d75367d6990c,Hat PIR,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_PIR
 source-board-370b1f4efeb3ea0a02,Hat Proto,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-proto
 source-board-b74501e755e031e6a7,Hat RS485,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-rs485
@@ -1872,14 +1872,14 @@ source-board-cc4c1aeca6adcb313e,Hat Thermal,M5Stack,board,0,2,0,0,3,checked-mode
 source-board-6f2f741b0af65afa7a,Hat ToF,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_ToF
 source-board-dd1dfe21c8f7ff15bc,Hat Vibrator,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/Hat_Vibrator
 source-board-7f498022d5cd12274a,Atom JoyStick,M5Stack,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/Atom%20JoyStick
-source-board-e79956a4c0b01a40b6,Atom JoyStick v1.1,M5Stack,board,0,1,2,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/Atom_JoyStick_v1.1
+source-board-e79956a4c0b01a40b6,Atom JoyStick v1.1,M5Stack,board,0,2,2,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/Atom_JoyStick_v1.1
 source-board-226e53b100adda2b6a,BugC2,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/BUGC2
 source-board-0b2d1ea98a7d7a686e,Demo Board,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/demo-board
-source-board-1be2470e4282a1d527,Demo Board-SHT30,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/demo-board_sht30
+source-board-1be2470e4282a1d527,Demo Board-SHT30,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/demo-board_sht30
 source-board-0d52d9da07e5dc63a9,LidarBot,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/lidarbot
 source-board-d8775e9e36120c2195,PM2.5 Air Quality Kit-SHT30,M5Stack,board,0,1,2,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/PM2.5_Air_Quality_Kit-SHT30
 source-board-0b4fcf9abac318ec5a,Scales Kit,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/scales_kit
-source-board-5e4088c95cfe8d7990,StampFly,M5Stack,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/Stamp%20Fly
+source-board-5e4088c95cfe8d7990,StampFly,M5Stack,board,0,2,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/Stamp%20Fly
 source-board-00671040984b2260ab,StampFly v1.1,M5Stack,board,0,2,3,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/StampFly_v1.1
 source-board-8ab88ebf65cd65ab2c,T-Lite,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/app/T-Lite
 source-board-6e3dc9690edea8068a,Module 4EncoderMotor,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_4EncoderMotor
@@ -1891,9 +1891,9 @@ source-board-4a5f789a23ee2fe5d5,Module Bus,M5Stack,board,0,1,0,0,2,checked-model
 source-board-27ec83602a0e893308,Module CC1101,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_CC1101
 source-board-83e8ae5da6a0f34206,Module COMMU,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_COMMU
 source-board-a3728068228391b3e1,Module COMX Cat1,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_COMX_Cat1
-source-board-c560ffe2964a48351a,Module ExtPort For Core2,M5Stack,board,0,1,1,0,5,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf
+source-board-c560ffe2964a48351a,Module ExtPort For Core2,M5Stack,board,0,2,1,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/extport_for_core2
 source-board-95f3859b605dab0a85,Module Fan v1.1,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Fan_v1.1
-source-board-c6c79d67f42fa85245,Module Gateway H2,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20Gateway%20H2
+source-board-c6c79d67f42fa85245,Module Gateway H2,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20Gateway%20H2
 source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
 source-board-05507662d78ca9da33,Module HMI,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/HMI%20Module
 source-board-5184d306f94dee5e99,Module LoRa433 v1.1,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_LoRa433_v1.1
@@ -1913,17 +1913,17 @@ source-board-84d351cb075336ebda,Module13.2 GRBL,M5Stack,board,0,2,1,0,4,checked-
 source-board-c72b7f5c7431b5dc7f,Module13.2 PPS,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2-PPS
 source-board-8fbf3b9eb29a1eb700,Module13.2 Proto,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/proto13.2
 source-board-d80bde771aecefeb74,Module13.2 Proto-Meas,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/proto13.2_mesu
-source-board-b9e9cca64dddf0e6aa,Module13.2 QRCode,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_QRCode
-source-board-428d05b083fd4de67e,Module13.2 RCA,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/RCA%20Module%2013.2
+source-board-b9e9cca64dddf0e6aa,Module13.2 QRCode,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_QRCode
+source-board-428d05b083fd4de67e,Module13.2 RCA,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/RCA%20Module%2013.2
 source-board-5e56132d0a5c47db56,Module13.2 RS232F,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_RS232F
 source-board-f0d28a23bf4b251145,Module13.2 Servo2,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_Servo2
-source-board-252d28a0c9ecfb3277,Stamp ISP,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/StampISP
+source-board-252d28a0c9ecfb3277,Stamp ISP,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/StampISP
 source-board-60f1879faa5e41dd97,Stamp Timer Power,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_Timer_Power
 source-board-4a3f46fbd1ee9fafcc,Air Quality,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Air_Quality.pdf
 source-board-c7abeb928b8dabd964,Air Quality v1.1,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Air_Quality_v1.1
 source-board-a363aa4df93d30377d,Arduino Nesso N1,M5Stack,board,1,1,0,0,8,checked-model-page,,https://docs.m5stack.com/en/core/Arduino_Nesso_N1
-source-board-2e468ee183dfdf8945,Dial v1.1,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Dial_v1.1
-source-board-78312b711a6be4a8c3,DinMeter,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter
+source-board-2e468ee183dfdf8945,Dial v1.1,M5Stack,board,0,2,2,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Dial_v1.1
+source-board-78312b711a6be4a8c3,DinMeter,M5Stack,board,0,2,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter
 source-board-f896f8e97d84ac2686,NanoC6,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/M5NanoC6
 source-board-6185da76f83b0f69dd,PowerHub,M5Stack,board,0,2,2,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PowerHub
 source-board-e457087f1495af50c8,StopWatch,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StopWatch.pdf
@@ -1932,19 +1932,19 @@ source-board-e1d2f2e92df36ccd92,VAMeter,M5Stack,board,0,1,1,0,4,checked-model-pa
 source-board-96cbaa9b0a7a27839f,CoreInk,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/coreink
 source-board-30a956c87d7dcf4e3c,CoreInk Proto Base,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/coreink/proto_base
 source-board-5654dd9b9e82931965,Paper,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Paper
-source-board-dcfd0558f06c475600,PaperColor,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperColor
+source-board-dcfd0558f06c475600,PaperColor,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperColor
 source-board-ec1a5f98814395d523,PaperMono,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperMono
-source-board-7a09d81ba79e06acb2,PaperS3,M5Stack,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperS3
+source-board-7a09d81ba79e06acb2,PaperS3,M5Stack,board,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperS3
 source-board-fce2e6219b7df281a8,Stamp Cat1,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_Cat1
 source-board-d469340b08b191e4f2,Stamp IO,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/stamp_io
-source-board-530769f84cc4ce6441,Stamp PWR485,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/stamp_pwr485
+source-board-530769f84cc4ce6441,Stamp PWR485,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/stamp_pwr485
 source-board-26502d3bfd4e3d490f,Stamp-C3,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-C3
 source-board-3f9607529b57eb2ff6,Stamp-S3 BreakOut,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-S3_BreakOut
 source-board-8894cb7c12ef3c5b52,Stamp-S3A PIN1.27,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3A_PIN127
 source-board-aacdff2ecaa00a03c9,Stamp-S3A PIN2.54,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3A_PIN254
 source-board-a88a1fadbe8a66e238,StamPLC,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StamPLC
-source-board-caaf0accdd6bf81861,StamPLC AC,M5Stack,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamplc/StamPLC_AC
-source-board-a59b6e38adee032109,StamPLC IO,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamplc/StamPLC_IO
+source-board-caaf0accdd6bf81861,StamPLC AC,M5Stack,board,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamplc/StamPLC_AC
+source-board-a59b6e38adee032109,StamPLC IO,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamplc/StamPLC_IO
 source-board-74eada22f46e8feb79,StamPLC PoE,M5Stack,board,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamplc/StamPLC_PoE
 source-board-33e2cea8feb8e51971,StickC-Plus SE,M5Stack,board,0,2,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StickC-Plus_SE
 source-board-baa53577358800c353,StickS3,M5Stack,board,0,2,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StickS3
@@ -1960,7 +1960,7 @@ source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,board,0,1,0,0,3,checked-mode
 source-board-0711046c6ae397d072,Unit 8Angle,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Angle
 source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,board,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Encoder
 source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,board,0,2,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Servos%20Unit
-source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_8Servos2-Chain
+source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_8Servos2-Chain
 source-board-c9be29dd4aabd2546e,Unit Accel,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/accel
 source-board-5ed3e9384fdd5e49f7,Unit ACSSR,M5Stack,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/acssr
 source-board-0cbb8cb1ff28e5754b,Unit ADC,M5Stack,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_ADC
@@ -2134,9 +2134,9 @@ source-board-d0ca02c8c62437c9af,Wifi Shield V1.0,Seeed Studio,board,0,1,1,0,2,ch
 source-board-ce1f990d20c98b6b79,Wifi Shield V1.1,Seeed Studio,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/Wifi_Shield_V1.1/
 source-board-d2e5a0fe79714054e2,Wireless Gate Shield V1.0,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/WireLess_Gate_Shield_V1.0/
 source-board-c4aab704827e8fa8e6,XBee Shield V2.0,Seeed Studio,board,0,0,0,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/XBee_Shield_V2.0/
-source-board-b98860e81260dea498,BeagleBone Blue,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/BeagleBone_Blue/
+source-board-b98860e81260dea498,BeagleBone Blue,Seeed Studio,board,1,1,1,0,2,checked-model-page,,https://wiki.seeedstudio.com/BeagleBone_Blue/
 source-board-be7cc52b09843da466,BeagleBone Green,Seeed Studio,board,1,1,3,0,15,checked-model-page,,https://wiki.seeedstudio.com/BeagleBone_Green/
-source-board-1b9fbe6e6c74c97b22,BeagleBone Green Eco,Seeed Studio,board,1,0,1,0,9,checked-model-page,,https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/
+source-board-1b9fbe6e6c74c97b22,BeagleBone Green Eco,Seeed Studio,board,1,0,1,0,12,checked-model-page,,https://wiki.seeedstudio.com/getting_started_with_seeedstudio_beaglebone_green_eco/
 source-board-92925ce4377c66f0c9,BeagleBone Green Gateway,Seeed Studio,board,1,1,1,1,8,recorded-not-rechecked,,https://wiki.seeedstudio.com/BeagleBone-Green-Gateway/
 source-board-d39ab40c96b76009aa,BeagleBone Green HDMI Cape,Seeed Studio,board,1,0,0,1,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/BeagleBone_Green_HDMI_Cape/
 source-board-75e0efa418d0aa3d8a,Motor Bridge Cape V1.0,Seeed Studio,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
@@ -2185,9 +2185,9 @@ source-board-2a6f76cf24fa45181f,LinkStar H68K,Seeed Studio,board,1,1,0,0,1,recor
 source-board-fadff82abb37efa3ea,LinkStar H68K V2,Seeed Studio,board,1,1,1,0,1,checked-model-page,,https://wiki.seeedstudio.com/h68kv2_datasheet/
 source-board-e899956e609c824cdd,NPi i.MX6ULL Dev Board,Seeed Studio,board,0,0,2,0,4,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/NPi-i.MX6ULL-Dev-Board-Linux-SBC/
 source-board-1edff47c9cee97fc9c,Quantum Mini Linux Development Kit,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/Quantum-Mini-Linux-Development-Kit/
-source-board-769f4e73d34427714a,reComputer RK3576 Module Dev Kit,Seeed Studio,board,0,0,2,0,2,checked-model-page,Board datasheet not yet recorded,https://www.seeedstudio.com/reComputer-RK3576-Module-Dev-Kit-p-6952.html
-source-board-4eeb492918be405a72,reComputer RK3576-20,Seeed Studio,board,1,0,0,0,4,recorded-not-rechecked,,https://www.seeedstudio.com/reComputer-RK3576-20-p-6816.html
-source-board-fd10e45093cc77bb26,reComputer RK3576-30,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.seeedstudio.com/reComputer-RK3576-30-p-6815.html
+source-board-769f4e73d34427714a,reComputer RK3576 Module Dev Kit,Seeed Studio,board,1,0,2,0,3,checked-model-page,,https://www.seeedstudio.com/reComputer-RK3576-Module-Dev-Kit-p-6952.html
+source-board-4eeb492918be405a72,reComputer RK3576-20,Seeed Studio,board,1,0,1,0,5,checked-model-page,,https://www.seeedstudio.com/reComputer-RK3576-20-p-6816.html
+source-board-fd10e45093cc77bb26,reComputer RK3576-30,Seeed Studio,board,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://www.seeedstudio.com/reComputer-RK3576-30-p-6815.html
 source-board-d58ca32f6fa0b35423,reComputer RK3588-30,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.seeedstudio.com/reComputer-RK3588-30-p-6817.html
 source-board-b4dea0da76a7bbd456,SOM STM32MP157C,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/SEEED-SOM-STM32MP157C/
 source-board-1bc9746fa7191f556e,4WD Driver Platform V1.0,Seeed Studio,board,0,0,0,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/4WD_Driver_Platform_V1.0/
@@ -2240,8 +2240,8 @@ source-board-4a9c04e448c0594475,reTerminal E10-1,Seeed Studio,board,1,0,0,0,3,re
 source-board-8a6ca60b3f21712d8a,A203 Carrier Board,Seeed Studio,board,1,2,0,0,6,checked-model-page,,https://wiki.seeedstudio.com/reComputer_A203_Flash_System/
 source-board-b2530201efa3873193,A203E Mini PC,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_A203E_Flash_System/
 source-board-30302252fc47f679fc,A205 Carrier Board,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/reComputer_A205_Flash_System/
-source-board-898e4bd259b43937dd,A205E Carrier Board,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/
-source-board-4b43a23fae89f9579e,A205E Mini PC,Seeed Studio,board,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/
+source-board-898e4bd259b43937dd,A205E Carrier Board,Seeed Studio,board,1,0,0,0,2,checked-model-page,,https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/
+source-board-4b43a23fae89f9579e,A205E Mini PC,Seeed Studio,board,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_A205E_Flash_System/
 source-board-ea5a9400b09023d4d4,A206 Carrier Board,Seeed Studio,board,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_Jetson_Series_Introduction/
 source-board-3828a950e19fb1aa02,A603 Carrier Board,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/reComputer_A603_Flash_System/
 source-board-7e935064cf6e2ee755,A607 Carrier Board,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/reComputer_A607_Flash_System/
@@ -2251,9 +2251,9 @@ source-board-117e877111f3bbb924,J401 Carrier Board,Seeed Studio,board,1,1,0,0,3,
 source-board-d6c8ce7a020faa7bcc,J401-Mini Carrier Board,Seeed Studio,board,0,2,0,0,6,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/
 source-board-83eada24dce1ad6b97,J401B Carrier Board,Seeed Studio,board,1,0,0,0,2,checked-model-page,,https://wiki.seeedstudio.com/recomputer_j401b_interfaces_usage/
 source-board-3231b0b4eb40cd42ba,J501 Carrier Board,Seeed Studio,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/j501_carrier_board_interfaces_usage/
-source-board-25890607e136c2f767,Jetson Mate,Seeed Studio,board,1,0,1,0,2,checked-model-page,,https://wiki.seeedstudio.com/Jetson-Mate/
+source-board-25890607e136c2f767,Jetson Mate,Seeed Studio,board,1,0,1,0,3,checked-model-page,,https://wiki.seeedstudio.com/Jetson-Mate/
 source-board-452a66d3eb8fbd3417,Mini J501 Carrier Board,Seeed Studio,board,1,0,0,0,8,checked-model-page,,https://wiki.seeedstudio.com/recomputer_j501_mini_getting_started/
-source-board-d07c7d9d8c8a3d8f38,reComputer Industrial J2011,Seeed Studio,board,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reComputer_Industrial_J20_Hardware_Interfaces_Usage/
+source-board-d07c7d9d8c8a3d8f38,reComputer Industrial J2011,Seeed Studio,board,1,0,1,0,3,checked-model-page,,https://wiki.seeedstudio.com/reComputer_Industrial_J20_Hardware_Interfaces_Usage/
 source-board-c43745b5a06481df20,reComputer J1010,Seeed Studio,board,1,0,0,0,5,checked-model-page,,https://wiki.seeedstudio.com/reComputer_Jetson_Series_Hardware_Layout/
 source-board-475453a94502db1013,reComputer J1020 V1,Seeed Studio,board,1,2,0,0,2,checked-model-page,,https://wiki.seeedstudio.com/reComputer_J1020_A206_Flash_JetPack/
 source-board-1aac133918fc097d3f,reComputer J1020 V2,Seeed Studio,board,1,3,1,0,3,checked-model-page,,https://wiki.seeedstudio.com/reComputer_J1020v2_with_Jetson_getting_start/
@@ -2265,13 +2265,13 @@ source-board-e9d9af7d1114221e3e,reComputer Mini J3010,Seeed Studio,board,1,1,0,0
 source-board-5fbb170630fc19a33d,reComputer Mini J3011,Seeed Studio,board,1,1,0,0,6,checked-model-page,,https://wiki.seeedstudio.com/recomputer_jetson_mini_hardware_interfaces_usage/
 source-board-5c1db1d671dea0dbc2,reComputer Robotics J3010,Seeed Studio,board,0,2,0,0,6,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/
 source-board-6f48011d267f2d1ef4,reComputer Robotics J501,Seeed Studio,board,1,1,1,0,12,checked-model-page,,https://wiki.seeedstudio.com/ai_robotics_recomputer_j501_robotics_getting_started/
-source-board-93aed86ced57dd734c,reComputer Robotics J601,Seeed Studio,board,0,0,0,0,3,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
+source-board-93aed86ced57dd734c,reComputer Robotics J601,Seeed Studio,board,1,0,1,0,4,checked-model-page,,https://wiki.seeedstudio.com/jetson/recomputer_robotics_j601/hardware_and_interface_usage/
 source-board-3fa466addb77f4d351,reComputer Rugged J401,Seeed Studio,board,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/ai_robotics_recomputer_rugged_j401_hardware_and_interface_usage/
 source-board-7cf65477191ee9846a,reComputer Super J3011,Seeed Studio,board,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/
 source-board-7f29cc7024abf427a8,reServer Industrial J2011,Seeed Studio,board,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://wiki.seeedstudio.com/reserver_industrial_hardware_interface_usage/
-source-board-7de6fd7504825d6327,reServer J501,Seeed Studio,board,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
+source-board-7de6fd7504825d6327,reServer J501,Seeed Studio,board,1,0,1,0,2,checked-model-page,,https://wiki.seeedstudio.com/reserver_j501_getting_started/
 source-board-5d54dc68faf9496bcc,Robotics J401 Carrier Board,Seeed Studio,board,0,2,1,0,11,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/
-source-board-f4f10eb1386711951c,Robotics J601 Carrier Board,Seeed Studio,board,0,0,0,0,2,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
+source-board-f4f10eb1386711951c,Robotics J601 Carrier Board,Seeed Studio,board,1,0,1,0,3,checked-model-page,,https://wiki.seeedstudio.com/jetson/recomputer_robotics_j601/hardware_and_interface_usage/
 source-board-b2d3dd8ee676eeb89f,reSpeaker 2-Mics Pi HAT,Seeed Studio,board,1,0,2,0,3,checked-model-page,,https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/
 source-board-b84e8a922e3a30cb4f,reSpeaker 4-Mic Array for Raspberry Pi,Seeed Studio,board,1,0,1,0,2,checked-model-page,,https://wiki.seeedstudio.com/ReSpeaker_4_Mic_Array_for_Raspberry_Pi/
 source-board-e9e6dfdd8e5811d456,reSpeaker 4-Mic Linear Array Kit for Raspberry Pi,Seeed Studio,board,1,0,0,0,2,recorded-not-rechecked,,https://wiki.seeedstudio.com/ReSpeaker_4-Mic_Linear_Array_Kit_for_Raspberry_Pi/
@@ -2298,7 +2298,7 @@ source-board-fe83e52f4b213af3e2,Seeeduino Stalker V1.0,Seeed Studio,board,0,0,0,
 source-board-81647f2bd43b44ede6,Seeeduino Stalker V2.3,Seeed Studio,board,0,0,1,0,3,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/Seeeduino_Stalker_v2.3/
 source-board-841f15b713f34747aa,Seeeduino Stalker V3,Seeed Studio,board,1,0,1,0,3,checked-model-page,,https://wiki.seeedstudio.com/Seeeduino-Stalker_v3/
 source-board-79da39109c298c1c4c,Seeeduino V4.0,Seeed Studio,board,1,0,1,0,2,checked-model-page,,https://wiki.seeedstudio.com/Seeeduino_v4.0/
-source-board-da3e9881423f9b6dad,IoT Button,Seeed Studio,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_with_seeed_iot_button/
+source-board-da3e9881423f9b6dad,IoT Button,Seeed Studio,board,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/getting_started_with_seeed_iot_button/
 source-board-138969b01817b1e472,IoT Button for AWS,Seeed Studio,board,1,0,0,0,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/SEEED-IOT-BUTTON-FOR-AWS/
 source-board-93e8ed5cc8e7d6d1af,SenseCAP Card Tracker T1000-E,Seeed Studio,board,1,0,0,0,3,recorded-not-rechecked,,https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/
 source-board-53ef0544272aaa560c,SenseCAP M1 LoRaWAN Indoor Gateway,Seeed Studio,board,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://www.seeedstudio.com/SenseCAP-M1-LoRaWAN-Indoor-Gateway-US915-p-5023.html
@@ -2319,8 +2319,8 @@ source-board-1d1d1bc4a94c83068b,Wio Node,Seeed Studio,board,1,0,1,0,2,checked-mo
 source-board-51eb849298243e37e1,Wio Terminal Chassis - Battery (650mAh),Seeed Studio,board,1,1,0,0,3,checked-model-page,,https://wiki.seeedstudio.com/Wio-Terminal-Chassis-Battery_650mAh/
 source-board-e480465de04274a647,Wio Terminal LoRaWAN Chassis with Antenna-built-in LoRa-E5 and GNSS,Seeed Studio,board,1,0,0,1,1,recorded-not-rechecked,,https://wiki.seeedstudio.com/Wio_Terminal_LoRaWan_Chassis_with_Antenna-built-in_LoRa-E5_and_GNSS_EU868_US915/
 source-board-37f9bdc8a14fc66753,"Wio Tracker - GPS, BT3.0, GSM",Seeed Studio,board,1,0,0,0,2,recorded-not-rechecked,,https://wiki.seeedstudio.com/wio_gps_board/
-source-board-7f5c6549cf76f5e412,Wio Tracker L1,Seeed Studio,board,1,1,0,0,3,checked-model-page,,https://wiki.seeedstudio.com/wio_tracker_l1_node/
-source-board-976577678dfc4cebe8,Wio Tracker L1 E-Ink,Seeed Studio,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/wio_tracker_l1_node/
+source-board-7f5c6549cf76f5e412,Wio Tracker L1,Seeed Studio,board,1,1,0,0,4,checked-model-page,,https://wiki.seeedstudio.com/wio_tracker_l1_node/
+source-board-976577678dfc4cebe8,Wio Tracker L1 E-Ink,Seeed Studio,board,0,3,0,0,2,checked-model-page,Board datasheet not yet recorded,https://wiki.seeedstudio.com/wio_tracker_l1_node/
 source-board-73106bbb60db7faf8b,Wio Tracker L1 Pro,Seeed Studio,board,1,1,0,0,2,checked-model-page,,https://wiki.seeedstudio.com/wio_tracker_l1_node/
 source-board-0cb846db3217a93759,Wio Tracker L2,Seeed Studio,board,1,0,0,0,3,recorded-not-rechecked,,https://wiki.seeedstudio.com/meshtastic_wio_tracker_l2_intro/
 source-board-2e3986c06a4bd69eb2,2KM Long Range RF Link Kit,Seeed Studio,board,1,0,0,0,2,recorded-not-rechecked,,https://wiki.seeedstudio.com/2KM_Long_Range_RF_link_kits_w_encoder_and_decoder/
@@ -2706,14 +2706,14 @@ m5stack-chain-mic,Chain MIC,M5Stack,board,0,2,1,0,2,checked-model-page,Board dat
 m5stack-chain-switch,Chain Switch,M5Stack,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_Switch
 m5stack-toughc5,ToughC5,M5Stack,board,0,4,1,1,7,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/ToughC5
 m5stack-papermono-lite,PaperMono-Lite,M5Stack,board,0,2,1,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/PaperMono-Lite
-m5stack-stackchan-core,StackChan Core,M5Stack,board,0,1,1,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StackChan_Core
+m5stack-stackchan-core,StackChan Core,M5Stack,board,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/StackChan_Core
 m5stack-chain-rgb,Chain RGB,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_RGB
-m5stack-dinmeter-v1-1,DinMeter v1.1,M5Stack,board,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter_v1.1
-m5stack-ai-pyramid-pro,AI Pyramid-Pro,M5Stack,board,0,1,3,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro
+m5stack-dinmeter-v1-1,DinMeter v1.1,M5Stack,board,0,2,1,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/DinMeter_v1.1
+m5stack-ai-pyramid-pro,AI Pyramid-Pro,M5Stack,board,0,2,3,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/ai_hardware/AI_Pyramid-Pro
 arduino-uno-breakout-carrier,UNO Breakout Carrier,Arduino,board,1,2,1,0,4,recorded-not-rechecked,,https://docs.arduino.cc/hardware/uno-breakout-carrier/
 renesas-ek-ra8p1-v1,EK-RA8P1 v1,Renesas,board,0,2,0,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://www.renesas.com/en/design-resources/boards-kits/ek-ra8p1
 waveshare-esp32-s3-lr1121-oled-1-54,ESP32-S3-LR1121-OLED-1.54,Waveshare,board,0,1,1,1,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-LR1121-OLED-1.54
-waveshare-esp32-s3-rs485-wled,ESP32-S3-RS485-WLED,Waveshare,board,0,1,0,1,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-RS485-WLED
+waveshare-esp32-s3-rs485-wled,ESP32-S3-RS485-WLED,Waveshare,board,0,3,0,1,3,checked-model-page,Board datasheet not yet recorded,https://docs.waveshare.com/ESP32-S3-RS485-WLED
 m5stack-base-plc-m12-v1-1,Base PLC-M12 v1.1,M5Stack,board,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/base/Base_PLC-M12_v1.1
 rockbase-nmtech-nm-cyd-c5,NM-CYD-C5,RockBase IoT / NMTech,board,0,3,1,2,4,checked-model-page,Board datasheet not yet recorded,https://wiki.rockbaseiot.com/docs/products/nm-cyd-c5/
 rockbase-nmtech-nm-rf-hat,NM-RF-HAT,RockBase IoT / NMTech,board,0,4,1,0,6,checked-model-page,Board datasheet not yet recorded,https://wiki.rockbaseiot.com/docs/products/nm-rf-hat-quick-start/
@@ -2794,7 +2794,7 @@ sonocotta-attiny1616-development-board,ATtiny1616 Development Board,Sonocotta,bo
 bleeptrack-picoplanet,PicoPlanet,bleeptrack,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://github.com/bleeptrack/picoplanet/blob/794ce11093e69ec444e7fc7a1577da12a297d0bc/README.md
 m5stack-chain-captain-c160,Chain Captain,M5Stack,board,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_Captain
 makerdiary-nrf54l15-connect-kit,nRF54L15 Connect Kit,makerdiary,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://makerdiary.com/products/nrf54l15-connectkit
-m5stack-corematrix-c158,CoreMatrix,M5Stack,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreMatrix
+m5stack-corematrix-c158,CoreMatrix,M5Stack,board,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/CoreMatrix
 waveshare-esp32-s3-rs485-2ch,ESP32-S3-RS485-2CH,Waveshare,board,0,0,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/esp32-s3-rs485-2ch.htm
 waveshare-esp32-c6-relay-1ch-u,ESP32-C6-Relay-1CH-U,Waveshare,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/esp32-c6-relay-1ch-u.htm
 wireless-tag-wt9932c2-tiny,WT9932C2-TINY,Wireless-Tag,board,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.wireless-tag.com/docs/en/WT9932C2-TINY/board_features.html
@@ -3026,8 +3026,8 @@ lilygo-watch-keyboard-c3-v1-0,Watch-Keyboard-C3 V1.0,LILYGO,board,0,0,0,1,1,chec
 pimoroni-yukon,Yukon,Pimoroni,board,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://shop.pimoroni.com/products/yukon
 m5stack-k128-lite-v1b,CoreS3-Lite V1B,M5Stack,board,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/K128-LITE-V1B
 m5stack-k147-v1b,AtomS3R AI Chatbot Kit V1B,M5Stack,board,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/K147-V1B
-m5stack-s018,Stamp-S3 Mini,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3_Mini
-m5stack-s018-dip,Stamp-S3 Mini DIP,M5Stack,board,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/S018-DIP
+m5stack-s018,Stamp-S3 Mini,M5Stack,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/core/Stamp-S3_Mini
+m5stack-s018-dip,Stamp-S3 Mini DIP,M5Stack,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/products/sku/S018-DIP
 pine64-ox64,Ox64,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Ox64/
 pine64-pinecube,PineCube,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/PineCube/
 pine64-quartz64-model-a,Quartz64 Model A,PINE64,board,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://pine64.org/documentation/Quartz64/
@@ -3060,16 +3060,16 @@ nicemcu-c5-2-8ips-v1-0,NiceMCU-C5-2.8IPS,NiceMCU,board,0,1,1,1,1,checked-model-p
 pcbcupid-glyph-s3-lucid-gd008,GLYPH S3 Lucid,PCBCupid,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.pcbcupid.com/documentation/modules/glyph/glyph-s3-lucid/pinouts
 pcbcupid-glyph-s3-motor-driver-gd011,GLYPH S3 Motor Driver,PCBCupid,board,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.pcbcupid.com/documentation/modules/glyph/glyph-s3-motor-driver/pinouts
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pinouts
-maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
-maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
+maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,0,1,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20GPS%20v2.0
+maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GPS_v2.1
 maker-existing-source-board-5184d306f94dee5e99,Module LoRa433 v1.1,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_LoRa433_v1.1
 maker-existing-source-board-19fedbc3541758cfe4,Module LoRaWAN-EU868,M5Stack,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_LoRaWAN-EU868
-maker-existing-m5stack-expansion-module13-2-lora-1262,Module13.2 LoRa-1262,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_LoRa-1262
-maker-existing-m5stack-expansion-stamp-lora-1262,Stamp LoRa-1262,M5Stack,maker,0,0,0,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
-maker-existing-m5stack-expansion-stamp-lora-1262-i,Stamp LoRa-1262 I,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
-maker-existing-m5stack-expansion-stamp-lora-1262-if,Stamp LoRa-1262 IF,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
-maker-existing-m5stack-expansion-stamp-uwb,Stamp UWB,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB
-maker-existing-m5stack-expansion-stamp-uwb-f,Stamp UWB F,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB_F
+maker-existing-m5stack-expansion-module13-2-lora-1262,Module13.2 LoRa-1262,M5Stack,maker,0,1,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2_LoRa-1262
+maker-existing-m5stack-expansion-stamp-lora-1262,Stamp LoRa-1262,M5Stack,maker,0,1,0,0,7,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+maker-existing-m5stack-expansion-stamp-lora-1262-i,Stamp LoRa-1262 I,M5Stack,maker,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+maker-existing-m5stack-expansion-stamp-lora-1262-if,Stamp LoRa-1262 IF,M5Stack,maker,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_LoRa-1262
+maker-existing-m5stack-expansion-stamp-uwb,Stamp UWB,M5Stack,maker,0,1,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB
+maker-existing-m5stack-expansion-stamp-uwb-f,Stamp UWB F,M5Stack,maker,0,1,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp_UWB_F
 maker-existing-source-board-4d02ce62687c830d61,Unit CatM GNSS,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/catm_gnss
 maker-existing-source-board-4469908e23dfc1079d,Unit GPS,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/gps
 maker-existing-source-board-cfb352c345e0ddda30,Unit LoRaE220-433,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit%20LoRaE220-433
@@ -3147,7 +3147,7 @@ maker-waveshare-d604fc30b057,2.13inch Touch e-Paper HAT,Waveshare,maker,0,1,1,0,
 maker-waveshare-d97e93508b6f,2.13inch e-Paper Cloud Module,Waveshare,maker,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_Cloud_Module
 maker-waveshare-bd07805881af,2.13inch e-Paper HAT,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT
 maker-waveshare-3345ab94c78d,2.13inch e-Paper HAT (B),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_(B)
-maker-waveshare-9c3c662ef20d,2.13inch e-Paper HAT (C),Waveshare,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_(C)
+maker-waveshare-9c3c662ef20d,2.13inch e-Paper HAT (C),Waveshare,maker,0,2,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_(C)
 maker-waveshare-16f7dc0a1d9b,2.13inch e-Paper HAT (D),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_(D)
 maker-waveshare-2442ca9ad5a2,2.23inch OLED HAT,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.23inch_OLED_HAT
 maker-waveshare-ab108237da08,2.4inch LCD Module,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/2.4inch_LCD_Module
@@ -3171,7 +3171,7 @@ maker-waveshare-596a74e959a5,4.2inch e-Paper Cloud Module,Waveshare,maker,0,0,0,
 maker-waveshare-7ad311da1c26,4.2inch e-Paper Module,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/4.2inch_e-Paper_Module
 maker-waveshare-1ce8fb9f0b76,4.2inch e-Paper Module (B),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_(B)
 maker-waveshare-4b51a4011fe6,4.2inch e-Paper Module (C),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_(C)
-maker-waveshare-ca6ff85d88cc,4.3inch e-Paper UART Module,Waveshare,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/4.3inch_e-Paper_UART_Module
+maker-waveshare-ca6ff85d88cc,4.3inch e-Paper UART Module,Waveshare,maker,0,3,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/4.3inch_e-Paper_UART_Module
 maker-waveshare-dda30e9fd090,5.65inch e-Paper Module (F),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/5.65inch_e-Paper_Module_(F)
 maker-waveshare-84506f22447b,5.83inch e-Paper HAT,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/5.83inch_e-Paper_HAT
 maker-waveshare-6a6c3a42824b,5.83inch e-Paper HAT (B),Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/5.83inch_e-Paper_HAT_(B)
@@ -3198,10 +3198,10 @@ maker-joy-it-527879a218d8,KY-023 Joystick (X-Y-Axis),Joy-IT,maker,0,1,0,0,2,chec
 maker-joy-it-e32b473dd46c,KY-036 Metal-touch sensor,Joy-IT,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.sensorkit.joy-it.net/en/sensors/ky-036
 maker-joy-it-d820c64e1242,KY-040 Rotary encoder,Joy-IT,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.sensorkit.joy-it.net/en/sensors/ky-040
 maker-existing-m5stack-expansion-faces-encoder,Faces Encoder,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/encoder
-maker-existing-m5stack-expansion-faces-joystick,Faces Joystick,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Joystick
-maker-existing-m5stack-expansion-faces-qwerty,Faces QWERTY,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_keyboard
+maker-existing-m5stack-expansion-faces-joystick,Faces Joystick,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Joystick
+maker-existing-m5stack-expansion-faces-qwerty,Faces QWERTY,M5Stack,maker,0,1,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_keyboard
 maker-existing-m5stack-expansion-hat-cardkb,Hat CardKB,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-cardkb
-maker-existing-source-board-6e3dc9690edea8068a,Module 4EncoderMotor,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_4EncoderMotor
+maker-existing-source-board-6e3dc9690edea8068a,Module 4EncoderMotor,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_4EncoderMotor
 maker-existing-source-board-a56f7ffa7285274433,Module 4EncoderMotor v1.1,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_4EncoderMotor_V1.1
 maker-existing-source-board-834f40b2126ac18fbc,Unit 8Encoder,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Encoder
 maker-existing-source-board-93f8f5b86b82e353c4,Unit Button,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/button
@@ -3274,8 +3274,8 @@ maker-existing-seeed-studio-expansion-xbee-shield,XBee Shield,Seeed Studio,maker
 maker-existing-lilygo-expansion-t-u2t,T-U2T,LILYGO,maker,0,0,0,0,2,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 maker-existing-m5stack-expansion-atomic-port-abc-base,Atomic Port ABC Base,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/atom/AtomPortABC
 maker-existing-m5stack-expansion-butterfly-launcher,Butterfly Launcher,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/butterfly
-maker-existing-m5stack-expansion-faces-calculator,Faces Calculator,M5Stack,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Calculator
-maker-existing-m5stack-expansion-faces-gamepad,Faces Gamepad,M5Stack,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_gameboy
+maker-existing-m5stack-expansion-faces-calculator,Faces Calculator,M5Stack,maker,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/faces/Faces_Calculator
+maker-existing-m5stack-expansion-faces-gamepad,Faces Gamepad,M5Stack,maker,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/faces_gameboy
 maker-existing-source-board-da76e277a8985719d4,Grove T,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/converter/grove_t
 maker-existing-source-board-8b7bc8abf33e9365fe,Grove to 4P,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/converter/grove_to_4p
 maker-existing-source-board-8cb9bff718fbbf41b6,Grove to Grove,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/converter/grove2grove
@@ -3287,22 +3287,22 @@ maker-existing-m5stack-expansion-module-audio,Module Audio,M5Stack,maker,0,0,0,0
 maker-existing-source-board-c203ae1acad081e528,Module Battery,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/battery
 maker-existing-source-board-4a5f789a23ee2fe5d5,Module Bus,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/bus
 maker-existing-source-board-27ec83602a0e893308,Module CC1101,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_CC1101
-maker-existing-source-board-83e8ae5da6a0f34206,Module COMMU,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_COMMU
+maker-existing-source-board-83e8ae5da6a0f34206,Module COMMU,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_COMMU
 maker-existing-source-board-a3728068228391b3e1,Module COMX Cat1,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_COMX_Cat1
-maker-existing-source-board-c560ffe2964a48351a,Module ExtPort For Core2,M5Stack,maker,0,1,0,0,6,checked-model-page,Board datasheet not yet recorded,https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_ExtPort_For_Core2.pdf
+maker-existing-source-board-c560ffe2964a48351a,Module ExtPort For Core2,M5Stack,maker,0,2,1,0,8,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/extport_for_core2
 maker-existing-source-board-95f3859b605dab0a85,Module Fan v1.1,M5Stack,maker,0,1,0,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Fan_v1.1
-maker-existing-source-board-c6c79d67f42fa85245,Module Gateway H2,M5Stack,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20Gateway%20H2
-maker-existing-m5stack-expansion-module-goplus,Module GoPlus,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GoPlus
-maker-existing-source-board-05507662d78ca9da33,Module HMI,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/HMI%20Module
-maker-existing-m5stack-expansion-module-llm,Module LLM,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module-LLM
+maker-existing-source-board-c6c79d67f42fa85245,Module Gateway H2,M5Stack,maker,0,2,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20Gateway%20H2
+maker-existing-m5stack-expansion-module-goplus,Module GoPlus,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_GoPlus
+maker-existing-source-board-05507662d78ca9da33,Module HMI,M5Stack,maker,0,1,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/HMI%20Module
+maker-existing-m5stack-expansion-module-llm,Module LLM,M5Stack,maker,0,1,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module-LLM
 maker-existing-m5stack-expansion-module-llm-kit,Module LLM Kit,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module%20LLM%20Kit
-maker-existing-m5stack-expansion-module-plus,Module Plus,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Plus
+maker-existing-m5stack-expansion-module-plus,Module Plus,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Plus
 maker-existing-source-board-f09cfb45256c52238e,Module Proto,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/proto
 maker-existing-source-board-b481048324688ec6c4,Module Proto Frame,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/proto_module_frame
 maker-existing-m5stack-expansion-module-usb-v1-2,Module USB v1.2,M5Stack,maker,0,1,0,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/USB%20v1.2%20Module
 maker-existing-m5stack-expansion-module13-2-lan,Module13.2 LAN,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/LAN%20Module%2013.2
-maker-existing-m5stack-expansion-module13-2-pwrcan,Module13.2 PwrCAN,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2-PwrCAN
-maker-existing-m5stack-expansion-stamp-addon-c6-for-p4,Stamp-AddOn C6 For P4,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_C6_For_P4
+maker-existing-m5stack-expansion-module13-2-pwrcan,Module13.2 PwrCAN,M5Stack,maker,0,1,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module13.2-PwrCAN
+maker-existing-m5stack-expansion-stamp-addon-c6-for-p4,Stamp-AddOn C6 For P4,M5Stack,maker,0,1,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_C6_For_P4
 maker-existing-m5stack-expansion-stamp-addon-cam0308,Stamp-AddOn Cam0308,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_Cam0308
 maker-existing-m5stack-expansion-stamp-addon-cam3660,Stamp-AddOn Cam3660,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/stamp/Stamp-AddOn_Cam3660
 maker-existing-source-board-11aeaf594ae1cec034,Unit 3.96,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/396port
@@ -3368,7 +3368,7 @@ maker-existing-source-board-71358175817868c0a7,Unit NeoHEX,M5Stack,maker,0,0,0,0
 maker-existing-source-board-f9ca4d6557f8a63eb1,Unit OP180,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/OP180
 maker-existing-source-board-d8ff421aaf3fa9b688,Unit OP90,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/OP.90
 maker-existing-source-board-ab6064cda4c6d6cbe9,Unit PIR,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/PIR
-maker-existing-source-board-f995d7ef19a31f3d9a,Unit PoE CAM-W,M5Stack,maker,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W
+maker-existing-source-board-f995d7ef19a31f3d9a,Unit PoE CAM-W,M5Stack,maker,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W
 maker-existing-source-board-2477653d0c88e3be88,Unit PoE CAM-W v1.1,M5Stack,maker,0,1,1,0,5,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_PoE_CAM-W_v1.1
 maker-existing-source-board-7ef12a9cd3c02d0fcf,Unit Proto,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/proto
 maker-existing-source-board-762c4c86bf177e5fd1,Unit Proto Case,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/proto_unit_case
@@ -3440,15 +3440,15 @@ maker-joy-it-62a590ade7e0,KY-019 5V Relais,Joy-IT,maker,0,1,0,0,2,checked-model-
 maker-joy-it-9fb34e2b8d0c,KY-029 2-Color 3mm LED,Joy-IT,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.sensorkit.joy-it.net/en/sensors/ky-029
 maker-joy-it-d5b815a83fa0,KY-034 7 Color flash-LED,Joy-IT,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.sensorkit.joy-it.net/en/sensors/ky-034
 maker-existing-source-board-9e85c320e96566c801,Grove to Servo,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/accessory/converter/Grove_to_Servo
-maker-existing-m5stack-expansion-hat-8servos,Hat 8Servos,M5Stack,maker,0,0,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-8servos
-maker-existing-m5stack-expansion-module-dcmotor,Module DCMotor,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/lego_plus
+maker-existing-m5stack-expansion-hat-8servos,Hat 8Servos,M5Stack,maker,0,1,0,0,1,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/hat/hat-8servos
+maker-existing-m5stack-expansion-module-dcmotor,Module DCMotor,M5Stack,maker,0,2,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/lego_plus
 maker-existing-m5stack-expansion-module-servo,Module Servo,M5Stack,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/servo
 maker-existing-m5stack-expansion-module-stepmotor,Module Stepmotor,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Module_Stepmotor
 maker-existing-m5stack-expansion-module13-2-stepmotor-driver-v1-1,Module13.2 Stepmotor Driver v1.1,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/module/Stepmotor%20Driver%20Module13.2%20v1.1
 maker-existing-source-board-65eb2a314dd301abcc,Unit 2Relay,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_2Relay
 maker-existing-source-board-7a1c360932c2af5e64,Unit 4Relay,M5Stack,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/4relay
-maker-existing-source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,maker,0,1,1,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Servos%20Unit
-maker-existing-source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,maker,0,1,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_8Servos2-Chain
+maker-existing-source-board-aac83aba13e5a6ef0c,Unit 8Servos,M5Stack,maker,0,2,1,0,6,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/8Servos%20Unit
+maker-existing-source-board-1236d859c33d2398ca,Unit 8Servos2-Chain,M5Stack,maker,0,2,1,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_8Servos2-Chain
 maker-existing-m5stack-expansion-unit-8servos2-i2c,Unit 8Servos2-I2C,M5Stack,maker,0,0,0,0,4,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_8Servos2-I2C
 maker-existing-source-board-801de8099af0a1c5c4,Unit Buzzer,M5Stack,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/buzzer
 maker-existing-source-board-d68745531c69f4b7db,Unit Relay,M5Stack,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_Relay
@@ -3535,11 +3535,11 @@ maker-adafruit-50b7b2b3df89,Adafruit Powerboost 1000 Basic,Adafruit,maker,0,0,0,
 maker-adafruit-93c799be9ed6,Adafruit Universal USB / DC / Solar Lithium Ion/Polymer charger - BQ24074,Adafruit,maker,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-bq24074-universal-usb-dc-solar-charger-breakout/pinouts
 maker-waveshare-b66fa68e62af,UPS Module 3S,Waveshare,maker,0,0,0,0,2,recorded-not-rechecked,Board datasheet not yet recorded,https://www.waveshare.com/wiki/UPS_Module_3S
 maker-waveshare-f9cdecc7e49d,UPS Module Mini,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/UPS_Module_Mini
-maker-waveshare-98e5f4b5a1d7,Solar Power Manager,Waveshare,maker,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Solar_Power_Manager
+maker-waveshare-98e5f4b5a1d7,Solar Power Manager,Waveshare,maker,0,2,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/Solar_Power_Manager
 maker-power-82efdaa39b70,DC-DC buck-boost converter DFR0946,DFRobot,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://www.dfrobot.com/product-2539.html
 maker-power-dee1c28096b6,Mini boost module DFR0952,DFRobot,maker,0,0,0,0,3,recorded-not-rechecked,Board datasheet not yet recorded,https://www.dfrobot.com/product-2584.html
 maker-power-7d42ca26a549,MT3608 boost module — Sunrom 4576,Sunrom (seller; OEM unconfirmed),maker,0,0,0,0,1,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
-maker-power-e343809c3eab,DC5-36-TO-DC3V3-5 buck module,Waveshare,maker,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/DC5-36-TO-DC3V3-5
+maker-power-e343809c3eab,DC5-36-TO-DC3V3-5 buck module,Waveshare,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/wiki/DC5-36-TO-DC3V3-5
 maker-power-e07fb4989949,LM2596 buck module — Sunrom 4314,Sunrom (seller; OEM unconfirmed),maker,0,0,0,0,2,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 maker-power-705667cffe64,XL6009 boost module — Sunrom 4316,Sunrom (seller; OEM unconfirmed),maker,0,0,0,0,3,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
 maker-power-926d4b35f8d8,MP1584 buck module — Sunrom 4498,Sunrom (seller; OEM unconfirmed),maker,0,0,0,0,3,missing,Board datasheet not yet recorded; Original manufacturer website not yet identified,
@@ -3614,7 +3614,7 @@ elechouse-serial-rfid-v5,13.56MHZ RFID Reader/Writer Module V5— Ultralight,Ele
 elechouse-20a-motor-driver-v2,20A Motor Driver V2 with Optocoupler Isolation,Elechouse,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/20a-motor-driver-v2-with-optocoupler-isolation/
 elechouse-50a-dual-motor-driver,50A Dual-Channel motor drive module-Arduino Compatible,Elechouse,maker,0,0,0,0,2,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/50a-dual-channel-motor-drive-module-arduino-compatible/
 elechouse-5v-buck-wire,5V Power DC Buck Wire,Elechouse,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/5v-power-dc-buck-wire/
-elechouse-cc1101-915mhz,915MHz CC1101 Wireless Module,Elechouse,maker,0,1,0,0,3,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/915mhz-cc1101-wireless-module/
+elechouse-cc1101-915mhz,915MHz CC1101 Wireless Module,Elechouse,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/915mhz-cc1101-wireless-module/
 elechouse-clrc663-v1,CLRC663 Reader Module V1—SPI/I2C/UART,Elechouse,maker,0,1,1,0,3,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/clrc663-reader-module/
 elechouse-pn5180,PN5180 NFC MODULE,Elechouse,maker,0,1,0,0,4,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/pn5180-nfc-module/
 elechouse-pn532-evolution-v1,PN532 NFC Evolution V1,Elechouse,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elechouse.com/product/pn532-nfc-evolution-v1/
@@ -3674,13 +3674,13 @@ arduino-modulino-movement,Modulino Movement,Arduino,maker,1,0,0,0,1,checked-mode
 arduino-modulino-distance,Modulino Distance,Arduino,maker,1,0,0,0,1,checked-model-page,,https://docs.arduino.cc/hardware/modulino-distance/
 arduino-modulino-pixels,Modulino Pixels,Arduino,maker,1,0,0,0,1,checked-model-page,,https://docs.arduino.cc/hardware/modulino-pixels/
 arduino-modulino-thermo,Modulino Thermo,Arduino,maker,1,0,0,0,2,checked-model-page,,https://docs.arduino.cc/hardware/modulino-thermo/
-m5stack-unit-4encodermotor-driver-u233,Unit 4EncoderMotor Driver (U233),M5Stack,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_4EncoderMotor_Driver
+m5stack-unit-4encodermotor-driver-u233,Unit 4EncoderMotor Driver (U233),M5Stack,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_4EncoderMotor_Driver
 dfrobot-gravity-sfa40-sen0661,Gravity SFA40 Formaldehyde Sensor (SEN0661),DFRobot,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0661/
 m5stack-chain-env-u234,Chain ENV,M5Stack,maker,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_ENV
-m5stack-unit-encodermotor-driver-u232,Unit EncoderMotor Driver,M5Stack,maker,0,0,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_EncoderMotor_Driver
-adafruit-mcp2222-breakout-6559,MCP2222 Breakout,Adafruit,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-mcp2222-breakout/downloads
+m5stack-unit-encodermotor-driver-u232,Unit EncoderMotor Driver,M5Stack,maker,0,1,1,0,2,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/unit/Unit_EncoderMotor_Driver
+adafruit-mcp2222-breakout-6559,MCP2222 Breakout,Adafruit,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-mcp2222-breakout/downloads
 wireless-tag-wt01p461-s1,WT01P461-S1 core module,Wireless-Tag,maker,2,0,0,0,1,checked-model-page,,https://shop.wireless-tag.com/products/new-esp32-p4-v3-2-esp32-c61-som-board-wt01p461-s1-with-esp32p4c61-chip-risc-v-dual-core-processor-400mhz-support-2-4ghz-wi-fi6
-adafruit-vl53l5cx-6503,VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera,Adafruit,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera/downloads
+adafruit-vl53l5cx-6503,VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera,Adafruit,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera/downloads
 m5stack-chain-imu-u235,Chain IMU,M5Stack,maker,0,0,1,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_IMU
 m5stack-chain-dlight-u236,Chain DLight,M5Stack,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.m5stack.com/en/chain/Chain_DLight
 weact-studio-logic-analyzer-v2,Logic Analyzer V2,WeAct Studio,maker,0,0,0,0,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.LogicAnalyzerV2
@@ -3744,7 +3744,7 @@ dfrobot-sen0460,Gravity: PM2.5 Air Quality Sensor / SEN0460,DFRobot,maker,0,1,0,
 rakwireless-rak13003-wisblock-io-expansion-module,RAK13003 WisBlock IO Expansion Module,RAKwireless,maker,1,1,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak13003/
 radxa-display-8-hd-15-to-40-pin-fpc,Display 8 HD 15-to-40-pin FPC adapter,Radxa,maker,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://docs.radxa.com/en/accessories/display/lcd-8-hd/lcd-8-hd-usage
 dfrobot-sen0638-huskylens-2,HUSKYLENS 2 K230 AI Vision Sensor,DFRobot,maker,0,2,0,0,1,checked-model-page,Board datasheet not yet recorded,https://wiki.dfrobot.com/sen0638/
-adafruit-fruit-jam-touch-deck-rev-a,Fruit Jam Touch Deck Rev A,Adafruit,maker,0,2,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.adafruit.com/product/6562
+adafruit-fruit-jam-touch-deck-rev-a,Fruit Jam Touch Deck Rev A,Adafruit,maker,0,2,1,0,2,checked-model-page,Board datasheet not yet recorded,https://www.adafruit.com/product/6562
 elecrow-lr2012-v1,LR2012 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-lr2012-lora-module-150-960mhz-sub-ghz-full-band-lora-module.html
 elecrow-lr2021-v1,LR2021 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-lr2021-lora-module-150-960mhz-sub-ghz-full-band-lora-module.html
 elecrow-nrflr2021-v1,nRFLR2021 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/elecrow-nrflr2021-wireless-module-with-nrf52840-lr2021-multi-band-multi-protocol.html
@@ -3878,14 +3878,14 @@ nhb-systems-6-channel-24-bit-featherwing,"6 Channel, 24-bit FeatherWing",NHB Sys
 adafruit-tmp007-2023,TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023),Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-tmp007-sensor-breakout/downloads
 elecrow-nrflr2012-v1,nRFLR2012 LoRa Module V1.0,Elecrow,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.elecrow.com/wiki/Elecrow_nRFLR2012_Wireless_Module.html
 elecrow-thinknode-m6-lmm14606d,ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D),Elecrow,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports_GPS.html
-elecrow-nrf24l01-pa-lna,nRF24L01+ PA + LNA Wireless Module,Elecrow,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://elecrow.com/wiki/nrf24l012bpa2blna-wireless-module.html
+elecrow-nrf24l01-pa-lna,nRF24L01+ PA + LNA Wireless Module,Elecrow,maker,0,1,0,0,2,checked-model-page,Board datasheet not yet recorded,https://elecrow.com/wiki/nrf24l012bpa2blna-wireless-module.html
 adafruit-lps28dfw-breakout,LPS28 Pressure Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-lps28-pressure-sensor/downloads
 adafruit-mcp9808-breakout,MCP9808 Precision I2C Temperature Sensor,Adafruit,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/downloads
 adafruit-ccs811-breakout,CCS811 Air Quality Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor/downloads
 adafruit-spa06-003-breakout,SPA06-003 Temperature and Pressure Sensor,Adafruit,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-spa06-003-temperature-pressure-sensor/downloads
 adafruit-sths34pf80-breakout,STHS34PF80 IR Presence / Motion Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sths34pf80-ir-presence-motion-sensor/downloads
 adafruit-opt4048-breakout,OPT4048 XYZ Color Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-opt4048-xyz-color-sensor/downloads
-adafruit-vcnl4040-breakout,VCNL4040 Proximity Sensor,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-vcnl4040-proximity-sensor/downloads
+adafruit-vcnl4040-breakout,VCNL4040 Proximity Sensor,Adafruit,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-vcnl4040-proximity-sensor/downloads
 waveshare-pico-lcd-1-14,Pico-LCD-1.14,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-lcd-1.14.htm
 waveshare-pico-rtc-ds3231,Pico-RTC-DS3231,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-rtc-ds3231.htm
 waveshare-pico-10dof-imu,Pico-10DOF-IMU,Waveshare,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://www.waveshare.com/pico-10dof-imu.htm
@@ -4032,8 +4032,8 @@ rakwireless-rak1910,RAK1910 WisBlock GNSS Location Module,RAKwireless,maker,1,0,
 rakwireless-rak1921,RAK1921 WisBlock OLED Display,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak1921/overview/
 rakwireless-rak5801,RAK5801 WisBlock 4-20mA Interface Module,RAKwireless,maker,1,0,1,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak5801/overview/
 rakwireless-rak5811,RAK5811 WisBlock 0-5V Interface Module,RAKwireless,maker,1,0,1,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak5811/overview/
-adafruit-sgp41-6455,SGP41 Multi-Pixel Gas Sensor Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sgp41-multi-pixel-gas-sensor-breakout/downloads
-adafruit-sgp40-4829,SGP40 Air Quality Sensor Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sgp40/downloads
+adafruit-sgp41-6455,SGP41 Multi-Pixel Gas Sensor Breakout,Adafruit,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sgp41-multi-pixel-gas-sensor-breakout/downloads
+adafruit-sgp40-4829,SGP40 Air Quality Sensor Breakout,Adafruit,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sgp40/downloads
 adafruit-ens161-6431,ENS161 MOX Gas Sensor Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-ens161-mox-gas-sensor/downloads
 adafruit-ens160-5606,ENS160 MOX Gas Sensor Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-ens160-mox-gas-sensor/downloads
 adafruit-simple-soil-moisture-6362,Simple Soil Moisture Sensor,Adafruit,maker,0,1,1,0,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-simple-soil-moisture-sensor/downloads
@@ -4042,7 +4042,7 @@ adafruit-sen6x-6331,SEN6x Breakout for Sensirion SEN66,Adafruit,maker,0,1,1,1,1,
 adafruit-sen5x-5964,SEN54 or SEN55 Adapter Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-sen54-or-sen55-adapter-breakout/downloads
 adafruit-tcrt1000-5913,STEMMA Reflective Photo Interrupt Sensor – TCRT1000,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-stemma-reflective-photo-interrupt-sensor/downloads
 adafruit-tsc2046-5767,TSC2046 SPI Resistive Touch Screen Controller,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-tsc2046-spi-resistive-touch-screen-controller/downloads
-adafruit-max31856-3263,MAX31856 Universal Thermocouple Amplifier Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max31856-thermocouple-amplifier/downloads
+adafruit-max31856-3263,MAX31856 Universal Thermocouple Amplifier Breakout,Adafruit,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-max31856-thermocouple-amplifier/downloads
 adafruit-mma8451-2019,MMA8451 Triple-Axis Accelerometer Breakout,Adafruit,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://learn.adafruit.com/adafruit-mma8451-accelerometer-breakout/downloads
 pololu-2988-tb67s581fng,TB67S581FNG Stepper Motor Driver Carrier,Pololu,maker,0,2,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2988
 pololu-5249-tb67s579ftg,TB67S579FTG Stepper Motor Driver Carrier - Full Breakout,Pololu,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/5249
@@ -4056,25 +4056,25 @@ pololu-5285-mpq6612a,MPQ6612A Single Brushed DC Motor Driver Carrier,Pololu,make
 pololu-5286-mpq6612a,MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors),Pololu,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/5286
 pololu-2999-tb67h420ftg,TB67H420FTG Dual/Single Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2999
 pololu-2997-tb9051ftg,TB9051FTG Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2997
-pololu-4038-drv8256e,DRV8256E Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4038
-pololu-4039-drv8256p,DRV8256P Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4039
-pololu-4733-mp6550,MP6550 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4733
+pololu-4038-drv8256e,DRV8256E Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4038
+pololu-4039-drv8256p,DRV8256P Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4039
+pololu-4733-mp6550,MP6550 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4733
 pololu-3758-max14870,Dual MAX14870 Motor Driver for Raspberry Pi,Pololu,maker,0,2,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/3758
 pololu-2753-drv8835,DRV8835 Dual Motor Driver Kit for Raspberry Pi,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2753
-pololu-2453-acs711kexlt-31ab-t,ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A,Pololu,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2453
-pololu-2475-gp2y0a60szlf,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2475
-pololu-2477-gp2y0a60szlf,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2477
-pololu-2489-vl6180x,"VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2489
-pololu-2490-vl53l0x,"VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2490
+pololu-2453-acs711kexlt-31ab-t,ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A,Pololu,maker,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2453
+pololu-2475-gp2y0a60szlf,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2475
+pololu-2477-gp2y0a60szlf,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2477
+pololu-2489-vl6180x,"VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2489
+pololu-2490-vl53l0x,"VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2490
 pololu-2596-tps2113a,TPS2113A Power Multiplexer Carrier with USB Micro-B Connector,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2596
 pololu-2594-fpf1320,FPF1320 Power Multiplexer Carrier with USB Micro-B Connector,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2594
 pololu-2974-tb67s279ftg,TB67S279FTG Stepper Motor Driver Carrier - Full Breakout,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/2974
-pololu-4035-drv8874,DRV8874 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4035
-pololu-4036-drv8876,DRV8876 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4036
-pololu-4037-drv8876,DRV8876 (QFN) Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4037
-pololu-4971-tb67h453fng,TB67H453FNG Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4971
-pololu-4972-tb67h453ftg,TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,0,1,1,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4972
-weact-studio-usb2canfd-v2,USB2CANFD V2,WeAct Studio,maker,0,0,1,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.USB2CANFDV2/tree/ae272fe0c190338f9f7c0316fb6c1189215545a5
+pololu-4035-drv8874,DRV8874 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4035
+pololu-4036-drv8876,DRV8876 Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4036
+pololu-4037-drv8876,DRV8876 (QFN) Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,1,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4037
+pololu-4971-tb67h453fng,TB67H453FNG Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4971
+pololu-4972-tb67h453ftg,TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier,Pololu,maker,0,1,0,1,2,checked-model-page,Board datasheet not yet recorded,https://www.pololu.com/product/4972
+weact-studio-usb2canfd-v2,USB2CANFD V2,WeAct Studio,maker,0,0,1,1,2,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.USB2CANFDV2/tree/ae272fe0c190338f9f7c0316fb6c1189215545a5
 weact-studio-quad-uart-usb-bridge-ch9114f,Quad UART USB Bridge CH9114F,WeAct Studio,maker,0,0,0,1,1,checked-model-page,Board datasheet not yet recorded,https://github.com/WeActStudio/WeActStudio.QuadUARTUSBBridge_CH9114F/tree/e271071bb71ab72bd865de9778615941c477205f
 rakwireless-rak12027,RAK12027 WisBlock Earthquake Sensor Module,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak12027/datasheet/
 rakwireless-rak12028,RAK12028 WisBlock T-Beam-Fork Connector Module,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak12028/datasheet/
@@ -4092,3 +4092,28 @@ rakwireless-rak18001,RAK18001 WisBlock Buzzer Module,RAKwireless,maker,1,0,0,0,1
 rakwireless-rak18040,RAK18040 WisBlock Audio Analog Microphone to I2S Module,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak18040/datasheet/
 rakwireless-rak19002,RAK19002 WisBlock Boost Module,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak19002/datasheet/
 rakwireless-rak19006,RAK19006 WisBlock Wireless Charge Module,RAKwireless,maker,1,0,0,0,1,checked-model-page,,https://docs.rakwireless.com/product-categories/wisblock/rak19006/datasheet/
+ebyte-e01-ml01ipx,E01-ML01IPX,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/47.html
+ebyte-e01-2g4m27s,E01-2G4M27S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1009.html
+ebyte-e01-2g4m27sx,E01-2G4M27SX,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1000.html
+ebyte-e01-2g4m01s1b,E01-2G4M01S1B,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/903.html
+ebyte-e01-2g4m20s1b,E01-2G4M20S1B,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/881.html
+ebyte-e01-2g4m13s,E01-2G4M13S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/479.html
+ebyte-e01-2g4m27d,E01-2G4M27D,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/449.html
+ebyte-e01-ml01s,E01-ML01S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/45.html
+ebyte-e01-ml01dp5,E01-ML01DP5,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/7.html
+ebyte-e01-ml01dp4,E01-ML01DP4,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/51.html
+ebyte-e01-ml01sp4,E01-ML01SP4,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/49.html
+ebyte-e01-ml01sp2,E01-ML01SP2,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/48.html
+ebyte-e01-ml01d,E01-ML01D,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/46.html
+ebyte-e07-900mm10s,E07-900MM10S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1959.html
+ebyte-e07-400mm10s,E07-400MM10S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1958.html
+ebyte-e07-900t10s,E07-900T10S,Ebyte,maker,1,0,0,1,1,checked-model-page,,https://www.ebyte.com/product/1908.html
+ebyte-e07-400t10s,E07-400T10S,Ebyte,maker,1,0,0,1,1,checked-model-page,,https://www.ebyte.com/product/1907.html
+ebyte-e07-900mbl-01,E07-900MBL-01,Ebyte,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.ebyte.com/product/1664.html
+ebyte-e07-400mbl-01,E07-400MBL-01,Ebyte,maker,0,1,0,0,1,checked-model-page,Board datasheet not yet recorded,https://www.ebyte.com/product/1663.html
+ebyte-e07-900m10s,E07-900M10S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1545.html
+ebyte-e07-433m20s,E07-433M20S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/313.html
+ebyte-e07-400m10s,E07-400M10S,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/1546.html
+ebyte-e07-m1101d-th,E07-M1101D-TH,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/58.html
+ebyte-e07-m1101d-sma,E07-M1101D-SMA,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/57.html
+ebyte-e07-868ms10,E07-868MS10,Ebyte,maker,1,0,0,0,1,checked-model-page,,https://www.ebyte.com/product/100.html

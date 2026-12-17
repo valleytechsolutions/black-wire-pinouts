@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/base/thermalonline_catm)
 
 - **hardware-guide / board**: [M5Stack K119 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/base/thermalonline_catm) · online
+- **hardware-guide / board**: [M5Stack K119 · IoT Base Thermal Online CatM · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/IoT_Base_Thermal_Online_CatM.pdf) · online
 
 Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 

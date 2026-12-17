@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: StackChan Body · A180 · PCB revision unconfirmed
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Body facing you. Feet below, bus at right. Pin 1 is top right, next to the edge. G6 and G7 carry servo data. G5 and G10 serve IR. G12 and G11 also serve NFC, touch and monitoring. The body ties 25, 27 and 29 together. Reserve all three. The core leaves them unused. Do not feed 28 or 30. The body schematic marks both with crosses alongside BUS_5V and BAT+ labels.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-5ecba9322a25331bc8)
 
@@ -21,9 +21,72 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/base/StackChan_Body) · online
 - **hardware-guide / board**: [StackChan Body — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/StackChan_Body.pdf) · [saved document](../../../../library/media/56f67a002fc9ccd62e8881809cfefd3af7feb2b481ebd19a1ea64182d24bf0d3.pdf)
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Body facing you. Feet below, bus at right. Pin 1 is top right, next to the edge. G6 and G7 carry servo data. G5 and G10 serve IR. G12 and G11 also serve NFC, touch and monitoring. The body ties 25, 27 and 29 together. Reserve all three. The core leaves them unused. Do not feed 28 or 30. The body schematic marks both with crosses alongside BUS_5V and BAT+ labels.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/base/StackChan_Body)
+
+## BUS1
+
+G6 and G7 carry servo data. G5 and G10 serve IR. G12 and G11 also serve NFC, touch and monitoring. The body ties 25, 27 and 29 together. Reserve all three. The core leaves them unused. Do not feed 28 or 30. The body schematic marks both with crosses alongside BUS_5V and BAT+ labels.
+
+Body facing you. Feet below, bus at right. Pin 1 is top right, next to the edge.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| G10 / 2 | IR receive |  |
+| GND / 3 | Ground |  |
+| G8 / 4 | Port B in · ADC1_CH7 |  |
+| GND / 5 | Ground |  |
+| — / 6 | No body net shown |  |
+| — / 7 | No body net shown |  |
+| G5 / 8 | IR send · ADC1_CH4 |  |
+| — / 9 | No body net shown |  |
+| G9 / 10 | Port B out · ADC1_CH8 |  |
+| — / 11 | No body net shown |  |
+| 3V3 / 12 | 3.3 V rail |  |
+| — / 13 | No body net shown |  |
+| — / 14 | No body net shown |  |
+| G18 / 15 | Port C RX · ADC2_CH7 |  |
+| G17 / 16 | Port C TX · ADC2_CH6 |  |
+| G12 / 17 | Internal SDA |  |
+| G11 / 18 | Internal SCL |  |
+| — / 19 | No body net shown |  |
+| — / 20 | No body net shown |  |
+| G6 / 21 | Servo TX · ADC1_CH5 |  |
+| G7 / 22 | Servo RX · ADC1_CH6 |  |
+| — / 23 | No body net shown |  |
+| — / 24 | No body net shown |  |
+| HPWR / 25 | Body tie · reserve |  |
+| — / 26 | No body net shown |  |
+| HPWR / 27 | Body tie · reserve |  |
+| HOLD / 28 | 5 V path · verify |  |
+| HPWR / 29 | Body tie · reserve |  |
+| HOLD / 30 | BAT path · verify |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg) · BUS1 · contact numbers · Checked CoreS3 U5 and BUS1, C156 underside label, CoreS3 manual p.15, body Power BUS1 and StackChan PinMap and M5Stack A180 on 2026-12-17. No electrical test.
+
+## M5Stack StackChan Body · A180 · Body M5-Bus
+
+**pinout image** · Checked CoreS3 U5 and BUS1, C156 underside label, CoreS3 manual p.15, body Power BUS1 and StackChan PinMap and M5Stack A180 on 2026-12-17. No electrical test. · SVG
+
+[![StackChan Body reference preview](../../../../library/thumbs/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.webp)](../../../../library/media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg)
+
+[Open original reference](../../../../library/media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b.svg) · [Source 2](https://docs.m5stack.com/en/base/StackChan_Body) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+G6 and G7 carry servo data. G5 and G10 serve IR. G12 and G11 also serve NFC, touch and monitoring. The body ties 25, 27 and 29 together. Reserve all three. The core leaves them unused. Do not feed 28 or 30. The body schematic marks both with crosses alongside BUS_5V and BAT+ labels.
+
+Image revision: StackChan Body · A180 · PCB revision unconfirmed
+
+SHA-256: `91ca467970a153e107b53c7965f52e164d54b61fcfc9efd070004805be636d7b`
 
 ## Dimensions
 

@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [AI Pyramid PCB Key Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1213/AI-003-AI_Pyramid_PCB_KEY_V0.2_2026_01_30_16_52_44.pdf) · [saved document](../../../../library/media/e6dadc5501d4f7149fe3f3c06caddfa8c4f1aa594167ab21992c70b3855ac3b3.pdf)
 - **schematic / board**: [AI Pyramid HDMI Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1213/AI-003-AI_Pyramid_PRJ_HDMI_V0.3_20251031_2026_01_30_16_51_54.pdf) · [saved document](../../../../library/media/0204c4fd546bd9d9b81ebb713fed3da8743919c36639e3fdb52676db361ed0b7.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/ai_hardware/AI_Pyramid) · online
+- **hardware-guide / board**: [M5Stack AI-003 · AI Pyramid · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/ai_hardware/AI_Pyramid.pdf) · online
 
 Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Match each row to the corresponding connector label on the device. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 

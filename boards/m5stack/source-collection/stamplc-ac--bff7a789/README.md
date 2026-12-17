@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/stamplc/StamPLC_AC)
 
 - **hardware-guide / board**: [M5Stack A160 · PinMap   •   StamPLC-Bus](https://docs.m5stack.com/en/stamplc/StamPLC_AC) · online
+- **hardware-guide / board**: [M5Stack A160 · StamPLC AC · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamplc/StamPLC_AC.pdf) · online
 
 Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. StamPLC-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 

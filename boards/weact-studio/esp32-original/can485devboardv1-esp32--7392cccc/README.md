@@ -2,9 +2,9 @@
 
 **WeAct Studio** · ESP32 original
 
-Revision: PCB V1.0 and V1.1 · J5 on V1.1 only
+Revision: PCB V1.1
 
-Coverage: The two drawings show the reverse side in opposite orientations. Use the USB connector as the landmark. Only V1.1 has the J5 GPIO ribbon connector. See page 2 for the contact 1 mark.
+Coverage: Component side, USB at right. J5 is at the upper edge. Count from right to left. IN marks input-only GPIO34–39. A1.1 means ADC1 channel 1. GPIO25 also provides DAC1. GPIO5 and GPIO12 are straps. Check RAM routing before using GPIO16. V1.0 lacks this connector. Read this as a board view. Cable orientation depends on the contacts of both connectors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-can485devboardv1-esp32)
 
@@ -35,7 +35,7 @@ SHA-256 of manufacturer original: `e0e355ae47c70e4561c429555f0ea60e33664d35acd38
 - **hardware-guide / board**: [WeAct CAN485 board pin definitions](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/README.md) · online
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
-The two drawings show the reverse side in opposite orientations. Use the USB connector as the landmark. Only V1.1 has the J5 GPIO ribbon connector. See page 2 for the contact 1 mark.
+Component side, USB at right. J5 is at the upper edge. Count from right to left. IN marks input-only GPIO34–39. A1.1 means ADC1 channel 1. GPIO25 also provides DAC1. GPIO5 and GPIO12 are straps. Check RAM routing before using GPIO16. V1.0 lacks this connector. Read this as a board view. Cable orientation depends on the contacts of both connectors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -71,6 +71,24 @@ Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on
 | GND / 18 | Ground | Use page 2 of the V1.1 drawing, component side, USB right. Start at contact 1 on the right and read leftward. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/c6d801899bf2c266b9477af1dc9a37581af66dbc/README.md) · Pinout / FPC-18Pin-0.5mm Connector · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## CAN485DevBoardV1 ESP32 · J5 expansion contacts
+
+**pinout image** · Cross-checked with WeAct Studio Pinout / FPC-18Pin-0.5mm Connector and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![CAN485DevBoardV1 ESP32 reference preview](../../../../library/thumbs/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.webp)](../../../../library/media/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.svg)
+
+[Open original reference](../../../../library/media/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.CAN485DevBoardV1_ESP32/tree/c6d801899bf2c266b9477af1dc9a37581af66dbc) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side, USB at right. J5 is at the upper edge. Count from right to left. IN marks input-only GPIO34–39. A1.1 means ADC1 channel 1. GPIO25 also provides DAC1. GPIO5 and GPIO12 are straps. Check RAM routing before using GPIO16. V1.0 lacks this connector. Read this as a board view. Cable orientation depends on the contacts of both connectors.
+
+Image revision: PCB V1.1
+
+SHA-256: `6b005ce75454f6fd134ff8c53523689bb0c3bf0f0dc7ad25bcd7a3d059d41b0d`
 
 ## Board silkscreen and component labels
 

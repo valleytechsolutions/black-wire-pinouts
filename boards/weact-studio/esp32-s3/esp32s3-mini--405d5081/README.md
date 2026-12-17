@@ -4,7 +4,7 @@
 
 Revision: ESP32S3-MINI N4R2 layout · PCB revision unspecified
 
-Coverage: Single USB-C at the bottom for the pin table. The drawing has USB at left. Read the two columns in each bank from the antenna end. IO0 marks a separate pad. Check memory routing before using IO33 to IO37.
+Coverage: Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. N4R2 layout. The schematic also mentions R8. Reserve GPIO33–37 pending a memory check. GPIO0 has a separate pad. GPIO3, 45 and 46 are straps. GPIO39–42 overlap JTAG. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32s3-mini)
 
@@ -25,7 +25,7 @@ SHA-256 of manufacturer original: `916b43195cfdcb036d7ed62f6cf79ae0a2fad792b318e
 - **schematic / board**: [ESP32S3-MINI · header schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-MINI/1cc6095a4f8e867c43b59497f444ac8a94b6808c/Hardware/ESP32_S3_MINI_Sch.pdf) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
-Single USB-C at the bottom for the pin table. The drawing has USB at left. Read the two columns in each bank from the antenna end. IO0 marks a separate pad. Check memory routing before using IO33 to IO37.
+Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. N4R2 layout. The schematic also mentions R8. Reserve GPIO33–37 pending a memory check. GPIO0 has a separate pad. GPIO3, 45 and 46 are straps. GPIO39–42 overlap JTAG. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -94,5 +94,23 @@ Component side. Antenna up, USB down. Read each pair left to right, then down.
 | GND / 20 | Ground | Right column. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32S3-MINI/1cc6095a4f8e867c43b59497f444ac8a94b6808c/Hardware/ESP32_S3_MINI_Sch.pdf) · Page 1 · H2 · right bank · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## ESP32S3-MINI · Physical GPIO headers
+
+**pinout image** · Cross-checked with WeAct Studio Page 1 · H1 · left bank and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![ESP32S3-MINI reference preview](../../../../library/thumbs/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.webp)](../../../../library/media/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.svg)
+
+[Open original reference](../../../../library/media/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.ESP32S3-MINI/tree/1cc6095a4f8e867c43b59497f444ac8a94b6808c) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. N4R2 layout. The schematic also mentions R8. Reserve GPIO33–37 pending a memory check. GPIO0 has a separate pad. GPIO3, 45 and 46 are straps. GPIO39–42 overlap JTAG. Alternate functions depend on configuration. Check occupied nets before driving pins.
+
+Image revision: ESP32S3-MINI N4R2 layout · PCB revision unspecified
+
+SHA-256: `6588352df584a138c3230ffc3e968adb3b3fe440314883306339a970a2cdd982`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

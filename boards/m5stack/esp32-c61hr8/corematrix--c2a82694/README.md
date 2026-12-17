@@ -27,6 +27,7 @@ M5Stack manufacturer product-gallery artwork. The publication terms do not expli
 SHA-256 of manufacturer original: `1d0f14a41f80c8ecc31715d3e84935dc18a3d27a2ef822ddd95d9051d25f65cc`
 
 - **schematic / board**: [Manufacturer schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1274/CoreMatrix_V0.7_SCH_PDF_20260609.pdf) · online
+- **hardware-guide / board**: [M5Stack C158 · CoreMatrix · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/CoreMatrix.pdf) · online
 
 Straight-on rear label places G1/G0/5V/G beside the red PORT.A connector and gives USB and battery contact order. The two-column M-Bus chart shows power, UART, SPI and I2C. Use the manufacturer M5-Bus table for connector contact numbers. It lists some different alternate functions for the same GPIOs.
 

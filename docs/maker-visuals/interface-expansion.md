@@ -638,9 +638,11 @@ Adafruit · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=adafruit-mcp2222-breakout-6559)
 
-[Rev A fabrication print, both external header rows](https://cdn-learn.adafruit.com/assets/assets/000/147/662/original/adafruit_products_fab.png?1794835018) · manufacturer-hosted
+[![MCP2222 Breakout / pinout image](../../library/maker-thumbs/b33f98f439ea19b2f76798aab91d62a9fb71bf47afdfb1b7efa3b00dee85a789.webp)](../../library/maker-media/b33f98f439ea19b2f76798aab91d62a9fb71bf47afdfb1b7efa3b00dee85a789.svg)
 
-Liz Clark. Individual learning-system asset is CC BY-NC-SA 3.0. Link to the publisher in the commercial/store guide. The separate PCB design license CC BY-SA 3.0 applies to the design repository.
+**pinout image** · Cross-checked with Adafruit Pinouts and matching Eagle board and schematic. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Adafruit. PCB design by Limor Fried / Ladyada for Adafruit Industries.
 
 ## MCP4725 12-Bit DAC Tutorial
 

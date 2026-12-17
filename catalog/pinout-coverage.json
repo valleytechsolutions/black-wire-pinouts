@@ -1,23 +1,23 @@
 {
   "checked": "2026-12-17",
-  "listingCount": 4093,
+  "listingCount": 4118,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1719,
-      "reference-only": 364,
-      "missing": 384,
-      "linked-pinout": 402,
-      "functions-only": 165,
+      "pinout-source": 1763,
+      "reference-only": 346,
+      "missing": 378,
+      "linked-pinout": 391,
+      "functions-only": 156,
       "linked-reference": 26
     },
     "maker": {
-      "pinout-source": 360,
-      "reference-only": 193,
-      "functions-only": 51,
+      "pinout-source": 413,
+      "reference-only": 189,
+      "functions-only": 49,
       "missing": 22,
-      "linked-pinout": 397,
+      "linked-pinout": 375,
       "linked-reference": 10
     }
   },
@@ -1223,16 +1223,15 @@
       "name": "Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM",
       "brand": "Adafruit",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -1242,16 +1241,15 @@
       "name": "Adafruit QT Py ESP32-S3 8MB Flash No PSRAM",
       "brand": "Adafruit",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -6800,15 +6798,14 @@
       "name": "Dial - Smart Rotary Knob with Touch Screen",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 4,
       "functionSheetCount": 0,
-      "purposeRows": 8,
+      "purposeRows": 36,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -6887,15 +6884,14 @@
       "name": "M5Stack Din Meter w/ M5StampS3",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 8,
+      "purposeRows": 36,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -11301,15 +11297,14 @@
       "name": "ESP32-S3-POE-ETH-8DI-8DO",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 3,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 62,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12051,15 +12046,14 @@
       "name": "ESP32-S3-Touch-LCD-7C-BOX",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 16,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12137,15 +12131,14 @@
       "name": "ESP32S3-TOUCH-LCD-2.8",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12189,16 +12182,15 @@
       "name": "CAN485DevBoardV1 ESP32",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 18,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12208,16 +12200,15 @@
       "name": "ESP32 Core Board",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12245,16 +12236,15 @@
       "name": "ESP32-C6-A",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12282,16 +12272,15 @@
       "name": "ESP32C6-MINI",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12301,16 +12290,15 @@
       "name": "ESP32H2-A",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12338,16 +12326,15 @@
       "name": "ESP32S3-B",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 44,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12357,16 +12344,15 @@
       "name": "ESP32S3-MINI",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12376,16 +12362,15 @@
       "name": "WeAct Studio ESP32-C6 N4",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -12395,16 +12380,15 @@
       "name": "WeAct Studio ESP32-C6 N8",
       "brand": "WeAct Studio",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -15144,7 +15128,7 @@
       "brand": "M5Stack",
       "kind": "board",
       "status": "pinout-source",
-      "physicalCount": 3,
+      "physicalCount": 4,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 18,
@@ -21183,15 +21167,14 @@
       "name": "Core4337",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 2,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 124,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -21337,15 +21320,14 @@
       "name": "EX-STM8-Q48A-105",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 38,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -21355,15 +21337,14 @@
       "name": "EX-STM8-Q64A-207",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 52,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -22144,15 +22125,14 @@
       "name": "XNUCLEO-F302R8",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "missing",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 8,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -31702,15 +31682,14 @@
       "name": "StackChan Body",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -31720,15 +31699,14 @@
       "name": "Cap CC1101",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 4,
+      "purposeRows": 18,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -32177,15 +32155,14 @@
       "name": "StackChan",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 3,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 4,
       "functionSheetCount": 0,
-      "purposeRows": 12,
+      "purposeRows": 42,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -33008,15 +32985,14 @@
       "name": "Module ExtPort For Core2",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 4,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 5,
       "functionSheetCount": 0,
-      "purposeRows": 16,
+      "purposeRows": 46,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -33544,15 +33520,14 @@
       "name": "Dial v1.1",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 4,
       "functionSheetCount": 0,
-      "purposeRows": 8,
+      "purposeRows": 36,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -33562,15 +33537,14 @@
       "name": "DinMeter",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 8,
+      "purposeRows": 36,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -37334,15 +37308,14 @@
       "name": "BeagleBone Blue",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -37371,15 +37344,14 @@
       "name": "BeagleBone Green Eco",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 3,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 98,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -38238,15 +38210,14 @@
       "name": "reComputer RK3576 Module Dev Kit",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -38256,15 +38227,14 @@
       "name": "reComputer RK3576-20",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -38274,15 +38244,14 @@
       "name": "reComputer RK3576-30",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 40,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39220,15 +39189,14 @@
       "name": "A205E Carrier Board",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 20,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39238,15 +39206,14 @@
       "name": "A205E Mini PC",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 20,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39415,15 +39382,14 @@
       "name": "Jetson Mate",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 10,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39452,15 +39418,14 @@
       "name": "reComputer Industrial J2011",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 16,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39666,15 +39631,14 @@
       "name": "reComputer Robotics J601",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39739,15 +39703,14 @@
       "name": "reServer J501",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 20,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -39776,15 +39739,14 @@
       "name": "Robotics J601 Carrier Board",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -40254,15 +40216,14 @@
       "name": "IoT Button",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 10,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -40625,15 +40586,14 @@
       "name": "Wio Tracker L1",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 13,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -40643,15 +40603,14 @@
       "name": "Wio Tracker L1 E-Ink",
       "brand": "Seeed Studio",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 13,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -47330,15 +47289,14 @@
       "name": "StackChan Core",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 30,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -47366,15 +47324,14 @@
       "name": "DinMeter v1.1",
       "brand": "M5Stack",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 2,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 8,
+      "purposeRows": 36,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -47453,15 +47410,14 @@
       "name": "ESP32-S3-RS485-WLED",
       "brand": "Waveshare",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 2,
+      "functionTableCount": 3,
       "functionSheetCount": 0,
-      "purposeRows": 10,
+      "purposeRows": 28,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -55367,15 +55323,14 @@
       "name": "2.13inch e-Paper HAT (C)",
       "brand": "Waveshare",
       "kind": "maker",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 8,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -55778,15 +55733,14 @@
       "name": "4.3inch e-Paper UART Module",
       "brand": "Waveshare",
       "kind": "maker",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 6,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -57842,15 +57796,14 @@
       "name": "Module ExtPort For Core2",
       "brand": "M5Stack",
       "kind": "maker",
-      "status": "functions-only",
-      "physicalCount": 0,
-      "functionTableCount": 4,
+      "status": "pinout-source",
+      "physicalCount": 2,
+      "functionTableCount": 5,
       "functionSheetCount": 0,
-      "purposeRows": 16,
+      "purposeRows": 46,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -62153,15 +62106,14 @@
       "name": "Solar Power Manager",
       "brand": "Waveshare",
       "kind": "maker",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 3,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -62225,15 +62177,14 @@
       "name": "DC5-36-TO-DC3V3-5 buck module",
       "brand": "Waveshare",
       "kind": "maker",
-      "status": "reference-only",
-      "physicalCount": 0,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 10,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -63544,15 +63495,14 @@
       "name": "915MHz CC1101 Wireless Module",
       "brand": "Elechouse",
       "kind": "maker",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
-      "purposeRows": 0,
+      "purposeRows": 10,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -64666,16 +64616,15 @@
       "name": "MCP2222 Breakout",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 18,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -64704,16 +64653,15 @@
       "name": "VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 7,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -65925,16 +65873,15 @@
       "name": "Fruit Jam Touch Deck Rev A",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 32,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -68474,16 +68421,15 @@
       "name": "nRF24L01+ PA + LNA Wireless Module",
       "brand": "Elecrow",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 8,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -68595,16 +68541,15 @@
       "name": "VCNL4040 Proximity Sensor",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
       "functionSheetCount": 0,
-      "purposeRows": 0,
+      "purposeRows": 6,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71378,16 +71323,15 @@
       "name": "SGP41 Multi-Pixel Gas Sensor Breakout",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 5,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71397,16 +71341,15 @@
       "name": "SGP40 Air Quality Sensor Breakout",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 5,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71552,16 +71495,15 @@
       "name": "MAX31856 Universal Thermocouple Amplifier Breakout",
       "brand": "Adafruit",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
-      "functionTableCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 2,
       "functionSheetCount": 0,
-      "purposeRows": 9,
+      "purposeRows": 11,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71816,16 +71758,15 @@
       "name": "DRV8256E Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71835,16 +71776,15 @@
       "name": "DRV8256P Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71854,16 +71794,15 @@
       "name": "MP6550 Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 12,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71911,16 +71850,15 @@
       "name": "ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 5,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71930,16 +71868,15 @@
       "name": "Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 4,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71949,16 +71886,15 @@
       "name": "Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 4,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71968,16 +71904,15 @@
       "name": "VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 7,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -71987,16 +71922,15 @@
       "name": "VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 7,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72063,16 +71997,15 @@
       "name": "DRV8874 Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72082,16 +72015,15 @@
       "name": "DRV8876 Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72101,16 +72033,15 @@
       "name": "DRV8876 (QFN) Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72120,16 +72051,15 @@
       "name": "TB67H453FNG Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72139,16 +72069,15 @@
       "name": "TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier",
       "brand": "Pololu",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 2,
       "functionSheetCount": 0,
       "purposeRows": 14,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72158,16 +72087,15 @@
       "name": "USB2CANFD V2",
       "brand": "WeAct Studio",
       "kind": "maker",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 0,
       "purposeRows": 3,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -72491,6 +72419,431 @@
       "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
         "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01ipx",
+      "name": "E01-ML01IPX",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m27s",
+      "name": "E01-2G4M27S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m27sx",
+      "name": "E01-2G4M27SX",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m01s1b",
+      "name": "E01-2G4M01S1B",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m20s1b",
+      "name": "E01-2G4M20S1B",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m13s",
+      "name": "E01-2G4M13S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-2g4m27d",
+      "name": "E01-2G4M27D",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 12,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01s",
+      "name": "E01-ML01S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01dp5",
+      "name": "E01-ML01DP5",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01dp4",
+      "name": "E01-ML01DP4",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01sp4",
+      "name": "E01-ML01SP4",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01sp2",
+      "name": "E01-ML01SP2",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e01-ml01d",
+      "name": "E01-ML01D",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-900mm10s",
+      "name": "E07-900MM10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 20,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-400mm10s",
+      "name": "E07-400MM10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 20,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-900t10s",
+      "name": "E07-900T10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 26,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-400t10s",
+      "name": "E07-400T10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 26,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-900mbl-01",
+      "name": "E07-900MBL-01",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 19,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-400mbl-01",
+      "name": "E07-400MBL-01",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 19,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-900m10s",
+      "name": "E07-900M10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 22,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-433m20s",
+      "name": "E07-433M20S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 16,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-400m10s",
+      "name": "E07-400M10S",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 22,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-m1101d-th",
+      "name": "E07-M1101D-TH",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 8,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-m1101d-sma",
+      "name": "E07-M1101D-SMA",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "ebyte-e07-868ms10",
+      "name": "E07-868MS10",
+      "brand": "Ebyte",
+      "kind": "maker",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 1,
+      "functionSheetCount": 0,
+      "purposeRows": 10,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]

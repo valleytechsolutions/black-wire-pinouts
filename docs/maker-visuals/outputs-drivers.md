@@ -148,9 +148,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4038-drv8256e)
 
-[DRV8256E · Pololu 4038 physical pinout](https://a.pololu-files.com/picture/0J11387.1200.jpg?f6d636536852d28c5c2f1a8b71a1e60f) · manufacturer-hosted
+[![DRV8256E Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/5cbb98a46c8d552b9789f4b60fb73ec3a7b10c8d581079810eaa8dfa2e4da3f2.webp)](../../library/maker-media/5cbb98a46c8d552b9789f4b60fb73ec3a7b10c8d581079810eaa8dfa2e4da3f2.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu DRV8256E · Pololu 4038 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## DRV8256P Single Brushed DC Motor Driver Carrier
 
@@ -158,9 +160,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4039-drv8256p)
 
-[DRV8256P · Pololu 4039 physical pinout](https://a.pololu-files.com/picture/0J11388.1200.jpg?5e983d9865104662a102527479859ade) · manufacturer-hosted
+[![DRV8256P Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/28edbc648a3f99c3c4bbb475c3f23953cc9f6c2733bf41bea36c5f183ac28434.webp)](../../library/maker-media/28edbc648a3f99c3c4bbb475c3f23953cc9f6c2733bf41bea36c5f183ac28434.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu DRV8256P · Pololu 4039 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## DRV8263H Single Brushed DC Motor Driver Carrier
 
@@ -212,9 +216,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4035-drv8874)
 
-[DRV8874 · Pololu 4035 physical pinout](https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81) · manufacturer-hosted
+[![DRV8874 Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/68781cb45abb276eefdbc85bf9cb2601ef5238716855307dd8dfea4e3575e0d3.webp)](../../library/maker-media/68781cb45abb276eefdbc85bf9cb2601ef5238716855307dd8dfea4e3575e0d3.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu DRV8874 · Pololu 4035 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## DRV8876 (QFN) Single Brushed DC Motor Driver Carrier
 
@@ -222,9 +228,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4037-drv8876)
 
-[DRV8876 · Pololu 4037 physical pinout](https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb) · manufacturer-hosted
+[![DRV8876 (QFN) Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/54c6f6b6b5b3eb56a42fe8b9d591367f31073647e5ef1da2416477b984d9c989.webp)](../../library/maker-media/54c6f6b6b5b3eb56a42fe8b9d591367f31073647e5ef1da2416477b984d9c989.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu DRV8876 · Pololu 4037 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## DRV8876 Single Brushed DC Motor Driver Carrier
 
@@ -232,9 +240,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4036-drv8876)
 
-[DRV8876 · Pololu 4036 physical pinout](https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7) · manufacturer-hosted
+[![DRV8876 Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/8f9d7b0fae4e4d7a8340635324f870b5ae3861a265e0c70092260658581d6d75.webp)](../../library/maker-media/8f9d7b0fae4e4d7a8340635324f870b5ae3861a265e0c70092260658581d6d75.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu DRV8876 · Pololu 4036 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## Dual MAX14870 Motor Driver for Raspberry Pi
 
@@ -700,9 +710,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4733-mp6550)
 
-[MP6550 · Pololu 4733 physical pinout](https://a.pololu-files.com/picture/0J11875.1200.jpg?6d2649f4de8cd79dc3f44ef0f25b4094) · manufacturer-hosted
+[![MP6550 Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/71ef1b45a21f0e8dec17690f225959bd317ec8b612852ca092b9645166720fdd.webp)](../../library/maker-media/71ef1b45a21f0e8dec17690f225959bd317ec8b612852ca092b9645166720fdd.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu MP6550 · Pololu 4733 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## MPQ6612A Single Brushed DC Motor Driver Carrier
 
@@ -840,9 +852,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4971-tb67h453fng)
 
-[TB67H453FNG · Pololu 4971 physical pinout](https://a.pololu-files.com/picture/0J13152.1200.jpg?08c085fcb6c224ca33830c86e5286322) · manufacturer-hosted
+[![TB67H453FNG Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/13c6a9c555dc655959fcccd5800d151c02a28d3cd89cd615d16218eae99cc754.webp)](../../library/maker-media/13c6a9c555dc655959fcccd5800d151c02a28d3cd89cd615d16218eae99cc754.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu TB67H453FNG · Pololu 4971 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier
 
@@ -850,9 +864,11 @@ Pololu · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=pololu-4972-tb67h453ftg)
 
-[TB67H453FTG · Pololu 4972 physical pinout](https://a.pololu-files.com/picture/0J13107.1200.jpg?36cbcb8e47cf497288fb322605e43b0e) · manufacturer-hosted
+[![TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier / pinout image](../../library/maker-thumbs/8638c2ec55c87328a811721c24281c7d5c1e236ab0da7752ab05bfdc94b58c14.webp)](../../library/maker-media/8638c2ec55c87328a811721c24281c7d5c1e236ab0da7752ab05bfdc94b58c14.svg)
 
-Pololu manufacturer drawing. Redistribution and print permission unconfirmed. View at the source.
+**pinout image** · Cross-checked with Pololu TB67H453FTG · Pololu 4972 physical pinout and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Pololu.
 
 ## TB67S128FTG Stepper Motor Driver Carrier
 

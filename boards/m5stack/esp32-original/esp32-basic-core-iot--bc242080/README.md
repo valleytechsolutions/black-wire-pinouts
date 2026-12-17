@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 - **hardware-guide / board**: [M5Stack K001-V26 · online PinMap · HY2.0-4P cable assignments](https://docs.m5stack.com/en/core/basic_v2.6) · online
+- **hardware-guide / board**: [M5Stack K001-V26 · Basic v2.6 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Basic_v2.6.pdf) · online
 
 Bottom view. Bus at the left, pin 1 upper left. Odd pins on the left and even pins on the right. Use this model only. Check shared signals, boot pins and power limits before wiring. Power contacts are not GPIO.
 

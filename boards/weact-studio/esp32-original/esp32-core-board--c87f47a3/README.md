@@ -2,9 +2,9 @@
 
 **WeAct Studio** · ESP32 original
 
-Revision: PCB V1.0 and V1.1 · use matching drawing
+Revision: PCB V1.1
 
-Coverage: USB down. Use page 1 for the component layout. The reverse side on page 3 has mirrored banks. P1 is on the left on the component side. VB denotes the VBAT net.
+Coverage: Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. P1 and P2 each have two columns. IN marks input-only GPIO34–39. VB is the battery net. GPIO16 and GPIO17 may serve PSRAM. Check the fitted device. GPIO0, 2, 5, 12 and 15 are straps. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32-core-board)
 
@@ -34,7 +34,7 @@ SHA-256 of manufacturer original: `3fe4fe2dbb88bdd313c83a17225aaf85bafc8e2409eef
 - **schematic / board**: [ESP32 Core V1.0 · P1 and P2 schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32CoreBoard/823ee8f58643343854460c12e5730fa75b4ae17f/Hardware/WeAct-ESP32CoreBoard_V10_SchDoc.pdf) · online
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 
-USB down. Use page 1 for the component layout. The reverse side on page 3 has mirrored banks. P1 is on the left on the component side. VB denotes the VBAT net.
+Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. P1 and P2 each have two columns. IN marks input-only GPIO34–39. VB is the battery net. GPIO16 and GPIO17 may serve PSRAM. Check the fitted device. GPIO0, 2, 5, 12 and 15 are straps. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -103,6 +103,24 @@ Component side with USB down. Read each pair from left to right, then down.
 | GND / 20 | Ground | Right column. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32CoreBoard/823ee8f58643343854460c12e5730fa75b4ae17f/Hardware/WeAct-ESP32CoreBoard_V11_SchDoc.pdf) · Page 1 · P1 and P2 · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## ESP32 Core Board · Physical GPIO headers
+
+**pinout image** · Cross-checked with WeAct Studio Page 1 · P1 and P2 and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![ESP32 Core Board reference preview](../../../../library/thumbs/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.webp)](../../../../library/media/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.svg)
+
+[Open original reference](../../../../library/media/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.ESP32CoreBoard/tree/823ee8f58643343854460c12e5730fa75b4ae17f) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Antenna up, USB down. Read each bank in pairs, left to right, then down. P1 and P2 each have two columns. IN marks input-only GPIO34–39. VB is the battery net. GPIO16 and GPIO17 may serve PSRAM. Check the fitted device. GPIO0, 2, 5, 12 and 15 are straps. Alternate functions depend on configuration. Check occupied nets before driving pins.
+
+Image revision: PCB V1.1
+
+SHA-256: `b7d084f468b6558dfacc0984d0005912b8fb87f00985bc590b94da2dd29bf7a0`
 
 ## Board silkscreen and component labels
 

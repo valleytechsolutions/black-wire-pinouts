@@ -12,14 +12,14 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.waveshare.com/RP2350-Touch-LCD-1.54/Resources-And-Documents)
+[Manufacturer model documentation](https://docs.waveshare.com/RP2350-LCD-0.85)
 
 - **schematic / board**: [RP2350-LCD-0.85 Schematic Diagram](https://files.waveshare.com/wiki/RP2350-LCD-0.85/RP2350-LCD-0.85_Schematic.pdf) · [saved document](../../../../library/media/64b741f490120c624105d4d546d372d0fea94fc4d1667f8b10037b31394d0c21.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.waveshare.com/RP2350-LCD-0.85) · online
 - **schematic / board**: [Pico 2 Schematic — schematic](https://files.waveshare.com/wiki/common/Pico-2-schematic.pdf) · [saved document](../../../../library/media/66093b01f7b4cb3cfdd35cf0c4419c2630495f585e584bacbdfafa8676b937e6.pdf)
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Use the RP2350 variant with the 0.85 inch screen.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 

@@ -118,11 +118,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-power-e343809c3eab)
 
-[![DC5-36-TO-DC3V3-5 buck module / identification photo](../../library/maker-thumbs/1bd388a95efe8a5926879839cefbf5751981b7d687e7526f08fef674371fb1c8.webp)](../../library/maker-media/1bd388a95efe8a5926879839cefbf5751981b7d687e7526f08fef674371fb1c8.jpg)
+[![DC5-36-TO-DC3V3-5 buck module / pinout image](../../library/maker-thumbs/5d766b195430c7afde97a5550cf0c6fb61fd1e938d60e3587fe907e8eb9fb17c.webp)](../../library/maker-media/5d766b195430c7afde97a5550cf0c6fb61fd1e938d60e3587fe907e8eb9fb17c.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare buck module • input and output nets and component-side drawing. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## FPF1320 Power Multiplexer Carrier with USB Micro-B Connector
 
@@ -358,11 +358,11 @@ Waveshare · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-waveshare-98e5f4b5a1d7)
 
-[![Solar Power Manager / identification photo](../../library/maker-thumbs/c07062e0ae7ae4da20e5aa1ee5da553d3e1c27c8798499f9b3821fc05e05c7b2.webp)](../../library/maker-media/c07062e0ae7ae4da20e5aa1ee5da553d3e1c27c8798499f9b3821fc05e05c7b2.jpg)
+[![Solar Power Manager / pinout image](../../library/maker-thumbs/ccc155bf5cffee9ddfaa37a3674248f1e2461dec59c6a8fcc0a526da821db587.webp)](../../library/maker-media/ccc155bf5cffee9ddfaa37a3674248f1e2461dec59c6a8fcc0a526da821db587.svg)
 
-**identification photo** · Source image inspected; technical review pending
+**pinout image** · Model and physical connector checked against Waveshare Solar Power Manager • schematic and module layout. Match the printed board revision. No bench test.
 
-Manufacturer artwork; reproduction rights not established; not cleared for the printed book
+Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.
 
 ## SPV1050 Solar Power Management Module (DFR0579)
 

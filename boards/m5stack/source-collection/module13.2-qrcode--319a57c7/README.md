@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Module13.2 QRCode Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1163/SCH_Module13.2_QRCODE_V1.0.pdf) · [saved document](../../../../library/media/3b5a2f96e01b417f534e426401e1afac6b6f08bb81e5de41d42b0f461fc7dfa6.pdf)
 - **hardware-guide / board**: [M5Stack M145 · online PinMap · HY2.0-4P cable assignments](https://docs.m5stack.com/en/module/Module13.2_QRCode) · online
+- **hardware-guide / board**: [M5Stack M145 · Module13.2 QRCode · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_QRCode.pdf) · online
 
 M5Stack bottom view. Face the underside with the bus on the left edge. Pin 1 is upper left. Odd contacts run down the left column. M5-Bus header only. SW indicates selectable paths. The QR serial lines can share routes with Port C. Check the interface mode. Port B also shares this header. Match the switch settings before enabling a UART. A dash means no module label. Never assume a spare pin. Match GPIO numbers to the host PinMap.
 

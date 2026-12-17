@@ -4,7 +4,7 @@
 
 Revision: ESP32-C6-A · WROOM-1 N4 / N8 · PCB revision unspecified
 
-Coverage: Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.
+Coverage: Component side. Antenna up, USB down. Count both rows from the antenna end. Dual USB-C C6-A layout. Match the WROOM-1 N4 or N8 module and the H1/H2 footprint. GPIO12 and GPIO13 are shared with USB. GPIO8 serves RGB and is sampled at reset. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=weact-studio-esp32-esp32-c6-a)
 
@@ -25,7 +25,7 @@ SHA-256 of manufacturer original: `32c01b8ea4e6a8881d4f040eebaf058f29cdcf5a1921a
 - **schematic / board**: [ESP32-C6-A · header schematic](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 
-Antenna up and both USB-C ports down. The WeAct ESP32-C6-A schematic specifies both WROOM-1-N4 and WROOM-1-N8 at U5. Use only on that dual USB-C layout.
+Component side. Antenna up, USB down. Count both rows from the antenna end. Dual USB-C C6-A layout. Match the WROOM-1 N4 or N8 module and the H1/H2 footprint. GPIO12 and GPIO13 are shared with USB. GPIO8 serves RGB and is sampled at reset. Alternate functions depend on configuration. Check occupied nets before driving pins.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
@@ -86,5 +86,23 @@ Component side, antenna up and USB down. Count from the top of each header.
 | NC / 16 | Unconnected | From top. |
 
 [Source evidence](https://raw.githubusercontent.com/WeActStudio/WeActStudio.ESP32-C6-A/c5fdb9092771c6d20135280bc555906f2ae8a944/Hardware/ESP32_C6_A_Sch.pdf) · Page 1 · H2 · right · Header labels checked against the WeAct Studio schematic. Verify board and memory variant.
+
+## ESP32-C6-A · Physical GPIO headers
+
+**pinout image** · Cross-checked with WeAct Studio Page 1 · H1 · left and manufacturer layout. Confirm hardware revision. No bench test. · SVG
+
+[![ESP32-C6-A reference preview](../../../../library/thumbs/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.webp)](../../../../library/media/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.svg)
+
+[Open original reference](../../../../library/media/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.svg)
+
+**Credit and rights:** Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.. Source/manufacturer: WeAct Studio.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a.svg) · [Source 2](https://github.com/WeActStudio/WeActStudio.ESP32-C6-A/tree/c5fdb9092771c6d20135280bc555906f2ae8a944) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side. Antenna up, USB down. Count both rows from the antenna end. Dual USB-C C6-A layout. Match the WROOM-1 N4 or N8 module and the H1/H2 footprint. GPIO12 and GPIO13 are shared with USB. GPIO8 serves RGB and is sampled at reset. Alternate functions depend on configuration. Check occupied nets before driving pins.
+
+Image revision: ESP32-C6-A · WROOM-1 N4 / N8 · PCB revision unspecified
+
+SHA-256: `e3b21e7412d0281e6345cbf5eaf2a1c48b926275dd6d1a33dc99baf64af40e9a`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

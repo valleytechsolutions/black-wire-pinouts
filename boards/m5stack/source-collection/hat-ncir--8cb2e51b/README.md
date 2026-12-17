@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Hat NCIR Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/851/U061-StickHat_NCIR-SCHE.pdf) · [saved document](../../../../library/media/3943614b99e8820aa58ed0ba01e86fbfa5496f1675d326d12eb1425ebd215927.pdf)
 - **hardware-guide / board**: [M5Stack U061 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/hat-ncir) · online
+- **hardware-guide / board**: [M5Stack U061 · Hat NCIR · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_NCIR.pdf) · online
 
 Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 

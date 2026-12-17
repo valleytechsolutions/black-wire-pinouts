@@ -4,6 +4,14 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Cardputer Zero and GPIO headers / 2026.12.16
+
+101 distinct physical pinout drawings cover 98 listings across 9 manufacturers. These include 25 new Ebyte models, first physical maps for 39 existing listings and offline drawings for 33 previously online-only entries.
+
+The new tables cover 1,474 positions. We added 6 model datasheet links to existing listings and 23 to new radio listings. Of 4,118 listings, 1,176 still need a physical pinout and 3,401 need a board or module datasheet. Some drawings cover only one connector.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.16.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## GPIO headers and board pads / 2026.12.15
 
 56 distinct drawings cover 49 listings across 5 manufacturers. This update adds the first physical pinout to 45 listings and corrects orientation on four M5Stack sheets.

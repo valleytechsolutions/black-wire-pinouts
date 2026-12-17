@@ -23,6 +23,7 @@ M5Stack manufacturer artwork. Permission to redistribute or print has not been e
 SHA-256 of manufacturer original: `75114e750b65884667605d8003b5c4fa7a8551176e06255607ac1fe22621b003`
 
 - **hardware-guide / board**: [Stamp-S3 Mini product specifications](https://shop.m5stack.com/products/m5stamps3-mini) · online
+- **hardware-guide / board**: [M5Stack S018 · Stamp-S3 Mini · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Stamp-S3_Mini.pdf) · online
 
 USB connector at bottom with labeled pads and test points. The EXT connector footprint is unpopulated on S018.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Stamp ISP Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/572/Sch_StampISP.pdf) · [saved document](../../../../library/media/fa0f5e49c2bca6ef77fa692de81490ff0b1f6d0c114181ae59d63d07aaa320a2.pdf)
 - **hardware-guide / board**: [M5Stack S006 · Stamp ISP](https://docs.m5stack.com/en/module/StampISP) · online
+- **hardware-guide / board**: [M5Stack S006 · Stamp ISP · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamp/Stamp_ISP.pdf) · online
 
 Read the pad labels on the underside with the USB-C connector down. UART directions are relative to the CH9102F bridge. RXD receives and TXD transmits. The pad marked RST is EN in the J1 schematic. BOOT and RST serve programming control.
 

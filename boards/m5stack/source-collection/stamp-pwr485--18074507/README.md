@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Stamp PWR485 Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/567/Sch_StampPWR485.pdf) · [saved document](../../../../library/media/8f6854089bc36de778483c12d1b111fbae11c4b7b73bf6c62c96185ea3a912d6.pdf)
 - **hardware-guide / board**: [M5Stack S001 · Stamp PWR485](https://docs.m5stack.com/en/stamp/stamp_pwr485) · online
+- **hardware-guide / board**: [M5Stack S001 · Stamp PWR485 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/stamp/Stamp_PWR485.pdf) · online
 
 Read the M5STAMP label upright. Four bottom pads read from left to right. Pads 5–8 repeat 1–4 in the same order. A and B form a single RS-485 pair. RX carries U2 receiver data. TX controls Q1 and the direction circuit. M5Stack specifies 3.3 V logic input.
 

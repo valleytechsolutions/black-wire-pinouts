@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/hat/c_back_driver)
 
 - **hardware-guide / board**: [M5Stack A100 · PinMap   •   Hat-Bus](https://docs.m5stack.com/en/hat/c_back_driver) · online
+- **hardware-guide / board**: [M5Stack A100 · Hat CBack Driver · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/hat/Hat_CBack_Driver.pdf) · online
 
 Front connector view. Count from pin 1 at the right to pin 8 at the left. Hat-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 

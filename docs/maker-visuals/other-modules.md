@@ -574,11 +574,11 @@ M5Stack · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-source-board-c560ffe2964a48351a)
 
-[![Module ExtPort For Core2 / source reference](../../library/thumbs/2000b89ef22490cd65ad9d50a87c9c6b36b78c7f25b741aefa63c48d986cb38d.webp)](../../library/media/2000b89ef22490cd65ad9d50a87c9c6b36b78c7f25b741aefa63c48d986cb38d.png)
+[![Module ExtPort For Core2 / pinout image](../../library/maker-thumbs/6b769e8fc86353f560e4503ed374a5468196572d3d175503b50d67257b19e017.webp)](../../library/maker-media/6b769e8fc86353f560e4503ed374a5468196572d3d175503b50d67257b19e017.svg)
 
-**source reference** · Unreviewed source
+**pinout image** · Checked CN6, SW1–SW4, J1 and Core2 M5-Bus chart and M5Stack M123 on 2026-12-17. No electrical test.
 
-Source rights not yet established
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.
 
 ## Module Fan v1.1
 

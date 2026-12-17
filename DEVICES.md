@@ -168,9 +168,9 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [CoreS3 Thread BR](boards/m5stack/source-collection/cores3-thread-br--b0305370/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [CoreS3-Lite](boards/m5stack/esp32-s3/cores3-lite--22c50451/README.md) | ESP32-S3 | 1 | 4 |
 | M5Stack | [CoreS3-SE](boards/m5stack/esp32-s3/cores3-se--da913d60/README.md) | ESP32-S3 | 1 | 3 |
-| M5Stack | [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 0 | 2 |
-| M5Stack | [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Not recorded | 0 | 4 |
-| M5Stack | [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 0 | 2 |
+| M5Stack | [Dial - Smart Rotary Knob with Touch Screen](boards/m5stack/esp32-s3/dial-smart-rotary-knob-with-touch-screen--7c5dad04/README.md) | ESP32-S3 | 1 | 3 |
+| M5Stack | [Dial v1.1](boards/m5stack/source-collection/dial-v1.1--51f32751/README.md) | Not recorded | 1 | 5 |
+| M5Stack | [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 1 | 3 |
 | M5Stack | [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 1 | 3 |
@@ -180,7 +180,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [PaperMono](boards/m5stack/source-collection/papermono--4e2a3be2/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [PaperMono-Lite](boards/m5stack/esp32-s3r8/papermono-lite--aa91cb06/README.md) | ESP32-S3R8 | 0 | 2 |
 | M5Stack | [PaperS3](boards/m5stack/source-collection/papers3--adfc71d1/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [StackChan Core](boards/m5stack/esp32-s3/stackchan-core--417d7268/README.md) | ESP32-S3 | 0 | 1 |
+| M5Stack | [StackChan Core](boards/m5stack/esp32-s3/stackchan-core--417d7268/README.md) | ESP32-S3 | 1 | 2 |
 | M5Stack | [Station-485](boards/m5stack/esp32-original/station-485--089eaecf/README.md) | ESP32 original | 1 | 4 |
 | M5Stack | [Station-Bat](boards/m5stack/esp32-original/station-bat--7aa23e61/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [StickC-Plus](boards/m5stack/esp32-original/stickc-plus--ab7c68a6/README.md) | ESP32 original | 2 | 2 |
@@ -362,7 +362,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Cardputer Mesh Kit](boards/m5stack/source-collection/cardputer-mesh-kit--411284d3/README.md) | ESP32-S3 | 1 | 5 |
 | M5Stack | [Cardputer v1.1](boards/m5stack/esp32-s3/cardputer-v1-1--084cf66d/README.md) | ESP32-S3 | 1 | 1 |
 | M5Stack | [Cardputer-Adv](boards/m5stack/esp32-s3/cardputer-adv--52772803/README.md) | ESP32-S3 | 2 | 5 |
-| M5Stack | [CardputerZero](boards/m5stack/raspberry-pi-cm0/cardputerzero--f53c0029/README.md) · pre-release documentation | Raspberry Pi CM0 | 3 | 4 |
+| M5Stack | [CardputerZero](boards/m5stack/raspberry-pi-cm0/cardputerzero--f53c0029/README.md) · pre-release documentation | Raspberry Pi CM0 | 4 | 5 |
 | M5Stack | [M5Stack CardPuter - M5StampS3 powered mini computer](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer--72476bc2/README.md) | ESP32-S3 | 1 | 3 |
 | M5Stack | [M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS)](boards/m5stack/esp32-s3/m5stack-cardputer-m5stamps3-powered-mini-computer-microros--52fedaa4/README.md) | ESP32-S3 | 1 | 3 |
 | OpenSourceSDRLab | [PortaPack H4M](boards/opensourcesdrlab/gpio-device/portapack-h4m--aaba0987/README.md) | Not recorded | 1 | 1 |
@@ -446,8 +446,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Seeed Studio | [Wio Tracker - GPS, BT3.0, GSM](boards/seeed-studio/source-collection/wio-tracker---gps-bt3.0-gsm--f31b5598/README.md) | Not recorded | 0 | 2 |
 | Seeed Studio | [Wio Tracker 1110 Dev Board](boards/seeed-studio/other/wio-tracker-1110-dev-board--feedafd5/README.md) | Not recorded | 1 | 2 |
 | Seeed Studio | [Wio Tracker 1110 Dev Kit for Meshtastic](boards/seeed-studio/other/wio-tracker-1110-dev-kit-for-meshtastic--307c83a9/README.md) | Not recorded | 1 | 1 |
-| Seeed Studio | [Wio Tracker L1](boards/seeed-studio/source-collection/wio-tracker-l1--68d6b7d1/README.md) | nRF52840 | 0 | 3 |
-| Seeed Studio | [Wio Tracker L1 E-Ink](boards/seeed-studio/source-collection/wio-tracker-l1-e-ink--dff655ad/README.md) | nRF52840 | 0 | 1 |
+| Seeed Studio | [Wio Tracker L1](boards/seeed-studio/source-collection/wio-tracker-l1--68d6b7d1/README.md) | nRF52840 | 1 | 4 |
+| Seeed Studio | [Wio Tracker L1 E-Ink](boards/seeed-studio/source-collection/wio-tracker-l1-e-ink--dff655ad/README.md) | nRF52840 | 1 | 2 |
 | Seeed Studio | [Wio Tracker L1 Pro](boards/seeed-studio/source-collection/wio-tracker-l1-pro--050d11a4/README.md) | nRF52840 | 0 | 2 |
 | Seeed Studio | [Wio Tracker L2](boards/seeed-studio/source-collection/wio-tracker-l2--b40d6620/README.md) | Not recorded | 0 | 3 |
 | Waveshare | [ESP32-S3-LR1121-ePaper-2.13](boards/waveshare/esp32-s3/esp32-s3-lr1121-epaper-2-13--0dd410ff/README.md) | ESP32-S3 | 0 | 0 |

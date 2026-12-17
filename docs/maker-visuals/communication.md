@@ -22,11 +22,11 @@ Elechouse · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elechouse-cc1101-915mhz)
 
-[![915MHz CC1101 Wireless Module / product photograph](../../library/thumbs/d8c53edebfb75af6724b417385ab1170a0b04f6beb687105d9199c44d5e3c583.webp)](../../library/media/d8c53edebfb75af6724b417385ab1170a0b04f6beb687105d9199c44d5e3c583.jpg)
+[![915MHz CC1101 Wireless Module / pinout image](../../library/maker-thumbs/7cde352907602cbd1dd23f5554d2e631e8fbc23677fd192d22fbea79dd4caee7.webp)](../../library/maker-media/7cde352907602cbd1dd23f5554d2e631e8fbc23677fd192d22fbea79dd4caee7.svg)
 
-**product photograph** · Source image / document inspected; independent electrical review pending
+**pinout image** · Cross-checked with Module manual · pp. 2–3. Confirm hardware revision. No bench test.
 
-Elechouse / original diagram and document contributors. Asset-specific redistribution and print rights are not established. Black Wire's editorial license does not relicense this artwork.
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Elechouse.
 
 ## A9G GSM/GPRS+GPS Module (TEL0134)
 
@@ -85,6 +85,306 @@ Seeed Studio · Source review pending
 **pinout image** · Reviewed source
 
 Not established; source attribution retained
+
+## E01-2G4M01S1B
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m01s1b)
+
+[![E01-2G4M01S1B / pinout image](../../library/maker-thumbs/c721f5e165b8cbfb0151d94d02f5100b96d097139ac191ff76f6e3946a7f2538.webp)](../../library/maker-media/c721f5e165b8cbfb0151d94d02f5100b96d097139ac191ff76f6e3946a7f2538.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-2G4M13S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m13s)
+
+[![E01-2G4M13S / pinout image](../../library/maker-thumbs/82558a39671dec8b4da21c78c74fc615f780f47a6f934b8bacf6d462712cda55.webp)](../../library/maker-media/82558a39671dec8b4da21c78c74fc615f780f47a6f934b8bacf6d462712cda55.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 4. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-2G4M20S1B
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m20s1b)
+
+[![E01-2G4M20S1B / pinout image](../../library/maker-thumbs/2acde91d4e6796ad62dbf9ad129a00a8620598dc8410054bff763c463ec7eaad.webp)](../../library/maker-media/2acde91d4e6796ad62dbf9ad129a00a8620598dc8410054bff763c463ec7eaad.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-2G4M27D
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m27d)
+
+[![E01-2G4M27D / pinout image](../../library/maker-thumbs/d23278d24cfc18e360450d578ac53772aa4b03b0bb2780587ffd92b900f69323.webp)](../../library/maker-media/d23278d24cfc18e360450d578ac53772aa4b03b0bb2780587ffd92b900f69323.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-2G4M27S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m27s)
+
+[![E01-2G4M27S / pinout image](../../library/maker-thumbs/8b3ca6450da3764b649952646664fd6be3e00c6bc0ee132bcc51fb33f2ed7f66.webp)](../../library/maker-media/8b3ca6450da3764b649952646664fd6be3e00c6bc0ee132bcc51fb33f2ed7f66.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-2G4M27SX
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-2g4m27sx)
+
+[![E01-2G4M27SX / pinout image](../../library/maker-thumbs/6832c605106cc4ded810e3072e065893ab29be22842f323f34a84975081fed4b.webp)](../../library/maker-media/6832c605106cc4ded810e3072e065893ab29be22842f323f34a84975081fed4b.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01D
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01d)
+
+[![E01-ML01D / pinout image](../../library/maker-thumbs/993a68d3fc8cda74485681c92aebb66054fe306a57d072e3a65d1e52049e92c6.webp)](../../library/maker-media/993a68d3fc8cda74485681c92aebb66054fe306a57d072e3a65d1e52049e92c6.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01DP4
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01dp4)
+
+[![E01-ML01DP4 / pinout image](../../library/maker-thumbs/d55ce24f89866a985e4a0e4776ff056af6cd898de44d2672b0a8edc4c095d157.webp)](../../library/maker-media/d55ce24f89866a985e4a0e4776ff056af6cd898de44d2672b0a8edc4c095d157.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01DP5
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01dp5)
+
+[![E01-ML01DP5 / pinout image](../../library/maker-thumbs/771526e8b706e4c5a9a903e8a7614666f1286b87d7a995330495cd7d8595157c.webp)](../../library/maker-media/771526e8b706e4c5a9a903e8a7614666f1286b87d7a995330495cd7d8595157c.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01IPX
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01ipx)
+
+[![E01-ML01IPX / pinout image](../../library/maker-thumbs/70c47e6ca6e0a793a8cabc2ab6a655f75b6920a515038c69a4b56adc20b45810.webp)](../../library/maker-media/70c47e6ca6e0a793a8cabc2ab6a655f75b6920a515038c69a4b56adc20b45810.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01s)
+
+[![E01-ML01S / pinout image](../../library/maker-thumbs/bc383e754976a10cdf4c791d58e8c274631bab3ced3b2954ed520b3e419cc166.webp)](../../library/maker-media/bc383e754976a10cdf4c791d58e8c274631bab3ced3b2954ed520b3e419cc166.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01SP2
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01sp2)
+
+[![E01-ML01SP2 / pinout image](../../library/maker-thumbs/9e3ea8adf049814b3164b6c6403f1084906f98e4542bc7d3e4812f5c9ab15883.webp)](../../library/maker-media/9e3ea8adf049814b3164b6c6403f1084906f98e4542bc7d3e4812f5c9ab15883.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E01-ML01SP4
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e01-ml01sp4)
+
+[![E01-ML01SP4 / pinout image](../../library/maker-thumbs/faf4d93fda76cea496c09134b248b680f73143f35e5ea1db8feff6c8889af9c6.webp)](../../library/maker-media/faf4d93fda76cea496c09134b248b680f73143f35e5ea1db8feff6c8889af9c6.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-400M10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-400m10s)
+
+[![E07-400M10S / pinout image](../../library/maker-thumbs/9e47da663433b0f22ffde295d38285927d566f9acb7e704fc03a614c346e7474.webp)](../../library/maker-media/9e47da663433b0f22ffde295d38285927d566f9acb7e704fc03a614c346e7474.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6–7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-400MBL-01
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-400mbl-01)
+
+[![E07-400MBL-01 / pinout image](../../library/maker-thumbs/30637756f8284df5ac061ff82698005731483b7e7afc2bf7b3e5f81395e51d64.webp)](../../library/maker-media/30637756f8284df5ac061ff82698005731483b7e7afc2bf7b3e5f81395e51d64.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF pp. 4–5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-400MM10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-400mm10s)
+
+[![E07-400MM10S / pinout image](../../library/maker-thumbs/8ffa97c496b20323f9cd0a733ccfb642d74bcd8d503ef6c236e4d48cc58f5501.webp)](../../library/maker-media/8ffa97c496b20323f9cd0a733ccfb642d74bcd8d503ef6c236e4d48cc58f5501.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-400T10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-400t10s)
+
+[![E07-400T10S / pinout image](../../library/maker-thumbs/f03ee33d4ba2b3be59391d3d352c72a426b2564556ad1146f0dc18c28a7eaf71.webp)](../../library/maker-media/f03ee33d4ba2b3be59391d3d352c72a426b2564556ad1146f0dc18c28a7eaf71.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6–7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-433M20S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-433m20s)
+
+[![E07-433M20S / pinout image](../../library/maker-thumbs/1ec026a3dc59336930cda4b73f104587ffe9a51f18a99cf3777aaf45d000e765.webp)](../../library/maker-media/1ec026a3dc59336930cda4b73f104587ffe9a51f18a99cf3777aaf45d000e765.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6–7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-868MS10
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-868ms10)
+
+[![E07-868MS10 / pinout image](../../library/maker-thumbs/971271ca638c2af60baad916df403662279da3d4e7dcbdf4a1f202d264b0ad46.webp)](../../library/maker-media/971271ca638c2af60baad916df403662279da3d4e7dcbdf4a1f202d264b0ad46.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 4. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-900M10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-900m10s)
+
+[![E07-900M10S / pinout image](../../library/maker-thumbs/af092d0e9300b2065c93d211a4491e82e2d80e6af0c8ce460e7c19162fd4ffc1.webp)](../../library/maker-media/af092d0e9300b2065c93d211a4491e82e2d80e6af0c8ce460e7c19162fd4ffc1.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6–7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-900MBL-01
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-900mbl-01)
+
+[![E07-900MBL-01 / pinout image](../../library/maker-thumbs/caa4cdebd37fdbc524de171bc44c6975fafc8d8949eac10eeadf05bda2f85532.webp)](../../library/maker-media/caa4cdebd37fdbc524de171bc44c6975fafc8d8949eac10eeadf05bda2f85532.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF pp. 4–5. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-900MM10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-900mm10s)
+
+[![E07-900MM10S / pinout image](../../library/maker-thumbs/ce762596ced7d9540c09dc4890f6c0ad2db8b4a4e7a90bf36f6d291ec930b6ba.webp)](../../library/maker-media/ce762596ced7d9540c09dc4890f6c0ad2db8b4a4e7a90bf36f6d291ec930b6ba.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-900T10S
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-900t10s)
+
+[![E07-900T10S / pinout image](../../library/maker-thumbs/d44b17989e5c86f387f7fef81854e2dec160c99f8fc32b9b94d5c4041ee0f85c.webp)](../../library/maker-media/d44b17989e5c86f387f7fef81854e2dec160c99f8fc32b9b94d5c4041ee0f85c.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 6–7. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-M1101D-SMA
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-m1101d-sma)
+
+[![E07-M1101D-SMA / pinout image](../../library/maker-thumbs/a0855b5158e0f9ec04001e281f7484b182e9149fab0bce1ac841b0523de9e824.webp)](../../library/maker-media/a0855b5158e0f9ec04001e281f7484b182e9149fab0bce1ac841b0523de9e824.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 4. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
+
+## E07-M1101D-TH
+
+Ebyte · Manufacturer documentation recorded
+
+[Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=ebyte-e07-m1101d-th)
+
+[![E07-M1101D-TH / pinout image](../../library/maker-thumbs/f09589944c56cb4611b07a542473cdd4cd7b272ade1c840bd352d3abe4d9f6b0.webp)](../../library/maker-media/f09589944c56cb4611b07a542473cdd4cd7b272ade1c840bd352d3abe4d9f6b0.svg)
+
+**pinout image** · Cross-checked with Product manual · PDF p. 4. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Ebyte.
 
 ## ESP8266 Serial-to-WIFI Module (TEL0092)
 
@@ -428,9 +728,11 @@ Elecrow · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=elecrow-nrf24l01-pa-lna)
 
-[nRF24L01+ PA/LNA eight-pin header key](https://elecrow.com/wiki/image/thumb/c/cc/NRF24L011.JPG/400px-NRF24L011.JPG) · manufacturer-hosted
+[![nRF24L01+ PA + LNA Wireless Module / pinout image](../../library/maker-thumbs/8f06c9e8858ea549e1758a758cf70c9a2820bfa342e21e3f93aa2c7e648b41df.webp)](../../library/maker-media/8f06c9e8858ea549e1758a758cf70c9a2820bfa342e21e3f93aa2c7e648b41df.svg)
 
-Elecrow manufacturer drawing. Reproduction and print permission unconfirmed. Open the original at the manufacturer.
+**pinout image** · Cross-checked with Wiki · 2.54 mm board layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from Elecrow.
 
 ## nRFLR2012 LoRa Module V1.0
 
@@ -1290,9 +1592,11 @@ WeAct Studio · Manufacturer documentation recorded
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=weact-studio-usb2canfd-v2)
 
-[USB2CANFD V2 · J2 CAN terminal map](https://raw.githubusercontent.com/WeActStudio/WeActStudio.USB2CANFDV2/ae272fe0c190338f9f7c0316fb6c1189215545a5/Hardware/WeAct-USB2CANFDV2_V10%20Board%20Shape%20%E5%A4%96%E5%BD%A2.pdf#page=2) · manufacturer-hosted
+[![USB2CANFD V2 / pinout image](../../library/maker-thumbs/e4989baeff60738ff69a405c50f7e49ea12c69519f1ebf861f08074e3eb269e4.webp)](../../library/maker-media/e4989baeff60738ff69a405c50f7e49ea12c69519f1ebf861f08074e3eb269e4.svg)
 
-WeAct Studio drawing. Link to the manufacturer original. Redistribution and print rights unconfirmed.
+**pinout image** · Cross-checked with WeAct Studio Page 1 · J2 and manufacturer layout. Confirm hardware revision. No bench test.
+
+Original Black Wire drawing by Kal / Valleytech Solutions, CC BY 4.0. Hardware facts from WeAct Studio.
 
 ## Wi-Fi HaLow Module for XIAO
 

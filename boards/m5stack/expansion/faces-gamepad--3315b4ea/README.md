@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/faces_gameboy)
 
 - **hardware-guide / board**: [M5Stack A004 · PinMap   •   Faces Panel Bus](https://docs.m5stack.com/en/module/faces_gameboy) · online
+- **hardware-guide / board**: [M5Stack A004 · Faces Gamepad · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/faces/Faces_Gamepad.pdf) · online
 
 Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. Faces Panel Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 

@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Unit 8Servos2-Chain Schematic PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1280/SCH_Unit_8Servos2-Chain_V0.4_SCH_PDF_20260526_2026_05_26_17_14_00.pdf) · [saved document](../../../../library/media/c07b0d1f2acb3063bd264e0ae95ca4145007eb1348ef8a2884cbb33b15a99a50.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/unit/Unit_8Servos2-Chain) · online
+- **hardware-guide / board**: [M5Stack U223 · Unit 8Servos2-Chain · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/unit/Unit_8Servos2-Chain.pdf) · online
 
 Header face upright. CH0 is at the top. Read G, V and S from left to right. The first digit in each colored cell is the pin number on that two-channel header. S is the signal contact. Channel modes include servo, digital I/O, ADC, RGB and PWM. Timer labels describe the schematic paths.
 

@@ -14,10 +14,10 @@ Device category: **Controllers & instruments**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://docs.m5stack.com/en/core/AtomS3R%20Cam)
+[Manufacturer model documentation](https://docs.m5stack.com/en/core/AtomS3R-Ext)
 
-- **schematic / board**: [AtomS3R-CAM ext board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/ext_board_schematic.pdf) · [saved document](../../../../library/media/9184bdbfa402b57fd0d5a83bfa8b606650c2aebac61988e751272a42aa472ae0.pdf)
-- **schematic / board**: [AtomS3R-CAM main board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/main_board_schematic.pdf) · [saved document](../../../../library/media/62aec2833f60b30cf1b5c3e6a37e2e19792c83b501fac58ed94febca8303bc65.pdf)
+- **schematic / board**: [AtomS3R-Ext ext board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/ext_board_schematic.pdf) · [saved document](../../../../library/media/9184bdbfa402b57fd0d5a83bfa8b606650c2aebac61988e751272a42aa472ae0.pdf)
+- **schematic / board**: [AtomS3R-Ext main board Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/681/main_board_schematic.pdf) · [saved document](../../../../library/media/62aec2833f60b30cf1b5c3e6a37e2e19792c83b501fac58ed94febca8303bc65.pdf)
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
@@ -60,7 +60,7 @@ Image revision: Not identified
 
 SHA-256: `8022e882c3a2f7efe5e0bd6d3ae1997c3280c84820bf6ff0308e13b8fd0b8897`
 
-## AtomS3R-CAM ext board Schematics PDF — schematic
+## AtomS3R-Ext ext board Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
 
@@ -78,7 +78,7 @@ Image revision: Use the revision printed in the original document; do not assume
 
 SHA-256: `9184bdbfa402b57fd0d5a83bfa8b606650c2aebac61988e751272a42aa472ae0`
 
-## AtomS3R-CAM main board Schematics PDF — schematic
+## AtomS3R-Ext main board Schematics PDF — schematic
 
 **reference PDF** · Source model/link and PDF signature/title checked; individual pin assignments and electrical validation pending · PDF
 

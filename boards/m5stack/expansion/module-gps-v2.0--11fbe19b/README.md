@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/Module%20GPS%20v2.0)
 
 - **schematic / board**: [Module GPS v2.0 Schematic PDF — schematic](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/module/Module%20GPS%20v2.0/SCH_Module%20GPS%20V2.pdf) · [saved document](../../../../library/media/6c2d7c2f4190b1683346ab83c6773853d81880b0e498a3cbd62732e3833df79f.pdf)
+- **hardware-guide / board**: [M5Stack M003-V2 · Module GPS v2.0 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_GPS_v2.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

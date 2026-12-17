@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [M5Stack K138 · StampFly](https://docs.m5stack.com/en/app/Stamp%20Fly) · online
 - **schematic / board**: [M5Stack K138 · P1/P2 in the carrier v1.0 drawing and Stamp-S3 label](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1069/Stamp_Fly_v1.0.pdf) · online
+- **hardware-guide / board**: [M5Stack K138 · StampFly · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/app/StampFly.pdf) · online
 
 Look down on the Stamp label. USB-C at bottom. P1 is the long left strip, P2 starts lower. G6–G9 serve the two ranging paths. G3/G4 also carry the power monitor, magnetometer and barometer. Alternates share live nets. G0, G3 and G46 affect boot. Preserve motor, sensor, audio and LED assignments.
 

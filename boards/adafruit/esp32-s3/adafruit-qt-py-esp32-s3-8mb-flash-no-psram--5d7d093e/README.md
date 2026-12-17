@@ -2,9 +2,9 @@
 
 **Adafruit** · ESP32-S3
 
-Revision: Not identified
+Revision: PID 5426 · 8 MB flash without PSRAM · PCB revision unspecified
 
-Coverage: Pinout search pending
+Coverage: Read the two edge rows from USB down on the component side. The drawing names PID 5426. The Adafruit guide documents the same edge signals on PID 5700. Match the memory variant before selecting firmware.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram)
 
@@ -12,7 +12,7 @@ Coverage: Pinout search pending
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer source (recorded link)](https://www.adafruit.com/product/5426)
+[Manufacturer model documentation](https://www.adafruit.com/product/5426)
 
 - **connector-reference / connector**: [QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5426](https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364) · online
 
@@ -26,9 +26,13 @@ SHA-256 of manufacturer original: `d390d33df170d44290ed189fd83e810f26a4081530593
 - **hardware-guide / board**: [Manufacturer hardware guide](https://learn.adafruit.com/adafruit-qt-py-esp32-s3/pinouts) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 
-Adafruit publishes one QT Py ESP32-S3 pinout for both memory options. The image names PID 5426. The edge GPIO and STEMMA QT signal assignments match the CircuitPython definition for PID 5426. The STEMMA QT bus uses separate I2C pins.
+Read the two edge rows from USB down on the component side. The drawing names PID 5426. The Adafruit guide documents the same edge signals on PID 5700. Match the memory variant before selecting firmware.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://www.adafruit.com/product/5426)
 
 ## Left header
 
@@ -65,5 +69,23 @@ Component side with USB at the top. Read downwards from the USB end.
 | RX / Entry 7 | GPIO16 | Read in the direction shown. |
 
 [Source evidence](https://cdn-learn.adafruit.com/assets/assets/000/117/412/original/adafruit_products_Adafruit_QT_Py_ESP32-S3_Pinout_updated.png?1673269364) · QT Py ESP32-S3 shared edge and STEMMA QT pinout · PID 5426 · Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test.
+
+## QT Py ESP32-S3 · edge GPIO and alternate functions · DJDevon3
+
+**pinout image** · Compared both memory variants with the shared manufacturer guide and separate CircuitPython pin definitions. No physical electrical test. · PDF
+
+[![Adafruit QT Py ESP32-S3 8MB Flash No PSRAM reference preview](../../../../library/thumbs/a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e.webp)](../../../../library/media/a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e.pdf)
+
+[Open original reference](../../../../library/media/a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e.pdf)
+
+**Credit and rights:** Adafruit PCB repository · CC BY-SA 3.0 · original PDF unchanged, thumbnail rendered from page 1. See Adafruit-QT-Py-ESP32-S3-PCB notices.. Source/manufacturer: Adafruit.
+
+[Source 1](https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/Adafruit_QT_Py_ESP32-S3_Pinout.pdf) · [Source 2](https://www.adafruit.com/product/5426) · [Source 3](https://raw.githubusercontent.com/adafruit/Adafruit-QT-Py-ESP32-S3-PCB/main/license.txt)
+
+Read the two edge rows from USB down on the component side. The drawing names PID 5426. The Adafruit guide documents the same edge signals on PID 5700. Match the memory variant before selecting firmware.
+
+Image revision: PID 5426 · 8 MB flash without PSRAM · PCB revision unspecified
+
+SHA-256: `a791a8e05ccd39f945d6bde01381d27f452c7cbb6bd069dd78a269fd62a42b7e`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

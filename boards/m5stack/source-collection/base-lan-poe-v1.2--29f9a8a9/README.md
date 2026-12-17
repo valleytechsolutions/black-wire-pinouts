@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/base/lan_poe_v12)
 
 - **hardware-guide / board**: [M5Stack K012-C-V12 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/base/lan_poe_v12) · online
+- **hardware-guide / board**: [M5Stack K012-C-V12 · Base LAN PoE v1.2 · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_LAN_PoE_v1.2.pdf) · online
 
 Left and right follow the numbered PinMap. Check the mating side and pin 1 on the hardware. M5-Bus connector contacts only. NC follows the source. Check revision and rail direction before wiring.
 

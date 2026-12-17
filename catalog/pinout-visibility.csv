@@ -22,8 +22,8 @@ board,adafruit-esp32-mini-sparkle-motion,Adafruit,Adafruit Mini Sparkle Motion,y
 board,adafruit-esp32-p4-gpio,Adafruit,Adafruit P4 GPIO,no,no map recorded,0,0,0,,,0,0
 board,adafruit-esp32-qt-py-esp32-pico,Adafruit,Adafruit QT Py ESP32 Pico,yes,local,1,0,1,425,425,0,0
 board,adafruit-esp32-qt-py-esp32-s2-including-ufl-version,Adafruit,Adafruit QT Py ESP32-S2 (including uFL version),yes,local,1,0,1,692,692,0,0
-board,adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,no,online only,0,1,0,,,0,0
-board,adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,no,online only,0,1,0,,,0,0
+board,adafruit-esp32-qt-py-esp32-s3-4mb-flash-2mb-psram,Adafruit,Adafruit QT Py ESP32-S3 4MB Flash/2MB PSRAM,no,local,1,1,0,,,1,0
+board,adafruit-esp32-qt-py-esp32-s3-8mb-flash-no-psram,Adafruit,Adafruit QT Py ESP32-S3 8MB Flash No PSRAM,no,local,1,1,0,,,1,0
 board,adafruit-esp32-sparkle-motion,Adafruit,Adafruit Sparkle Motion,yes,local,2,0,1,867,867,0,1
 board,adafruit-rp2350-tinychad-rp2350,Adafruit,Adafruit TinyChad RP2350,no,no map recorded,0,0,0,,,0,0
 board,adafruit-esp32-vindie-s2,Adafruit,Adafruit Vindie S2,no,no map recorded,0,0,0,,,0,0
@@ -1048,7 +1048,7 @@ board,source-board-226e53b100adda2b6a,M5Stack,BugC2,no,no map recorded,0,0,0,,,0
 board,source-board-c1836e18c8afadc61f,M5Stack,Bus Socket SMD 13.2,no,no map recorded,0,0,0,,,0,0
 board,m5stack-expansion-butterfly-launcher,M5Stack,Butterfly Launcher,no,no map recorded,0,0,0,,,0,0
 board,source-board-b430b7d9b47753112b,M5Stack,CamModule SC850SL,no,no map recorded,0,0,0,,,0,0
-board,source-board-c9149fec7e585fb545,M5Stack,Cap CC1101,no,no map recorded,0,0,0,,,0,0
+board,source-board-c9149fec7e585fb545,M5Stack,Cap CC1101,no,local,1,0,0,,,1,0
 board,source-board-58b723a0e6d0c4f9f5,M5Stack,Cap LoRa-1262,no,local,1,0,0,,,1,0
 board,source-board-6feafee61eb3334d5e,M5Stack,Cap LoRa868,no,local,1,0,0,,,1,0
 board,m5stack-gpio-device-capsule,M5Stack,Capsule,no,local,1,0,1,2182,2182,0,0
@@ -1059,7 +1059,7 @@ board,source-board-7f3220c8f565ad56c8,M5Stack,Cardputer Accessory Kit,no,no map 
 board,source-board-d77e014d519192bc08,M5Stack,Cardputer Mesh Kit,no,local,1,0,0,,,1,0
 board,m5stack-cardputer-v1-1,M5Stack,Cardputer v1.1,no,local,1,0,0,,,1,0
 board,m5stack-gpio-device-cardputer-adv,M5Stack,Cardputer-Adv,no,local,2,0,1,1200,1200,1,0
-board,m5stack-gpio-device-cardputerzero,M5Stack,CardputerZero,no,local,3,0,2,1200,1200,1,0
+board,m5stack-gpio-device-cardputerzero,M5Stack,CardputerZero,no,local,4,0,2,1200,1200,2,0
 board,source-board-f5f80748f890bf0b9a,M5Stack,Chain Angle,no,no map recorded,0,0,0,,,0,0
 board,source-board-86185be9fb0acf9187,M5Stack,Chain Blank,no,no map recorded,0,0,0,,,0,0
 board,source-board-dbd35b902578999c85,M5Stack,Chain Bridge,no,no map recorded,0,0,0,,,0,0
@@ -1103,10 +1103,10 @@ board,m5stack-gpio-device-cores3-se,M5Stack,CoreS3-SE,no,local,1,0,0,,,1,0
 board,source-board-d11fb46eaa1e2c11c3,M5Stack,Corner,no,no map recorded,0,0,0,,,0,0
 board,source-board-0b2d1ea98a7d7a686e,M5Stack,Demo Board,no,no map recorded,0,0,0,,,0,0
 board,source-board-1be2470e4282a1d527,M5Stack,Demo Board-SHT30,no,no map recorded,0,0,0,,,0,0
-board,m5stack-esp32-dial-smart-rotary-knob-with-touch-screen,M5Stack,Dial - Smart Rotary Knob with Touch Screen,no,no map recorded,0,0,0,,,0,0
-board,source-board-2e468ee183dfdf8945,M5Stack,Dial v1.1,no,no map recorded,0,0,0,,,0,0
-board,source-board-78312b711a6be4a8c3,M5Stack,DinMeter,no,no map recorded,0,0,0,,,0,0
-board,m5stack-dinmeter-v1-1,M5Stack,DinMeter v1.1,no,no map recorded,0,0,0,,,0,0
+board,m5stack-esp32-dial-smart-rotary-knob-with-touch-screen,M5Stack,Dial - Smart Rotary Knob with Touch Screen,no,local,1,0,0,,,1,0
+board,source-board-2e468ee183dfdf8945,M5Stack,Dial v1.1,no,local,1,0,0,,,1,0
+board,source-board-78312b711a6be4a8c3,M5Stack,DinMeter,no,local,1,0,0,,,1,0
+board,m5stack-dinmeter-v1-1,M5Stack,DinMeter v1.1,no,local,1,0,0,,,1,0
 board,m5stack-expansion-display-1-14-for-sticks3,M5Stack,Display 1.14 For StickS3,yes,local,1,0,1,1081,1081,0,0
 board,source-board-5a60b64daebe8b5c0e,M5Stack,Display 1.14 Inch,no,no map recorded,0,0,0,,,0,0
 board,m5stack-esp32-esp32-basic-core-iot,M5Stack,ESP32 Basic Core IoT,no,local,1,0,0,,,1,0
@@ -1170,7 +1170,7 @@ board,m5stack-gpio-device-m5go-lite,M5Stack,M5GO-Lite,no,local,1,0,0,,,1,0
 board,m5stack-esp32-m5paper-esp32-dev-kit,M5Stack,M5Paper ESP32 Dev Kit,no,no map recorded,0,0,0,,,0,0
 board,m5stack-esp32-cardputer-m5stamps3-powered-mini-computer,M5Stack,M5Stack CardPuter - M5StampS3 powered mini computer,no,local,1,0,0,,,1,0
 board,m5stack-esp32-cardputer-m5stamps3-powered-mini-computer-microros,M5Stack,M5Stack CardPuter - M5StampS3 powered mini computer (MicroROS),no,local,1,0,0,,,1,0
-board,m5stack-esp32-din-meter-w-m5stamps3,M5Stack,M5Stack Din Meter w/ M5StampS3,no,no map recorded,0,0,0,,,0,0
+board,m5stack-esp32-din-meter-w-m5stamps3,M5Stack,M5Stack Din Meter w/ M5StampS3,no,local,1,0,0,,,1,0
 board,m5stack-esp32-fire-iot,M5Stack,M5Stack FIRE IoT,no,local,1,0,0,,,1,0
 board,m5stack-esp32-tab5-iot-development-kit,M5Stack,M5Stack Tab5 IoT Development Kit,no,local,1,0,1,1200,1200,0,0
 board,m5stack-esp32-timer-camera-x,M5Stack,M5Stack Timer Camera X,no,no map recorded,0,0,0,,,0,0
@@ -1191,7 +1191,7 @@ board,source-board-27ec83602a0e893308,M5Stack,Module CC1101,no,local,1,0,0,,,1,0
 board,source-board-83e8ae5da6a0f34206,M5Stack,Module COMMU,no,local,1,0,0,,,1,0
 board,source-board-a3728068228391b3e1,M5Stack,Module COMX Cat1,no,local,1,0,0,,,1,0
 board,m5stack-expansion-module-dcmotor,M5Stack,Module DCMotor,no,local,1,0,0,,,1,0
-board,source-board-c560ffe2964a48351a,M5Stack,Module ExtPort For Core2,no,no map recorded,0,0,0,,,0,0
+board,source-board-c560ffe2964a48351a,M5Stack,Module ExtPort For Core2,no,local,1,0,0,,,1,0
 board,source-board-95f3859b605dab0a85,M5Stack,Module Fan v1.1,no,local,1,0,0,,,1,0
 board,source-board-c6c79d67f42fa85245,M5Stack,Module Gateway H2,no,local,1,0,0,,,1,0
 board,m5stack-expansion-module-goplus,M5Stack,Module GoPlus,no,local,1,0,0,,,1,0
@@ -1245,9 +1245,9 @@ board,source-board-571cc8955eea98117f,M5Stack,Proto Board,no,no map recorded,0,0
 board,source-board-31b1a147337ceaa48e,M5Stack,SandwichC,no,no map recorded,0,0,0,,,0,0
 board,source-board-0b4fcf9abac318ec5a,M5Stack,Scales Kit,no,no map recorded,0,0,0,,,0,0
 board,source-board-1f73053fe9b2e13ec0,M5Stack,Servo Kit 180°,no,no map recorded,0,0,0,,,0,0
-board,source-board-4cc4250cd910efda18,M5Stack,StackChan,no,no map recorded,0,0,0,,,0,0
-board,source-board-5ecba9322a25331bc8,M5Stack,StackChan Body,no,no map recorded,0,0,0,,,0,0
-board,m5stack-stackchan-core,M5Stack,StackChan Core,no,no map recorded,0,0,0,,,0,0
+board,source-board-4cc4250cd910efda18,M5Stack,StackChan,no,local,1,0,0,,,1,0
+board,source-board-5ecba9322a25331bc8,M5Stack,StackChan Body,no,local,1,0,0,,,1,0
+board,m5stack-stackchan-core,M5Stack,StackChan Core,no,local,1,0,0,,,1,0
 board,m5stack-esp32-stamp-c6lora,M5Stack,Stamp C6LoRa,no,local,1,0,1,1080,1080,0,0
 board,source-board-fce2e6219b7df281a8,M5Stack,Stamp Cat1,no,local,1,0,0,,,1,0
 board,source-board-d469340b08b191e4f2,M5Stack,Stamp IO,no,local,1,0,0,,,1,0
@@ -1861,8 +1861,8 @@ board,source-board-19fe0ec05e6e5bbd00,Seeed Studio,8-Channel 12-Bit ADC for Rasp
 board,source-board-8a6ca60b3f21712d8a,Seeed Studio,A203 Carrier Board,no,local,2,0,0,,,2,0
 board,source-board-b2530201efa3873193,Seeed Studio,A203E Mini PC,no,no map recorded,0,0,0,,,0,0
 board,source-board-30302252fc47f679fc,Seeed Studio,A205 Carrier Board,no,no map recorded,0,0,0,,,0,0
-board,source-board-898e4bd259b43937dd,Seeed Studio,A205E Carrier Board,no,no map recorded,0,0,0,,,0,0
-board,source-board-4b43a23fae89f9579e,Seeed Studio,A205E Mini PC,no,no map recorded,0,0,0,,,0,0
+board,source-board-898e4bd259b43937dd,Seeed Studio,A205E Carrier Board,no,local,1,0,0,,,1,0
+board,source-board-4b43a23fae89f9579e,Seeed Studio,A205E Mini PC,no,local,1,0,0,,,1,0
 board,source-board-ea5a9400b09023d4d4,Seeed Studio,A206 Carrier Board,no,local,1,0,0,,,1,0
 board,source-board-3828a950e19fb1aa02,Seeed Studio,A603 Carrier Board,no,no map recorded,0,0,0,,,0,0
 board,source-board-7e935064cf6e2ee755,Seeed Studio,A607 Carrier Board,no,no map recorded,0,0,0,,,0,0
@@ -1881,9 +1881,9 @@ board,source-board-2305dbb9fe7f16d9f2,Seeed Studio,Arduino Breakout for LinkIt S
 board,source-board-3a69c1ce6cc7bc4ff9,Seeed Studio,Atom Node,no,local,1,0,0,,,1,0
 board,seeed-studio-other-azure-sphere-mt3620-development-kit,Seeed Studio,Azure Sphere MT3620 Development Kit,no,local,3,0,3,498,1241,0,0
 board,source-board-7dcfd81099ece50e65,Seeed Studio,Base Shield V2,no,online only,0,1,0,,,0,0
-board,source-board-b98860e81260dea498,Seeed Studio,BeagleBone Blue,no,no map recorded,0,0,0,,,0,0
+board,source-board-b98860e81260dea498,Seeed Studio,BeagleBone Blue,no,local,1,0,0,,,1,0
 board,source-board-be7cc52b09843da466,Seeed Studio,BeagleBone Green,no,online only,0,6,0,,,0,0
-board,source-board-1b9fbe6e6c74c97b22,Seeed Studio,BeagleBone Green Eco,no,no map recorded,0,0,0,,,0,0
+board,source-board-1b9fbe6e6c74c97b22,Seeed Studio,BeagleBone Green Eco,no,local,3,0,0,,,3,0
 board,source-board-92925ce4377c66f0c9,Seeed Studio,BeagleBone Green Gateway,no,local,6,0,6,605,605,0,0
 board,source-board-d39ab40c96b76009aa,Seeed Studio,BeagleBone Green HDMI Cape,no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-sbc-beaglebone-green-wireless,Seeed Studio,BeagleBone Green Wireless,no,local,1,0,1,720,720,0,0
@@ -1967,7 +1967,7 @@ board,source-board-2eef993ff78502144a,Seeed Studio,Grove Vision AI Module,no,loc
 board,source-board-26f61aaf24516ca6f8,Seeed Studio,Grove Vision AI Module V2,no,no map recorded,0,0,0,,,0,0
 board,source-board-f779602767197be572,Seeed Studio,Hercules Dual 15A 6-20V Motor Controller,no,local,1,0,0,,,1,0
 board,source-board-5b3ae6e603546a5545,Seeed Studio,IO Expander for XIAO,no,online only,0,1,0,,,0,0
-board,source-board-da3e9881423f9b6dad,Seeed Studio,IoT Button,no,no map recorded,0,0,0,,,0,0
+board,source-board-da3e9881423f9b6dad,Seeed Studio,IoT Button,no,local,1,0,0,,,1,0
 board,source-board-138969b01817b1e472,Seeed Studio,IoT Button for AWS,no,no map recorded,0,0,0,,,0,0
 board,source-board-8b56d9293a7661b819,Seeed Studio,IoT Fast Prototyping Kit S5D9,no,no map recorded,0,0,0,,,0,0
 board,source-board-4a5be486bd304d3ef9,Seeed Studio,J101 Carrier Board,no,local,1,0,0,,,1,0
@@ -1976,7 +1976,7 @@ board,source-board-117e877111f3bbb924,Seeed Studio,J401 Carrier Board,no,local,1
 board,source-board-d6c8ce7a020faa7bcc,Seeed Studio,J401-Mini Carrier Board,no,online only,0,1,0,,,0,0
 board,source-board-83eada24dce1ad6b97,Seeed Studio,J401B Carrier Board,no,local,1,0,0,,,1,0
 board,source-board-3231b0b4eb40cd42ba,Seeed Studio,J501 Carrier Board,no,online only,0,2,0,,,0,0
-board,source-board-25890607e136c2f767,Seeed Studio,Jetson Mate,no,no map recorded,0,0,0,,,0,0
+board,source-board-25890607e136c2f767,Seeed Studio,Jetson Mate,no,local,1,0,0,,,1,0
 board,seeed-studio-expansion-l76-l-gnss-module-for-xiao,Seeed Studio,L76-L GNSS Module for XIAO,yes,local,1,0,1,780,780,0,0
 board,seeed-studio-expansion-l76k-gnss-module-for-xiao,Seeed Studio,L76K GNSS Module for XIAO,no,local,1,0,1,2560,2560,0,0
 board,seeed-studio-expansion-led-driver-board-for-xiao,Seeed Studio,LED Driver Board for XIAO,no,local,1,0,0,,,1,0
@@ -2035,7 +2035,7 @@ board,source-board-97cd27180910ffb7e1,Seeed Studio,reCamera Pro,no,no map record
 board,source-board-299914265863831ad1,Seeed Studio,reComputer AI Industrial R2135,no,no map recorded,0,0,0,,,0,0
 board,source-board-148df812ff7d82e56c,Seeed Studio,reComputer AI R2000 Series,no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-sbc-recomputer-classic-j501,Seeed Studio,reComputer Classic J501,no,local,1,0,1,286,286,0,0
-board,source-board-d07c7d9d8c8a3d8f38,Seeed Studio,reComputer Industrial J2011,no,no map recorded,0,0,0,,,0,0
+board,source-board-d07c7d9d8c8a3d8f38,Seeed Studio,reComputer Industrial J2011,no,local,1,0,0,,,1,0
 board,source-board-b59a2c2c3e25128d7c,Seeed Studio,reComputer Industrial R20xx,no,online only,0,3,0,,,0,0
 board,source-board-4d82cbc4a058e209e3,Seeed Studio,reComputer Industrial R21xx,no,no map recorded,0,0,0,,,0,0
 board,source-board-30061f1f606eee24f5,Seeed Studio,reComputer Industrial R22xx,no,no map recorded,0,0,0,,,0,0
@@ -2052,13 +2052,13 @@ board,source-board-2ab6a5daaffc0de1ce,Seeed Studio,reComputer R1000,no,no map re
 board,source-board-f0242ad3488d9ed6d2,Seeed Studio,reComputer R1000 V1.1,no,no map recorded,0,0,0,,,0,0
 board,source-board-113b9f4130aafe6eec,Seeed Studio,reComputer R1100,no,online only,0,4,0,,,0,0
 board,source-board-aacb33b2fb93109d60,Seeed Studio,reComputer R1225,no,no map recorded,0,0,0,,,0,0
-board,source-board-769f4e73d34427714a,Seeed Studio,reComputer RK3576 Module Dev Kit,no,no map recorded,0,0,0,,,0,0
-board,source-board-4eeb492918be405a72,Seeed Studio,reComputer RK3576-20,no,no map recorded,0,0,0,,,0,0
-board,source-board-fd10e45093cc77bb26,Seeed Studio,reComputer RK3576-30,no,no map recorded,0,0,0,,,0,0
+board,source-board-769f4e73d34427714a,Seeed Studio,reComputer RK3576 Module Dev Kit,no,local,1,0,0,,,1,0
+board,source-board-4eeb492918be405a72,Seeed Studio,reComputer RK3576-20,no,local,1,0,0,,,1,0
+board,source-board-fd10e45093cc77bb26,Seeed Studio,reComputer RK3576-30,no,local,1,0,0,,,1,0
 board,source-board-d58ca32f6fa0b35423,Seeed Studio,reComputer RK3588-30,no,no map recorded,0,0,0,,,0,0
 board,source-board-5c1db1d671dea0dbc2,Seeed Studio,reComputer Robotics J3010,no,online only,0,3,0,,,0,0
 board,source-board-6f48011d267f2d1ef4,Seeed Studio,reComputer Robotics J501,no,online only,0,6,0,,,0,0
-board,source-board-93aed86ced57dd734c,Seeed Studio,reComputer Robotics J601,no,no map recorded,0,0,0,,,0,0
+board,source-board-93aed86ced57dd734c,Seeed Studio,reComputer Robotics J601,no,local,1,0,0,,,1,0
 board,source-board-3fa466addb77f4d351,Seeed Studio,reComputer Rugged J401,no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-sbc-recomputer-super-j3010,Seeed Studio,reComputer Super J3010,no,local,1,0,1,648,648,0,0
 board,source-board-7cf65477191ee9846a,Seeed Studio,reComputer Super J3011,no,online only,0,2,0,,,0,0
@@ -2076,7 +2076,7 @@ board,seeed-studio-other-rephone-strap-kit-for-pebble,Seeed Studio,RePhone Strap
 board,source-board-f271a8debb70adc43e,Seeed Studio,reRouter CM4,no,no map recorded,0,0,0,,,0,0
 board,source-board-7f29cc7024abf427a8,Seeed Studio,reServer Industrial J2011,no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-sbc-reserver-j2032,Seeed Studio,reServer J2032,no,local,1,0,1,2404,2404,0,0
-board,source-board-7de6fd7504825d6327,Seeed Studio,reServer J501,no,no map recorded,0,0,0,,,0,0
+board,source-board-7de6fd7504825d6327,Seeed Studio,reServer J501,no,local,1,0,0,,,1,0
 board,seeed-studio-other-sbc-reserver-x86,Seeed Studio,reServer X86,no,local,3,0,3,183,285,0,0
 board,source-board-b2d3dd8ee676eeb89f,Seeed Studio,reSpeaker 2-Mics Pi HAT,no,local,1,0,0,,,1,0
 board,source-board-b84e8a922e3a30cb4f,Seeed Studio,reSpeaker 4-Mic Array for Raspberry Pi,no,local,1,0,0,,,1,0
@@ -2107,7 +2107,7 @@ board,source-board-b6f74353d0de2230ed,Seeed Studio,reTerminal Sticky,no,no map r
 board,seeed-studio-other-rfbee-v1-1,Seeed Studio,RFbee V1.1,no,local,1,0,1,427,427,0,0
 board,source-board-43ddb7886e3b68d733,Seeed Studio,RGBW Stripe Wireless Shield V1.0,no,no map recorded,0,0,0,,,0,0
 board,source-board-5d54dc68faf9496bcc,Seeed Studio,Robotics J401 Carrier Board,no,online only,0,5,0,,,0,0
-board,source-board-f4f10eb1386711951c,Seeed Studio,Robotics J601 Carrier Board,no,no map recorded,0,0,0,,,0,0
+board,source-board-f4f10eb1386711951c,Seeed Studio,Robotics J601 Carrier Board,no,local,1,0,0,,,1,0
 board,source-board-97304de8e4eba3d420,Seeed Studio,Round Display for XIAO,no,local,2,0,0,,,2,0
 board,seeed-studio-expansion-rs-232-to-ttl-converter-max3232idr,Seeed Studio,RS-232 To TTL Converter (MAX3232IDR),no,local,1,0,1,295,295,0,0
 board,seeed-studio-expansion-rs-485-shield-for-raspberry-pi,Seeed Studio,RS-485 Shield for Raspberry Pi,no,local,1,0,0,,,1,0
@@ -2208,8 +2208,8 @@ board,source-board-e480465de04274a647,Seeed Studio,Wio Terminal LoRaWAN Chassis 
 board,source-board-37f9bdc8a14fc66753,Seeed Studio,"Wio Tracker - GPS, BT3.0, GSM",no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-wio-tracker-1110-dev-board,Seeed Studio,Wio Tracker 1110 Dev Board,no,local,1,0,1,1156,1156,0,0
 board,seeed-studio-other-wio-tracker-1110-dev-kit-for-meshtastic,Seeed Studio,Wio Tracker 1110 Dev Kit for Meshtastic,no,local,1,0,1,1156,1156,0,0
-board,source-board-7f5c6549cf76f5e412,Seeed Studio,Wio Tracker L1,no,no map recorded,0,0,0,,,0,0
-board,source-board-976577678dfc4cebe8,Seeed Studio,Wio Tracker L1 E-Ink,no,no map recorded,0,0,0,,,0,0
+board,source-board-7f5c6549cf76f5e412,Seeed Studio,Wio Tracker L1,no,local,1,0,0,,,1,0
+board,source-board-976577678dfc4cebe8,Seeed Studio,Wio Tracker L1 E-Ink,no,local,1,0,0,,,1,0
 board,source-board-73106bbb60db7faf8b,Seeed Studio,Wio Tracker L1 Pro,no,no map recorded,0,0,0,,,0,0
 board,source-board-0cb846db3217a93759,Seeed Studio,Wio Tracker L2,no,no map recorded,0,0,0,,,0,0
 board,seeed-studio-other-wio-e5-development-kit,Seeed Studio,Wio-E5 Development Kit,no,local,1,0,1,926,926,0,0
@@ -2621,7 +2621,7 @@ board,waveshare-other-core407i,Waveshare,Core407I,no,local,1,0,0,,,1,0
 board,waveshare-other-core407v,Waveshare,Core407V,no,local,2,0,0,,,2,0
 board,waveshare-other-core407z,Waveshare,Core407Z,no,local,1,0,0,,,1,0
 board,waveshare-other-core429i,Waveshare,Core429I,no,local,1,0,0,,,1,0
-board,waveshare-other-core4337,Waveshare,Core4337,no,no map recorded,0,0,0,,,0,0
+board,waveshare-other-core4337,Waveshare,Core4337,no,local,2,0,0,,,2,0
 board,waveshare-other-core4357,Waveshare,Core4357,no,local,4,0,0,,,4,0
 board,waveshare-other-core51822,Waveshare,Core51822,yes,local,1,0,1,384,384,0,0
 board,waveshare-other-core51822-b,Waveshare,Core51822 (B),no,local,1,0,1,525,525,0,0
@@ -2746,7 +2746,7 @@ board,waveshare-esp32-esp32-s3-matrix-development-board,Waveshare,ESP32-S3-Matri
 board,waveshare-esp32-esp32-s3-nano,Waveshare,ESP32-S3-Nano,yes,local,2,0,2,902,902,0,0
 board,waveshare-esp32-esp32-s3-photopainter,Waveshare,ESP32-S3-PhotoPainter,no,no map recorded,0,0,0,,,0,0
 board,waveshare-esp32-esp32-s3-pico,Waveshare,ESP32-S3-Pico,no,local,2,0,2,830,830,0,0
-board,waveshare-esp32-esp32-s3-poe-eth-8di-8do,Waveshare,ESP32-S3-POE-ETH-8DI-8DO,no,no map recorded,0,0,0,,,0,0
+board,waveshare-esp32-esp32-s3-poe-eth-8di-8do,Waveshare,ESP32-S3-POE-ETH-8DI-8DO,no,local,3,0,0,,,3,0
 board,waveshare-esp32-esp32-s3-relay-1ch,Waveshare,ESP32-S3-Relay-1CH,yes,local,2,0,2,505,559,0,0
 board,waveshare-esp32-esp32-s3-relay-6ch,Waveshare,ESP32-S3-Relay-6CH,yes,local,2,0,2,696,723,0,0
 board,waveshare-esp32-esp32-s3-rgb-matrix,Waveshare,ESP32-S3-RGB-Matrix,no,local,1,0,0,,,1,0
@@ -2754,7 +2754,7 @@ board,waveshare-esp32-esp32-s3-rlcd-4-2,Waveshare,ESP32-S3-RLCD-4.2,no,local,1,0
 board,waveshare-esp32-s3-rs485-2ch,Waveshare,ESP32-S3-RS485-2CH,no,online only,0,2,0,,,0,0
 board,waveshare-esp32-esp32-s3-rs485-can,Waveshare,ESP32-S3-RS485-CAN,yes,local,2,0,2,521,559,0,0
 board,waveshare-esp32-s3-rs485-rs232,Waveshare,ESP32-S3-RS485-RS232,no,online only,0,1,0,,,0,0
-board,waveshare-esp32-s3-rs485-wled,Waveshare,ESP32-S3-RS485-WLED,no,no map recorded,0,0,0,,,0,0
+board,waveshare-esp32-s3-rs485-wled,Waveshare,ESP32-S3-RS485-WLED,no,local,2,0,0,,,2,0
 board,waveshare-esp32-esp32-s3-sim7670g-4g,Waveshare,ESP32-S3-SIM7670G-4G,yes,local,1,0,1,960,960,0,0
 board,waveshare-esp32-esp32-s3-tiny,Waveshare,ESP32-S3-Tiny,yes,local,3,0,3,689,840,0,0
 board,waveshare-esp32-esp32-s3-touch-amoled-1-32,Waveshare,ESP32-S3-Touch-AMOLED-1.32,no,local,1,0,1,922,922,0,0
@@ -2793,7 +2793,7 @@ board,waveshare-esp32-esp32-s3-touch-lcd-4b,Waveshare,ESP32-S3-Touch-LCD-4B,no,l
 board,waveshare-esp32-esp32-s3-touch-lcd-5,Waveshare,ESP32-S3-Touch-LCD-5,yes,local,3,0,3,637,960,0,0
 board,waveshare-esp32-esp32-s3-touch-lcd-7,Waveshare,ESP32-S3-Touch-LCD-7,no,local,1,0,0,,,1,0
 board,waveshare-esp32-esp32-s3-touch-lcd-7b,Waveshare,ESP32-S3-Touch-LCD-7B,no,local,1,0,0,,,1,0
-board,waveshare-esp32-esp32-s3-touch-lcd-7c-box,Waveshare,ESP32-S3-Touch-LCD-7C-BOX,no,no map recorded,0,0,0,,,0,0
+board,waveshare-esp32-esp32-s3-touch-lcd-7c-box,Waveshare,ESP32-S3-Touch-LCD-7C-BOX,no,local,1,0,0,,,1,0
 board,waveshare-esp32-s3-touch-rlcd-4-2b,Waveshare,ESP32-S3-Touch-RLCD-4.2B,no,online only,0,1,0,,,0,0
 board,waveshare-esp32-esp32-s3-zero,Waveshare,ESP32-S3-Zero,yes,local,4,0,4,720,825,0,0
 board,waveshare-esp32-s31-touch-lcd-4-3c,Waveshare,ESP32-S31-Touch-LCD-4.3C,no,online only,0,1,0,,,0,0
@@ -2801,10 +2801,10 @@ board,waveshare-esp32-s31-zero,Waveshare,ESP32-S31-Zero,no,local,1,0,1,706,706,0
 board,waveshare-esp32-esp32-touch-lcd-3-5,Waveshare,ESP32-Touch-LCD-3.5,yes,local,3,0,3,691,731,0,0
 board,waveshare-esp32-esp32s3-lcd-1-28,Waveshare,ESP32S3-LCD-1.28,no,local,2,0,0,,,2,0
 board,waveshare-esp32-esp32s3-touch-lcd-2,Waveshare,ESP32S3-TOUCH-LCD-2,no,local,1,0,1,772,772,0,0
-board,waveshare-esp32-esp32s3-touch-lcd-2-8,Waveshare,ESP32S3-TOUCH-LCD-2.8,no,no map recorded,0,0,0,,,0,0
+board,waveshare-esp32-esp32s3-touch-lcd-2-8,Waveshare,ESP32S3-TOUCH-LCD-2.8,no,local,1,0,0,,,1,0
 board,waveshare-other-evk407i,Waveshare,EVK407I,no,local,2,0,0,,,2,0
-board,waveshare-other-ex-stm8-q48a-105,Waveshare,EX-STM8-Q48A-105,no,no map recorded,0,0,0,,,0,0
-board,waveshare-other-ex-stm8-q64a-207,Waveshare,EX-STM8-Q64A-207,no,no map recorded,0,0,0,,,0,0
+board,waveshare-other-ex-stm8-q48a-105,Waveshare,EX-STM8-Q48A-105,no,local,1,0,0,,,1,0
+board,waveshare-other-ex-stm8-q64a-207,Waveshare,EX-STM8-Q64A-207,no,local,1,0,0,,,1,0
 board,waveshare-expansion-imx415-8mp-usb-camera-b,Waveshare,IMX415 8MP USB Camera (B),yes,local,1,0,1,741,741,0,0
 board,waveshare-other-jetson-nano-mini,Waveshare,JETSON NANO MINI,no,local,1,0,0,,,1,0
 board,waveshare-other-jetson-nano-dev-kit,Waveshare,JETSON-NANO-DEV-KIT,no,no map recorded,0,0,0,,,0,0
@@ -2918,29 +2918,29 @@ board,waveshare-esp32-esp32-s3-tiny-n8r8,Waveshare,Waveshare ESP32-S3-Tiny-N8R8,
 board,waveshare-other-xcore407i,Waveshare,XCore407I,no,local,2,0,0,,,2,0
 board,waveshare-other-xnucleo-f030r8,Waveshare,XNUCLEO-F030R8,no,local,1,0,1,361,361,0,0
 board,waveshare-other-xnucleo-f103rb,Waveshare,XNUCLEO-F103RB,no,local,1,0,1,361,361,0,0
-board,waveshare-other-xnucleo-f302r8,Waveshare,XNUCLEO-F302R8,no,no map recorded,0,0,0,,,0,0
+board,waveshare-other-xnucleo-f302r8,Waveshare,XNUCLEO-F302R8,no,local,1,0,0,,,1,0
 board,waveshare-other-xnucleo-f401re,Waveshare,XNUCLEO-F401RE,no,local,1,0,1,339,339,0,0
 board,waveshare-other-xnucleo-f411re,Waveshare,XNUCLEO-F411RE,no,local,1,0,1,319,319,0,0
 board,wavtron-tinker-5-v1-0,Wavtron,Tinker 5,no,online only,0,1,0,,,0,0
 board,weact-studio-other-at32f405-48pin-core-board,WeAct Studio,AT32F405 48Pin Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-atmega328p-core-board,WeAct Studio,ATMEGA328P Core Board,no,local,1,0,1,2655,2655,0,0
-board,weact-studio-esp32-can485devboardv1-esp32,WeAct Studio,CAN485DevBoardV1 ESP32,no,online only,0,2,0,,,0,0
+board,weact-studio-esp32-can485devboardv1-esp32,WeAct Studio,CAN485DevBoardV1 ESP32,no,local,1,2,0,,,1,0
 board,weact-studio-esp32c5-canfd-devboard-v1,WeAct Studio,CANFD DevBoard V1 ESP32-C5,no,local,1,2,0,,,1,0
 board,weact-studio-ch32l103c8t6-v1-1,WeAct Studio,CH32L103Cx Development Board (CH32L103C8T6),no,online only,0,1,0,,,0,0
 board,weact-studio-other-ch32v003-core-board,WeAct Studio,CH32V003 Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-ch32v00x-core-board,WeAct Studio,CH32V00x Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-ch32x035-core-board,WeAct Studio,CH32X035 Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-ch552-core-board,WeAct Studio,CH552 Core Board,no,online only,0,1,0,,,0,0
-board,weact-studio-esp32-esp32-core-board,WeAct Studio,ESP32 Core Board,no,online only,0,2,0,,,0,0
+board,weact-studio-esp32-esp32-core-board,WeAct Studio,ESP32 Core Board,no,local,1,2,0,,,1,0
 board,weact-studio-esp32-esp32-c5-a,WeAct Studio,ESP32-C5-A,yes,local,1,1,1,1350,1350,0,0
-board,weact-studio-esp32-esp32-c6-a,WeAct Studio,ESP32-C6-A,no,online only,0,1,0,,,0,0
+board,weact-studio-esp32-esp32-c6-a,WeAct Studio,ESP32-C6-A,no,local,1,1,0,,,1,0
 board,weact-studio-esp32-s31-a-v1-0,WeAct Studio,ESP32-S31-A Core Board,no,local,1,1,0,,,1,0
 board,weact-studio-esp32-esp32c3-core-board,WeAct Studio,ESP32C3 Core Board,no,local,1,1,1,855,855,0,0
-board,weact-studio-esp32-esp32c6-mini,WeAct Studio,ESP32C6-MINI,no,online only,0,1,0,,,0,0
-board,weact-studio-esp32-esp32h2-a,WeAct Studio,ESP32H2-A,no,online only,0,1,0,,,0,0
+board,weact-studio-esp32-esp32c6-mini,WeAct Studio,ESP32C6-MINI,no,local,1,1,0,,,1,0
+board,weact-studio-esp32-esp32h2-a,WeAct Studio,ESP32H2-A,no,local,1,1,0,,,1,0
 board,weact-studio-esp32-esp32s3-a,WeAct Studio,ESP32S3-A,no,local,1,1,1,765,765,0,0
-board,weact-studio-esp32-esp32s3-b,WeAct Studio,ESP32S3-B,no,online only,0,1,0,,,0,0
-board,weact-studio-esp32-esp32s3-mini,WeAct Studio,ESP32S3-MINI,no,online only,0,1,0,,,0,0
+board,weact-studio-esp32-esp32s3-b,WeAct Studio,ESP32S3-B,no,local,1,1,0,,,1,0
+board,weact-studio-esp32-esp32s3-mini,WeAct Studio,ESP32S3-MINI,no,local,1,1,0,,,1,0
 board,weact-studio-other-ministm32f4x1-v2-0,WeAct Studio,MiniSTM32F4x1 (v2.0+),yes,local,2,0,2,1178,1870,0,0
 board,weact-studio-other-ministm32h723,WeAct Studio,MiniSTM32H723,no,online only,0,1,0,,,0,0
 board,weact-studio-other-ministm32h7b0,WeAct Studio,MiniSTM32H7B0,no,no map recorded,0,0,0,,,0,0
@@ -2972,8 +2972,8 @@ board,weact-studio-other-stm32h7r3zx-core-board,WeAct Studio,STM32H7R3Zx Core Bo
 board,weact-studio-other-stm32u585cx-core-board,WeAct Studio,STM32U585Cx Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-stm32wb55-core-board,WeAct Studio,STM32WB55 Core Board,no,online only,0,1,0,,,0,0
 board,weact-studio-other-stm32wba6xcx-core-board,WeAct Studio,STM32WBA6xCx Core Board,no,online only,0,1,0,,,0,0
-board,weact-studio-esp32-esp32-c6-n4,WeAct Studio,WeAct Studio ESP32-C6 N4,no,online only,0,1,0,,,0,0
-board,weact-studio-esp32-esp32-c6-n8,WeAct Studio,WeAct Studio ESP32-C6 N8,no,online only,0,1,0,,,0,0
+board,weact-studio-esp32-esp32-c6-n4,WeAct Studio,WeAct Studio ESP32-C6 N4,no,local,1,1,0,,,1,0
+board,weact-studio-esp32-esp32-c6-n8,WeAct Studio,WeAct Studio ESP32-C6 N8,no,local,1,1,0,,,1,0
 board,weact-studio-rp2040-pico,WeAct Studio,WeAct Studio Pico,no,no map recorded,0,0,0,,,0,0
 board,weact-studio-rp2040-pico-16mb-variant,WeAct Studio,WeAct Studio Pico (16MB Variant),no,no map recorded,0,0,0,,,0,0
 board,wee-noise-makers-rp2040-noise-nugget-2040,Wee Noise Makers,Noise Nugget 2040,no,no map recorded,0,0,0,,,0,0
@@ -3129,10 +3129,10 @@ maker,adafruit-emc2101-4808,Adafruit,EMC2101 Fan Controller and Temperature Sens
 maker,adafruit-ens160-5606,Adafruit,ENS160 MOX Gas Sensor Breakout,no,local,1,0,1,586,586,0,0
 maker,adafruit-ens161-6431,Adafruit,ENS161 MOX Gas Sensor Breakout,no,local,1,0,1,495,495,0,0
 maker,maker-adafruit-feather-nrf52840-sense,Adafruit,Feather nRF52840 Sense,no,local,1,0,1,640,640,0,0
-maker,adafruit-fruit-jam-touch-deck-rev-a,Adafruit,Fruit Jam Touch Deck Rev A,no,online only,0,1,0,,,0,0
+maker,adafruit-fruit-jam-touch-deck-rev-a,Adafruit,Fruit Jam Touch Deck Rev A,no,local,1,1,0,,,1,0
 maker,adafruit-lps28dfw-breakout,Adafruit,LPS28 Pressure Sensor,no,local,1,0,1,564,564,0,0
-maker,adafruit-max31856-3263,Adafruit,MAX31856 Universal Thermocouple Amplifier Breakout,no,online only,0,1,0,,,0,0
-maker,adafruit-mcp2222-breakout-6559,Adafruit,MCP2222 Breakout,no,online only,0,1,0,,,0,0
+maker,adafruit-max31856-3263,Adafruit,MAX31856 Universal Thermocouple Amplifier Breakout,no,local,1,1,0,,,1,0
+maker,adafruit-mcp2222-breakout-6559,Adafruit,MCP2222 Breakout,no,local,1,1,0,,,1,0
 maker,maker-adafruit-fa8225e29b1c,Adafruit,MCP4725 12-Bit DAC Tutorial,no,local,1,0,0,,,1,0
 maker,adafruit-mcp9808-breakout,Adafruit,MCP9808 Precision I2C Temperature Sensor,no,local,1,0,1,520,520,0,0
 maker,adafruit-mma8451-2019,Adafruit,MMA8451 Triple-Axis Accelerometer Breakout,no,local,1,0,1,441,441,0,0
@@ -3149,8 +3149,8 @@ maker,maker-adafruit-6bca959feda8,Adafruit,RGB LCD Shield,no,no map recorded,0,0
 maker,maker-adafruit-rotary-trinkey,Adafruit,Rotary Trinkey,no,local,1,0,1,662,662,0,0
 maker,adafruit-sen5x-5964,Adafruit,SEN54 or SEN55 Adapter Breakout,no,local,1,0,1,568,568,0,0
 maker,adafruit-sen6x-6331,Adafruit,SEN6x Breakout for Sensirion SEN66,no,local,1,0,1,564,564,0,0
-maker,adafruit-sgp40-4829,Adafruit,SGP40 Air Quality Sensor Breakout,no,online only,0,1,0,,,0,0
-maker,adafruit-sgp41-6455,Adafruit,SGP41 Multi-Pixel Gas Sensor Breakout,no,online only,0,1,0,,,0,0
+maker,adafruit-sgp40-4829,Adafruit,SGP40 Air Quality Sensor Breakout,no,local,1,1,0,,,1,0
+maker,adafruit-sgp41-6455,Adafruit,SGP41 Multi-Pixel Gas Sensor Breakout,no,local,1,1,0,,,1,0
 maker,maker-adafruit-sht4x-trinkey,Adafruit,SHT45 Trinkey,no,local,1,0,1,2160,2160,0,0
 maker,adafruit-simple-soil-moisture-6362,Adafruit,Simple Soil Moisture Sensor,no,local,1,0,1,724,724,0,0
 maker,maker-adafruit-slider-trinkey,Adafruit,Slider Trinkey,no,local,1,0,1,718,718,0,0
@@ -3159,8 +3159,8 @@ maker,adafruit-tcrt1000-5913,Adafruit,STEMMA Reflective Photo Interrupt Sensor �
 maker,adafruit-sths34pf80-breakout,Adafruit,STHS34PF80 IR Presence / Motion Sensor,no,local,1,0,1,608,608,0,0
 maker,adafruit-tmp007-2023,Adafruit,TMP007 Contact-less Infrared Thermopile Sensor Breakout (PID 2023),no,local,1,0,1,447,447,0,0
 maker,adafruit-tsc2046-5767,Adafruit,TSC2046 SPI Resistive Touch Screen Controller,no,local,1,0,1,622,622,0,0
-maker,adafruit-vcnl4040-breakout,Adafruit,VCNL4040 Proximity Sensor,no,online only,0,1,0,,,0,0
-maker,adafruit-vl53l5cx-6503,Adafruit,VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera,no,online only,0,1,0,,,0,0
+maker,adafruit-vcnl4040-breakout,Adafruit,VCNL4040 Proximity Sensor,no,local,1,1,0,,,1,0
+maker,adafruit-vl53l5cx-6503,Adafruit,VL53L5CX Time-of-Flight Distance 8x8 Pixel Camera,no,local,1,1,0,,,1,0
 maker,arduino-modulino-buttons,Arduino,Modulino Buttons,no,local,1,0,1,3700,3700,0,0
 maker,arduino-modulino-buzzer,Arduino,Modulino Buzzer,no,local,1,0,1,3700,3700,0,0
 maker,arduino-modulino-distance,Arduino,Modulino Distance,no,local,1,0,1,3700,3700,0,0
@@ -3319,11 +3319,36 @@ maker,dfrobot-sen0754,DFRobot,Ultrasonic Liquid Level Monitoring Sensor (SEN0754
 maker,dfrobot-dfr1136,DFRobot,UNIHIKER M10 Dual DC Motor Driver Expansion Board (DFR1136),no,online only,0,1,0,,,0,0
 maker,dfrobot-sen0756,DFRobot,VLS-H5 Underwater 360° Single-Line Scanning LiDAR (SEN0756),no,no map recorded,0,0,0,,,0,0
 maker,maker-power-6c7895c83432,DIY-Thermocam reference / OEM unconfirmed,TP4057 charging module — DIY-Thermocam assembly variant,no,no map recorded,0,0,0,,,0,0
+maker,ebyte-e01-2g4m01s1b,Ebyte,E01-2G4M01S1B,no,local,1,0,0,,,1,0
+maker,ebyte-e01-2g4m13s,Ebyte,E01-2G4M13S,no,local,1,0,0,,,1,0
+maker,ebyte-e01-2g4m20s1b,Ebyte,E01-2G4M20S1B,no,local,1,0,0,,,1,0
+maker,ebyte-e01-2g4m27d,Ebyte,E01-2G4M27D,no,local,1,0,0,,,1,0
+maker,ebyte-e01-2g4m27s,Ebyte,E01-2G4M27S,no,local,1,0,0,,,1,0
+maker,ebyte-e01-2g4m27sx,Ebyte,E01-2G4M27SX,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01d,Ebyte,E01-ML01D,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01dp4,Ebyte,E01-ML01DP4,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01dp5,Ebyte,E01-ML01DP5,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01ipx,Ebyte,E01-ML01IPX,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01s,Ebyte,E01-ML01S,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01sp2,Ebyte,E01-ML01SP2,no,local,1,0,0,,,1,0
+maker,ebyte-e01-ml01sp4,Ebyte,E01-ML01SP4,no,local,1,0,0,,,1,0
+maker,ebyte-e07-400m10s,Ebyte,E07-400M10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-400mbl-01,Ebyte,E07-400MBL-01,no,local,1,0,0,,,1,0
+maker,ebyte-e07-400mm10s,Ebyte,E07-400MM10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-400t10s,Ebyte,E07-400T10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-433m20s,Ebyte,E07-433M20S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-868ms10,Ebyte,E07-868MS10,no,local,1,0,0,,,1,0
+maker,ebyte-e07-900m10s,Ebyte,E07-900M10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-900mbl-01,Ebyte,E07-900MBL-01,no,local,1,0,0,,,1,0
+maker,ebyte-e07-900mm10s,Ebyte,E07-900MM10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-900t10s,Ebyte,E07-900T10S,no,local,1,0,0,,,1,0
+maker,ebyte-e07-m1101d-sma,Ebyte,E07-M1101D-SMA,no,local,1,0,0,,,1,0
+maker,ebyte-e07-m1101d-th,Ebyte,E07-M1101D-TH,no,local,1,0,0,,,1,0
 maker,elechouse-serial-rfid-v5,Elechouse,13.56MHZ RFID Reader/Writer Module V5— Ultralight,no,no map recorded,0,0,0,,,0,0
 maker,elechouse-20a-motor-driver-v2,Elechouse,20A Motor Driver V2 with Optocoupler Isolation,no,no map recorded,0,0,0,,,0,0
 maker,elechouse-50a-dual-motor-driver,Elechouse,50A Dual-Channel motor drive module-Arduino Compatible,no,local,1,0,1,500,500,0,0
 maker,elechouse-5v-buck-wire,Elechouse,5V Power DC Buck Wire,no,local,1,0,1,142,142,0,0
-maker,elechouse-cc1101-915mhz,Elechouse,915MHz CC1101 Wireless Module,no,no map recorded,0,0,0,,,0,0
+maker,elechouse-cc1101-915mhz,Elechouse,915MHz CC1101 Wireless Module,no,local,1,0,0,,,1,0
 maker,elechouse-clrc663-v1,Elechouse,CLRC663 Reader Module V1—SPI/I2C/UART,no,no map recorded,0,0,0,,,0,0
 maker,elechouse-pn5180,Elechouse,PN5180 NFC MODULE,no,no map recorded,0,0,0,,,0,0
 maker,elechouse-pn532-evolution-v1,Elechouse,PN532 NFC Evolution V1,no,no map recorded,0,0,0,,,0,0
@@ -3346,7 +3371,7 @@ maker,maker-elechouse-st25r3916b-mini-v2,Elechouse,ST25R3916B Mini V2,no,no map 
 maker,elechouse-st25r3916b,Elechouse,ST25R3916B NFC Module,no,local,1,0,1,1488,1488,0,0
 maker,elecrow-lr2012-v1,Elecrow,LR2012 LoRa Module V1.0,no,online only,0,1,0,,,0,0
 maker,elecrow-lr2021-v1,Elecrow,LR2021 LoRa Module V1.0,no,online only,0,1,0,,,0,0
-maker,elecrow-nrf24l01-pa-lna,Elecrow,nRF24L01+ PA + LNA Wireless Module,no,online only,0,1,0,,,0,0
+maker,elecrow-nrf24l01-pa-lna,Elecrow,nRF24L01+ PA + LNA Wireless Module,no,local,1,1,0,,,1,0
 maker,elecrow-nrflr2012-v1,Elecrow,nRFLR2012 LoRa Module V1.0,no,online only,0,1,0,,,0,0
 maker,elecrow-nrflr2021-v1,Elecrow,nRFLR2021 LoRa Module V1.0,no,online only,0,1,0,,,0,0
 maker,elecrow-thinknode-m6-lmm14606d,Elecrow,ThinkNode M6 Outdoor Solar Power for LoRa (LMM14606D),no,online only,0,1,0,,,0,0
@@ -3500,7 +3525,7 @@ maker,maker-existing-source-board-27ec83602a0e893308,M5Stack,Module CC1101,no,lo
 maker,maker-existing-source-board-83e8ae5da6a0f34206,M5Stack,Module COMMU,no,local,2,0,0,,,2,0
 maker,maker-existing-source-board-a3728068228391b3e1,M5Stack,Module COMX Cat1,no,local,2,0,0,,,2,0
 maker,maker-existing-m5stack-expansion-module-dcmotor,M5Stack,Module DCMotor,no,local,2,0,0,,,2,0
-maker,maker-existing-source-board-c560ffe2964a48351a,M5Stack,Module ExtPort For Core2,no,no map recorded,0,0,0,,,0,0
+maker,maker-existing-source-board-c560ffe2964a48351a,M5Stack,Module ExtPort For Core2,no,local,2,0,0,,,2,0
 maker,maker-existing-source-board-95f3859b605dab0a85,M5Stack,Module Fan v1.1,no,local,2,0,0,,,2,0
 maker,maker-existing-source-board-c6c79d67f42fa85245,M5Stack,Module Gateway H2,no,local,2,0,0,,,2,0
 maker,maker-existing-m5stack-expansion-module-goplus,M5Stack,Module GoPlus,no,local,2,0,0,,,2,0
@@ -3665,32 +3690,32 @@ maker,nhb-systems-6-channel-24-bit-featherwing,NHB Systems,"6 Channel, 24-bit Fe
 maker,maker-pimoroni-9e49e0c90489,Pimoroni,Breakout Garden Mini (I2C),no,no map recorded,0,0,0,,,0,0
 maker,maker-pimoroni-99fbaa8c4c7a,Pimoroni,Inky pHAT (4 Colour ePaper/E Ink®/EPD),no,no map recorded,0,0,0,,,0,0
 maker,maker-pololu-c9f3c19279b1,Pololu,A4988 Stepper Motor Driver Carrier,no,local,1,0,1,665,665,0,0
-maker,pololu-2453-acs711kexlt-31ab-t,Pololu,ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A,no,online only,0,1,0,,,0,0
+maker,pololu-2453-acs711kexlt-31ab-t,Pololu,ACS711KEXLT-31AB-T Current Sensor Carrier -31A to +31A,no,local,1,1,0,,,1,0
 maker,pololu-2970-amis-30543,Pololu,AMIS-30543 Stepper Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-2477-gp2y0a60szlf,Pololu,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",no,online only,0,1,0,,,0,0
-maker,pololu-2475-gp2y0a60szlf,Pololu,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",no,online only,0,1,0,,,0,0
-maker,pololu-4038-drv8256e,Pololu,DRV8256E Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-4039-drv8256p,Pololu,DRV8256P Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
+maker,pololu-2477-gp2y0a60szlf,Pololu,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 3V",no,local,1,1,0,,,1,0
+maker,pololu-2475-gp2y0a60szlf,Pololu,"Carrier for Sharp/Socle GP2Y0A60SZLF Analog Distance Sensor, 5V",no,local,1,1,0,,,1,0
+maker,pololu-4038-drv8256e,Pololu,DRV8256E Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
+maker,pololu-4039-drv8256p,Pololu,DRV8256P Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
 maker,pololu-5238-drv8263h,Pololu,DRV8263H Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
 maker,maker-pololu-82ffefdddeb5,Pololu,"DRV8825 Stepper Motor Driver Carrier, High Current",no,local,1,0,1,897,897,0,0
 maker,pololu-2753-drv8835,Pololu,DRV8835 Dual Motor Driver Kit for Raspberry Pi,no,online only,0,1,0,,,0,0
-maker,pololu-4035-drv8874,Pololu,DRV8874 Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-4037-drv8876,Pololu,DRV8876 (QFN) Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-4036-drv8876,Pololu,DRV8876 Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
+maker,pololu-4035-drv8874,Pololu,DRV8874 Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
+maker,pololu-4037-drv8876,Pololu,DRV8876 (QFN) Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
+maker,pololu-4036-drv8876,Pololu,DRV8876 Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
 maker,pololu-3758-max14870,Pololu,Dual MAX14870 Motor Driver for Raspberry Pi,no,online only,0,1,0,,,0,0
 maker,pololu-2594-fpf1320,Pololu,FPF1320 Power Multiplexer Carrier with USB Micro-B Connector,no,online only,0,1,0,,,0,0
 maker,pololu-3730-drv8711,Pololu,High-Power Stepper Motor Driver 36v4,no,online only,0,1,0,,,0,0
 maker,pololu-3731-drv8711,Pololu,High-Power Stepper Motor Driver 36v8,no,online only,0,1,0,,,0,0
 maker,maker-pololu-eec8e3eed80f,Pololu,"MinIMU-9 v5 Gyro, Accelerometer, and Compass (LSM6DS33 and LIS3MDL Carrier)",no,local,1,0,1,763,763,0,0
-maker,pololu-4733-mp6550,Pololu,MP6550 Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
+maker,pololu-4733-mp6550,Pololu,MP6550 Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
 maker,pololu-5285-mpq6612a,Pololu,MPQ6612A Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
 maker,pololu-5286-mpq6612a,Pololu,MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors),no,online only,0,1,0,,,0,0
 maker,maker-pololu-3b241b83a098,Pololu,Pololu 5V Step-Up Voltage Regulator U1V11F5,no,local,1,0,1,291,291,0,0
 maker,maker-pololu-16b3e62c449a,Pololu,Pololu 5V Step-Up/Step-Down Voltage Regulator S7V8F5,no,local,1,0,1,309,309,0,0
 maker,maker-pololu-e3046d322bfd,Pololu,"Pololu 5V, 1A Step-Down Voltage Regulator D24V10F5",no,local,1,0,1,320,320,0,0
 maker,pololu-2999-tb67h420ftg,Pololu,TB67H420FTG Dual/Single Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-4971-tb67h453fng,Pololu,TB67H453FNG Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
-maker,pololu-4972-tb67h453ftg,Pololu,TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
+maker,pololu-4971-tb67h453fng,Pololu,TB67H453FNG Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
+maker,pololu-4972-tb67h453ftg,Pololu,TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier,no,local,1,1,0,,,1,0
 maker,pololu-2998-tb67s128ftg,Pololu,TB67S128FTG Stepper Motor Driver Carrier,no,online only,0,1,0,,,0,0
 maker,pololu-2973-tb67s249ftg,Pololu,TB67S249FTG Stepper Motor Driver Carrier - Full Breakout,no,online only,0,1,0,,,0,0
 maker,pololu-2974-tb67s279ftg,Pololu,TB67S279FTG Stepper Motor Driver Carrier - Full Breakout,no,online only,0,1,0,,,0,0
@@ -3698,8 +3723,8 @@ maker,pololu-5249-tb67s579ftg,Pololu,TB67S579FTG Stepper Motor Driver Carrier - 
 maker,pololu-2988-tb67s581fng,Pololu,TB67S581FNG Stepper Motor Driver Carrier,no,online only,0,1,0,,,0,0
 maker,pololu-2997-tb9051ftg,Pololu,TB9051FTG Single Brushed DC Motor Driver Carrier,no,online only,0,1,0,,,0,0
 maker,pololu-2596-tps2113a,Pololu,TPS2113A Power Multiplexer Carrier with USB Micro-B Connector,no,online only,0,1,0,,,0,0
-maker,pololu-2490-vl53l0x,Pololu,"VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",no,online only,0,1,0,,,0,0
-maker,pololu-2489-vl6180x,Pololu,"VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",no,online only,0,1,0,,,0,0
+maker,pololu-2490-vl53l0x,Pololu,"VL53L0X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 200cm Max",no,local,1,1,0,,,1,0
+maker,pololu-2489-vl6180x,Pololu,"VL6180X Time-of-Flight Distance Sensor Carrier with Voltage Regulator, 60cm max",no,local,1,1,0,,,1,0
 maker,radxa-display-8-hd-15-to-40-pin-fpc,Radxa,Display 8 HD 15-to-40-pin FPC adapter,no,online only,0,1,0,,,0,0
 maker,rakwireless-rak12001,RAKwireless,RAK12001 WisBlock Fingerprint Sensor Module,no,online only,0,1,0,,,0,0
 maker,rakwireless-rak12002,RAKwireless,RAK12002 WisBlock RTC Module,no,online only,0,1,0,,,0,0
@@ -3960,7 +3985,7 @@ maker,maker-waveshare-2321eac99561,Waveshare,13.3inch e-Paper HAT (K),no,local,1
 maker,maker-waveshare-d97e93508b6f,Waveshare,2.13inch e-Paper Cloud Module,no,local,1,0,0,,,1,0
 maker,maker-waveshare-bd07805881af,Waveshare,2.13inch e-Paper HAT,no,local,1,0,0,,,1,0
 maker,maker-waveshare-3345ab94c78d,Waveshare,2.13inch e-Paper HAT (B),no,local,1,0,0,,,1,0
-maker,maker-waveshare-9c3c662ef20d,Waveshare,2.13inch e-Paper HAT (C),no,no map recorded,0,0,0,,,0,0
+maker,maker-waveshare-9c3c662ef20d,Waveshare,2.13inch e-Paper HAT (C),no,local,1,0,0,,,1,0
 maker,maker-waveshare-16f7dc0a1d9b,Waveshare,2.13inch e-Paper HAT (D),no,local,1,0,0,,,1,0
 maker,maker-waveshare-d604fc30b057,Waveshare,2.13inch Touch e-Paper HAT,no,local,1,0,0,,,1,0
 maker,maker-waveshare-2442ca9ad5a2,Waveshare,2.23inch OLED HAT,no,local,1,0,0,,,1,0
@@ -3985,7 +4010,7 @@ maker,maker-waveshare-596a74e959a5,Waveshare,4.2inch e-Paper Cloud Module,no,no 
 maker,maker-waveshare-7ad311da1c26,Waveshare,4.2inch e-Paper Module,no,local,1,0,0,,,1,0
 maker,maker-waveshare-1ce8fb9f0b76,Waveshare,4.2inch e-Paper Module (B),no,local,1,0,0,,,1,0
 maker,maker-waveshare-4b51a4011fe6,Waveshare,4.2inch e-Paper Module (C),no,local,1,0,0,,,1,0
-maker,maker-waveshare-ca6ff85d88cc,Waveshare,4.3inch e-Paper UART Module,no,no map recorded,0,0,0,,,0,0
+maker,maker-waveshare-ca6ff85d88cc,Waveshare,4.3inch e-Paper UART Module,no,local,1,0,0,,,1,0
 maker,maker-waveshare-dda30e9fd090,Waveshare,5.65inch e-Paper Module (F),no,local,1,0,0,,,1,0
 maker,maker-waveshare-84506f22447b,Waveshare,5.83inch e-Paper HAT,no,local,1,0,0,,,1,0
 maker,maker-waveshare-6a6c3a42824b,Waveshare,5.83inch e-Paper HAT (B),no,local,1,0,0,,,1,0
@@ -4001,7 +4026,7 @@ maker,maker-waveshare-79b43c26938d,Waveshare,7.5inch HD e-Paper HAT,no,local,1,0
 maker,maker-waveshare-b350e0bcb5a6,Waveshare,7.5inch HD e-Paper HAT (B),no,local,1,0,0,,,1,0
 maker,maker-waveshare-57eb73e46ab7,Waveshare,7.8inch e-Paper HAT,no,local,1,0,0,,,1,0
 maker,maker-waveshare-1323e6016990,Waveshare,9.7inch e-Paper HAT,no,local,1,0,0,,,1,0
-maker,maker-power-e343809c3eab,Waveshare,DC5-36-TO-DC3V3-5 buck module,no,no map recorded,0,0,0,,,0,0
+maker,maker-power-e343809c3eab,Waveshare,DC5-36-TO-DC3V3-5 buck module,no,local,1,0,0,,,1,0
 maker,maker-existing-waveshare-expansion-ddsm210,Waveshare,DDSM210,no,local,1,0,1,317,317,0,0
 maker,maker-existing-waveshare-expansion-ddsm315,Waveshare,DDSM315,no,local,1,0,1,424,424,0,0
 maker,maker-existing-waveshare-expansion-pcie-to-minipcie-gbe-usb3-2-hat-plus,Waveshare,PCIe TO MiniPCIe GbE USB3.2 HAT Plus,no,local,1,0,1,592,592,0,0
@@ -4041,13 +4066,13 @@ maker,waveshare-pico-sim7080g-cat-m-nb-iot,Waveshare,Pico-SIM7080G-Cat-M/NB-IoT,
 maker,waveshare-pico-sim868-gsm-gprs-gnss,Waveshare,Pico-SIM868-GSM/GPRS/GNSS,no,online only,0,1,0,,,0,0
 maker,waveshare-pico-ups-a,Waveshare,Pico-UPS-A,no,online only,0,1,0,,,0,0
 maker,waveshare-pico-ups-b,Waveshare,Pico-UPS-B,no,online only,0,1,0,,,0,0
-maker,maker-waveshare-98e5f4b5a1d7,Waveshare,Solar Power Manager,no,no map recorded,0,0,0,,,0,0
+maker,maker-waveshare-98e5f4b5a1d7,Waveshare,Solar Power Manager,no,local,1,0,0,,,1,0
 maker,maker-waveshare-b66fa68e62af,Waveshare,UPS Module 3S,no,local,1,0,1,412,412,0,0
 maker,maker-waveshare-f9cdecc7e49d,Waveshare,UPS Module Mini,no,local,1,0,0,,,1,0
 maker,maker-existing-waveshare-expansion-ups-power-module-c,Waveshare,UPS Power Module (C),no,local,1,0,1,329,329,0,0
 maker,weact-studio-logic-analyzer-v2,WeAct Studio,Logic Analyzer V2,no,online only,0,1,0,,,0,0
 maker,weact-studio-quad-uart-usb-bridge-ch9114f,WeAct Studio,Quad UART USB Bridge CH9114F,no,online only,0,1,0,,,0,0
-maker,weact-studio-usb2canfd-v2,WeAct Studio,USB2CANFD V2,no,online only,0,1,0,,,0,0
+maker,weact-studio-usb2canfd-v2,WeAct Studio,USB2CANFD V2,no,local,1,1,0,,,1,0
 maker,weact-studio-windows-hello-fingerprint-module,WeAct Studio,Windows Hello Fingerprint Module,no,online only,0,1,0,,,0,0
 maker,wemos-d1-mini-8x8-rgb-shield,Wemos,8x8 RGB Shield,no,online only,0,1,0,,,0,0
 maker,wemos-d1-mini-tft-i2c-connector-shield,Wemos,TFT I2C Connector Shield,no,online only,0,1,0,,,0,0

@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [PaperColor Schematics PDF](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1239/C151-SCH_PaperColor_V0.5_SCH_PDF_20260424_EN_2026_04_24_11_01_17.pdf) · [saved document](../../../../library/media/9f274d721209b2336e51407853b90f5423807538a6231d2044a6702234b0dd9e.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/PaperColor) · online
+- **hardware-guide / board**: [M5Stack C151 · PaperColor · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/PaperColor.pdf) · online
 
 Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The PY_GROVE_OUT_EN setting controls the Grove power direction. Check it first. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
 

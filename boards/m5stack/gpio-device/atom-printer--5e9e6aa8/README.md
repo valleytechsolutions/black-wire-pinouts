@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/atom/atom_printer)
 
 - **hardware-guide / board**: [M5Stack K118 · Atom Printer](https://docs.m5stack.com/en/atom/atom_printer) · online
+- **hardware-guide / board**: [M5Stack K118 · Atom Printer · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/atom/Atom_Printer.pdf) · online
 
 Face the side marked ATOM. The long strip is above the short one. The DC jack is below. G23 transmits from Atom-Lite to the printer. G33 receives printer data. G19 is the CTS connection. * Host only identifies a mating position. The printer documentation does not assign it a function.
 

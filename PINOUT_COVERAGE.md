@@ -4,8 +4,8 @@ Every board and maker listing is accounted for. Linked maker/board records can d
 
 | Listing type | Saved pinout | Online pinout only | Online supporting reference only | Functions only | Supporting references only | No reference |
 |---|---:|---:|---:|---:|---:|---:|
-| board | 1719 | 402 | 26 | 165 | 364 | 384 |
-| maker | 360 | 397 | 10 | 51 | 193 | 22 |
+| board | 1763 | 391 | 26 | 156 | 346 | 378 |
+| maker | 413 | 375 | 10 | 49 | 189 | 22 |
 
 [Full CSV](catalog/pinout-coverage.csv) · [Evidence and remaining work](catalog/pinout-coverage.json)
 

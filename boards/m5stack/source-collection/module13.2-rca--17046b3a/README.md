@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Module13.2 RCA Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/552/SCH_Module_RCA_V1.0.pdf) · [saved document](../../../../library/media/246c3b105c9073d2a5009a2cd384fe3dab27287ef9976d3f2f34395e4dbb4945.pdf)
 - **hardware-guide / board**: [M5Stack M125 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/RCA%20Module%2013.2) · online
+- **hardware-guide / board**: [M5Stack M125 · Module13.2 RCA · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module13.2_RCA.pdf) · online
 
 Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 

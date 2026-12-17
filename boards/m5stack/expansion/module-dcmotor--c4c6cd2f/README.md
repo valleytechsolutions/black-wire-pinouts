@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/lego_plus)
 
 - **hardware-guide / board**: [M5Stack M021 · PinMap   •   M5-Bus](https://docs.m5stack.com/en/module/lego_plus) · online
+- **hardware-guide / board**: [M5Stack M021 · Module DCMotor · Hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/module/Module_DCMotor.pdf) · online
 
 Bottom view. Match pin 1 at upper left before tracing either column. M5-Bus connector contacts only. Dash means unspecified. Check revision and rail direction before wiring.
 
