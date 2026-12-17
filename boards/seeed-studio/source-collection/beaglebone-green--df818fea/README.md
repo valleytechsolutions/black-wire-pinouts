@@ -10,7 +10,7 @@ Coverage: Connector views for BeagleBone Green. Match the indicated board revisi
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/BeagleBone_Green/)
 
@@ -67,6 +67,7 @@ SHA-256 of manufacturer original: `db5396c623e74c9fdbfdfeb7101249ce8b83c3e4befa5
 - **schematic / board**: [BeagleBone Green Rev 1.1 schematic](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BeagleBone_Green_REV1.1_SCH.pdf) · online
 - **schematic / board**: [BeagleBone Green Rev 1.2 schematic](https://files.seeedstudio.com/products/102010027/Res/BeagleBone_Green_REV1.2_SCH_240816.pdf) · online
 - **schematic / board**: [BeagleBone Green V1.0 schematic](https://files.seeedstudio.com/wiki/BeagleBone_Green/resources/BEAGLEBONE_GREEN_V1.pdf) · online
+- **datasheet / board**: [Seeed Studio · BeagleBone Green · SKU 102010027 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010027.pdf) · online
 
 Connector views for BeagleBone Green. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

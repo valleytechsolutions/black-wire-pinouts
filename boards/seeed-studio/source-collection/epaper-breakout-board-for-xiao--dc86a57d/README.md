@@ -10,7 +10,7 @@ Coverage: With the socket on the left, follow the eight contacts down the right 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/)
 
@@ -23,6 +23,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `87739d72ca72b69c02cbc9591c9d51b4f732a07b17f82567af8e26a772339857`
 
 - **hardware-guide / board**: [ePaper Breakout Board for XIAO hardware guide](https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/) · online
+- **datasheet / board**: [Seeed Studio · ePaper breakout board for XIAO · SKU 105990172 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/105990172.pdf) · online
 
 With the socket on the left, follow the eight contacts down the right edge from BUSY through GND to 3V3.
 

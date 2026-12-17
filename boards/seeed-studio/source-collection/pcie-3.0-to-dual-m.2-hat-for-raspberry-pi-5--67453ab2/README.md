@@ -10,11 +10,12 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://www.seeedstudio.com/PCIe3-0-to-dual-M-2-hat-for-Raspberry-Pi-5-p-6358.html)
 
 - **schematic / board**: [PCIe 3.0 to Dual M.2 HAT for Raspberry Pi 5 schematic](https://files.seeedstudio.com/wiki/M.2_Hat/202003986_PCIe3.0_to_dual_M.2_hat_for_Raspberry_Pi_5_SCH_PDF_241101.pdf) · online
+- **datasheet / board**: [Seeed Studio · PCIe 3.0 switch to dual M.2 HAT for Raspberry Pi 5 · SKU 103110065 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/103110065.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

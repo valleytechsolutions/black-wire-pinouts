@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/XIAO_IR_Mate_Smart_IR_Remote/)
 
+- **datasheet / board**: [Seeed Studio · XIAO Smart IR Mate · SKU 109990586 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/109990586.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

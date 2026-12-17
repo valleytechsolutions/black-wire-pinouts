@@ -12,10 +12,11 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/sensecap_indicator_meshtastic/)
 
+- **datasheet / board**: [Seeed Studio · SenseCAP Indicator for Meshtastic and LoRa · SKU 114993532 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993532.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

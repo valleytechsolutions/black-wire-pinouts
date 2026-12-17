@@ -10,13 +10,14 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/semtech_lr2021_evk_getting_started/)
 
 - **schematic / board**: [LR2021 EU868 and US915 versions schematic](https://files.seeedstudio.com/wiki/Semtech_LR2021_EVK/res/LR2021WIO1XDCS_Wio-LR2021_e769v02a_868_915_sch_layout.pdf) · online
 - **schematic / board**: [LR2021 CN490 version schematic](https://files.seeedstudio.com/wiki/Semtech_LR2021_EVK/res/LR2021WIO1XGCS_Wio_LR2021_e768v02a_490_sch_layout.pdf) · online
 - **schematic / board**: [LR2021 LoRa Plus expansion board schematic](https://files.seeedstudio.com/wiki/Semtech_LR2021_EVK/res/LR20xx_XIAO_LoRa_Plus_Expansion_Board_e758v03a_sch_layout.pdf) · online
+- **datasheet / board**: [Seeed Studio · Semtech LR2021 evaluation kit · EU868 version only · SKU 100039980 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100039980.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

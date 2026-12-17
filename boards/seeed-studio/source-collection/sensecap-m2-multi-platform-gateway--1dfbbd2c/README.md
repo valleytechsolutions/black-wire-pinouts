@@ -12,11 +12,12 @@ Device category: **Controllers & instruments**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://www.seeedstudio.com/SenseCAP-Multi-Platform-LoRaWAN-Indoor-Gateway-SX1302-EU868-p-5471.html)
 
 - **hardware-guide / board**: [SenseCAP M2 Multi-Platform Gateway quick start](https://files.seeedstudio.com/products/SenseCAP%20M2/Quick%20Start%20for%20SenseCAP%20M2%20Multi-Platfrom%20Gateway%20&%20Sensors.pdf) · online
+- **datasheet / board**: [Seeed Studio · SenseCAP M2 Multi-Platform Gateway · EU868 only · SKU 114992981 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114992981.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

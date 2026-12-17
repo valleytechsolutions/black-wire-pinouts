@@ -14,11 +14,12 @@ Source identity and visual scope reviewed. Pin assignments and electrical limits
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Original manufacturer / project documentation](https://wiki.seeedstudio.com/wio_tracker_l1_node/)
 
 - **hardware-guide / board**: [L1 series hardware overview and specifications](https://wiki.seeedstudio.com/wio_tracker_l1_node/) · online
+- **datasheet / board**: [Seeed Studio · Wio Tracker L1 Pro · SKU 114993649 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/114993649.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. The L1 series overview contains several variants. A component overview or block diagram is not a complete GPIO map; match OLED, E-Ink, Lite and Pro hardware separately.
 

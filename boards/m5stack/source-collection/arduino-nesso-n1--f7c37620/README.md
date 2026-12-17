@@ -10,11 +10,12 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/Arduino_Nesso_N1)
 
 - **hardware-guide / board**: [Arduino Nesso N1 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Arduino_Nesso_N1.pdf) · [saved document](../../../../library/media/680dcec28ae33cda15da6bad98c8f1a9fb2b9db1a28a0a0f9c3cac5bb7143a5a.pdf)
+- **datasheet / board**: [Nesso N1 · TPX00227 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/TPX00227-datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
