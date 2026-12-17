@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: StickC-Plus SE · K016-P-SE · M5Stack manual 2026-12-03 · match your PCB revision
+Revision: StickC-Plus SE · K016-P-SE · PCB revision unconfirmed
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Rear sticker upright. The top socket starts at GND on the left. G0 is a boot strap and clocks the SPM1423 microphone. Do not force its state during reset. Pin 4 connects G36 and G25. G36 is input only and has no internal pull resistors.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-33e2cea8feb8e51971)
 
@@ -20,13 +20,32 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/StickC-Plus_SE) · online
 - **hardware-guide / board**: [StickC-Plus SE — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickC-Plus_SE.pdf) · [saved document](../../../../library/media/ed17a7740c9320e4b8970c145aeddeca6a77fda41cf32354735defabc01a7297.pdf)
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Rear sticker upright. The top socket starts at GND on the left. G0 is a boot strap and clocks the SPM1423 microphone. Do not force its state during reset. Pin 4 connects G36 and G25. G36 is input only and has no internal pull resistors.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/core/StickC-Plus_SE)
+
+## Hat-Bus
+
+G0 is a boot strap and clocks the SPM1423 microphone. Do not force its state during reset. Pin 4 connects G36 and G25. G36 is input only and has no internal pull resistors.
+
+Rear sticker upright. The top socket starts at GND on the left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| 5V_OUT / 2 | 5 V output |  |
+| G26 / 3 | DAC2 · ADC2_CH9 |  |
+| G36/G25 / 4 | G36 input only · ADC1_CH0. G25 shares this pad. Set the unused pin to floating input. |  |
+| G0 / 5 | Mic CLK · STRAP · ADC2_CH1 |  |
+| BAT / 6 | Battery |  |
+| 3V3 / 7 | 3.3 V rail |  |
+| 5V_IN / 8 | 5 V input |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062.svg) · Hat-Bus · contact numbers · Checked Hat-Bus table and rear legend and M5Stack K016-P-SE on 2026-12-17. No electrical test.
 
 ## PORT.CUSTOM / HY2.0-4P
 
@@ -42,6 +61,24 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 | G33 / White | GPIO 33 as labeled by M5Stack. Confirm direction and shared functions. |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/82041b2f71c6584a8d63361626c5968c338a7c4f6823de6b852e42d6012742d5.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack K016-P-SE manual p. 8 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## M5Stack StickC-Plus SE · K016-P-SE · Hat-Bus
+
+**pinout image** · Checked Hat-Bus table and rear legend and M5Stack K016-P-SE on 2026-12-17. No electrical test. · SVG
+
+[![StickC-Plus SE reference preview](../../../../library/thumbs/b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062.webp)](../../../../library/media/b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062.svg)
+
+[Open original reference](../../../../library/media/b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062.svg) · [Source 2](https://docs.m5stack.com/en/core/StickC-Plus_SE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+G0 is a boot strap and clocks the SPM1423 microphone. Do not force its state during reset. Pin 4 connects G36 and G25. G36 is input only and has no internal pull resistors.
+
+Image revision: StickC-Plus SE · K016-P-SE · PCB revision unconfirmed
+
+SHA-256: `b6f85755b5b6f2eda37aaac68908c30cef0fe2f53e746b4063613347d9a1d062`
 
 ## Dimensions
 

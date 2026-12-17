@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1294" viewBox="0 0 1480 1294" font-family="Arial, sans-serif" role="img"><title>LoNet 808   /   SIM808 · PCB rev. unspecified</title><rect width="1480" height="100%" fill="#ffffff"/>
+<rect x="0" y="0" width="1480" height="135" fill="#102a42" rx="0"/>
+<rect x="0" y="0" width="12" height="135" fill="#26c9ac" rx="0"/>
+<text x="48" y="45" font-size="22" fill="#85f4d2" text-anchor="start" font-weight="600">BLACK WIRE   /   SEEED STUDIO</text>
+<text x="1430" y="45" font-size="22" fill="#d7f2f1" text-anchor="end" font-weight="600">PHYSICAL PINOUT</text>
+<text x="48" y="103" font-size="42" fill="white" text-anchor="start" font-weight="600">LoNet 808   /   SIM808 · PCB rev. unspecified</text>
+<text x="48" y="182" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Component side. GPS antenna socket at upper left, Micro USB at upper right. J2 runs down the left edge</text>
+<text x="48" y="218" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">from the square RST pad.</text>
+<rect x="785" y="269" width="650" height="725" fill="#113946" rx="32"/>
+<text x="834" y="333" font-size="26" fill="#a2efde" text-anchor="start" font-weight="600">J2 / Breakout</text>
+<rect x="978" y="444" width="354" height="367" fill="#c5d6dc" rx="14"/>
+<text x="1155" y="639" font-size="46" fill="#113946" text-anchor="middle" font-weight="600">SIM808</text>
+<text x="976" y="387" font-size="24" fill="#a2efde" text-anchor="middle" font-weight="600">GPS</text>
+<rect x="1304" y="360" width="119" height="75" fill="#c5d6dc" rx="8"/>
+<text x="1364" y="407" font-size="24" fill="#113946" text-anchor="middle" font-weight="600">USB</text>
+<rect x="816" y="363" width="52" height="48" fill="#ffc34b" rx="6"/>
+<text x="842" y="396" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">1</text>
+<rect x="563" y="363" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="681" y="396" font-size="26" fill="white" text-anchor="middle" font-weight="600">RST</text>
+<text x="543" y="395" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Module reset</text>
+<rect x="816" y="431" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="464" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">2</text>
+<rect x="563" y="431" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="681" y="464" font-size="26" fill="white" text-anchor="middle" font-weight="600">RXD</text>
+<text x="543" y="463" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">UART input to module</text>
+<rect x="816" y="499" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="532" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">3</text>
+<rect x="563" y="499" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="681" y="532" font-size="26" fill="white" text-anchor="middle" font-weight="600">TXD</text>
+<text x="543" y="531" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">UART output from module</text>
+<rect x="816" y="567" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="600" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">4</text>
+<rect x="563" y="567" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="681" y="600" font-size="26" fill="white" text-anchor="middle" font-weight="600">RI</text>
+<text x="543" y="599" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Ring / message indication</text>
+<rect x="816" y="635" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="668" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">5</text>
+<rect x="563" y="635" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="681" y="668" font-size="26" fill="white" text-anchor="middle" font-weight="600">PWR</text>
+<text x="543" y="667" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Power switch circuit</text>
+<rect x="816" y="703" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="736" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">6</text>
+<rect x="563" y="703" width="236" height="48" fill="#805064" rx="8"/>
+<text x="681" y="736" font-size="26" fill="white" text-anchor="middle" font-weight="600">DTR</text>
+<text x="543" y="735" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Wake from sleep</text>
+<rect x="816" y="771" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="804" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">7</text>
+<rect x="563" y="771" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="681" y="804" font-size="26" fill="white" text-anchor="middle" font-weight="600">VIO</text>
+<text x="543" y="803" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Logic reference</text>
+<rect x="816" y="839" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="872" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">8</text>
+<rect x="563" y="839" width="236" height="48" fill="#364350" rx="8"/>
+<text x="681" y="872" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="543" y="871" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Ground</text>
+<rect x="816" y="907" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="842" y="940" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">9</text>
+<rect x="563" y="907" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="681" y="940" font-size="26" fill="white" text-anchor="middle" font-weight="600">BAT</text>
+<text x="543" y="939" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Battery rail</text>
+<rect x="48" y="1036" width="1384" height="3" fill="#d7e6e9" rx="0"/>
+<text x="48" y="1083" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">TX and RX are named from the modem side. VIO sets the interface reference. Keep BAT and VIO separate.</text>
+<text x="48" y="1119" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">PWR goes through a transistor to PWRKEY. Check the schematic before driving it.</text>
+<text x="48" y="1172" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Source   /   Seeed Studio · Mini GSM/GPRS + GPS Breakout · LoNet schematic J2 and hardware overview</text>
+<desc>J2 / Breakout</desc>
+<desc>Module reset</desc>
+<desc>UART input to module</desc>
+<desc>UART output from module</desc>
+<desc>Ring / message indication</desc>
+<desc>Power switch circuit</desc>
+<desc>Wake from sleep</desc>
+<desc>Logic reference</desc>
+<desc>Ground</desc>
+<desc>Battery rail</desc>
+<rect x="0" y="1220" width="1480" height="74" fill="#102a42" rx="0"/>
+<text x="48" y="1266" font-size="22" fill="#deeef1" text-anchor="start" font-weight="600">Drawing © 2026 Kal / Valleytech Solutions   ·   CC BY 4.0</text>
+<text x="1430" y="1266" font-size="22" fill="#94e7d1" text-anchor="end" font-weight="600">Document review   /   No bench test</text>
+</svg>

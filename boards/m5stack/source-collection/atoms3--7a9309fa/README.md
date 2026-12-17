@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: AtomS3 · C123 · M5Stack manual 2026-12-04 · match your PCB revision
+Revision: AtomS3 · C123 · J3/J4 drawing v1.0
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Rear view of AtomS3 with its USB-C edge up. Five sockets on the left, four on the right. G39/G38 share the MPU6886 I²C bus. CLK_OUT3 is an alternate function of G39. The four touch channels also connect to ADC1. Choose one active function at a time.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-db00a56414b9489bd5)
 
@@ -17,14 +17,36 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/core/AtomS3)
 
 - **hardware-guide / board**: [M5Stack C123 · manual p. 7 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/AtomS3.pdf) · online
+- **hardware-guide / board**: [M5Stack C123 · AtomS3](https://docs.m5stack.com/en/core/AtomS3) · online
+- **schematic / board**: [M5Stack C123 · rear PinMap and MPU6886 assignment with J3/J4](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/472/Sch_M5_AtomS3_v1.0.pdf) · online
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Only the named Grove connector is shown. Check the exact SKU before use. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Rear view of AtomS3 with its USB-C edge up. Five sockets on the left, four on the right. G39/G38 share the MPU6886 I²C bus. CLK_OUT3 is an alternate function of G39. The four touch channels also connect to ADC1. Choose one active function at a time.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/core/AtomS3)
+
+## Atomic-Bus
+
+G39/G38 share the MPU6886 I²C bus. CLK_OUT3 is an alternate function of G39. The four touch channels also connect to ADC1. Choose one active function at a time.
+
+Rear view of AtomS3 with its USB-C edge up. Five sockets on the left, four on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 3V3 / L1 | 3.3 V rail |  |
+| G5 / L2 | Touch 5 · ADC1_CH4 |  |
+| G6 / L3 | Touch 6 · ADC1_CH5 |  |
+| G7 / L4 | Touch 7 · ADC1_CH6 |  |
+| G8 / L5 | Touch 8 · ADC1_CH7 |  |
+| G39 / R1 | I²C SCL · CLK_OUT3 |  |
+| G38 / R2 | I²C SDA |  |
+| 5V / R3 | 5 V rail |  |
+| GND / R4 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2.svg) · Atomic-Bus · contact numbers · Checked rear PinMap and MPU6886 assignment with J3/J4 and M5Stack C123 on 2026-12-17. No electrical test.
 
 ## PORT.CUSTOM / HY2.0-4P
 
@@ -40,6 +62,24 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 | G1 / White | GPIO 1 as labeled by M5Stack. Confirm direction and shared functions. |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0a3b22a4ff68197b92a63877594404cdbb864c3a701f9c95505a312d17079335.svg) · PORT.CUSTOM / HY2.0-4P · cable colors · M5Stack C123 manual p. 7 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## M5Stack AtomS3 · C123 · Atomic-Bus
+
+**pinout image** · Checked rear PinMap and MPU6886 assignment with J3/J4 and M5Stack C123 on 2026-12-17. No electrical test. · SVG
+
+[![AtomS3 reference preview](../../../../library/thumbs/a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2.webp)](../../../../library/media/a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2.svg)
+
+[Open original reference](../../../../library/media/a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2.svg) · [Source 2](https://docs.m5stack.com/en/core/AtomS3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+G39/G38 share the MPU6886 I²C bus. CLK_OUT3 is an alternate function of G39. The four touch channels also connect to ADC1. Choose one active function at a time.
+
+Image revision: AtomS3 · C123 · J3/J4 drawing v1.0
+
+SHA-256: `a87f6b8b59fe1d4fcac7e966cfb9ae143a97d1699aca098253cfdae4c04327f2`
 
 ## Dimensions
 

@@ -2,7 +2,7 @@
 
 # Raspberry Pi · Raspberry Pi Pico 2 W
 
-RP2350 · Revision Not identified
+RP2350 · Revision Raspberry Pi Pico 2 W · PCB revision unconfirmed
 
 Transcribed 2026-10-05 · Review **single-entry**
 

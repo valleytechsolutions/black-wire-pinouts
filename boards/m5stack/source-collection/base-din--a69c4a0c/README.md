@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Base DIN · M132 · M5Stack manual 2026-11-12 · match your PCB revision
+Revision: Base DIN · M132 · J3 drawing v1.1
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Select one pair of rows for the fitted Core, Core2 or CoreS3 host. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Face the host underside. Align the bus left and the three GND contacts at top left. Core2 instead uses G13 RX and G14 TX. CoreS3 uses G8 input, G9 output, G18 RX and G17 TX. The module pins face this socket. J3 numbers each pair in the opposite order. Follow the PinMap here.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-776cf248a085c91f5b)
 
@@ -16,14 +16,56 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **schematic / board**: [Base DIN Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/559/SCH_DinBase_V1.1.pdf) · [saved document](../../../../library/media/91298e0fbfb2b73b92f8d53a6f24dd68f543e40adba93f3be1b686b515515af2.pdf)
 - **hardware-guide / board**: [M5Stack M132 · manual p. 3 · HY2.0-4P cable assignments](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/base/Base_DIN.pdf) · online
+- **hardware-guide / board**: [M5Stack M132 · Base DIN](https://docs.m5stack.com/en/base/DIN%20BASE) · online
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. Select one pair of rows for the fitted Core, Core2 or CoreS3 host. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Face the host underside. Align the bus left and the three GND contacts at top left. Core2 instead uses G13 RX and G14 TX. CoreS3 uses G8 input, G9 output, G18 RX and G17 TX. The module pins face this socket. J3 numbers each pair in the opposite order. Follow the PinMap here.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/base/DIN%20BASE)
+
+## M5-Bus
+
+Core2 instead uses G13 RX and G14 TX. CoreS3 uses G8 input, G9 output, G18 RX and G17 TX. The module pins face this socket. J3 numbers each pair in the opposite order. Follow the PinMap here.
+
+Face the host underside. Align the bus left and the three GND contacts at top left.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| NC / 2 | No connection |  |
+| GND / 3 | Ground |  |
+| PORT.B / 4 | G36 · input only |  |
+| GND / 5 | Ground |  |
+| NC / 6 | No connection |  |
+| NC / 7 | No connection |  |
+| NC / 8 | No connection |  |
+| NC / 9 | No connection |  |
+| PORT.B / 10 | G26 · output |  |
+| NC / 11 | No connection |  |
+| NC / 12 | No connection |  |
+| NC / 13 | No connection |  |
+| NC / 14 | No connection |  |
+| PORT.C / 15 | G16 · UART RX |  |
+| PORT.C / 16 | G17 · UART TX |  |
+| NC / 17 | No connection |  |
+| NC / 18 | No connection |  |
+| NC / 19 | No connection |  |
+| NC / 20 | No connection |  |
+| NC / 21 | No connection |  |
+| NC / 22 | No connection |  |
+| NC / 23 | No connection |  |
+| NC / 24 | No connection |  |
+| HPWR / 25 | Power contact |  |
+| NC / 26 | No connection |  |
+| HPWR / 27 | Power contact |  |
+| 5V / 28 | 5 V rail |  |
+| HPWR / 29 | Power contact |  |
+| BAT / 30 | Battery connection |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f.svg) · M5-Bus · contact numbers · Checked M5-Bus table and DIN J3 and M5Stack M132 on 2026-12-17. No electrical test.
 
 ## Core  /  B / HY2.0-4P
 
@@ -114,6 +156,24 @@ Cable view with the plug above the leads. Read black, red, yellow, white from le
 | UART_RX / G18 / White | Signal as marked by M5Stack. Check the selected interface or host. |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8ce94b3473891342aabe3426a965d28a130a6707b4ad80a68773c0c3ef6e0ecc.svg) · CoreS3  /  C / HY2.0-4P · cable colors · M5Stack M132 manual p. 3 and matching online table. Cable orientation verified against M5Stack Grove Port p. 2 on 2026-12-15. No electrical tests.
+
+## M5Stack Base DIN · M132 · M5-Bus
+
+**pinout image** · Checked M5-Bus table and DIN J3 and M5Stack M132 on 2026-12-17. No electrical test. · SVG
+
+[![Base DIN reference preview](../../../../library/thumbs/83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f.webp)](../../../../library/media/83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f.svg)
+
+[Open original reference](../../../../library/media/83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f.svg) · [Source 2](https://docs.m5stack.com/en/base/DIN%20BASE) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Core2 instead uses G13 RX and G14 TX. CoreS3 uses G8 input, G9 output, G18 RX and G17 TX. The module pins face this socket. J3 numbers each pair in the opposite order. Follow the PinMap here.
+
+Image revision: Base DIN · M132 · J3 drawing v1.1
+
+SHA-256: `83ab5a835966342387ab7f0a43ded2341df8a8bc54f7511829c0abe5c034ce7f`
 
 ## Dimensions
 

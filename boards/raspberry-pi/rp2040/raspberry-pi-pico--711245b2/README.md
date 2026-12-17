@@ -2,9 +2,9 @@
 
 **Raspberry Pi** · RP2040
 
-Revision: Not identified
+Revision: Raspberry Pi Pico · PCB revision unconfirmed
 
-Coverage: Pinout image collected
+Coverage: Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-rp2040-pico)
 
@@ -12,14 +12,38 @@ Coverage: Pinout image collected
 
 Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://pip.raspberrypi.com/categories/610-raspberry-pi-pico)
+[Manufacturer model documentation](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf)
 
 - **datasheet / board**: [Raspberry Pi Pico board datasheet (release 22)](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · online
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 
-Official board datasheet release 22 saved as a complete, unchanged PDF. Figure 2 shows Pico Rev3. The existing pinout images, source notes and PCB revision metadata are preserved.
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf)
+
+## Rear test pads and SWD
+
+TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
+
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / TP1 | USB return. Ground for the USB pair. |  |
+| USB D− / TP2 | USB data, negative line. Shared with the USB socket. |  |
+| USB D+ / TP3 | USB data, positive line. Shared with the USB socket. |  |
+| GPIO23 / TP4 | Regulator power-save control. Do not use externally. |  |
+| GPIO25 / TP5 | Onboard LED. External use discouraged. |  |
+| BOOTSEL / TP6 | Boot selection at power-up. Shared with the boot button. |  |
+| SWDIO / SWD left | Bidirectional debug data viewed from the underside. |  |
+| GND / SWD middle | Debug ground viewed from the underside. |  |
+| SWCLK / SWD right | Debug clock viewed from the underside. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c.svg) · Raspberry Pi Pico · Rear test pads and SWD · Checked against Raspberry Pi datasheet release 22, figures 2 and 4 and test-point list. Verify the board version and viewing side before use. No bench test.
 
 ## Pinout
 
@@ -92,6 +116,24 @@ Nologo documentation explicitly identifies the official Raspberry Pi Pico. Sourc
 Image revision: Not identified
 
 SHA-256: `96396793c1e6bc3a95f323c315229c9c7a4700fe73affda89fc1f6711e529d26`
+
+## Raspberry Pi Pico · Rear test pads and SWD
+
+**pinout image** · Checked against Raspberry Pi datasheet release 22, figures 2 and 4 and test-point list. Verify the board version and viewing side before use. No bench test. · SVG
+
+[![Raspberry Pi Pico reference preview](../../../../library/thumbs/e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c.webp)](../../../../library/media/e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c.svg)
+
+[Open original reference](../../../../library/media/e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c.svg)
+
+**Credit and rights:** Original Black Wire illustration © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware and pin data credited to Raspberry Pi Ltd.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c.svg) · [Source 2](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
+
+Image revision: Raspberry Pi Pico · PCB revision unconfirmed
+
+SHA-256: `e1567711d55e7c6ed0f7cc4c44ea3429b32b9002dec640ef529320f373be525c`
 
 ## Physical board pinout
 

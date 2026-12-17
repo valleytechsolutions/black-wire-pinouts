@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: StickS3 · K150 · M5Stack manual 2026-12-04 · match your PCB revision
+Revision: StickS3 · K150 · CN2 drawing v0.6
 
-Coverage: Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The guide heads this section PORT.A and labels the signal row PORT.CUSTOM. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Coverage: Rotate the rear label clockwise. GND and G5 start the two columns. Reserve Boot and strap G3. G43 and G44 can carry UART0. Check console routing first. Use Hat2-Bus positions here. CN2 numbers down one column and back up the other.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-baa53577358800c353)
 
@@ -20,13 +20,40 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.m5stack.com/en/core/StickS3) · online
 - **hardware-guide / board**: [StickS3 — manufacturer hardware guide](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/StickS3.pdf) · [saved document](../../../../library/media/31a5afefb6429412256252f8b5bd161210f18e0100d8e2fb4e6280f2f82f51b3.pdf)
 
-Cable view with the plug above the leads. Read black, red, yellow, white from left to right. Do not mirror this onto a socket face. The guide heads this section PORT.A and labels the signal row PORT.CUSTOM. Verify the port, unpowered cable order and logic limits. A supply label alone does not establish GPIO tolerance.
+Rotate the rear label clockwise. GND and G5 start the two columns. Reserve Boot and strap G3. G43 and G44 can carry UART0. Check console routing first. Use Hat2-Bus positions here. CN2 numbers down one column and back up the other.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
 
 ## Specifications and hardware documentation
 
 - [Manufacturer model documentation](https://docs.m5stack.com/en/core/StickS3)
+
+## Hat2-Bus
+
+Reserve Boot and strap G3. G43 and G44 can carry UART0. Check console routing first. Use Hat2-Bus positions here. CN2 numbers down one column and back up the other.
+
+Rotate the rear label clockwise. GND and G5 start the two columns.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / 1 | Ground |  |
+| G5 / 2 | GPIO · ADC1_CH4 |  |
+| EXT_5V / 3 | External 5 V rail |  |
+| G4 / 4 | GPIO · ADC1_CH3 |  |
+| Boot / 5 | BOOT_OUT |  |
+| G6 / 6 | GPIO · ADC1_CH5 |  |
+| G1 / 7 | GPIO · ADC1_CH0 |  |
+| G7 / 8 | GPIO · ADC1_CH6 |  |
+| G8 / 9 | GPIO · ADC1_CH7 |  |
+| G43 / 10 | UART0 TX |  |
+| BAT / 11 | Battery connection |  |
+| G44 / 12 | UART0 RX |  |
+| 3V3_L2 / 13 | L2 supply rail |  |
+| G2 / 14 | GPIO · ADC1_CH1 |  |
+| 5V_IN / 15 | 5 V input |  |
+| G3 / 16 | GPIO · STRAP · ADC1_CH2 |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57.svg) · Hat2-Bus · contact numbers · Checked Hat2-Bus table, rear label and CN2 and M5Stack K150 on 2026-12-17. No electrical test.
 
 ## PORT.CUSTOM / HY2.0-4P
 
@@ -69,6 +96,24 @@ Use the manufacturer diagram for orientation. Source labels are preserved; physi
 | G3 / 16 | Configurable GPIO 3 | Right column in source table. |
 
 [Source evidence](https://docs.m5stack.com/en/core/StickS3) · Hat2-Bus · Transcribed from manufacturer table; independent electrical validation pending
+
+## M5Stack StickS3 · K150 · Hat2-Bus
+
+**pinout image** · Checked Hat2-Bus table, rear label and CN2 and M5Stack K150 on 2026-12-17. No electrical test. · SVG
+
+[![StickS3 reference preview](../../../../library/thumbs/3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57.webp)](../../../../library/media/3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57.svg)
+
+[Open original reference](../../../../library/media/3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57.svg) · [Source 2](https://docs.m5stack.com/en/core/StickS3) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Reserve Boot and strap G3. G43 and G44 can carry UART0. Check console routing first. Use Hat2-Bus positions here. CN2 numbers down one column and back up the other.
+
+Image revision: StickS3 · K150 · CN2 drawing v0.6
+
+SHA-256: `3869f4ec9a3f70babdb2591a3c2e839d826515a811caad10db5d2a972213ed57`
 
 ## Dimensions
 

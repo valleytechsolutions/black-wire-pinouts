@@ -16,7 +16,15 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.13**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.14**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Exposed pads and expansion headers / 2026.12.14
+
+52 distinct physical pinout drawings cover 44 listings from 4 manufacturers. This closes 40 gaps and adds reverse-side views to 4 listings with existing pinouts.
+
+The sheets identify 1,402 positions across 65 tables, counting each listing separately. The XIAO Logger HAT datasheet covers both listings for SKU 114993446. Of 4,093 listings, 1,260 still need a physical reference and 3,583 need a board or module datasheet. Cable diagrams remain supplementary.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.14.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
 
 ## GPIO headers and signal functions / 2026.12.13
 

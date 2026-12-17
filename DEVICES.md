@@ -109,8 +109,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atom DTU NBIoT2](boards/m5stack/source-collection/atom-dtu-nbiot2--2c98e202/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom DTU NBIoT2 v1.1](boards/m5stack/source-collection/atom-dtu-nbiot2-v1.1--90daea37/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom Hub Proto](boards/m5stack/source-collection/atom-hub-proto--c0a82a47/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atom JoyStick](boards/m5stack/source-collection/atom-joystick--98bf203b/README.md) | Not recorded | 0 | 1 |
-| M5Stack | [Atom JoyStick v1.1](boards/m5stack/source-collection/atom-joystick-v1.1--96a823e3/README.md) | Not recorded | 0 | 2 |
+| M5Stack | [Atom JoyStick](boards/m5stack/source-collection/atom-joystick--98bf203b/README.md) | Not recorded | 1 | 2 |
+| M5Stack | [Atom JoyStick v1.1](boards/m5stack/source-collection/atom-joystick-v1.1--96a823e3/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom Mate](boards/m5stack/source-collection/atom-mate--9ce2ae76/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Atom Printer](boards/m5stack/gpio-device/atom-printer--5e9e6aa8/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [Atom QRCode v1.1](boards/m5stack/source-collection/atom-qrcode-v1.1--4f85b1c8/README.md) | Not recorded | 1 | 3 |
@@ -120,9 +120,9 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Atom Voice](boards/m5stack/source-collection/atom-voice--90a026fd/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [Atom VoiceS3R](boards/m5stack/source-collection/atom-voices3r--b21f9edd/README.md) | Not recorded | 0 | 5 |
 | M5Stack | [Atom-Lite](boards/m5stack/source-collection/atom-lite--d4513ac7/README.md) | Not recorded | 1 | 3 |
-| M5Stack | [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Not recorded | 0 | 3 |
+| M5Stack | [Atom-Matrix](boards/m5stack/source-collection/atom-matrix--0aad1a75/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [Atom-Matrix v1.1](boards/m5stack/esp32-original/atom-matrix-v1.1--62c5695c/README.md) | ESP32 original | 1 | 3 |
-| M5Stack | [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Not recorded | 0 | 2 |
+| M5Stack | [AtomS3](boards/m5stack/source-collection/atoms3--7a9309fa/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [AtomS3 Dev Kit w/ 0.85-inch Screen](boards/m5stack/esp32-s3/atoms3-dev-kit-w-0.85-inch-screen--473300c4/README.md) | ESP32-S3 | 1 | 1 |
 | M5Stack | [AtomS3 Lite ESP32S3 Dev Kit](boards/m5stack/esp32-s3/atoms3-lite-esp32s3-dev-kit--3dbd4798/README.md) | ESP32-S3 | 1 | 3 |
 | M5Stack | [AtomS3R](boards/m5stack/esp32-s3/atoms3r--c2a8bea8/README.md) | ESP32-S3 | 1 | 1 |
@@ -159,7 +159,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Core2 For AWS v1.3](boards/m5stack/source-collection/core2-for-aws-v1.3--013215c0/README.md) | Not recorded | 1 | 6 |
 | M5Stack | [Core2 v1.1](boards/m5stack/esp32-original/core2-v1.1--64a2cd79/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [Core2 v1.3](boards/m5stack/source-collection/core2-v1.3--cbce64b8/README.md) | Not recorded | 1 | 5 |
-| M5Stack | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Not recorded | 0 | 2 |
+| M5Stack | [CoreInk](boards/m5stack/source-collection/coreink--bfc56923/README.md) | Not recorded | 1 | 3 |
 | M5Stack | [CoreInk Proto Base](boards/m5stack/source-collection/coreink-proto-base--9ed9f9d0/README.md) | Not recorded | 0 | 1 |
 | M5Stack | [CoreMP135](boards/m5stack/other-sbc/coremp135--b9433749/README.md) | Not recorded | 1 | 5 |
 | M5Stack | [CoreS3](boards/m5stack/esp32-s3/cores3--0f73cee2/README.md) | ESP32-S3 | 1 | 7 |
@@ -173,7 +173,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [DinMeter v1.1](boards/m5stack/esp32-s3fn8/dinmeter-v1-1--d619c2e2/README.md) | ESP32-S3FN8 | 0 | 2 |
 | M5Stack | [Faces Kit](boards/m5stack/esp32-original/faces-kit--48163c96/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [Fire](boards/m5stack/source-collection/fire--5f2df3bb/README.md) | Not recorded | 1 | 4 |
-| M5Stack | [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 0 | 2 |
+| M5Stack | [M5GO-Lite](boards/m5stack/esp32-original/m5go-lite--30b49007/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [Paper](boards/m5stack/source-collection/paper--8258c917/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [PaperColor](boards/m5stack/source-collection/papercolor--deae4834/README.md) | Not recorded | 0 | 3 |
 | M5Stack | [PaperDIY](boards/m5stack/esp32-s3r8/paperdiy--dc8a1aa8/README.md) | ESP32-S3R8 | 2 | 3 |
@@ -184,8 +184,8 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | M5Stack | [Station-485](boards/m5stack/esp32-original/station-485--089eaecf/README.md) | ESP32 original | 1 | 4 |
 | M5Stack | [Station-Bat](boards/m5stack/esp32-original/station-bat--7aa23e61/README.md) | ESP32 original | 1 | 3 |
 | M5Stack | [StickC-Plus](boards/m5stack/esp32-original/stickc-plus--ab7c68a6/README.md) | ESP32 original | 2 | 2 |
-| M5Stack | [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Not recorded | 0 | 4 |
-| M5Stack | [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Not recorded | 0 | 4 |
+| M5Stack | [StickC-Plus SE](boards/m5stack/source-collection/stickc-plus-se--2e2ee474/README.md) | Not recorded | 1 | 5 |
+| M5Stack | [StickS3](boards/m5stack/source-collection/sticks3--dfd8c6ca/README.md) | Not recorded | 1 | 5 |
 | M5Stack | [StickT2](boards/m5stack/source-collection/stickt2--ec1f5dc9/README.md) | Not recorded | 0 | 2 |
 | M5Stack | [Tough](boards/m5stack/source-collection/tough--3692b841/README.md) | Not recorded | 1 | 4 |
 | M5Stack | [ToughC5](boards/m5stack/esp32-c5hr8/toughc5--b3b41daf/README.md) | ESP32-C5HR8 | 1 | 7 |

@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-C6
 
-Revision: Not identified
+Revision: Rev1.2 schematic
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Component side, USB-C at left. Top right group. L and R denote columns. Row 1 is the top row. L/R are location labels. R2 is the display rail. Check SD activity before UART. Preserve boot levels.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-c6-touch-lcd-1-83)
 
@@ -12,15 +12,59 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://www.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.83)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.83)
 
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
 - **datasheet / component**: [ES8311 datasheet](https://files.waveshare.com/wiki/common/ES8311.DS.pdf) · online
 - **datasheet / component**: [QMI8658 datasheet](https://files.waveshare.com/wiki/common/QMI8658C.pdf) · online
+- **schematic / board**: [ESP32-C6-Touch-LCD-1.83 schematic](https://files.waveshare.com/wiki/ESP32-C6-Touch-LCD-1.83/ESP32-C6-Touch-LCD-1.83_Rev1.2.pdf) · online
+- **hardware-guide / board**: [ESP32-C6-Touch-LCD-1.83 connector location](https://docs.waveshare.com/assets/images/ESP32-C6-Touch-LCD-1.83-intro-cafd86293f63f0b3bcca2a2afefed0fe.webp) · online
+- **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.83) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Component side, USB-C at left. Top right group. L and R denote columns. Row 1 is the top row. L/R are location labels. R2 is the display rail. Check SD activity before UART. Preserve boot levels.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.83)
+
+## Reserved pads
+
+L/R are location labels. R2 is the display rail. Check SD activity before UART. Preserve boot levels.
+
+Component side, USB-C at left. Top right group. L and R denote columns. Row 1 is the top row.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GPIO8 / L1 | I²C SCL · boot strap |  |
+| GND / R1 | Ground |  |
+| GPIO7 / L2 | I²C SDA · shared |  |
+| LCD_3V3 / R2 | Display rail |  |
+| GPIO12 / L3 | USB D− |  |
+| GPIO17 / R3 | UART0 RX · SD CS |  |
+| GPIO13 / L4 | USB D+ |  |
+| GPIO16 / R4 | UART0 TX · SD MISO |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6.svg) · Waveshare Reserved Pad Definitions • Rev1.2 signal nets • ESP32-C6 datasheet §2 · Model and physical connector checked against Waveshare Reserved Pad Definitions • Rev1.2 signal nets • ESP32-C6 datasheet §2. Match the printed board revision. No bench test.
+
+## Reserved pads · 8 positions
+
+**pinout image** · Model and physical connector checked against Waveshare Reserved Pad Definitions • Rev1.2 signal nets • ESP32-C6 datasheet §2. Match the printed board revision. No bench test. · SVG
+
+[![ESP32-C6-Touch-LCD-1.83 reference preview](../../../../library/thumbs/f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6.webp)](../../../../library/media/f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6.svg)
+
+[Open original reference](../../../../library/media/f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6.svg) · [Source 2](https://docs.waveshare.com/ESP32-C6-Touch-LCD-1.83) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Component side, USB-C at left. Top right group. L and R denote columns. Row 1 is the top row. L/R are location labels. R2 is the display rail. Check SD activity before UART. Preserve boot levels.
+
+Image revision: Rev1.2 schematic
+
+SHA-256: `f991d572bb0a4879f3915caa093750291b3c2ad7c7c8c81178f0b5a54b17d2e6`
 
 ## GPIO peripheral assignments
 

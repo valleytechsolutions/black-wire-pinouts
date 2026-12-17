@@ -2,7 +2,7 @@
 
 # Raspberry Pi · Raspberry Pi Pico W
 
-RP2040 · Revision Not identified
+RP2040 · Revision Raspberry Pi Pico W · PCB revision unconfirmed
 
 Transcribed 2026-10-05 · Review **single-entry**
 

@@ -2,9 +2,9 @@
 
 **Raspberry Pi** · RP2350
 
-Revision: Not identified
+Revision: Raspberry Pi Pico 2 W · PCB revision unconfirmed
 
-Coverage: Pinout image collected
+Coverage: Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-rp2350-pico-2-w)
 
@@ -12,14 +12,38 @@ Coverage: Pinout image collected
 
 Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://pip.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w)
+[Manufacturer model documentation](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf)
 
 - **datasheet / board**: [Pico 2 W official board datasheet (release 3)](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf) · online
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
 
-PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico 2 W. The original datasheet contains mechanical dimensions, schematics and board-level specifications.
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf)
+
+## Rear test pads and SWD
+
+TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
+
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| GND / TP1 | USB return. Ground for the USB pair. |  |
+| USB D− / TP2 | USB data, negative line. Shared with the USB socket. |  |
+| USB D+ / TP3 | USB data, positive line. Shared with the USB socket. |  |
+| WL_GPIO1 / TP4 | Regulator power-save control. Do not use externally. |  |
+| WL_GPIO0 / TP5 | Onboard LED · radio GPIO. External use discouraged. |  |
+| BOOTSEL / TP6 | Boot selection at power-up. Shared with the boot button. |  |
+| SWDIO / SWD left | Bidirectional debug data viewed from the underside. |  |
+| GND / SWD middle | Debug ground viewed from the underside. |  |
+| SWCLK / SWD right | Debug clock viewed from the underside. |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a.svg) · Raspberry Pi Pico 2 W · Rear test pads and SWD · Checked against Raspberry Pi datasheet release 3, figures 2 and 4 and test-point list. Verify the board version and viewing side before use. No bench test.
 
 ## Pinout
 
@@ -92,5 +116,23 @@ PDF page 5, Figure 1, shows both header rows and the debug connector on the Pico
 Image revision: Pico 2 W; board datasheet release 3
 
 SHA-256: `f6e2108dff57547bc62664f164eaeb317878dc6164aa1e05f8081e6429b233aa`
+
+## Raspberry Pi Pico 2 W · Rear test pads and SWD
+
+**pinout image** · Checked against Raspberry Pi datasheet release 3, figures 2 and 4 and test-point list. Verify the board version and viewing side before use. No bench test. · SVG
+
+[![Raspberry Pi Pico 2 W reference preview](../../../../library/thumbs/ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a.webp)](../../../../library/media/ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a.svg)
+
+[Open original reference](../../../../library/media/ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a.svg)
+
+**Credit and rights:** Original Black Wire illustration © 2026 Kal / Valleytech Solutions, CC BY 4.0. Hardware and pin data credited to Raspberry Pi Ltd.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a.svg) · [Source 2](https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
+
+Image revision: Raspberry Pi Pico 2 W · PCB revision unconfirmed
+
+SHA-256: `ae8cff82326404db4482eb2f76a1dd0da76fe72756194f3bf2bee8b9159b034a`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

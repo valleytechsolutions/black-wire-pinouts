@@ -2,9 +2,9 @@
 
 **Waveshare** · ESP32-S3
 
-Revision: Not identified
+Revision: Schematic file V1.0 • PCB revision unconfirmed
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Pad face, left to right. NOTCH LEFT     •     SPK LOWER RIGHT Check onboard bus activity. Treat USB pins as occupied during USB operation. Keep VBUS separate from 3V3.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=waveshare-esp32-esp32-s3-touch-amoled-2-06)
 
@@ -12,13 +12,58 @@ Coverage: Manufacturer references available; physical pinout and complete connec
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://www.waveshare.com/esp32-s3-touch-amoled-2.06.htm)
+[Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [ESP32-S3-Touch-AMOLED-2.06 schematic](https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.06/raw/main/hardware/schematic/ESP32-S3-Touch-AMOLED-2.06-Schematic-V1.0.pdf) · online
+- **hardware-guide / board**: [Manufacturer hardware guide and specifications](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Pad face, left to right. NOTCH LEFT     •     SPK LOWER RIGHT Check onboard bus activity. Treat USB pins as occupied during USB operation. Keep VBUS separate from 3V3.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06)
+
+## Exposed pad row
+
+Check onboard bus activity. Treat USB pins as occupied during USB operation. Keep VBUS separate from 3V3.
+
+Pad face, left to right. NOTCH LEFT     •     SPK LOWER RIGHT
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| VBUS / P4 | USB supply |  |
+| GND / P3 | Ground |  |
+| GPIO20 / TP18 | USB D+ · ADC2 CH9 |  |
+| GPIO19 / TP12 | USB D− · ADC2 CH8 |  |
+| GPIO15 / TP7 | I²C SDA · shared bus · ADC2 CH4 |  |
+| GPIO14 / TP5 | I²C SCL · shared bus · ADC2 CH3 · Touch 14 |  |
+| GPIO44 / TP6 | UART0 RX |  |
+| GPIO43 / TP13 | UART0 TX |  |
+| GND / TP4 | Ground |  |
+| 3V3 / TP3 | Supply rail |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d.svg) · Waveshare p. 1 • Signal nets and test points, p. 3 • PCB layout, Espressif datasheet §2 · Model and physical connector checked against Waveshare p. 1 • Signal nets and test points, p. 3 • PCB layout, Espressif datasheet §2. Match the printed board revision. No bench test.
+
+## Exposed pad row · 10 positions
+
+**pinout image** · Model and physical connector checked against Waveshare p. 1 • Signal nets and test points, p. 3 • PCB layout, Espressif datasheet §2. Match the printed board revision. No bench test. · SVG
+
+[![ESP32-S3-Touch-AMOLED-2.06 reference preview](../../../../library/thumbs/3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d.webp)](../../../../library/media/3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d.svg)
+
+[Open original reference](../../../../library/media/3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d.svg)
+
+**Credit and rights:** Original Black Wire drawing © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data from Waveshare. Applies only to this drawing.. Source/manufacturer: Waveshare.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d.svg) · [Source 2](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Pad face, left to right. NOTCH LEFT     •     SPK LOWER RIGHT Check onboard bus activity. Treat USB pins as occupied during USB operation. Keep VBUS separate from 3V3.
+
+Image revision: Schematic file V1.0 • PCB revision unconfirmed
+
+SHA-256: `3e2e3feb342c66203f0561ca3008e8716a112fd71d3b6c88ea43ec6654bc337d`
 
 ## GPIO peripheral assignments
 

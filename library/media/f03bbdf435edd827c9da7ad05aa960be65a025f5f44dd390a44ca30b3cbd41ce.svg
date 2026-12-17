@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="2545" viewBox="0 0 1480 2545" font-family="Arial, sans-serif" role="img"><title>Wio Lite RISC-V   /   GD32VF103 + ESP8266 · V1.0</title><rect width="1480" height="100%" fill="#ffffff"/>
+<rect x="0" y="0" width="1480" height="135" fill="#102a42" rx="0"/>
+<rect x="0" y="0" width="12" height="135" fill="#26c9ac" rx="0"/>
+<text x="48" y="45" font-size="22" fill="#85f4d2" text-anchor="start" font-weight="600">BLACK WIRE   /   SEEED STUDIO</text>
+<text x="1430" y="45" font-size="22" fill="#d7f2f1" text-anchor="end" font-weight="600">PHYSICAL PINOUT</text>
+<text x="48" y="103" font-size="42" fill="white" text-anchor="start" font-weight="600">Wio Lite RISC-V   /   GD32VF103 + ESP8266 · V1.0</text>
+<text x="48" y="182" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Rear view. Face the microSD socket toward you. For the long strips put USB down. For Wio Core turn USB</text>
+<text x="48" y="218" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">to the right. Positions follow the drawing.</text>
+<rect x="502" y="269" width="476" height="1160" fill="#113946" rx="32"/>
+<text x="740" y="338" font-size="30" fill="#aff4e4" text-anchor="middle" font-weight="600">GD32VF103</text>
+<text x="740" y="379" font-size="21" fill="#aff4e4" text-anchor="middle" font-weight="600">REAR VIEW</text>
+<rect x="912" y="374" width="52" height="48" fill="#ffc34b" rx="6"/>
+<text x="938" y="407" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">1</text>
+<rect x="981" y="374" width="236" height="48" fill="#15697f" rx="8"/>
+<text x="1099" y="407" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB11</text>
+<text x="1237" y="406" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">I²C1 SDA</text>
+<rect x="912" y="434" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="467" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">2</text>
+<rect x="981" y="434" width="236" height="48" fill="#15697f" rx="8"/>
+<text x="1099" y="467" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB10</text>
+<text x="1237" y="466" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">I²C1 SCL</text>
+<rect x="912" y="494" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="527" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">3</text>
+<rect x="981" y="494" width="236" height="48" fill="#15697f" rx="8"/>
+<text x="1099" y="527" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB7</text>
+<text x="1237" y="526" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">I²C0 SDA</text>
+<rect x="912" y="554" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="587" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">4</text>
+<rect x="981" y="554" width="236" height="48" fill="#15697f" rx="8"/>
+<text x="1099" y="587" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB6</text>
+<text x="1237" y="586" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">I²C0 SCL</text>
+<rect x="912" y="614" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="647" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">5</text>
+<rect x="981" y="614" width="236" height="48" fill="#15697f" rx="8"/>
+<text x="1099" y="647" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB5</text>
+<text x="1237" y="646" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">I²C0 SMBA</text>
+<rect x="912" y="674" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="707" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">6</text>
+<rect x="981" y="674" width="236" height="48" fill="#8f4b07" rx="8"/>
+<text x="1099" y="707" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB0</text>
+<text x="1237" y="706" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">ADC IN8</text>
+<rect x="912" y="734" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="767" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">7</text>
+<rect x="981" y="734" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="1099" y="767" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB12</text>
+<text x="1237" y="766" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">SPI1 NSS</text>
+<rect x="912" y="794" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="827" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">8</text>
+<rect x="981" y="794" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="827" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB3</text>
+<text x="1237" y="826" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">JTDO</text>
+<rect x="912" y="854" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="887" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">9</text>
+<rect x="981" y="854" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="887" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB9</text>
+<text x="1237" y="886" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Timer3 CH3</text>
+<rect x="912" y="914" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="947" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">10</text>
+<rect x="981" y="914" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="1099" y="947" font-size="26" fill="white" text-anchor="middle" font-weight="600">5V</text>
+<text x="1237" y="946" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Power rail</text>
+<rect x="912" y="974" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1007" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">11</text>
+<rect x="981" y="974" width="236" height="48" fill="#364350" rx="8"/>
+<text x="1099" y="1007" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="1237" y="1006" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Ground</text>
+<rect x="912" y="1034" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1067" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">12</text>
+<rect x="981" y="1034" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="1099" y="1067" font-size="26" fill="white" text-anchor="middle" font-weight="600">VBAT</text>
+<text x="1237" y="1066" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Battery rail</text>
+<rect x="516" y="374" width="52" height="48" fill="#ffc34b" rx="6"/>
+<text x="542" y="407" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">1</text>
+<rect x="263" y="374" width="236" height="48" fill="#805064" rx="8"/>
+<text x="381" y="407" font-size="26" fill="white" text-anchor="middle" font-weight="600">RST</text>
+<text x="243" y="406" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Reset</text>
+<rect x="516" y="434" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="467" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">2</text>
+<rect x="263" y="434" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="381" y="467" font-size="26" fill="white" text-anchor="middle" font-weight="600">3V3</text>
+<text x="243" y="466" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Power rail</text>
+<rect x="516" y="494" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="527" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">3</text>
+<rect x="263" y="494" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="527" font-size="26" fill="white" text-anchor="middle" font-weight="600">Unclear</text>
+<text x="243" y="526" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Leave open</text>
+<rect x="516" y="554" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="587" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">4</text>
+<rect x="263" y="554" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="587" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="243" y="586" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Ground</text>
+<rect x="516" y="614" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="647" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">5</text>
+<rect x="263" y="614" width="236" height="48" fill="#8f4b07" rx="8"/>
+<text x="381" y="647" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA0</text>
+<text x="243" y="646" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">ADC IN0</text>
+<rect x="516" y="674" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="707" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">6</text>
+<rect x="263" y="674" width="236" height="48" fill="#8f4b07" rx="8"/>
+<text x="381" y="707" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA1</text>
+<text x="243" y="706" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">ADC IN1</text>
+<rect x="516" y="734" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="767" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">7</text>
+<rect x="263" y="734" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="767" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA4</text>
+<text x="243" y="766" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI0 NSS</text>
+<rect x="516" y="794" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="827" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">8</text>
+<rect x="263" y="794" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="827" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA5</text>
+<text x="243" y="826" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI0 SCK</text>
+<rect x="516" y="854" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="887" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">9</text>
+<rect x="263" y="854" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="887" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA6</text>
+<text x="243" y="886" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI0 MISO</text>
+<rect x="516" y="914" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="947" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">10</text>
+<rect x="263" y="914" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="947" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA7</text>
+<text x="243" y="946" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI0 MOSI</text>
+<rect x="516" y="974" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1007" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">11</text>
+<rect x="263" y="974" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="1007" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB13</text>
+<text x="243" y="1006" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI1 SCK</text>
+<rect x="516" y="1034" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1067" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">12</text>
+<rect x="263" y="1034" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="1067" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB15</text>
+<text x="243" y="1066" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI1 MOSI</text>
+<rect x="516" y="1094" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1127" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">13</text>
+<rect x="263" y="1094" width="236" height="48" fill="#643c9d" rx="8"/>
+<text x="381" y="1127" font-size="26" fill="white" text-anchor="middle" font-weight="600">PB14</text>
+<text x="243" y="1126" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">SPI1 MISO</text>
+<rect x="516" y="1154" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1187" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">14</text>
+<rect x="263" y="1154" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="1187" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA10</text>
+<text x="243" y="1186" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">USART0 RX</text>
+<rect x="516" y="1214" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1247" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">15</text>
+<rect x="263" y="1214" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="381" y="1247" font-size="26" fill="white" text-anchor="middle" font-weight="600">PA9</text>
+<text x="243" y="1246" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">USART0 TX</text>
+<rect x="516" y="1274" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1307" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">16</text>
+<rect x="263" y="1274" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="1307" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="243" y="1306" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Ground</text>
+<rect x="640" y="601" width="207" height="234" fill="#c5d6dc" rx="13"/>
+<text x="743" y="734" font-size="31" fill="#113946" text-anchor="middle" font-weight="600">microSD</text>
+<text x="740" y="1026" font-size="23" fill="#aff4e4" text-anchor="middle" font-weight="600">LOWER   ←</text>
+<text x="740" y="1083" font-size="23" fill="#aff4e4" text-anchor="middle" font-weight="600">→   UPPER</text>
+<rect x="674" y="1339" width="134" height="79" fill="#c2d7dd" rx="8"/>
+<text x="740" y="1389" font-size="27" fill="#113946" text-anchor="middle" font-weight="600">USB</text>
+<rect x="502" y="1475" width="476" height="737" fill="#113946" rx="32"/>
+<text x="740" y="1531" font-size="28" fill="#aff4e4" text-anchor="middle" font-weight="600">WIO CORE</text>
+<text x="740" y="1572" font-size="21" fill="#aff4e4" text-anchor="middle" font-weight="600">Antenna at left</text>
+<rect x="516" y="1610" width="52" height="48" fill="#ffc34b" rx="6"/>
+<text x="542" y="1643" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">1</text>
+<rect x="263" y="1610" width="236" height="48" fill="#ae283d" rx="8"/>
+<text x="381" y="1643" font-size="26" fill="white" text-anchor="middle" font-weight="600">3V3</text>
+<text x="243" y="1642" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Supply</text>
+<rect x="912" y="1610" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1643" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">2</text>
+<rect x="981" y="1610" width="236" height="48" fill="#364350" rx="8"/>
+<text x="1099" y="1643" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="1237" y="1642" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Ground</text>
+<rect x="516" y="1671" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1704" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">3</text>
+<rect x="263" y="1671" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="1704" font-size="26" fill="white" text-anchor="middle" font-weight="600">EN</text>
+<text x="243" y="1703" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Enable</text>
+<rect x="912" y="1671" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1704" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">4</text>
+<rect x="981" y="1671" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="1704" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO16</text>
+<text x="1237" y="1703" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">GPIO16</text>
+<rect x="516" y="1732" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1765" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">5</text>
+<rect x="263" y="1732" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="1765" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO14</text>
+<text x="243" y="1764" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">GPIO14</text>
+<rect x="912" y="1732" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1765" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">6</text>
+<rect x="981" y="1732" width="236" height="48" fill="#8f4b07" rx="8"/>
+<text x="1099" y="1765" font-size="26" fill="white" text-anchor="middle" font-weight="600">TOUT</text>
+<text x="1237" y="1764" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Analog input</text>
+<rect x="516" y="1793" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1826" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">7</text>
+<rect x="263" y="1793" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="1826" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO12</text>
+<text x="243" y="1825" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">GPIO12</text>
+<rect x="912" y="1793" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1826" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">8</text>
+<rect x="981" y="1793" width="236" height="48" fill="#805064" rx="8"/>
+<text x="1099" y="1826" font-size="26" fill="white" text-anchor="middle" font-weight="600">RST</text>
+<text x="1237" y="1825" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Reset</text>
+<rect x="516" y="1854" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1887" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">9</text>
+<rect x="263" y="1854" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="1887" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO13</text>
+<text x="243" y="1886" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">GPIO13</text>
+<rect x="912" y="1854" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1887" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">10</text>
+<rect x="981" y="1854" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="1887" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO5</text>
+<text x="1237" y="1886" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">GPIO5</text>
+<rect x="516" y="1915" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="1948" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">11</text>
+<rect x="263" y="1915" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="1948" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO15</text>
+<text x="243" y="1947" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Boot strap</text>
+<rect x="912" y="1915" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="1948" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">12</text>
+<rect x="981" y="1915" width="236" height="48" fill="#364350" rx="8"/>
+<text x="1099" y="1948" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="1237" y="1947" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">Ground</text>
+<rect x="516" y="1976" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="2009" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">13</text>
+<rect x="263" y="1976" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="2009" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO2</text>
+<text x="243" y="2008" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Boot strap</text>
+<rect x="912" y="1976" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="2009" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">14</text>
+<rect x="981" y="1976" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="1099" y="2009" font-size="26" fill="white" text-anchor="middle" font-weight="600">TXD</text>
+<text x="1237" y="2008" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">UART output</text>
+<rect x="516" y="2037" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="2070" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">15</text>
+<rect x="263" y="2037" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="381" y="2070" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO0</text>
+<text x="243" y="2069" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Boot strap</text>
+<rect x="912" y="2037" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="2070" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">16</text>
+<rect x="981" y="2037" width="236" height="48" fill="#006b58" rx="8"/>
+<text x="1099" y="2070" font-size="26" fill="white" text-anchor="middle" font-weight="600">RXD</text>
+<text x="1237" y="2069" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">UART input</text>
+<rect x="516" y="2098" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="542" y="2131" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">17</text>
+<rect x="263" y="2098" width="236" height="48" fill="#364350" rx="8"/>
+<text x="381" y="2131" font-size="26" fill="white" text-anchor="middle" font-weight="600">GND</text>
+<text x="243" y="2130" font-size="23" fill="#1f3747" text-anchor="end" font-weight="500">Ground</text>
+<rect x="912" y="2098" width="52" height="48" fill="#d9edf0" rx="21"/>
+<text x="938" y="2131" font-size="26" fill="#0a2836" text-anchor="middle" font-weight="600">18</text>
+<rect x="981" y="2098" width="236" height="48" fill="#164b9a" rx="8"/>
+<text x="1099" y="2131" font-size="26" fill="white" text-anchor="middle" font-weight="600">IO4</text>
+<text x="1237" y="2130" font-size="23" fill="#1f3747" text-anchor="start" font-weight="500">GPIO4</text>
+<rect x="48" y="2251" width="1384" height="3" fill="#d7e6e9" rx="0"/>
+<text x="48" y="2298" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">The third group is a two-column header on the Wio Core. Numbering runs across each pair, then down. GD32</text>
+<text x="48" y="2334" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">alternate functions require configuration. Check the SD card and debug wiring for conflicts. The print</text>
+<text x="48" y="2370" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">at lower position 3 is unclear. Leave it open.</text>
+<text x="48" y="2423" font-size="25" fill="#29485d" text-anchor="start" font-weight="500">Source   /   Seeed Studio · Wio Lite RISC-V · rear silkscreen and GD32VF103 Rev. 1.0 pin definitions</text>
+<desc>GD32 / Upper</desc>
+<desc>I²C1 SDA</desc>
+<desc>I²C1 SCL</desc>
+<desc>I²C0 SDA</desc>
+<desc>I²C0 SCL</desc>
+<desc>I²C0 SMBA</desc>
+<desc>ADC IN8</desc>
+<desc>SPI1 NSS</desc>
+<desc>JTDO</desc>
+<desc>Timer3 CH3</desc>
+<desc>Power rail</desc>
+<desc>Ground</desc>
+<desc>Battery rail</desc>
+<desc>GD32 / Lower</desc>
+<desc>Reset</desc>
+<desc>Power rail</desc>
+<desc>Leave open</desc>
+<desc>Ground</desc>
+<desc>ADC IN0</desc>
+<desc>ADC IN1</desc>
+<desc>SPI0 NSS</desc>
+<desc>SPI0 SCK</desc>
+<desc>SPI0 MISO</desc>
+<desc>SPI0 MOSI</desc>
+<desc>SPI1 SCK</desc>
+<desc>SPI1 MOSI</desc>
+<desc>SPI1 MISO</desc>
+<desc>USART0 RX</desc>
+<desc>USART0 TX</desc>
+<desc>Ground</desc>
+<desc>Wio Core / Paired</desc>
+<desc>Supply</desc>
+<desc>Ground</desc>
+<desc>Enable</desc>
+<desc>GPIO16</desc>
+<desc>GPIO14</desc>
+<desc>Analog input</desc>
+<desc>GPIO12</desc>
+<desc>Reset</desc>
+<desc>GPIO13</desc>
+<desc>GPIO5</desc>
+<desc>Boot strap</desc>
+<desc>Ground</desc>
+<desc>Boot strap</desc>
+<desc>UART output</desc>
+<desc>Boot strap</desc>
+<desc>UART input</desc>
+<desc>Ground</desc>
+<desc>GPIO4</desc>
+<rect x="0" y="2471" width="1480" height="74" fill="#102a42" rx="0"/>
+<text x="48" y="2517" font-size="22" fill="#deeef1" text-anchor="start" font-weight="600">Drawing © 2026 Kal / Valleytech Solutions   ·   CC BY 4.0</text>
+<text x="1430" y="2517" font-size="22" fill="#94e7d1" text-anchor="end" font-weight="600">Document review   /   No bench test</text>
+</svg>

@@ -2,9 +2,9 @@
 
 **M5Stack** · Source collection
 
-Revision: Unverified source identity
+Revision: Stamp ISP · S006 · PCB revision unconfirmed
 
-Coverage: Manufacturer references available; physical pinout and complete connector review are tracked separately
+Coverage: Read the pad labels on the underside with the USB-C connector down. UART directions are relative to the CH9102F bridge. RXD receives and TXD transmits. The pad marked RST is EN in the J1 schematic. BOOT and RST serve programming control.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=source-board-252d28a0c9ecfb3277)
 
@@ -15,10 +15,54 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://docs.m5stack.com/en/module/StampISP)
 
 - **schematic / board**: [Stamp ISP Schematics PDF — schematic](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/572/Sch_StampISP.pdf) · [saved document](../../../../library/media/fa0f5e49c2bca6ef77fa692de81490ff0b1f6d0c114181ae59d63d07aaa320a2.pdf)
+- **hardware-guide / board**: [M5Stack S006 · Stamp ISP](https://docs.m5stack.com/en/module/StampISP) · online
 
-A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
+Read the pad labels on the underside with the USB-C connector down. UART directions are relative to the CH9102F bridge. RXD receives and TXD transmits. The pad marked RST is EN in the J1 schematic. BOOT and RST serve programming control.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Specifications and hardware documentation
+
+- [Manufacturer model documentation](https://docs.m5stack.com/en/module/StampISP)
+
+## J1
+
+UART directions are relative to the CH9102F bridge. RXD receives and TXD transmits. The pad marked RST is EN in the J1 schematic. BOOT and RST serve programming control.
+
+Read the pad labels on the underside with the USB-C connector down.
+
+| Board label / source position | Purpose | Connection notes |
+|---|---|---|
+| 5VIN / 1 | USB VBUS |  |
+| GND / 2 | Ground |  |
+| D+ / 3 | USB D+ |  |
+| D− / 4 | USB D− |  |
+| 3V3 / 5 | 3.3 V out |  |
+| RXD / 6 | UART RX |  |
+| TXD / 7 | UART TX |  |
+| RST / 8 | EN |  |
+| BOOT / 9 | Boot control |  |
+| GND / 10 | Ground |  |
+
+[Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429.svg) · J1 · contact numbers · Checked J1, U1 and rear pad labels and M5Stack S006 on 2026-12-17. No electrical test.
+
+## M5Stack Stamp ISP · S006 · J1
+
+**pinout image** · Checked J1, U1 and rear pad labels and M5Stack S006 on 2026-12-17. No electrical test. · SVG
+
+[![Stamp ISP reference preview](../../../../library/thumbs/bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429.webp)](../../../../library/media/bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429.svg)
+
+[Open original reference](../../../../library/media/bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429.svg)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from M5Stack. The license applies to this drawing only.. Source/manufacturer: M5Stack.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429.svg) · [Source 2](https://docs.m5stack.com/en/module/StampISP) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+UART directions are relative to the CH9102F bridge. RXD receives and TXD transmits. The pad marked RST is EN in the J1 schematic. BOOT and RST serve programming control.
+
+Image revision: Stamp ISP · S006 · PCB revision unconfirmed
+
+SHA-256: `bbc75a9d0949b3ea1d7ecbc4aa0cf9fb0df270feb83147d376167c9f286c9429`
 
 ## Dimensions
 

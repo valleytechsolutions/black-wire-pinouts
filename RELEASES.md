@@ -4,6 +4,14 @@
 
 These are two independent release streams. A **collection release** contains images, PDFs, indexes and attribution records. A **desktop app release** contains an application for the operating systems listed in that release. A collection ZIP is not a desktop installer.
 
+## Exposed pads and expansion headers / 2026.12.14
+
+52 distinct physical pinout drawings cover 44 listings from 4 manufacturers. This closes 40 gaps and adds reverse-side views to 4 listings with existing pinouts.
+
+The sheets identify 1,402 positions across 65 tables, counting each listing separately. The XIAO Logger HAT datasheet covers both listings for SKU 114993446. Of 4,093 listings, 1,260 still need a physical reference and 3,583 need a board or module datasheet. Cable diagrams remain supplementary.
+
+[Browse diagrams and revisions](docs/EXPANSION-2026.12.14.md) · [Read board pin sheets](docs/PIN-SHEETS.md)
+
 ## GPIO headers and signal functions / 2026.12.13
 
 48 distinct physical pinout drawings cover 52 listings from 4 manufacturers. Find M5Stack expansion buses, Seeeduino headers, Waveshare solder pads and Espressif development kits by model. Check the labels marked reserved, shared or open before wiring.

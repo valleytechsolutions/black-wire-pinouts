@@ -2056,8 +2056,8 @@ Seeed Studio · Source review pending
 
 [Open full gallery](https://valleytech-black-wire-guide.pages.dev/?tab=makers&part=maker-existing-seeed-studio-expansion-xiao-logger-hat)
 
-[![XIAO Logger HAT / board labeling image](../../library/thumbs/b27d4d2a125843ce1c3b85b7bfdbba46712a781a3c7709557a3b03ff92f4f13a.webp)](../../library/media/b27d4d2a125843ce1c3b85b7bfdbba46712a781a3c7709557a3b03ff92f4f13a.png)
+[![XIAO Logger HAT / pinout image](../../library/maker-thumbs/a7c37d8b38421a6528211ee2259b85bcb4249f5256c9f7a40f4b1b35e6d65dda.webp)](../../library/maker-media/a7c37d8b38421a6528211ee2259b85bcb4249f5256c9f7a40f4b1b35e6d65dda.svg)
 
-**board labeling image** · Reviewed source
+**pinout image** · Seeed Studio · XIAO Logger HAT · potblitd V3 schematic P1/P2 and PCB layers 1–2. Connector order and signals reviewed on 2026-12-17. No electrical tests.
 
-Not established; source attribution retained
+Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Pin assignments from Seeed Studio. The license applies to this drawing only.
