@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/mkr-nb-1500/)
 
+- **schematic / board**: [MKR NB 1500 · ABX00019 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00019-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

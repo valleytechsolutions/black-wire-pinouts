@@ -15,7 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer hardware documentation](https://docs.arduino.cc/hardware/uno-breakout-carrier/)
 
 - **hardware-guide / board**: [Pinout (PDF)](https://docs.arduino.cc/resources/pinouts/ASX00085-full-pinout.pdf) · [saved document](../../../../library/media/c241620ba9e1d9d8cf5bcceba2a87c1ef0564fc52d9af120476d23e1fe7c24f5.pdf)
-- **schematic / board**: [Schematics](https://docs.arduino.cc/resources/schematics/ASX00085-schematics.pdf) · [saved document](../../../../library/media/273e307e2207608bf0c0e7635a44518b7f6501e055a18c34642c4be77f11c5ce.pdf)
+- **schematic / board**: [UNO Breakout Carrier · ASX00085 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ASX00085-schematics.pdf) · [saved document](../../../../library/media/273e307e2207608bf0c0e7635a44518b7f6501e055a18c34642c4be77f11c5ce.pdf)
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.arduino.cc/hardware/uno-breakout-carrier/) · online
 - **datasheet / board**: [UNO Breakout Carrier · ASX00085 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ASX00085-datasheet.pdf) · online
 

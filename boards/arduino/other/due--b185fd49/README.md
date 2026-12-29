@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/due/)
 
+- **schematic / board**: [Due · A000056 · Arduino schematic](https://docs.arduino.cc/resources/schematics/A000056-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

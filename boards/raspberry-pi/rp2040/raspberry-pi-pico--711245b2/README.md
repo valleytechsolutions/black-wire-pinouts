@@ -16,6 +16,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **datasheet / board**: [Raspberry Pi Pico board datasheet (release 22)](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf) · online
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
+- **schematic / board**: [Raspberry Pi Pico · Appendix B · PDF p. 26](https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf#page=26) · online
 
 Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 

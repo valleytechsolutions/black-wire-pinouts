@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Banana Pi   /   BPI-CM4IO   ·   GPIO assignment table](https://docs.banana-pi.org/en/BPI-CM4IO/BananaPi_BPI-CM4IO) · online
 - **hardware-guide / board**: [Connector position and board layout](https://docs.banana-pi.org/bpi-cm4/banana_pi_bpi-cm4_io_interface.jpg) · online
+- **schematic / board**: [BPI-CM4IO · schematic · V1.0, 2022-12](https://drive.google.com/file/d/1IErCKqfWdU7gL7kUod2-wlpG7uE9EiVZ/view?usp=sharing) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. CM4 IO board only. Pins 2 and 4 are DCIN. Confirm the approved input path and power limits in the manual.
 

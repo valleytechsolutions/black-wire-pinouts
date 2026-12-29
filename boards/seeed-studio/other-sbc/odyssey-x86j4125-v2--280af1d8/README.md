@@ -12,10 +12,11 @@ Architecture: **x86**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ODYSSEY-X86J4105/)
 
+- **datasheet / board**: [ODYSSEY X86J4125800 v2 product datasheet · Linux and RP2040 configuration](https://files.seeedstudio.com/Bazaar/product_pdf/102110767.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

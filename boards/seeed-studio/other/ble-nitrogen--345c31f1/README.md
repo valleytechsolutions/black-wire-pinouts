@@ -10,10 +10,11 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/BLE_Nitrogen/)
 
+- **datasheet / board**: [BLE Nitrogen product datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/102990629.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -10,11 +10,12 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino-XIAO/)
 
 - **schematic / board**: [XIAO SAMD21 Plus schematic](https://files.seeedstudio.com/wiki/Seeeduino-XIAO/res/202004620_XIAO-SAMD21Plus_260422.pdf) · online
+- **datasheet / board**: [XIAO SAMD21 Plus product datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/100031394.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -1318,9 +1318,9 @@ banana-pi-other-sbc-bpi-cm2,BPI-CM2,Banana Pi,board,missing,0,,0,0,0,False,Physi
 banana-pi-other-sbc-bpi-cm4,BPI-CM4,Banana Pi,board,pinout-source,2,,0,2,200,False,Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-cm4io,BPI-CM4IO,Banana Pi,board,pinout-source,1,,0,1,26,False,Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-cm5,BPI-CM5,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-other-sbc-bpi-cm5-pro,BPI-CM5 Pro,Banana Pi,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-other-sbc-bpi-cm5-pro,BPI-CM5 Pro,Banana Pi,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-cm6,BPI-CM6,Banana Pi,board,pinout-source,3,,0,3,300,False,Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-other-sbc-bpi-cm7,BPI-CM7,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-other-sbc-bpi-cm7,BPI-CM7,Banana Pi,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-cm7io,BPI-CM7IO,Banana Pi,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-cm7s,BPI-CM7s,Banana Pi,board,pinout-source,3,,0,3,300,False,Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-f2,BPI-F2,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -1370,7 +1370,7 @@ banana-pi-other-sbc-bpi-rt2,BPI-RT2,Banana Pi,board,missing,0,,0,0,0,False,Physi
 banana-pi-other-sbc-bpi-rv2,BPI-RV2,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-s64-core,BPI-S64 Core,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-secure-pi,BPI-Secure-Pi,Banana Pi,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-other-sbc-bpi-sm10,BPI-SM10,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-other-sbc-bpi-sm10,BPI-SM10,Banana Pi,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-sm9-core,BPI-SM9 Core,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-vp10,BPI-VP10,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-w2,BPI-W2,Banana Pi,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3059,6 +3059,29 @@ lifex-esp32-c5-tux-mini-v03,ESP32-C5 Tux Dev Board,Lifex,board,pinout-source,1,,
 nicemcu-c5-2-8ips-v1-0,NiceMCU-C5-2.8IPS,NiceMCU,board,pinout-source,1,,0,2,7,False,Independent all-connector completeness review; Revision match and electrical limits
 pcbcupid-glyph-s3-lucid-gd008,GLYPH S3 Lucid,PCBCupid,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 pcbcupid-glyph-s3-motor-driver-gd011,GLYPH S3 Motor Driver,PCBCupid,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-5,Compute Module 5,Raspberry Pi,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-4s,Compute Module 4S,Raspberry Pi,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-1,Compute Module 1,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-3,Compute Module 3,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-3-plus,Compute Module 3+,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+bigtreetech-cb1,CB1,BIGTREETECH,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+bigtreetech-cb2,CB2,BIGTREETECH,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm4,Radxa CM4,Radxa,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm5,Radxa CM5,Radxa,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm-a7,Radxa CM-A7,Radxa,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm3j,Radxa CM3J,Radxa,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm3i,Radxa CM3I,Radxa,board,functions-only,0,,4,4,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm3s,Radxa CM3S,Radxa,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm3,Radxa CM3,Radxa,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm5-lite,Radxa CM5 Lite,Radxa,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+radxa-cm-q64,Radxa CM-Q64,Radxa,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-cm5,Orange Pi CM5,Orange Pi,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-bpi-lm7,BPI-LM7,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+spacemit-k3-pico-itx,K3 Pico-ITX,SpacemiT,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+seeed-studio-recomputer-rk3576-module,reComputer RK3576 Module,Seeed Studio,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-mars-cm-lite,Mars CM Lite,Milk-V,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-mars-cm-emmc,Mars CM eMMC,Milk-V,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+pine64-soquartz,SOQuartz,PINE64,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,pinout-source,1,,0,1,9,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,pinout-source,2,,0,1,30,False,Independent all-connector completeness review; Revision match and electrical limits

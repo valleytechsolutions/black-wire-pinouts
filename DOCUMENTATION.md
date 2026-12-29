@@ -1,11 +1,13 @@
 # Documentation coverage
 
-Every catalog listing has an explicit datasheet, original-website and visual status. These are listing counts; linked records can describe the same hardware. Only typed board-level datasheets count. A product photo, schematic or chip datasheet is not a complete board pinout.
+Every catalog listing has an explicit datasheet, original-website and visual status. These are listing counts; linked records can describe the same hardware. Only documents classified for the board itself count toward the datasheet and schematic columns. Carrier-only and chip documents are excluded. Schematic counts include explicitly labeled reduced schematics. Both means the listing has at least one of each document type. Verify that the revisions match. A product photo, schematic or chip datasheet is not a complete board pinout.
 
-| Listings | Board datasheet | Hardware manual | Visual reference | Recorded manufacturer link | Checked model page |
-|---|---:|---:|---:|---:|---:|
-| board: 3060 | 484 | 1233 | 2673 | 2647 | 1637 |
-| maker: 1058 | 233 | 527 | 1032 | 1022 | 778 |
+| Listings | Board datasheet | Board schematic | Both | Hardware manual | Visual reference | Recorded manufacturer link | Checked model page |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| board: 3083 | 508 | 982 | 160 | 1248 | 2694 | 2670 | 1660 |
+| maker: 1058 | 233 | 363 | 56 | 527 | 1032 | 1022 | 778 |
+
+[Compute modules and revision notes](docs/COMPUTE-MODULES.md) · [Contact assignments](catalog/compute-module-contacts.csv)
 
 A missing datasheet status means the exact board datasheet has not been classified and recorded here; it does not prove the manufacturer never published one. New hardware manuals and schematics are linked separately. Links marked recorded have not all been revisited. Saved source documents are available offline; external links require internet access.
 

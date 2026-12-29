@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nano-r4/)
 
 - **datasheet / board**: [Nano R4 · ABX00142 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00142-datasheet.pdf) · online
+- **schematic / board**: [Nano R4 · ABX00142 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00142-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

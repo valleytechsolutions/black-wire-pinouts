@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/portenta-h7-lite-connected/)
 
 - **datasheet / board**: [Portenta H7 Lite Connected · ABX00042-ABX00045-ABX00046 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00042-ABX00045-ABX00046-datasheet.pdf) · online
+- **schematic / board**: [Portenta H7 Lite Connected · ABX00046 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00046-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

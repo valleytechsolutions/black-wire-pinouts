@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/mkr-zero/)
 
+- **schematic / board**: [MKR Zero · ABX00012 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00012-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

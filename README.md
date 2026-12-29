@@ -16,7 +16,13 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.16**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.17**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Compute modules and board schematics / 2026.12.17
+
+Find the standalone Seeed reComputer RK3576 Module, Raspberry Pi CM5, Banana Pi, Radxa, Orange Pi, BIGTREETECH and other modules. The 40 new drawings cover 3,940 numbered positions. Check the revision notes before using a contact index. The older BPI-CM5 Pro charts conflict with V1.1.
+
+[Module directory and revision notes](docs/COMPUTE-MODULES.md) · [Download contact assignments](catalog/compute-module-contacts.csv) · [Board documentation audit](DOCUMENTATION.md)
 
 ## Cardputer Zero and GPIO headers / 2026.12.16
 

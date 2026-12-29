@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-17",
-  "listingCount": 4118,
+  "checked": "2026-12-29",
+  "listingCount": 4141,
   "countsAreListingsNotUniqueHardware": true,
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1763,
+      "pinout-source": 1766,
       "reference-only": 346,
-      "missing": 378,
+      "missing": 380,
       "linked-pinout": 391,
-      "functions-only": 156,
-      "linked-reference": 26
+      "functions-only": 171,
+      "linked-reference": 29
     },
     "maker": {
       "pinout-source": 413,
@@ -22985,14 +22985,15 @@
       "name": "BPI-CM5 Pro",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "pinout-source",
-      "physicalCount": 2,
-      "functionTableCount": 0,
-      "functionSheetCount": 0,
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
       "missing": [
+        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23019,13 +23020,13 @@
       "name": "BPI-CM7",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "missing",
+      "status": "functions-only",
       "physicalCount": 0,
-      "functionTableCount": 0,
-      "functionSheetCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
       "missing": [
         "Physical connector map",
         "Independent all-connector completeness review",
@@ -23894,13 +23895,13 @@
       "name": "BPI-SM10",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "missing",
+      "status": "functions-only",
       "physicalCount": 0,
-      "functionTableCount": 0,
-      "functionSheetCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
       "missing": [
         "Physical connector map",
         "Independent all-connector completeness review",
@@ -53795,6 +53796,422 @@
       "completeDeviceApproved": false,
       "scope": "Manufacturer-hosted physical diagram available online.",
       "missing": [
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-5",
+      "name": "Compute Module 5",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 2,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-4s",
+      "name": "Compute Module 4S",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-1",
+      "name": "Compute Module 1",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-3",
+      "name": "Compute Module 3",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-3-plus",
+      "name": "Compute Module 3+",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "status": "pinout-source",
+      "physicalCount": 1,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
+      "missing": [
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "bigtreetech-cb1",
+      "name": "CB1",
+      "brand": "BIGTREETECH",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "bigtreetech-cb2",
+      "name": "CB2",
+      "brand": "BIGTREETECH",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm4",
+      "name": "Radxa CM4",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm5",
+      "name": "Radxa CM5",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm-a7",
+      "name": "Radxa CM-A7",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm3j",
+      "name": "Radxa CM3J",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm3i",
+      "name": "Radxa CM3I",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 4,
+      "functionSheetCount": 4,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm3s",
+      "name": "Radxa CM3S",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm3",
+      "name": "Radxa CM3",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm5-lite",
+      "name": "Radxa CM5 Lite",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "missing",
+      "physicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "radxa-cm-q64",
+      "name": "Radxa CM-Q64",
+      "brand": "Radxa",
+      "kind": "board",
+      "status": "missing",
+      "physicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "orange-pi-cm5",
+      "name": "Orange Pi CM5",
+      "brand": "Orange Pi",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 3,
+      "functionSheetCount": 3,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "banana-pi-bpi-lm7",
+      "name": "BPI-LM7",
+      "brand": "Banana Pi",
+      "kind": "board",
+      "status": "missing",
+      "physicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "spacemit-k3-pico-itx",
+      "name": "K3 Pico-ITX",
+      "brand": "SpacemiT",
+      "kind": "board",
+      "status": "missing",
+      "physicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "A physical pinout and per-pin purpose reference are still needed. Photos and other supporting documents do not establish pin order.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "seeed-studio-recomputer-rk3576-module",
+      "name": "reComputer RK3576 Module",
+      "brand": "Seeed Studio",
+      "kind": "board",
+      "status": "functions-only",
+      "physicalCount": 0,
+      "functionTableCount": 2,
+      "functionSheetCount": 2,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "missing": [
+        "Physical connector map",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "milk-v-mars-cm-lite",
+      "name": "Mars CM Lite",
+      "brand": "Milk-V",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "milk-v-mars-cm-emmc",
+      "name": "Mars CM eMMC",
+      "brand": "Milk-V",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
+        "Offline physical pinout",
+        "Independent all-connector completeness review",
+        "Revision match and electrical limits"
+      ]
+    },
+    {
+      "id": "pine64-soquartz",
+      "name": "SOQuartz",
+      "brand": "PINE64",
+      "kind": "board",
+      "status": "linked-reference",
+      "physicalCount": 0,
+      "linkedPhysicalCount": 0,
+      "functionTableCount": 0,
+      "functionSheetCount": 0,
+      "purposeRows": 0,
+      "completeDeviceApproved": false,
+      "scope": "Manufacturer-hosted peripheral signal reference available online. Physical connector order still needs a source.",
+      "missing": [
+        "Physical connector map",
         "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"

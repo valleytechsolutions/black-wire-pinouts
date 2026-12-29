@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://wiki.seeedstudio.com/reComputer_J2021_J202_Flash_Jetpack/)
 
 - **datasheet / board**: [J202 carrier board datasheet](https://files.seeedstudio.com/wiki/reComputer/reComputer-J202-carrier-board-datasheet.pdf) · online
+- **schematic / board**: [reComputer J202 carrier schematic · V1.0](https://files.seeedstudio.com/wiki/reComputer-Jetson/reComputer%20J202_V1.0_SCH_PDF_240822.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Module names only. SPI1_CSI1* and SPI1_CSI0* are chip-select labels as printed. Verify pin multiplexing.
 

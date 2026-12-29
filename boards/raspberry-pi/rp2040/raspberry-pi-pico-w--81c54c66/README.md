@@ -16,6 +16,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **datasheet / board**: [Raspberry Pi Pico W datasheet](https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf) · online
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
+- **schematic / board**: [Raspberry Pi Pico W · Appendix B · pp. 21–22 · PDF p. 21](https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf#page=21) · online
 
 Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.
 

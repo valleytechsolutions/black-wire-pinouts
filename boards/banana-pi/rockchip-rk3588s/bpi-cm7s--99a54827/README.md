@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.banana-pi.org/en/BPI-CM7s/BananaPi_BPI-CM7s)
 
+- **schematic / board**: [BPI-CM7s · schematic · V1.2](https://drive.google.com/file/d/1oVJpAKiUTo4EhyUCRH5IXEIALPgJ1alD/view?usp=sharing) · online
 
 CN1 only. The contact numbers repeat on each connector. Read odd on the left and even on the right. Identify CN1, CN2 or CN3 before wiring. Shared PCIe and SATA labels denote alternate modes. Confirm GPIO reference at CN1 pin 78.
 

@@ -251,7 +251,7 @@ board,banana-pi-other-sbc-bpi-cm2,Banana Pi,BPI-CM2,no,no map recorded,0,0,0,,,0
 board,banana-pi-other-sbc-bpi-cm4,Banana Pi,BPI-CM4,no,local,2,0,0,,,2,0
 board,banana-pi-other-sbc-bpi-cm4io,Banana Pi,BPI-CM4IO,no,local,1,0,0,,,1,0
 board,banana-pi-other-sbc-bpi-cm5,Banana Pi,BPI-CM5,no,no map recorded,0,0,0,,,0,0
-board,banana-pi-other-sbc-bpi-cm5-pro,Banana Pi,BPI-CM5 Pro,no,local,2,0,2,665,772,0,0
+board,banana-pi-other-sbc-bpi-cm5-pro,Banana Pi,BPI-CM5 Pro,no,no map recorded,0,0,0,,,0,0
 board,banana-pi-other-sbc-bpi-cm6,Banana Pi,BPI-CM6,no,local,3,0,0,,,3,0
 board,banana-pi-other-sbc-bpi-cm7,Banana Pi,BPI-CM7,no,no map recorded,0,0,0,,,0,0
 board,banana-pi-other-sbc-bpi-cm7io,Banana Pi,BPI-CM7IO,no,local,1,0,0,,,1,0
@@ -264,6 +264,7 @@ board,banana-pi-other-sbc-bpi-f4,Banana Pi,BPI-F4,yes,local,1,0,1,114,114,0,0
 board,banana-pi-other-sbc-bpi-forge1,Banana Pi,BPI-Forge1,no,local,2,0,0,,,2,0
 board,banana-pi-other-sbc-bpi-kvm,Banana Pi,BPI-KVM,no,no map recorded,0,0,0,,,0,0
 board,banana-pi-esp32-bpi-leaf-s3,Banana Pi,BPI-Leaf-S3,no,online only,0,1,0,,,0,0
+board,banana-pi-bpi-lm7,Banana Pi,BPI-LM7,no,no map recorded,0,0,0,,,0,0
 board,banana-pi-other-sbc-bpi-m1,Banana Pi,BPI-M1,yes,local,2,0,2,429,436,0,0
 board,banana-pi-other-sbc-bpi-m1-plus,Banana Pi,BPI-M1 Plus,yes,local,1,0,1,414,414,0,0
 board,banana-pi-other-sbc-bpi-m1s,Banana Pi,BPI-M1S,no,no map recorded,0,0,0,,,0,0
@@ -324,6 +325,8 @@ board,beagleboard-org-other-sbc-beagley-ai,BeagleBoard.org,BeagleY AI,yes,local,
 board,beagleboard-org-other-sbc-pocketbeagle,BeagleBoard.org,PocketBeagle,yes,local,1,0,1,873,873,0,0
 board,beagleboard-org-other-sbc-pocketbeagle-2,BeagleBoard.org,PocketBeagle 2,yes,local,2,0,2,2989,2989,0,0
 board,benjamin-shockley-rp2040-figpi,Benjamin Shockley,FigPi,yes,local,1,0,1,816,816,0,0
+board,bigtreetech-cb1,BIGTREETECH,CB1,no,no map recorded,0,0,0,,,0,0
+board,bigtreetech-cb2,BIGTREETECH,CB2,no,no map recorded,0,0,0,,,0,0
 board,bleeptrack-picoplanet,bleeptrack,PicoPlanet,no,online only,0,1,0,,,0,0
 board,boardsource-rp2040-blok,Boardsource,Blok,no,no map recorded,0,0,0,,,0,0
 board,brad-n-lane-studio-rp2040-explorer-badge-rp2040,Bradán Lane STUDIO,Bradán Lane STUDIO Explorer Badge RP2040,no,no map recorded,0,0,0,,,0,0
@@ -1487,6 +1490,8 @@ board,milk-v-other-sbc-duo-s,Milk-V,Duo S,yes,local,1,0,1,1085,1085,0,0
 board,milk-v-other-sbc-duo-s-v1-1,Milk-V,Duo S v1.1,no,no map recorded,0,0,0,,,0,0
 board,milk-v-jupiter,Milk-V,Jupiter,no,online only,0,1,0,,,0,0
 board,milk-v-mars,Milk-V,Mars,no,local,1,0,1,668,668,0,0
+board,milk-v-mars-cm-emmc,Milk-V,Mars CM eMMC,no,no map recorded,0,0,0,,,0,0
+board,milk-v-mars-cm-lite,Milk-V,Mars CM Lite,no,no map recorded,0,0,0,,,0,0
 board,milk-v-titan,Milk-V,Titan,no,no map recorded,0,0,0,,,0,0
 board,mixly-esp32-mixgo-ce-serial,Mixly,MixGo CE Serial,no,no map recorded,0,0,0,,,0,0
 board,mixly-esp32-mixgo-ce-udisk,Mixly,MixGo CE UDisk,no,no map recorded,0,0,0,,,0,0
@@ -1607,6 +1612,7 @@ board,orange-pi-6-plus,Orange Pi,Orange Pi 6 Plus,no,online only,0,1,0,,,0,0
 board,orange-pi-other-sbc-800,Orange Pi,Orange Pi 800,no,no map recorded,0,0,0,,,0,0
 board,orange-pi-other-sbc-cm4,Orange Pi,Orange Pi CM4,no,no map recorded,0,0,0,,,0,0
 board,orange-pi-other-sbc-cm4-with-expansion-board,Orange Pi,Orange Pi CM4 with expansion board,yes,local,3,0,3,385,386,0,0
+board,orange-pi-cm5,Orange Pi,Orange Pi CM5,no,no map recorded,0,0,0,,,0,0
 board,orange-pi-cm5-base-board,Orange Pi,Orange Pi CM5 Base Board,no,online only,0,1,0,,,0,0
 board,orange-pi-other-sbc-i96,Orange Pi,Orange Pi i96,no,no map recorded,0,0,0,,,0,0
 board,orange-pi-other-sbc-lite,Orange Pi,Orange Pi Lite,no,no map recorded,0,0,0,,,0,0
@@ -1713,6 +1719,7 @@ board,pine64-ox64,PINE64,Ox64,no,online only,0,1,0,,,0,0
 board,pine64-pinecube,PINE64,PineCube,no,online only,0,1,0,,,0,0
 board,pine64-quartz64-model-a,PINE64,Quartz64 Model A,no,online only,0,1,0,,,0,0
 board,pine64-quartz64-model-b,PINE64,Quartz64 Model B,no,online only,0,1,0,,,0,0
+board,pine64-soquartz,PINE64,SOQuartz,no,no map recorded,0,0,0,,,0,0
 board,pine64-star64,PINE64,STAR64,no,online only,0,1,0,,,0,0
 board,pine64-starpro64,PINE64,StarPro64,no,online only,0,1,0,,,0,0
 board,pjrc-teensy-teensy-1-0,PJRC,Teensy 1.0,yes,local,2,0,2,935,935,0,0
@@ -1757,6 +1764,15 @@ board,radxa-other-sbc-dragon-q6a,Radxa,Dragon Q6A,no,local,1,0,0,,,1,0
 board,radxa-other-sbc-dragon-q8b,Radxa,Dragon Q8B,no,local,1,0,0,,,1,0
 board,radxa-other-sbc-e24c,Radxa,E24C,no,no map recorded,0,0,0,,,0,0
 board,radxa-other-sbc-orion-o6,Radxa,Orion O6,yes,local,1,0,1,1819,1819,0,0
+board,radxa-cm-a7,Radxa,Radxa CM-A7,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm-q64,Radxa,Radxa CM-Q64,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm3,Radxa,Radxa CM3,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm3i,Radxa,Radxa CM3I,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm3j,Radxa,Radxa CM3J,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm3s,Radxa,Radxa CM3S,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm4,Radxa,Radxa CM4,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm5,Radxa,Radxa CM5,no,no map recorded,0,0,0,,,0,0
+board,radxa-cm5-lite,Radxa,Radxa CM5 Lite,no,no map recorded,0,0,0,,,0,0
 board,radxa-x2l,Radxa,Radxa X2L,no,local,1,0,0,,,1,0
 board,radxa-x4,Radxa,Radxa X4,no,local,1,0,0,,,1,0
 board,radxa-other-sbc-rock-4d,Radxa,ROCK 4D,no,local,1,0,0,,,1,0
@@ -1813,8 +1829,13 @@ board,rakwireless-other-rak811-module-low-rf,RAKwireless,RAK811-Module Low RF,ye
 board,rakwireless-other-rak813-module,RAKwireless,RAK813-Module,yes,local,1,0,1,2989,2989,0,0
 board,rakwireless-other-wismesh-base,RAKwireless,WisMesh Base Board RAK19026,no,no map recorded,0,0,0,,,0,0
 board,raspberry-pi-raspberry-pi-sbc-40-pin-gpio-header-shared-computer-board-reference,Raspberry Pi,40-pin GPIO header - shared computer-board reference,yes,local,1,0,1,1185,1185,0,0
+board,raspberry-pi-compute-module-1,Raspberry Pi,Compute Module 1,no,local,1,0,0,,,1,0
+board,raspberry-pi-compute-module-3,Raspberry Pi,Compute Module 3,no,local,1,0,0,,,1,0
+board,raspberry-pi-compute-module-3-plus,Raspberry Pi,Compute Module 3+,no,local,1,0,0,,,1,0
 board,raspberry-pi-raspberry-pi-sbc-compute-module-4,Raspberry Pi,Compute Module 4,no,local,2,0,0,,,2,0
 board,raspberry-pi-raspberry-pi-sbc-compute-module-4-io-board,Raspberry Pi,Compute Module 4 IO Board,no,local,1,0,0,,,1,0
+board,raspberry-pi-compute-module-4s,Raspberry Pi,Compute Module 4S,no,no map recorded,0,0,0,,,0,0
+board,raspberry-pi-compute-module-5,Raspberry Pi,Compute Module 5,no,local,2,0,2,2048,2048,0,0
 board,raspberry-pi-compute-module-5-io-board,Raspberry Pi,Compute Module 5 IO Board,no,local,1,0,0,,,1,0
 board,raspberry-pi-compute-module-zero,Raspberry Pi,Compute Module Zero,no,local,2,0,0,,,2,0
 board,raspberry-pi-raspberry-pi-sbc-model-b-revisions-and-40-pin-header-comparison,Raspberry Pi,Model B revisions and 40-pin header comparison,no,local,1,0,1,978,978,0,0
@@ -2052,6 +2073,7 @@ board,source-board-2ab6a5daaffc0de1ce,Seeed Studio,reComputer R1000,no,no map re
 board,source-board-f0242ad3488d9ed6d2,Seeed Studio,reComputer R1000 V1.1,no,no map recorded,0,0,0,,,0,0
 board,source-board-113b9f4130aafe6eec,Seeed Studio,reComputer R1100,no,online only,0,4,0,,,0,0
 board,source-board-aacb33b2fb93109d60,Seeed Studio,reComputer R1225,no,no map recorded,0,0,0,,,0,0
+board,seeed-studio-recomputer-rk3576-module,Seeed Studio,reComputer RK3576 Module,no,no map recorded,0,0,0,,,0,0
 board,source-board-769f4e73d34427714a,Seeed Studio,reComputer RK3576 Module Dev Kit,no,local,1,0,0,,,1,0
 board,source-board-4eeb492918be405a72,Seeed Studio,reComputer RK3576-20,no,local,1,0,0,,,1,0
 board,source-board-fd10e45093cc77bb26,Seeed Studio,reComputer RK3576-30,no,local,1,0,0,,,1,0
@@ -2379,6 +2401,7 @@ board,soldered-nula-max-rp2350,Soldered,NULA Max RP2350,no,local,1,0,1,2500,2500
 board,soldered-nula-mini-esp32-c6,Soldered,NULA Mini ESP32-C6,no,local,1,0,1,1769,1769,0,0
 board,soldered-nula-node-rp2040,Soldered,NULA Node RP2040,no,local,1,0,1,1769,1769,0,0
 board,sonocotta-attiny1616-development-board,Sonocotta,ATtiny1616 Development Board,no,online only,0,1,0,,,0,0
+board,spacemit-k3-pico-itx,SpacemiT,K3 Pico-ITX,no,no map recorded,0,0,0,,,0,0
 board,sparkfun-other-arduino-pro-mini-328-3-3v-8mhz,SparkFun,Arduino Pro Mini 328 - 3.3V 8MHz,yes,local,1,0,1,1870,1870,0,0
 board,sparkfun-other-arduino-pro-mini-328-5v-16mhz,SparkFun,Arduino Pro Mini 328 - 5V 16MHz,yes,local,1,0,1,1870,1870,0,0
 board,sparkfun-artemis-development-kit,SparkFun,Artemis Development Kit,no,local,1,0,1,1191,1191,0,0

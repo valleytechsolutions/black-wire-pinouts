@@ -10,13 +10,14 @@ Coverage: Verify the connector ID, PCB revision, pin 1, and voltage first. Only 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino/)
 
 - **hardware-guide / board**: [Seeed Studio · Seeeduino v4.0 · hardware guide](https://wiki.seeedstudio.com/Seeeduino_v4.0/) · online
 - **schematic / board**: [Seeed Studio · Seeeduino v4.0 · schematic (PDF)](https://files.seeedstudio.com/wiki/SeeeduinoV4/resources/Seeeduino_v4.0_sch.pdf) · online
 - **design-files / board**: [Seeed Studio · Seeeduino v4.0 · EAGLE files (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino_v4.0/res/Seeeduino_v4.0_Eagle.zip) · online
+- **datasheet / board**: [Seeeduino V4 product datasheet · v4.0 only](https://files.seeedstudio.com/Bazaar/product_pdf/102010004.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. A4 and A5 share the SDA and SCL contacts. D0 and D1 share serial. SPI shares D11–D13 with the programming header. Check the logic selector before connecting. The v4.0 wiki flags a PWM print error. D9–D11 support PWM. D8 does not.
 

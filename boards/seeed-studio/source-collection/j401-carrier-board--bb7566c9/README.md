@@ -16,6 +16,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [reComputer J4011 / J4012 · J401 carrier, pp. 4–23](https://files.seeedstudio.com/products/NVIDIA/reComputer-J401x-datasheet.pdf) · online
 - **datasheet / board**: [reComputer J401 carrier board datasheet](https://files.seeedstudio.com/wiki/reComputer-J4012/reComputer-J401-datasheet.pdf) · online
+- **schematic / board**: [reComputer J401 carrier schematic · V1.0](https://files.seeedstudio.com/wiki/J401/reComputer_J401_SCH_V1.0.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Pin 17 unresolved. Seeed’s carrier PDF shows a 3.3 V rail but the interface wiki says GPIO. Leave it disconnected. Names follow the PDF. Check multiplexing.
 

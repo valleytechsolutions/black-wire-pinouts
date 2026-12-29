@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nano-33-ble-rev2/)
 
 - **datasheet / board**: [Nano 33 BLE Rev2 · ABX00071 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00071-datasheet.pdf) · online
+- **schematic / board**: [Nano 33 BLE Rev2 · ABX00071 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00071-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

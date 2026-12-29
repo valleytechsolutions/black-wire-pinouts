@@ -10,13 +10,14 @@ Coverage: Check the connector, pin 1, PCB revision and voltage before wiring. 3.
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/reComputer_Jetson_Series_Hardware_Layout/)
 
 - **hardware-guide / board**: [Seeed Studio · Jetson GPIO carrier compatibility](https://wiki.seeedstudio.com/reComputer_Jetson_GPIO/) · online
 - **hardware-guide / board**: [Seeed Studio · A206 · contact assignments (PDF)](https://files.seeedstudio.com/products/114110049/A206%20carrier%20board%20pin%20description.pdf) · online
 - **hardware-guide / board**: [Seeed Studio · Jetson-20-1 · Xavier NX carrier pin tables (PDF)](https://files.seeedstudio.com/wiki/recomputer-Jetson-20-1-H1/A206-carrier-board.pdf) · online
+- **datasheet / board**: [reComputer J2011 product datasheet · SKU 110061363](https://files.seeedstudio.com/Bazaar/product_pdf/110061363.pdf) · online
 
 Check the connector, pin 1, PCB revision and voltage before wiring. 3.3 V signals. Port names follow the module table. Use one mux function per pin. Pins 3, 5, 27 and 28 are open-drain I²C lines. Check the selected pinmux and avoid loading the level shifters. Xavier NX on A206 only. Use this map only for reComputer J2011.
 

@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/mkr-vidor-4000/)
 
 - **datasheet / board**: [MKR Vidor 4000 · ABX00022 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00022-datasheet.pdf) · online
+- **schematic / board**: [MKR Vidor 4000 · ABX00022 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00022-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

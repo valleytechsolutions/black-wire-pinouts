@@ -10,10 +10,11 @@ Coverage: Source collection; review pending
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.seeedstudio.com/reComputer-RK3588-30-p-6817.html)
 
+- **datasheet / board**: [reComputer RK3588-30 product datasheet · SKU 100071234](https://files.seeedstudio.com/Bazaar/product_pdf/100071234.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

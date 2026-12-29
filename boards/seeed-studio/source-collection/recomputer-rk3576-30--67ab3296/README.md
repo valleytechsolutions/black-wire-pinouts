@@ -10,12 +10,12 @@ Coverage: Check the connector, pin 1, PCB revision and voltage before wiring. Us
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://www.seeedstudio.com/reComputer-RK3576-30-p-6815.html)
 
 - **schematic / board**: [Seeed Studio · RK3576 reference board V1.0 schematic (PDF)](https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576/RECOMPUTER%20RK3576_V1.0_SCH_2026.pdf) · online
-- **hardware-guide / board**: [Seeed Studio · RK3576-30 · SKU 100052518 · product features pp. 2–3 (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/100052518.pdf) · online
+- **datasheet / board**: [reComputer RK3576-30 product datasheet · SKU 100052518](https://files.seeedstudio.com/Bazaar/product_pdf/100052518.pdf) · online
 
 Check the connector, pin 1, PCB revision and voltage before wiring. Use only with the J3 carrier. Pins 8 and 10 serve debug UART0. Shared SPI3 and UART5 routes also reach the optional radio interface. I²C4 shares the expander bus. CAN TX and RX are controller signals requiring a transceiver. The header symbol’s nPi names differ from these Rockchip GPIOs.
 

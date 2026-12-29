@@ -12,10 +12,11 @@ Device category: **Radios & GNSS**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/development_tutorial_for_Wio-trakcer/)
 
+- **datasheet / board**: [Wio Tracker 1110 Dev Board product datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/114993186.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

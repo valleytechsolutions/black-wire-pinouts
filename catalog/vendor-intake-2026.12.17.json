@@ -1,0 +1,2624 @@
+{
+  "snapshot": "2026.12.17",
+  "checked": "2026-12-29",
+  "records": [
+    {
+      "id": "arduino-esp32-nano-esp32",
+      "name": "Nano ESP32",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Use the full pinout for a standalone Nano ESP32. The Alvik diagrams mark pins used by the robot as Busy.",
+      "source": "https://docs.arduino.cc/hardware/nano-esp32/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00083-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-gpio-device-nesso-n1",
+      "name": "Nesso N1",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nesso-n1/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/TPX00227-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-gpio-device-stella",
+      "name": "Stella",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/stella/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00131-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-nano-xl-connector-carrier",
+      "name": "Nano XL Link Connector Carrier",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "SKU ASX00090. The carrier pinout is dated November 9, 2026.",
+      "scope": "Manufacturer source files collected. Carrier connector layout, screw-terminal pin assignments, Wi-Fi expansion header, debug and breakout headers.",
+      "source": "https://docs.arduino.cc/hardware/nano-xl-connector-carrier/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ASX00090-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-nano-xl-link",
+      "name": "Nano XL Link",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "SKU ABX00182. The full pinout is dated October 16, 2026.",
+      "scope": "Manufacturer source files collected. Physical layout of the two extended Nano header rows and Qwiic connector with pin functions.",
+      "source": "https://docs.arduino.cc/hardware/nano-xl-link/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00182-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-due",
+      "name": "Due",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/due/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000056-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-giga-r1-wifi",
+      "name": "GIGA R1 WiFi",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/giga-r1-wifi/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00063-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-leonardo",
+      "name": "Leonardo",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/leonardo/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000057-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mega-2560-rev3",
+      "name": "Mega 2560 Rev3",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mega-2560/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000067-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-micro",
+      "name": "Micro",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/micro/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000053-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-1000-wifi",
+      "name": "MKR 1000 WiFi",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-1000-wifi/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00004-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-fox-1200",
+      "name": "MKR FOX 1200",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-fox-1200/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00014-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-gsm-1400",
+      "name": "MKR GSM 1400",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-gsm-1400/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00018-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-nb-1500",
+      "name": "MKR NB 1500",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-nb-1500/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00019-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-vidor-4000",
+      "name": "MKR Vidor 4000",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-vidor-4000/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00022-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-wan-1300",
+      "name": "MKR WAN 1300",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-wan-1300/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00017-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-wan-1310",
+      "name": "MKR WAN 1310",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-wan-1310/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00029-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-wifi-1010",
+      "name": "MKR WiFi 1010",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-wifi-1010/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00023-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-mkr-zero",
+      "name": "MKR Zero",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/mkr-zero/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00012-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano",
+      "name": "Nano",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000005-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-33-ble",
+      "name": "Nano 33 BLE",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-33-ble/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00030-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-33-ble-rev2",
+      "name": "Nano 33 BLE Rev2",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-33-ble-rev2/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00071-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-33-ble-sense",
+      "name": "Nano 33 BLE Sense",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-33-ble-sense/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00031-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-33-ble-sense-rev2",
+      "name": "Nano 33 BLE Sense Rev2",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-33-ble-sense-rev2/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00069-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-33-iot",
+      "name": "Nano 33 IoT",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-33-iot/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00027-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-every",
+      "name": "Nano Every",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-every/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00028-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-matter",
+      "name": "Nano Matter",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-matter/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00112-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nano-r4",
+      "name": "Nano R4",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nano-r4/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00142-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nicla-sense-env",
+      "name": "Nicla Sense Env",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nicla-sense-env/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00089-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nicla-sense-me",
+      "name": "Nicla Sense ME",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nicla-sense-me/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00050-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nicla-vision",
+      "name": "Nicla Vision",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nicla-vision/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00051-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-nicla-voice",
+      "name": "Nicla Voice",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/nicla-voice/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00061-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-c33",
+      "name": "Portenta C33",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-c33/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00074-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-h7",
+      "name": "Portenta H7",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-h7/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00042-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-h7-lite",
+      "name": "Portenta H7 Lite",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-h7-lite/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00045-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-h7-lite-connected",
+      "name": "Portenta H7 Lite Connected",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-h7-lite-connected/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00046-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-machine-control",
+      "name": "Portenta Machine Control",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-machine-control/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/AKX00032-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-portenta-x8",
+      "name": "Portenta X8",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/portenta-x8/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00049-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-mini-limited-edition",
+      "name": "UNO Mini Limited Edition",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-mini-limited-edition/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00062-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-q",
+      "name": "Arduino UNO Q",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Manufacturer references reviewed by scope; independent electrical and all-connector review pending",
+      "source": "https://docs.arduino.cc/hardware/uno-q/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00162-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-r3",
+      "name": "Arduino UNO R3",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-rev3/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000066-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-r3-smd",
+      "name": "UNO R3 SMD",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-rev3-smd/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/A000073-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-r4-minima",
+      "name": "UNO R4 Minima",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-r4-minima/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00080-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-r4-wifi",
+      "name": "UNO R4 WiFi",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-r4-wifi/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00087-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-uno-wifi-rev2",
+      "name": "UNO WiFi Rev2",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/uno-wifi-rev2/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00021-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-ventuno-q",
+      "name": "VENTUNO Q",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Manufacturer references reviewed by scope; independent electrical and all-connector review pending",
+      "source": "https://docs.arduino.cc/hardware/ventuno-q/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00181-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-y-n-rev2",
+      "name": "Yún Rev2",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/yun-rev2/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00020-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-other-zero",
+      "name": "Zero",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.arduino.cc/hardware/zero/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ABX00003-schematics.pdf"
+      ]
+    },
+    {
+      "id": "arduino-uno-breakout-carrier",
+      "name": "UNO Breakout Carrier",
+      "brand": "Arduino",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Match revision in each original source",
+      "scope": "Manufacturer references reviewed by scope; independent electrical and all-connector review pending",
+      "source": "https://docs.arduino.cc/hardware/uno-breakout-carrier/",
+      "sources": [
+        "https://docs.arduino.cc/resources/schematics/ASX00085-schematics.pdf"
+      ]
+    },
+    {
+      "id": "banana-pi-bpi-lm7",
+      "name": "BPI-LM7",
+      "brand": "Banana Pi",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "ArmSoM-LM7 V1.1",
+      "scope": "The earlier pad workbook and the V1.1 schematic differ on PCIe naming. Verify revision and routing before use.",
+      "source": "https://docs.banana-pi.org/en/BPI-LM7/LM7",
+      "sources": [
+        "https://drive.google.com/file/d/1NJgIviD1CKJq6S8FEVKVZcvLGzA1LDTd/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bananapi-bpi-cm5-pro",
+      "name": "BananaPi BPI-CM5 Pro",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-CM5 Pro V1.1",
+      "scope": "Duplicate source listing. Open BPI-CM5 Pro V1.1 for both connector sheets. Earlier charts conflict with V1.1.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM5_Pro/BananaPi_BPI-CM5_Pro/Rockchip_RKNN_Guide",
+      "sources": []
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-ai2n",
+      "name": "BPI-AI2N",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-AI2N/BananaPi_BPI-AI2N",
+      "sources": [
+        "https://drive.google.com/file/d/1qzXm5ewjoLi1XCA6IGpTQ08pZScMkjhc/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-ai2n-carrier",
+      "name": "BPI-AI2N-Carrier",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-AI2N-Carrier/BananaPi_BPI-AI2N-Carrier",
+      "sources": [
+        "https://drive.google.com/file/d/1AfuJh56Ryc3_p1U4Tr921ElB-rj53UfO/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-aim7",
+      "name": "BPI-AIM7",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-AIM7 · Development carrier only",
+      "scope": "Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. AIM7 development carrier only. This map excludes the module edge connector. Pin 22 is analog.",
+      "source": "https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7",
+      "sources": [
+        "https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm2",
+      "name": "BPI-CM2",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Module pin list still needed. RK3568 chip documentation does not define this connector.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM2/BananaPi_BPI-CM2",
+      "sources": []
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm4",
+      "name": "BPI-CM4",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-CM4 · PCB revision unconfirmed",
+      "scope": "Module contacts by number. Odd on the left, even on the right. Read down each column. Read the BPI-CM4 column. Raspberry Pi CM4 assignments differ. NC contacts must stay open.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM4/BananaPi_BPI-CM4",
+      "sources": [
+        "https://drive.google.com/file/d/1FQzHy510SBKjwisMDWA-bZmt8fkb_wxs/view?usp=sharing",
+        "https://drive.google.com/file/d/1IXXok1P2OLiW3p8tavkbfEPTGTrM3b-R/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm4io",
+      "name": "BPI-CM4IO",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-CM4IO · Match connector and revision to manual",
+      "scope": "Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. CM4 IO board only. Pins 2 and 4 are DCIN. Confirm the approved input path and power limits in the manual.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM4IO/BananaPi_BPI-CM4IO",
+      "sources": [
+        "https://drive.google.com/file/d/1IErCKqfWdU7gL7kUod2-wlpG7uE9EiVZ/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm5",
+      "name": "BPI-CM5",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Module pin list still needed. Keep separate from the RK3576 CM5 Pro.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM5/BananaPi_BPI-CM5",
+      "sources": []
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm5-pro",
+      "name": "BPI-CM5 Pro",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "BPI-CM5 Pro V1.1",
+      "scope": "V1.1 only. Disregard the older pin lists for this revision. CN1 pin 51 is CAM1_CLK1_OUT_M0_1V8. CN2 pin 45 and HDMI routing differ from earlier charts. Check schematic pp. 19–20.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM5_Pro/BananaPi_BPI-CM5_Pro",
+      "sources": [
+        "https://drive.google.com/file/d/144J06sJoxvJGBPH1Lac2uimxRN9A9PI2/view?usp=sharing",
+        "https://drive.google.com/file/d/18KV7I_JCfbrv0RVi1Z0NjAtebZKjW1BG/view?usp=sharing",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm6",
+      "name": "BPI-CM6",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-CM6 · PCB revision unconfirmed",
+      "scope": "Module contacts by number. Odd on the left, even on the right. Read down each column. Use core-board numbering. OPEN marks dashes in the source. The separate IO carrier has its own numbering.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+      "sources": []
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm7",
+      "name": "BPI-CM7",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "BPI-CM7 · PCB revision unspecified",
+      "scope": "Global numbering 1–200. Use the module tables and verify orientation on the board. The CM7s uses a different processor.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM7/BananaPi_BPI-CM7",
+      "sources": [
+        "https://docs.banana-pi.org/en/BPI-CM7/GettingStarted_BPI-CM7#_bpi_cm7_module_pin_definitions",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm7s",
+      "name": "BPI-CM7s",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-CM7s · PCB revision unconfirmed",
+      "scope": "CN1 only. The contact numbers repeat on each connector. Read odd on the left and even on the right. Identify CN1, CN2 or CN3 before wiring. Shared PCIe and SATA labels denote alternate modes. Confirm GPIO reference at CN1 pin 78.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM7s/BananaPi_BPI-CM7s",
+      "sources": [
+        "https://drive.google.com/file/d/1oVJpAKiUTo4EhyUCRH5IXEIALPgJ1alD/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-sm10",
+      "name": "BPI-SM10",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "K3-CoM260 P1 LP5315B 32x2, v03 file, 2026-03-12",
+      "scope": "J1 symbol labels only, contacts 1–240. Grouped power positions 241–260 are withheld. Check the fitted assembly and the schematic before routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-SM10/BananaPi_BPI-SM10",
+      "sources": [
+        "https://cdn-resource.spacemit.com/file/product/K3/k3_com260_hw/k3-com260_p1_lp5315b_32x2_v03_20260312.pdf",
+        "https://cdn-resource.spacemit.com/file/product/K3/k3_com260_hw/k3-com260_kit_v02_20260306.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "bigtreetech-cb1",
+      "name": "CB1",
+      "brand": "BIGTREETECH",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "Check PCB revision against the user manual.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. CB1 V2.1 has different logic levels on several contacts.",
+      "source": "https://github.com/bigtreetech/CB1",
+      "sources": [
+        "https://raw.githubusercontent.com/bigtreetech/CB1/master/BIGTREETECH%20CB1%20User%20Manual.pdf#page=5",
+        "https://raw.githubusercontent.com/bigtreetech/CB1/master/Hardware/BIGTREETECH_CB1_V22_220812_SCH.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "bigtreetech-cb2",
+      "name": "CB2",
+      "brand": "BIGTREETECH",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "Check PCB revision against the user manual.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. Review voltage and mux restrictions in the CB2 manual.",
+      "source": "https://github.com/bigtreetech/CB2",
+      "sources": [
+        "https://raw.githubusercontent.com/bigtreetech/CB2/master/BIGTREETECH%20CB2%20User%20Manual.pdf#page=7",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "milk-v-mars-cm-emmc",
+      "name": "Mars CM eMMC",
+      "brand": "Milk-V",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.01 and V1.0 · select the matching PDF",
+      "scope": "Module schematics show the two connectors. V1.01 uses sheets 14–15 and V1.0 uses sheets 17–18. Check storage and hardware revision.",
+      "source": "https://milkv.io/docs/mars/compute-module/hardware",
+      "sources": [
+        "https://raw.githubusercontent.com/milkv-mars/mars-files/main/Mars-CM_Hardware_Schematices/Milk-V_Mars-CM_SCH_V1.01_2024-0425_eMMC.pdf#page=14",
+        "https://raw.githubusercontent.com/milkv-mars/mars-files/main/Mars-CM_Hardware_Schematices/Milk-V_Mars-CM_SCH_V1.0_2023-0905_eMMC.pdf#page=17"
+      ]
+    },
+    {
+      "id": "milk-v-mars-cm-lite",
+      "name": "Mars CM Lite",
+      "brand": "Milk-V",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.01 and V1.0 · select the matching PDF",
+      "scope": "Module schematics show the two connectors. V1.01 uses sheets 14–15 and V1.0 uses sheets 17–18. Check storage and hardware revision.",
+      "source": "https://milkv.io/docs/mars/compute-module/hardware",
+      "sources": [
+        "https://raw.githubusercontent.com/milkv-mars/mars-files/main/Mars-CM_Hardware_Schematices/Milk-V_Mars-CM_SCH_V1.0-2023-0905_Lite.pdf#page=17",
+        "https://raw.githubusercontent.com/milkv-mars/mars-files/main/Mars-CM_Hardware_Schematices/Milk-V_Mars-CM_SCH_V1.01_2024-0425_Lite.pdf#page=14"
+      ]
+    },
+    {
+      "id": "orange-pi-cm5",
+      "name": "Orange Pi CM5",
+      "brand": "Orange Pi",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "Core interface V1.1",
+      "scope": "Connector signal columns of core pin definition V1.1. Check voltage and GPIO restrictions in the original. JP1, JP2 and JP3 each restart at 1. No applicability to V1.5 assumed. A separate file titled core board schematic is also a pin table. The baseboard schematic must not be assigned to the core. Current JP2 35 D2P and JP3 19 SSRX1N are confirmed by Base V1.2 schematic PDF pages 1 and 10. The archived table repeats pair labels incorrectly. JP1 51 and 55 correspond to UART RX and TX on base schematic. Current table M0, older archive M1, avoid inferring mux settings. Official product page and manual p. 9 confirm RK3588S, p. 10 typo RK3388S.",
+      "source": "http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-CM5.html",
+      "sources": [
+        "https://drive.google.com/file/d/1mz1FLPcUIMR3ct_irDq9ubCHjPkMph1f/view",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-cm5-base-board",
+      "name": "Orange Pi CM5 Base Board",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Base board V1.2; Orange Pi CM5 User Manual v1.3",
+      "scope": "Manufacturer diagram available online. Orange Pi CM5 User Manual v1.3 (PDF page 60). Three-pin debug UART on the CM5 base board.",
+      "source": "https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepicm5.conf",
+      "sources": [
+        "https://drive.google.com/file/d/1t4WmXGWed8NnS0m2PWE7p5YLiR1dbnvP/view"
+      ]
+    },
+    {
+      "id": "pine64-soquartz",
+      "name": "SOQuartz",
+      "brand": "PINE64",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.1 · 2021-08-16",
+      "scope": "Module connector symbols on schematic page 18. Confirm the connector side before use.",
+      "source": "https://pine64.org/documentation/SOQuartz/Further_information/Schematics_and_certifications/",
+      "sources": [
+        "https://files.pine64.org/doc/quartz64/SOQuartz_SOM_schematic_v1.1_20210816.pdf#page=18"
+      ]
+    },
+    {
+      "id": "radxa-cm-a7",
+      "name": "Radxa CM-A7",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "V1.10",
+      "scope": "Use RM502 V1.10 workbook NET name column, not symbol labels. Pin 1–100 U5A, 101–200 U5B and 1–100 J2 as confirmed on schematic PDF page 14. Muxes are SoC capabilities only.",
+      "source": "https://docs.radxa.com/en/som/cm/cm-a7/download",
+      "sources": [
+        "https://dl.radxa.com/cm-a7/docs/radxa_cm_a7_product_brief.pdf",
+        "https://dl.radxa.com/cm-a7/hw/radxa_cm_a7_schematic_v1.10.pdf",
+        "https://dl.radxa.com/cm-a7/hw/radxa_cm_a7_pinout_v1.10.xlsx",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm-q64",
+      "name": "Radxa CM-Q64",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Two 100-pin B2B connectors. Brief only. No public module pinout or schematic found on Radxa download server.",
+      "source": "https://dl.radxa.com/cm-q64/",
+      "sources": [
+        "https://dl.radxa.com/cm-q64/docs/radxa_cm_q64_product_brief.pdf"
+      ]
+    },
+    {
+      "id": "radxa-cm3",
+      "name": "Radxa CM3",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "V1.3",
+      "scope": "V1.3 only. Workbook column B describes the reference IO board functions at module connectors. Verified identical positions and labels with base table of V1300 to V1320 workbook. V1.31 and V1.32 change assignments. See change history before wiring. Do not apply to later revisions.",
+      "source": "https://docs.radxa.com/en/som/cm/cm3/download",
+      "sources": [
+        "https://dl.radxa.com/cm3/docs/radxa_cm3_product_brief.pdf",
+        "https://dl.radxa.com/cm3/docs/radxa_cm3_v1.3_pinout.xlsx",
+        "https://dl.radxa.com/cm3/docs/radxa_cm3_datasheet.pdf",
+        "https://dl.radxa.com/cm3/docs/radxa_cm3_v1300_to_1320_pinout.xlsx",
+        "https://dl.radxa.com/cm3/docs/hw/RADXA_CM3_V1.31A_SCH_20221010.pdf",
+        "https://dl.radxa.com/cm3/docs/v1.321/radxa_cm3_v1.321_schematic.pdf",
+        "https://dl.radxa.com/cm3/docs/v1.322/radxa_cm3_v1.322_schematic.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm3i",
+      "name": "Radxa CM3I",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 4,
+      "launch": "Documented",
+      "revision": "V1.31",
+      "scope": "Partial. Use Radxa CM3I column C only. Blank cells are unspecified, not NC. Never fill with Raspberry Pi comparison column or infer GPIO. USB2_N 103, USB2_P 105 match schematic.",
+      "source": "https://docs.radxa.com/en/som/cm/cm3i/download",
+      "sources": [
+        "https://dl.radxa.com/cm3i/docs/hw/radxa_cm3i_product_brief.pdf",
+        "https://dl.radxa.com/cm3i/docs/hw/radxa_cm3i_v1310_schematic.pdf",
+        "https://dl.radxa.com/cm3i/docs/hw/radxa_cm3i_v1310_pinout.xlsx",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm3j",
+      "name": "Radxa CM3J",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "V1.2",
+      "scope": "Radxa CM3J column C only. Exclude the Raspberry Pi comparison column. USB2_N 103, USB2_P 105 in schematic.",
+      "source": "https://docs.radxa.com/en/som/cm/cm3j/download",
+      "sources": [
+        "https://dl.radxa.com/cm3j/docs/hw/radxa_cm3j_product_brief_Revision_1.0.pdf",
+        "https://dl.radxa.com/cm3j/docs/hw/radxa_cm3j_schematic_v1.2_20250115.pdf",
+        "https://dl.radxa.com/cm3j/docs/hw/radxa_cm3j_pinout_v1.2.xlsx",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm3s",
+      "name": "Radxa CM3S",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "V1.5",
+      "scope": "SODIMM edge connector. Column C only. USB_DP 165, USB_DM 167 and 5V_INPUT at 197–200. Not the CM4 footprint. Do not assume V1.51 equivalence.",
+      "source": "https://dl.radxa.com/cm3s/",
+      "sources": [
+        "https://dl.radxa.com/cm3s/rad-doc-0056_radxa_cm3s_product_brief__revision_1.9.pdf",
+        "https://dl.radxa.com/cm3s/docs/hw/RADXA_CM3S_V1.5_SCH.pdf",
+        "https://dl.radxa.com/cm3s/docs/hw/radxa_cm3s_v1.5_pinout.xlsx",
+        "https://dl.radxa.com/cm3s/docs/hw/SCH_CM3_SODIMM_V1.51.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm4",
+      "name": "Radxa CM4",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "V1.20",
+      "scope": "Column A net names only. Blocks matched by sequence to schematic J3A, J3B and J1. Function columns have inconsistent labels, e.g. J3B 103 USB2_OTG0_DM beside MIPI_DPHY_DSI_TX_D3P. Schematic supports USB2_N at 103 and USB2_P at 105. Omit alternate functions.",
+      "source": "https://docs.radxa.com/en/som/cm/cm4/download",
+      "sources": [
+        "https://dl.radxa.com/cm4/docs/radxa_cm4_product_brief.pdf",
+        "https://dl.radxa.com/cm4/docs/hw/radxa_cm4_schematic_v1.20.pdf",
+        "https://dl.radxa.com/cm4/docs/hw/radxa_cm4_pinout_v1.20.xlsx",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm5",
+      "name": "Radxa CM5",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "V2.21",
+      "scope": "Use the Radxa CM5 column. Schematic cover says V2.21 and connector sheet title block V2.2. Check VCC_SYSIN, U13-B 106 HDMI supply conditions, J1 74 microSD boot and J1 90 reserved in workbook before use. U13-A 100 preserves SPIO_MISO_M1 spelling. Do not infer CM5 Lite compatibility.",
+      "source": "https://docs.radxa.com/en/som/cm/cm5/download",
+      "sources": [
+        "https://dl.radxa.com/cm5/radxa_cm5_product_brief.pdf",
+        "https://dl.radxa.com/cm5/v2210/radxa_cm5_v2210_schematic.pdf",
+        "https://dl.radxa.com/cm5/v2210/radxa_cm5_v2210_pinout.xlsx",
+        "https://dl.radxa.com/cm5/radxa_cm5_carrier_board_design_note.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "radxa-cm5-lite",
+      "name": "Radxa CM5 Lite",
+      "brand": "Radxa",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Shared CM5 product brief, pp. 4–6. No separate Lite module connector sheet or confirmed shared revision. Do not assign CM5 pinout automatically.",
+      "source": "https://docs.radxa.com/en/som/cm/cm5/download",
+      "sources": [
+        "https://dl.radxa.com/cm5/radxa_cm5_product_brief.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-1",
+      "name": "Compute Module 1",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "scope": "SODIMM connector. Use the CM1 columns in Figure 5.",
+      "source": "https://pip.raspberrypi.com/categories/617-raspberry-pi-compute-module-1",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/617-raspberry-pi-compute-module-1/documents/RP-008161-DS-3-cm1-and-cm3-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-3",
+      "name": "Compute Module 3",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "scope": "SODIMM connector. Select CM3 or CM3 Lite in Figure 5.",
+      "source": "https://pip.raspberrypi.com/categories/617-raspberry-pi-compute-module-1",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/617-raspberry-pi-compute-module-1/documents/RP-008161-DS-3-cm1-and-cm3-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-3-plus",
+      "name": "Compute Module 3+",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "scope": "SODIMM connector. Select CM3+ or CM3+ Lite in Figure 3.",
+      "source": "https://pip.raspberrypi.com/categories/627-raspberry-pi-compute-module-3",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/627-raspberry-pi-compute-module-3/documents/RP-008163-DS-3-cm3-plus-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-4s",
+      "name": "Compute Module 4S",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "scope": "200-contact SODIMM. Check bank voltage and SDX restrictions. CM4 uses a different connector.",
+      "source": "https://pip.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s/documents/RP-008177-DS-5-cm4s-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-5",
+      "name": "Compute Module 5",
+      "brand": "Raspberry Pi",
+      "kind": "board",
+      "physicalPinouts": 2,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "scope": "CM5 underside. With the antenna end at the bottom, contacts 1 and 101 start at the top right of their respective connectors. See Figure 4 for the top view and Appendix A for test points.",
+      "source": "https://pip.raspberrypi.com/categories/944-raspberry-pi-compute-module-5",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/944-raspberry-pi-compute-module-5/documents/RP-008180-DS-9-cm5-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-compute-module-5-io-board",
+      "name": "Compute Module 5 IO Board",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Compute Module 5 IO Board · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://pip-assets.raspberrypi.com/categories/1097-raspberry-pi-compute-module-5-io-board/documents/RP-008182-DS-3-cm5io-datasheet.pdf",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/1097-raspberry-pi-compute-module-5-io-board/documents/RP-008182-DS-3-cm5io-datasheet.pdf#page=12"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-compute-module-4",
+      "name": "Compute Module 4",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Compute Module 4 · PCB revision unconfirmed",
+      "scope": "Underside. Flip Figure 4 left to right and rotate clockwise. Both connectors sit closer to the bottom end. 200 numbered contacts in two views. Check reserved contacts, GPIO reference and Lite-only routes.",
+      "source": "https://www.raspberrypi.com/products/compute-module-4/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf",
+        "https://creativecommons.org/licenses/by-nd/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-compute-module-4-io-board",
+      "name": "Compute Module 4 IO Board",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Compute Module 4 IO Board · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://pip-assets.raspberrypi.com/categories/756-raspberry-pi-compute-module-4-io-board/documents/RP-008172-DS-1-cm4io-datasheet.pdf",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/756-raspberry-pi-compute-module-4-io-board/documents/RP-008172-DS-1-cm4io-datasheet.pdf#page=11"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "name": "Raspberry Pi Zero 2 W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008360-DS-1-raspberry-pi-zero-2-w-reduced-schematics.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-rp2040-pico",
+      "name": "Raspberry Pi Pico",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Pico · PCB revision unconfirmed",
+      "scope": "Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.",
+      "source": "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008307-DS-3-pico-datasheet.pdf#page=26"
+      ]
+    },
+    {
+      "id": "raspberry-pi-rp2040-pico-w",
+      "name": "Raspberry Pi Pico W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Pico W · PCB revision unconfirmed",
+      "scope": "Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.",
+      "source": "https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/686-raspberry-pi-pico-w/documents/RP-008312-DS-3-pico-w-datasheet.pdf#page=21"
+      ]
+    },
+    {
+      "id": "raspberry-pi-rp2350-pico-2",
+      "name": "Raspberry Pi Pico 2",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Pico 2 · PCB revision unconfirmed",
+      "scope": "Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP7 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. Leave TP7 open. The USB pair is not a UART. Positions are illustrative.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-pico-2/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008299-DS-3-pico-2-datasheet.pdf#page=21"
+      ]
+    },
+    {
+      "id": "raspberry-pi-rp2350-pico-2-w",
+      "name": "Raspberry Pi Pico 2 W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Pico 2 W · PCB revision unconfirmed",
+      "scope": "Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP6 and debug contacts. The wireless chip controls the LED and regulator mode. Leave TP4 open. Avoid using TP5 externally. The USB pair is not a UART. Positions are illustrative.",
+      "source": "https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008304-DS-4-pico-2-w-datasheet.pdf",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/1088-raspberry-pi-pico-2-w/documents/RP-008306-DS-1-pico-2-w-schematic.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-gpio-device-wio-terminal",
+      "name": "Wio Terminal",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Wio-Terminal-IO-Overview/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Wio-Terminal/res/Wio-Terminal-SCH-v1.2.pdf",
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102991299.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-arch-mix",
+      "name": "Arch Mix",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Arch_Mix/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102080027.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-ble-carbon",
+      "name": "BLE Carbon",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/BLE_Carbon/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102990628.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-ble-nitrogen",
+      "name": "BLE Nitrogen",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/BLE_Nitrogen/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102990629.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-odyssey-stm32mp157c",
+      "name": "ODYSSEY STM32MP157C",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/ODYSSEY-STM32MP157C/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20NPi%20-%20STM32MP157C%20v1.0_191212.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-odyssey-x86j4125-v2",
+      "name": "ODYSSEY X86J4125 V2",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/ODYSSEY-X86J4105/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102110767.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-seeeduino-v3-0",
+      "name": "Seeeduino V3.0",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Multiple source/revision records; see individual assets",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Seeeduino/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Seeeduino-v3.0/res/Seeeduino_v3.0%20SCH.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-seeeduino-v4",
+      "name": "Seeeduino V4",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Seeeduino v4.0   /   ATmega328P",
+      "scope": "Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. A4 and A5 share the SDA and SCL contacts. D0 and D1 share serial. SPI shares D11–D13 with the programming header. Check the logic selector before connecting. The v4.0 wiki flags a PWM print error. D9–D11 support PWM. D8 does not.",
+      "source": "https://wiki.seeedstudio.com/Seeeduino/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102010004.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-tiny-ble",
+      "name": "Tiny BLE",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Tiny_BLE/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Tiny_BLE/res/BLE_Smurfs_v1.0_PDF.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-wio-tracker-1110-dev-board",
+      "name": "Wio Tracker 1110 Dev Board",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/development_tutorial_for_Wio-trakcer/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/114993186.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-wio-wm1110-dev-kit",
+      "name": "Wio-WM1110 Dev Kit",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Wio-WM1110_Dev_Kit_Hardware_Overview/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/114993082.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-xiao-samd21-plus",
+      "name": "XIAO SAMD21 Plus",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/Seeeduino-XIAO/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100031394.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-recomputer-rk3576-module",
+      "name": "reComputer RK3576 Module",
+      "brand": "Seeed Studio",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "Module schematic v1.0, 25 August 2026. Verify the fitted PCB revision.",
+      "scope": "Schematic order only. Confirm orientation at the PCB. Leave pins 94, 96, 101, 157 and 159 distinct from their NC status on the v1.0 carrier. Pin 101 uses R606 for GPIO2_A7. The USB ID path is DNP. Header pins 16 and 18 have OTG1 labels and HOST1 nets. Do not infer identical pin functions or carrier compatibility from the CM4 form factor.",
+      "source": "https://www.seeedstudio.com/reComputer-RK3576-Module-D5-0464-p-7045.html",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100083394.pdf",
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100027907.pdf",
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100076682.pdf",
+        "https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576_module/reComputer_RK3576_Module_v1.0_260821_sch.pdf#page=20",
+        "https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576_module/recomputer_rk3576_module_line_drawing.pdf",
+        "https://sensecraft.seeed.cc/ai-lab/en/tutorials/rk/recomputer-faq/recomputer-rk-module",
+        "https://files.seeedstudio.com/wiki/reComputer_RK/Documents/recomputer_rk3576_module/reComputer_RK3576_IO_Board_V1.0.pdf#page=12",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "seeed-studio-xiao-nrf54l15-sense-v1-2",
+      "name": "XIAO nRF54L15 Sense V1.2",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.2 (rear PCB silkscreen)",
+      "scope": "Manufacturer source files collected. Physical rear pinout shared by the base and Sense V1.2 boards; dedicated V1.2 front artwork pending.",
+      "source": "https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/XIAO_nRF54L15/res/202004618_XIAO_nRF54L15_Sense_V1.2_SCH_260605.pdf.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-xiao-nrf54l15-v1-2",
+      "name": "XIAO nRF54L15 V1.2",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.2 (rear PCB silkscreen)",
+      "scope": "Manufacturer source files collected. Physical rear pinout shared by the base and Sense V1.2 boards; dedicated V1.2 front artwork pending.",
+      "source": "https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/XIAO_nRF54L15/res/202004629_XIAO_nRF54L15_V1.2_SCH_260605.pdf.pdf"
+      ]
+    },
+    {
+      "id": "source-board-06de7748e531b85b2f",
+      "name": "Seeeduino Lotus",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Lotus v1.0 only / Lotus v1.1 only",
+      "scope": "Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.",
+      "source": "https://wiki.seeedstudio.com/Seeeduino_Lotus/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102020001.pdf"
+      ]
+    },
+    {
+      "id": "source-board-117e877111f3bbb924",
+      "name": "J401 Carrier Board",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer J401 carrier",
+      "scope": "Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Pin 17 unresolved. Seeed’s carrier PDF shows a 3.3 V rail but the interface wiki says GPIO. Leave it disconnected. Names follow the PDF. Check multiplexing.",
+      "source": "https://wiki.seeedstudio.com/J401_carrierboard_Hardware_Interfaces_Usage/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/J401/reComputer_J401_SCH_V1.0.pdf"
+      ]
+    },
+    {
+      "id": "source-board-158f8749acec6e9ad7",
+      "name": "reComputer J2011",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer J2011   /   A206 · PCB rev. unspecified",
+      "scope": "Check the connector, pin 1, PCB revision and voltage before wiring. 3.3 V signals. Port names follow the module table. Use one mux function per pin. Pins 3, 5, 27 and 28 are open-drain I²C lines. Check the selected pinmux and avoid loading the level shifters. Xavier NX on A206 only. Use this map only for reComputer J2011.",
+      "source": "https://wiki.seeedstudio.com/reComputer_Jetson_Series_Hardware_Layout/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/110061363.pdf"
+      ]
+    },
+    {
+      "id": "source-board-1d7e921e3904247e8c",
+      "name": "Seeeduino GPRS",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "PCB v1.0 · Seeeduino GPRS v1.0",
+      "scope": "Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.",
+      "source": "https://wiki.seeedstudio.com/Seeeduino_GPRS/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/102010016.pdf"
+      ]
+    },
+    {
+      "id": "source-board-4a5be486bd304d3ef9",
+      "name": "J101 Carrier Board",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer J1010 · J101 carrier",
+      "scope": "Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Module names only. SPI1_CSI1* and SPI1_CSI0* are chip-select labels as printed. Verify pin multiplexing.",
+      "source": "https://wiki.seeedstudio.com/reComputer_Jetson_Series_Introduction/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/reComputer-Jetson/reComputer%20J101_V2.0_SCH_240822.pdf"
+      ]
+    },
+    {
+      "id": "source-board-7cf65477191ee9846a",
+      "name": "reComputer Super J3011",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer Super J3011 · verify PCB revision",
+      "scope": "Connector views for reComputer Super J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.",
+      "source": "https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/114110312.pdf"
+      ]
+    },
+    {
+      "id": "source-board-aacb33b2fb93109d60",
+      "name": "reComputer R1225",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Unverified source identity",
+      "scope": "Source collection; review pending",
+      "source": "https://wiki.seeedstudio.com/r1225_introduction/",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100030154.pdf"
+      ]
+    },
+    {
+      "id": "source-board-b4dea0da76a7bbd456",
+      "name": "SOM STM32MP157C",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Unverified source identity",
+      "scope": "Source collection; review pending",
+      "source": "https://wiki.seeedstudio.com/SEEED-SOM-STM32MP157C/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20SoM%20-%20STM32MP157C%20v1.0_191212.pdf",
+        "https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20SoM%20-%20STM32MP157C%20v1.0_191212.pdf#page=7"
+      ]
+    },
+    {
+      "id": "source-board-c23c330b669652db37",
+      "name": "J202 Carrier Board",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer J202 carrier",
+      "scope": "Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Module names only. SPI1_CSI1* and SPI1_CSI0* are chip-select labels as printed. Verify pin multiplexing.",
+      "source": "https://wiki.seeedstudio.com/reComputer_J2021_J202_Flash_Jetpack/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/reComputer-Jetson/reComputer%20J202_V1.0_SCH_PDF_240822.pdf"
+      ]
+    },
+    {
+      "id": "source-board-d58ca32f6fa0b35423",
+      "name": "reComputer RK3588-30",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Unverified source identity",
+      "scope": "Source collection; review pending",
+      "source": "https://www.seeedstudio.com/reComputer-RK3588-30-p-6817.html",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100071234.pdf"
+      ]
+    },
+    {
+      "id": "source-board-fd10e45093cc77bb26",
+      "name": "reComputer RK3576-30",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "reComputer RK3576-30   /   V1.0 reference circuit",
+      "scope": "Check the connector, pin 1, PCB revision and voltage before wiring. Use only with the J3 carrier. Pins 8 and 10 serve debug UART0. Shared SPI3 and UART5 routes also reach the optional radio interface. I²C4 shares the expander bus. CAN TX and RX are controller signals requiring a transceiver. The header symbol’s nPi names differ from these Rockchip GPIOs.",
+      "source": "https://www.seeedstudio.com/reComputer-RK3576-30-p-6815.html",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/100052518.pdf"
+      ]
+    },
+    {
+      "id": "spacemit-k3-pico-itx",
+      "name": "K3 Pico-ITX",
+      "brand": "SpacemiT",
+      "kind": "board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "K3 DEB1 P1 LP5315B V1.0",
+      "scope": "SBC circuit diagram. Physical connector map pending.",
+      "source": "https://docs.banana-pi.org/en/Pico-ITX/SpacemiT_Pico-ITX",
+      "sources": [
+        "https://drive.google.com/file/d/1Eof_5BBdBEfzZQalTvYRd--qEPZuWJwh/view?usp=sharing"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "recordId": "raspberry-pi-compute-module-5",
+      "label": "Compute Module 5 · original datasheet, contacts p. 18",
+      "source": "https://pip-assets.raspberrypi.com/categories/944-raspberry-pi-compute-module-5/documents/RP-008180-DS-9-cm5-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/944-raspberry-pi-compute-module-5",
+      "sha256": "9f7fb5f71e7265f3f741d5b483e934cd5a8712e75fd2ec42cc71b18d55c305a4",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "CM5 underside. With the antenna end at the bottom, contacts 1 and 101 start at the top right of their respective connectors. See Figure 4 for the top view and Appendix A for test points.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/9f7fb5f71e7265f3f741d5b483e934cd5a8712e75fd2ec42cc71b18d55c305a4.pdf",
+      "type": "reference PDF",
+      "physicalPinout": false,
+      "editorial": false
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-4s",
+      "label": "Compute Module 4S · original datasheet, contacts p. 14",
+      "source": "https://pip-assets.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s/documents/RP-008177-DS-5-cm4s-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s",
+      "sha256": "d6cd5c7110968835b75d0243a1ec83ceb4fbff0f779848507e712c14a855943b",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "200-contact SODIMM. Check bank voltage and SDX restrictions. CM4 uses a different connector.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/d6cd5c7110968835b75d0243a1ec83ceb4fbff0f779848507e712c14a855943b.pdf",
+      "type": "reference PDF",
+      "physicalPinout": false,
+      "editorial": false
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-1",
+      "label": "Compute Module 1 · original datasheet, contacts p. 10",
+      "source": "https://pip-assets.raspberrypi.com/categories/617-raspberry-pi-compute-module-1/documents/RP-008161-DS-3-cm1-and-cm3-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/617-raspberry-pi-compute-module-1",
+      "sha256": "acb2364bbc1f3d4e8bbe064659d9754d020026cdcb418845f3c6fd3c0cd446e4",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "SODIMM connector. Use the CM1 columns in Figure 5.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/acb2364bbc1f3d4e8bbe064659d9754d020026cdcb418845f3c6fd3c0cd446e4.pdf",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": false
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-3",
+      "label": "Compute Module 3 · original datasheet, contacts p. 10",
+      "source": "https://pip-assets.raspberrypi.com/categories/617-raspberry-pi-compute-module-1/documents/RP-008161-DS-3-cm1-and-cm3-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/617-raspberry-pi-compute-module-1",
+      "sha256": "acb2364bbc1f3d4e8bbe064659d9754d020026cdcb418845f3c6fd3c0cd446e4",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "SODIMM connector. Select CM3 or CM3 Lite in Figure 5.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/acb2364bbc1f3d4e8bbe064659d9754d020026cdcb418845f3c6fd3c0cd446e4.pdf",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": false
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-3-plus",
+      "label": "Compute Module 3+ · original datasheet, contacts p. 8",
+      "source": "https://pip-assets.raspberrypi.com/categories/627-raspberry-pi-compute-module-3/documents/RP-008163-DS-3-cm3-plus-datasheet.pdf",
+      "sourcePage": "https://pip.raspberrypi.com/categories/627-raspberry-pi-compute-module-3",
+      "sha256": "bd5469f03369c2ee4f406db2180b84f5ea66eb8aa441597345c69528df27c78d",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Use the manufacturer variant columns. PCB revision unspecified.",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "SODIMM connector. Select CM3+ or CM3+ Lite in Figure 3.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/bd5469f03369c2ee4f406db2180b84f5ea66eb8aa441597345c69528df27c78d.pdf",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": false
+    },
+    {
+      "recordId": "raspberry-pi-raspberry-pi-sbc-compute-module-4",
+      "label": "CM4 · original datasheet and connector definitions",
+      "source": "https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf",
+      "sourcePage": "https://www.raspberrypi.com/products/compute-module-4/",
+      "sha256": "d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97",
+      "rights": "© Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/",
+      "rightsSource": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "revision": "Compute Module 4 · PCB revision unconfirmed",
+      "review": "Document and pinout page reviewed. Check exact variant.",
+      "scope": "Underside. Flip Figure 4 left to right and rotate clockwise. Both connectors sit closer to the bottom end. 200 numbered contacts in two views. Check reserved contacts, GPIO reference and Lite-only routes.",
+      "creator": "Raspberry Pi Ltd",
+      "file": "media/d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97.pdf",
+      "type": "reference PDF",
+      "physicalPinout": false,
+      "editorial": false
+    },
+    {
+      "recordId": "seeed-studio-recomputer-rk3576-module",
+      "label": "RK3576 module V1.0 · J56 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f3a6d6e7677b60ad6bffbb4700f6f6d9c3fd7e7f68b54146939d2313ff91a73c.png",
+      "sourcePage": "https://www.seeedstudio.com/reComputer-RK3576-Module-D5-0464-p-7045.html",
+      "sha256": "f3a6d6e7677b60ad6bffbb4700f6f6d9c3fd7e7f68b54146939d2313ff91a73c",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Seeed Studio.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Module schematic v1.0, 25 August 2026. Verify the fitted PCB revision.",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Schematic order only. Confirm orientation at the PCB. Leave pins 94, 96, 101, 157 and 159 distinct from their NC status on the v1.0 carrier. Pin 101 uses R606 for GPIO2_A7. The USB ID path is DNP. Header pins 16 and 18 have OTG1 labels and HOST1 nets. Do not infer identical pin functions or carrier compatibility from the CM4 form factor.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/f3a6d6e7677b60ad6bffbb4700f6f6d9c3fd7e7f68b54146939d2313ff91a73c.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "seeed-studio-recomputer-rk3576-module",
+      "label": "RK3576 module V1.0 · J58 · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/052fba33c60f1072b633b222c481c3ef46199ba056308d28d28bf8402b71a142.png",
+      "sourcePage": "https://www.seeedstudio.com/reComputer-RK3576-Module-D5-0464-p-7045.html",
+      "sha256": "052fba33c60f1072b633b222c481c3ef46199ba056308d28d28bf8402b71a142",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Seeed Studio.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Module schematic v1.0, 25 August 2026. Verify the fitted PCB revision.",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Schematic order only. Confirm orientation at the PCB. Leave pins 94, 96, 101, 157 and 159 distinct from their NC status on the v1.0 carrier. Pin 101 uses R606 for GPIO2_A7. The USB ID path is DNP. Header pins 16 and 18 have OTG1 labels and HOST1 nets. Do not infer identical pin functions or carrier compatibility from the CM4 form factor.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/052fba33c60f1072b633b222c481c3ef46199ba056308d28d28bf8402b71a142.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-5",
+      "label": "Raspberry Pi CM5 · BTB 1–100 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b4ffc3124608a843a85405b6afc6c33f832d8559bf83ed333e6ef2e6f15bb320.png",
+      "sourcePage": "https://pip.raspberrypi.com/categories/944-raspberry-pi-compute-module-5",
+      "sha256": "b4ffc3124608a843a85405b6afc6c33f832d8559bf83ed333e6ef2e6f15bb320",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "RP-008180-DS-9  /  Figure 4 and pp. 18–23",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "CM5 underside. With the antenna end at the bottom, contacts 1 and 101 start at the top right of their respective connectors. See Figure 4 for the top view and Appendix A for test points.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/b4ffc3124608a843a85405b6afc6c33f832d8559bf83ed333e6ef2e6f15bb320.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-5",
+      "label": "Raspberry Pi CM5 · BTB 101–200 · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/10b359d6c21fc6810b18e6ca670a92f1032c96b0002423e2c577a91617a676e2.png",
+      "sourcePage": "https://pip.raspberrypi.com/categories/944-raspberry-pi-compute-module-5",
+      "sha256": "10b359d6c21fc6810b18e6ca670a92f1032c96b0002423e2c577a91617a676e2",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "RP-008180-DS-9  /  Figure 4 and pp. 18–23",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "CM5 underside. With the antenna end at the bottom, contacts 1 and 101 start at the top right of their respective connectors. See Figure 4 for the top view and Appendix A for test points.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/10b359d6c21fc6810b18e6ca670a92f1032c96b0002423e2c577a91617a676e2.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-4s",
+      "label": "Raspberry Pi CM4S · SODIMM · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/64ff8850ea3b9ffb38dd2dc57e0dd64f6e5e592f45a5335a8aaa55622a971fcf.png",
+      "sourcePage": "https://pip.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s",
+      "sha256": "64ff8850ea3b9ffb38dd2dc57e0dd64f6e5e592f45a5335a8aaa55622a971fcf",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "RP-008177-DS-5  /  pp. 14–19",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "200-contact SODIMM. Check bank voltage and SDX restrictions. CM4 uses a different connector.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/64ff8850ea3b9ffb38dd2dc57e0dd64f6e5e592f45a5335a8aaa55622a971fcf.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-compute-module-4s",
+      "label": "Raspberry Pi CM4S · SODIMM · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fbc0635e8adf3fff170ac9bab524501e81228755f5bca19079b437e88140f4a2.png",
+      "sourcePage": "https://pip.raspberrypi.com/categories/793-raspberry-pi-compute-module-4s",
+      "sha256": "fbc0635e8adf3fff170ac9bab524501e81228755f5bca19079b437e88140f4a2",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "RP-008177-DS-5  /  pp. 14–19",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "200-contact SODIMM. Check bank voltage and SDX restrictions. CM4 uses a different connector.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/fbc0635e8adf3fff170ac9bab524501e81228755f5bca19079b437e88140f4a2.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "bigtreetech-cb1",
+      "label": "BIGTREETECH CB1 · A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d88bb17c13cb8b24c85c12b9c893526f820baa322430c091f511a173ed3c210c.png",
+      "sourcePage": "https://github.com/bigtreetech/CB1",
+      "sha256": "d88bb17c13cb8b24c85c12b9c893526f820baa322430c091f511a173ed3c210c",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to BIGTREETECH.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "User manual  /  pp. 5–10  /  Check PCB revision",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. CB1 V2.1 has different logic levels on several contacts.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/d88bb17c13cb8b24c85c12b9c893526f820baa322430c091f511a173ed3c210c.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "bigtreetech-cb1",
+      "label": "BIGTREETECH CB1 · B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/09d4d3ff6ce03281a93db277e80379e40292062966b1ec9c9596df18d8486048.png",
+      "sourcePage": "https://github.com/bigtreetech/CB1",
+      "sha256": "09d4d3ff6ce03281a93db277e80379e40292062966b1ec9c9596df18d8486048",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to BIGTREETECH.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "User manual  /  pp. 5–10  /  Check PCB revision",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. CB1 V2.1 has different logic levels on several contacts.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/09d4d3ff6ce03281a93db277e80379e40292062966b1ec9c9596df18d8486048.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "bigtreetech-cb2",
+      "label": "BIGTREETECH CB2 · A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a8222366e32f8c6ac14b81a9f9424d926043635cfa4fc4fc4a8c460f8e2d2600.png",
+      "sourcePage": "https://github.com/bigtreetech/CB2",
+      "sha256": "a8222366e32f8c6ac14b81a9f9424d926043635cfa4fc4fc4a8c460f8e2d2600",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to BIGTREETECH.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "User manual  /  pp. 7–11  /  Check PCB revision",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. Review voltage and mux restrictions in the CB2 manual.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/a8222366e32f8c6ac14b81a9f9424d926043635cfa4fc4fc4a8c460f8e2d2600.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "bigtreetech-cb2",
+      "label": "BIGTREETECH CB2 · B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6afcc3f686f0d6c23c42f802cd98f3eee6493255f992db774aedc152d3098ea6.png",
+      "sourcePage": "https://github.com/bigtreetech/CB2",
+      "sha256": "6afcc3f686f0d6c23c42f802cd98f3eee6493255f992db774aedc152d3098ea6",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to BIGTREETECH.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "User manual  /  pp. 7–11  /  Check PCB revision",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Module contacts A and B. Confirm pin 1 on the board. Review voltage and mux restrictions in the CB2 manual.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/6afcc3f686f0d6c23c42f802cd98f3eee6493255f992db774aedc152d3098ea6.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm5-pro",
+      "label": "Banana Pi BPI-CM5 Pro · CN1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7c904286dc6acc22bd132353a949b14ace4bc52c19537d138ca6e0ae8480f3c8.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM5_Pro/BananaPi_BPI-CM5_Pro",
+      "sha256": "7c904286dc6acc22bd132353a949b14ace4bc52c19537d138ca6e0ae8480f3c8",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.1  /  Module schematic p. 19",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "V1.1 only. Disregard the older pin lists for this revision. CN1 pin 51 is CAM1_CLK1_OUT_M0_1V8. CN2 pin 45 and HDMI routing differ from earlier charts. Check schematic pp. 19–20.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/7c904286dc6acc22bd132353a949b14ace4bc52c19537d138ca6e0ae8480f3c8.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm5-pro",
+      "label": "Banana Pi BPI-CM5 Pro · CN2 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b597a5be520d595294ccb57cc5de7ee484c31da1c3464918aa06f6bfde295e44.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM5_Pro/BananaPi_BPI-CM5_Pro",
+      "sha256": "b597a5be520d595294ccb57cc5de7ee484c31da1c3464918aa06f6bfde295e44",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.1  /  Module schematic p. 19",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "V1.1 only. Disregard the older pin lists for this revision. CN1 pin 51 is CAM1_CLK1_OUT_M0_1V8. CN2 pin 45 and HDMI routing differ from earlier charts. Check schematic pp. 19–20.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/b597a5be520d595294ccb57cc5de7ee484c31da1c3464918aa06f6bfde295e44.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm7",
+      "label": "Banana Pi BPI-CM7 · Connector 1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/843243c2b16c63412f0e6a275ce68bd99a879f869d796f7603b1c0390a076c05.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM7/BananaPi_BPI-CM7",
+      "sha256": "843243c2b16c63412f0e6a275ce68bd99a879f869d796f7603b1c0390a076c05",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Module pin definitions  /  PCB revision unspecified",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Global numbering 1–200. Use the module tables and verify orientation on the board. The CM7s uses a different processor.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/843243c2b16c63412f0e6a275ce68bd99a879f869d796f7603b1c0390a076c05.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm7",
+      "label": "Banana Pi BPI-CM7 · Connector 2 · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/657c15a03d97ed25ad17b0dd51bc2beb562d4055838628bd240cd91da83b11af.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM7/BananaPi_BPI-CM7",
+      "sha256": "657c15a03d97ed25ad17b0dd51bc2beb562d4055838628bd240cd91da83b11af",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Module pin definitions  /  PCB revision unspecified",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Global numbering 1–200. Use the module tables and verify orientation on the board. The CM7s uses a different processor.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/657c15a03d97ed25ad17b0dd51bc2beb562d4055838628bd240cd91da83b11af.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-sm10",
+      "label": "Banana Pi BPI-SM10 · J1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7d26979cde42cf27da81698653364e11adcdd5a5862f3ec66548cac972ab7576.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-SM10/BananaPi_BPI-SM10",
+      "sha256": "7d26979cde42cf27da81698653364e11adcdd5a5862f3ec66548cac972ab7576",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "K3-CoM260  /  v03  /  J1 on pp. 55–56",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "J1 symbol labels only, contacts 1–240. Grouped power positions 241–260 are withheld. Check the fitted assembly and the schematic before routing.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/7d26979cde42cf27da81698653364e11adcdd5a5862f3ec66548cac972ab7576.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-sm10",
+      "label": "Banana Pi BPI-SM10 · J1 · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2e2d628b26bd682fbf84072637603bf5d70a04217809c930b0baf103e450b625.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-SM10/BananaPi_BPI-SM10",
+      "sha256": "2e2d628b26bd682fbf84072637603bf5d70a04217809c930b0baf103e450b625",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "K3-CoM260  /  v03  /  J1 on pp. 55–56",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "J1 symbol labels only, contacts 1–240. Grouped power positions 241–260 are withheld. Check the fitted assembly and the schematic before routing.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/2e2d628b26bd682fbf84072637603bf5d70a04217809c930b0baf103e450b625.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-sm10",
+      "label": "Banana Pi BPI-SM10 · J1 · 201–240",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f00363cd7701b7bd1e63002277f6c542eb4f823d6ca1e95dc139928e8b92f0e0.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-SM10/BananaPi_BPI-SM10",
+      "sha256": "f00363cd7701b7bd1e63002277f6c542eb4f823d6ca1e95dc139928e8b92f0e0",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "K3-CoM260  /  v03  /  J1 on pp. 55–56",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "J1 symbol labels only, contacts 1–240. Grouped power positions 241–260 are withheld. Check the fitted assembly and the schematic before routing.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/f00363cd7701b7bd1e63002277f6c542eb4f823d6ca1e95dc139928e8b92f0e0.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm4",
+      "label": "Radxa CM4 · J3A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a914584ca3704fe2406aa1982d4a4373cbc20b26559a96e2e3c178d73276afcd.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm4/download",
+      "sha256": "a914584ca3704fe2406aa1982d4a4373cbc20b26559a96e2e3c178d73276afcd",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.20  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Column A net names only. Blocks matched by sequence to schematic J3A, J3B and J1. Function columns have inconsistent labels, e.g. J3B 103 USB2_OTG0_DM beside MIPI_DPHY_DSI_TX_D3P. Schematic supports USB2_N at 103 and USB2_P at 105. Omit alternate functions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/a914584ca3704fe2406aa1982d4a4373cbc20b26559a96e2e3c178d73276afcd.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm4",
+      "label": "Radxa CM4 · J3B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/cec61b760e73cd313335c01b5099b52d05befb82612fae5a24a8d1b5794cc1ac.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm4/download",
+      "sha256": "cec61b760e73cd313335c01b5099b52d05befb82612fae5a24a8d1b5794cc1ac",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.20  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Column A net names only. Blocks matched by sequence to schematic J3A, J3B and J1. Function columns have inconsistent labels, e.g. J3B 103 USB2_OTG0_DM beside MIPI_DPHY_DSI_TX_D3P. Schematic supports USB2_N at 103 and USB2_P at 105. Omit alternate functions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/cec61b760e73cd313335c01b5099b52d05befb82612fae5a24a8d1b5794cc1ac.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm4",
+      "label": "Radxa CM4 · J1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5fc188c66beef045dc14329be3d9a370934cbb6114b154f81c58edca8ba97c9e.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm4/download",
+      "sha256": "5fc188c66beef045dc14329be3d9a370934cbb6114b154f81c58edca8ba97c9e",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.20  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Column A net names only. Blocks matched by sequence to schematic J3A, J3B and J1. Function columns have inconsistent labels, e.g. J3B 103 USB2_OTG0_DM beside MIPI_DPHY_DSI_TX_D3P. Schematic supports USB2_N at 103 and USB2_P at 105. Omit alternate functions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/5fc188c66beef045dc14329be3d9a370934cbb6114b154f81c58edca8ba97c9e.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm5",
+      "label": "Radxa CM5 · U13-A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a1a183cca02e0489efc6bde76568ebbe8879ccd1d7736e122c1ade1118b69129.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm5/download",
+      "sha256": "a1a183cca02e0489efc6bde76568ebbe8879ccd1d7736e122c1ade1118b69129",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V2.21  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use the Radxa CM5 column. Schematic cover says V2.21 and connector sheet title block V2.2. Check VCC_SYSIN, U13-B 106 HDMI supply conditions, J1 74 microSD boot and J1 90 reserved in workbook before use. U13-A 100 preserves SPIO_MISO_M1 spelling. Do not infer CM5 Lite compatibility.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/a1a183cca02e0489efc6bde76568ebbe8879ccd1d7736e122c1ade1118b69129.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm5",
+      "label": "Radxa CM5 · U13-B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c160c83b09b986f58efec40ed8131d754c52599e3068ee1597863adf7ffbdeca.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm5/download",
+      "sha256": "c160c83b09b986f58efec40ed8131d754c52599e3068ee1597863adf7ffbdeca",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V2.21  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use the Radxa CM5 column. Schematic cover says V2.21 and connector sheet title block V2.2. Check VCC_SYSIN, U13-B 106 HDMI supply conditions, J1 74 microSD boot and J1 90 reserved in workbook before use. U13-A 100 preserves SPIO_MISO_M1 spelling. Do not infer CM5 Lite compatibility.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/c160c83b09b986f58efec40ed8131d754c52599e3068ee1597863adf7ffbdeca.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm5",
+      "label": "Radxa CM5 · J1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/407336f9f045c2e766d560100eb407c40ca2ee194be6a6cad0e6dc951bbdf2bf.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm5/download",
+      "sha256": "407336f9f045c2e766d560100eb407c40ca2ee194be6a6cad0e6dc951bbdf2bf",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V2.21  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use the Radxa CM5 column. Schematic cover says V2.21 and connector sheet title block V2.2. Check VCC_SYSIN, U13-B 106 HDMI supply conditions, J1 74 microSD boot and J1 90 reserved in workbook before use. U13-A 100 preserves SPIO_MISO_M1 spelling. Do not infer CM5 Lite compatibility.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/407336f9f045c2e766d560100eb407c40ca2ee194be6a6cad0e6dc951bbdf2bf.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm-a7",
+      "label": "Radxa CM-A7 · U5A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/efb617e4a1b15e369b92e42b65d6808a4a983c29f9b10553b1443351e2101d04.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm-a7/download",
+      "sha256": "efb617e4a1b15e369b92e42b65d6808a4a983c29f9b10553b1443351e2101d04",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.10  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use RM502 V1.10 workbook NET name column, not symbol labels. Pin 1–100 U5A, 101–200 U5B and 1–100 J2 as confirmed on schematic PDF page 14. Muxes are SoC capabilities only.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/efb617e4a1b15e369b92e42b65d6808a4a983c29f9b10553b1443351e2101d04.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm-a7",
+      "label": "Radxa CM-A7 · U5B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/9269bb910bab35d6436b1f5c68750c71bd3ebb84cfc55c23e5a6462d22bd928a.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm-a7/download",
+      "sha256": "9269bb910bab35d6436b1f5c68750c71bd3ebb84cfc55c23e5a6462d22bd928a",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.10  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use RM502 V1.10 workbook NET name column, not symbol labels. Pin 1–100 U5A, 101–200 U5B and 1–100 J2 as confirmed on schematic PDF page 14. Muxes are SoC capabilities only.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/9269bb910bab35d6436b1f5c68750c71bd3ebb84cfc55c23e5a6462d22bd928a.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm-a7",
+      "label": "Radxa CM-A7 · J2 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/c54b4537b4746db24c57083b180332adf8f789e5b5c5f0bc51ebddd37f1b2ee7.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm-a7/download",
+      "sha256": "c54b4537b4746db24c57083b180332adf8f789e5b5c5f0bc51ebddd37f1b2ee7",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.10  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Use RM502 V1.10 workbook NET name column, not symbol labels. Pin 1–100 U5A, 101–200 U5B and 1–100 J2 as confirmed on schematic PDF page 14. Muxes are SoC capabilities only.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/c54b4537b4746db24c57083b180332adf8f789e5b5c5f0bc51ebddd37f1b2ee7.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3j",
+      "label": "Radxa CM3J · U13A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1dfd2afea56127ebb534726855fc3e75572d5b70fb22d9d1a1520dfd5981a033.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3j/download",
+      "sha256": "1dfd2afea56127ebb534726855fc3e75572d5b70fb22d9d1a1520dfd5981a033",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.2  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Radxa CM3J column C only. Exclude the Raspberry Pi comparison column. USB2_N 103, USB2_P 105 in schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/1dfd2afea56127ebb534726855fc3e75572d5b70fb22d9d1a1520dfd5981a033.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3j",
+      "label": "Radxa CM3J · U13B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fbe0e0ac04a23795b50f205072595a56ac6eff12ccdf5f728d710b776c80d4e5.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3j/download",
+      "sha256": "fbe0e0ac04a23795b50f205072595a56ac6eff12ccdf5f728d710b776c80d4e5",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.2  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Radxa CM3J column C only. Exclude the Raspberry Pi comparison column. USB2_N 103, USB2_P 105 in schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/fbe0e0ac04a23795b50f205072595a56ac6eff12ccdf5f728d710b776c80d4e5.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3i",
+      "label": "Radxa CM3I · U13A · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f7e1a6aeb26f59b2741e62725e19dbd50182811e9e0c55225e8855fe2590e539.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3i/download",
+      "sha256": "f7e1a6aeb26f59b2741e62725e19dbd50182811e9e0c55225e8855fe2590e539",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.31  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Partial. Use Radxa CM3I column C only. Blank cells are unspecified, not NC. Never fill with Raspberry Pi comparison column or infer GPIO. USB2_N 103, USB2_P 105 match schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/f7e1a6aeb26f59b2741e62725e19dbd50182811e9e0c55225e8855fe2590e539.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3i",
+      "label": "Radxa CM3I · U13B · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/078db384524643747b9e2f734ef7cf72885155ae29f9f1684ced9fb1cd2c2b30.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3i/download",
+      "sha256": "078db384524643747b9e2f734ef7cf72885155ae29f9f1684ced9fb1cd2c2b30",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.31  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Partial. Use Radxa CM3I column C only. Blank cells are unspecified, not NC. Never fill with Raspberry Pi comparison column or infer GPIO. USB2_N 103, USB2_P 105 match schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/078db384524643747b9e2f734ef7cf72885155ae29f9f1684ced9fb1cd2c2b30.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3i",
+      "label": "Radxa CM3I · J1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/dd45e07963ba168c123a0d7b7e5f21379341efa0e1f5c2ef7d548f5c8da7df4d.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3i/download",
+      "sha256": "dd45e07963ba168c123a0d7b7e5f21379341efa0e1f5c2ef7d548f5c8da7df4d",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.31  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Partial. Use Radxa CM3I column C only. Blank cells are unspecified, not NC. Never fill with Raspberry Pi comparison column or infer GPIO. USB2_N 103, USB2_P 105 match schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/dd45e07963ba168c123a0d7b7e5f21379341efa0e1f5c2ef7d548f5c8da7df4d.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3i",
+      "label": "Radxa CM3I · J2 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6dddd5fd5dd4546db202aa9048f2e5973ae3f1a29f7f73f0169db8180dea4867.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3i/download",
+      "sha256": "6dddd5fd5dd4546db202aa9048f2e5973ae3f1a29f7f73f0169db8180dea4867",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.31  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Partial. Use Radxa CM3I column C only. Blank cells are unspecified, not NC. Never fill with Raspberry Pi comparison column or infer GPIO. USB2_N 103, USB2_P 105 match schematic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/6dddd5fd5dd4546db202aa9048f2e5973ae3f1a29f7f73f0169db8180dea4867.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3s",
+      "label": "Radxa CM3S · SODIMM · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/af86484e51e73221b359af9a9a1010a31902d337276a466d759d2cbb368892b9.png",
+      "sourcePage": "https://dl.radxa.com/cm3s/",
+      "sha256": "af86484e51e73221b359af9a9a1010a31902d337276a466d759d2cbb368892b9",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.5  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "SODIMM edge connector. Column C only. USB_DP 165, USB_DM 167 and 5V_INPUT at 197–200. Not the CM4 footprint. Do not assume V1.51 equivalence.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/af86484e51e73221b359af9a9a1010a31902d337276a466d759d2cbb368892b9.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3s",
+      "label": "Radxa CM3S · SODIMM · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d9e7701398649c9af9d2acab196bec75c3d6b3abeab5abab426d6871dc98a276.png",
+      "sourcePage": "https://dl.radxa.com/cm3s/",
+      "sha256": "d9e7701398649c9af9d2acab196bec75c3d6b3abeab5abab426d6871dc98a276",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.5  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "SODIMM edge connector. Column C only. USB_DP 165, USB_DM 167 and 5V_INPUT at 197–200. Not the CM4 footprint. Do not assume V1.51 equivalence.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/d9e7701398649c9af9d2acab196bec75c3d6b3abeab5abab426d6871dc98a276.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3",
+      "label": "Radxa CM3 · J69 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/de39102315ac01cb0824d220031756183fc43b65899c737119b53086f0ee7407.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3/download",
+      "sha256": "de39102315ac01cb0824d220031756183fc43b65899c737119b53086f0ee7407",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.3  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "V1.3 only. Workbook column B describes the reference IO board functions at module connectors. Verified identical positions and labels with base table of V1300 to V1320 workbook. V1.31 and V1.32 change assignments. See change history before wiring. Do not apply to later revisions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/de39102315ac01cb0824d220031756183fc43b65899c737119b53086f0ee7407.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3",
+      "label": "Radxa CM3 · J68 · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/381846ffe8308f54756f2a4bd411c43e463a498a9db797469a7efe2567db8624.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3/download",
+      "sha256": "381846ffe8308f54756f2a4bd411c43e463a498a9db797469a7efe2567db8624",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.3  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "V1.3 only. Workbook column B describes the reference IO board functions at module connectors. Verified identical positions and labels with base table of V1300 to V1320 workbook. V1.31 and V1.32 change assignments. See change history before wiring. Do not apply to later revisions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/381846ffe8308f54756f2a4bd411c43e463a498a9db797469a7efe2567db8624.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-cm3",
+      "label": "Radxa CM3 · J1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/760d1dfea1b603b3c8fe61bfdf57869ef31ccc449c91b4cdb222bc10bb3280a4.png",
+      "sourcePage": "https://docs.radxa.com/en/som/cm/cm3/download",
+      "sha256": "760d1dfea1b603b3c8fe61bfdf57869ef31ccc449c91b4cdb222bc10bb3280a4",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.3  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "V1.3 only. Workbook column B describes the reference IO board functions at module connectors. Verified identical positions and labels with base table of V1300 to V1320 workbook. V1.31 and V1.32 change assignments. See change history before wiring. Do not apply to later revisions.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/760d1dfea1b603b3c8fe61bfdf57869ef31ccc449c91b4cdb222bc10bb3280a4.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-cm5",
+      "label": "Orange Pi CM5 · JP1 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a016e736e949052db50d83de2def0195874e41fc4e907231bb06c8b7dd26f43e.png",
+      "sourcePage": "http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-CM5.html",
+      "sha256": "a016e736e949052db50d83de2def0195874e41fc4e907231bb06c8b7dd26f43e",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Core interface V1.1  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Connector signal columns of core pin definition V1.1. Check voltage and GPIO restrictions in the original. JP1, JP2 and JP3 each restart at 1. No applicability to V1.5 assumed. A separate file titled core board schematic is also a pin table. The baseboard schematic must not be assigned to the core. Current JP2 35 D2P and JP3 19 SSRX1N are confirmed by Base V1.2 schematic PDF pages 1 and 10. The archived table repeats pair labels incorrectly. JP1 51 and 55 correspond to UART RX and TX on base schematic. Current table M0, older archive M1, avoid inferring mux settings. Official product page and manual p. 9 confirm RK3588S, p. 10 typo RK3388S.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/a016e736e949052db50d83de2def0195874e41fc4e907231bb06c8b7dd26f43e.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-cm5",
+      "label": "Orange Pi CM5 · JP2 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6891c83b27dc8badc50889984a7ab4c032e8ee65f4b08d0d09038b81997448dd.png",
+      "sourcePage": "http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-CM5.html",
+      "sha256": "6891c83b27dc8badc50889984a7ab4c032e8ee65f4b08d0d09038b81997448dd",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Core interface V1.1  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Connector signal columns of core pin definition V1.1. Check voltage and GPIO restrictions in the original. JP1, JP2 and JP3 each restart at 1. No applicability to V1.5 assumed. A separate file titled core board schematic is also a pin table. The baseboard schematic must not be assigned to the core. Current JP2 35 D2P and JP3 19 SSRX1N are confirmed by Base V1.2 schematic PDF pages 1 and 10. The archived table repeats pair labels incorrectly. JP1 51 and 55 correspond to UART RX and TX on base schematic. Current table M0, older archive M1, avoid inferring mux settings. Official product page and manual p. 9 confirm RK3588S, p. 10 typo RK3388S.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/6891c83b27dc8badc50889984a7ab4c032e8ee65f4b08d0d09038b81997448dd.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-cm5",
+      "label": "Orange Pi CM5 · JP3 · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d4d5fb53c3153beef6ef45c33b37b23d285b3f881e4f8f27cfb2f0630dbb35ae.png",
+      "sourcePage": "http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/service-and-support/Orange-Pi-CM5.html",
+      "sha256": "d4d5fb53c3153beef6ef45c33b37b23d285b3f881e4f8f27cfb2f0630dbb35ae",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Core interface V1.1  /  Manufacturer connector table",
+      "review": "Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test.",
+      "scope": "Connector signal columns of core pin definition V1.1. Check voltage and GPIO restrictions in the original. JP1, JP2 and JP3 each restart at 1. No applicability to V1.5 assumed. A separate file titled core board schematic is also a pin table. The baseboard schematic must not be assigned to the core. Current JP2 35 D2P and JP3 19 SSRX1N are confirmed by Base V1.2 schematic PDF pages 1 and 10. The archived table repeats pair labels incorrectly. JP1 51 and 55 correspond to UART RX and TX on base schematic. Current table M0, older archive M1, avoid inferring mux settings. Official product page and manual p. 9 confirm RK3588S, p. 10 typo RK3388S.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/d4d5fb53c3153beef6ef45c33b37b23d285b3f881e4f8f27cfb2f0630dbb35ae.png",
+      "type": "pin function reference",
+      "physicalPinout": false,
+      "editorial": true
+    }
+  ],
+  "onlineReferences": []
+}

@@ -16,7 +16,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://www.raspberrypi.com/products/compute-module-4/)
 
-- **datasheet / board**: [Compute Module 4 datasheet](https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf) · online
+- **datasheet / board**: [Compute Module 4 datasheet](https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf) · [saved document](../../../../library/media/d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97.pdf)
 
 Underside. Flip Figure 4 left to right and rotate clockwise. Both connectors sit closer to the bottom end. 200 numbered contacts in two views. Check reserved contacts, GPIO reference and Lite-only routes.
 
@@ -283,5 +283,23 @@ Back facing you. Shorter end margin down. Read the left connector top to bottom.
 Image revision: Compute Module 4 · PCB revision unconfirmed
 
 SHA-256: `b77bb56ddd9cc680046698487a3bc182b223961443209ee1ee51390cb5bb13df`
+
+## CM4 · original datasheet and connector definitions
+
+**reference PDF** · Document and pinout page reviewed. Check exact variant. · PDF
+
+[![Compute Module 4 reference preview](../../../../library/thumbs/d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97.webp)](../../../../library/media/d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97.pdf)
+
+[Open original reference](../../../../library/media/d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97.pdf)
+
+**Credit and rights:** © Raspberry Pi Ltd. Unmodified original PDF, CC BY-ND 4.0. https://creativecommons.org/licenses/by-nd/4.0/. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf) · [Source 2](https://creativecommons.org/licenses/by-nd/4.0/)
+
+Underside. Flip Figure 4 left to right and rotate clockwise. Both connectors sit closer to the bottom end. 200 numbered contacts in two views. Check reserved contacts, GPIO reference and Lite-only routes.
+
+Image revision: Compute Module 4 · PCB revision unconfirmed
+
+SHA-256: `d6946f8bb3e0276defa95b99b9d402a01a4805d3de02d53f835e93044ea7af97`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

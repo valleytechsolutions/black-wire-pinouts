@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/micro/)
 
+- **schematic / board**: [Micro · A000053 · Arduino schematic](https://docs.arduino.cc/resources/schematics/A000053-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

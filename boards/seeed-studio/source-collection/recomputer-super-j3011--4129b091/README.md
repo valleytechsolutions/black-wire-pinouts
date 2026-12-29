@@ -10,7 +10,7 @@ Coverage: Connector views for reComputer Super J3011. Match the indicated board 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/)
 
@@ -31,6 +31,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `8dda6e84e67b4df852eb8926e3488295d28fbbbab9212b8e8139d205a496e6ec`
 
 - **hardware-guide / board**: [reComputer Super user manual · J3011 included](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_super_user_manual.pdf) · online
+- **datasheet / board**: [reComputer Super J3011 product datasheet · SKU 114110312](https://files.seeedstudio.com/Bazaar/product_pdf/114110312.pdf) · online
 
 Connector views for reComputer Super J3011. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

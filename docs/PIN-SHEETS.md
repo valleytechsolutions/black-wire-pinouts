@@ -6,9 +6,9 @@ Counts exclude alternate views. Check the review notes and the matching source i
 
 ## Diagram coverage
 
-The [visibility inventory](../catalog/pinout-visibility.csv) covers 4,118 board and maker listings.
-2,176 have a local map, 766 have only an online map and
-1,176 have no physical map recorded. A maker listing can share a board drawing.
+The [visibility inventory](../catalog/pinout-visibility.csv) covers 4,141 board and maker listings.
+2,179 have a local map, 766 have only an online map and
+1,196 have no physical map recorded. A maker listing can share a board drawing.
 The pixel columns report the shortest edge of each local raster, summarized by minimum and maximum.
 PDF and SVG files are counted separately. Pixel dimensions alone cannot establish label legibility.
 

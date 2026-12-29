@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/stella/)
 
 - **datasheet / board**: [Stella · ABX00131 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00131-datasheet.pdf) · online
+- **schematic / board**: [Stella · ABX00131 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00131-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

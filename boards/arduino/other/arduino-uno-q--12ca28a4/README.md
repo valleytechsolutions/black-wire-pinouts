@@ -14,7 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer hardware documentation](https://docs.arduino.cc/hardware/uno-q/)
 
-- **schematic / recorded-source**: [Schematics](https://docs.arduino.cc/resources/schematics/ABX00162-schematics.pdf) · [saved document](../../../../library/media/59a22a0e966fc8b2a851bcbc36f9ba4f4e9b44eaa53d7f2f32f9fe4990eba3bd.pdf)
+- **schematic / board**: [Arduino UNO Q · ABX00162 · 49-page online schematic](https://docs.arduino.cc/resources/schematics/ABX00162-schematics.pdf) · online
 - **hardware-guide / board**: [Manufacturer pin and hardware documentation](https://docs.arduino.cc/hardware/uno-q/) · online
 - **hardware-guide / board**: [Arduino UNO Q · ABX00162 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00162-datasheet.pdf) · online
 
@@ -182,7 +182,7 @@ Image revision: Not identified
 
 SHA-256: `c4cd57bf718939eb2659b7e4ce5523c070c2a9f85c06009ad56964286fc81153`
 
-## Schematics
+## Arduino UNO Q · archived 25-page schematic
 
 **original reference PDF** · Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending. · PDF
 
@@ -194,7 +194,7 @@ SHA-256: `c4cd57bf718939eb2659b7e4ce5523c070c2a9f85c06009ad56964286fc81153`
 
 [Source 1](https://docs.arduino.cc/resources/schematics/ABX00162-schematics.pdf) · [Source 2](https://docs.arduino.cc/hardware/uno-q/)
 
-Manufacturer source retained unchanged. Source identity and visual scope inspected; PDF review covers first-page preview. Independent electrical and all-connector completeness review pending.
+The manufacturer URL now serves a different, 49-page document. Match your hardware revision before use.
 
 Image revision: As supplied in the original; match exact board revision
 

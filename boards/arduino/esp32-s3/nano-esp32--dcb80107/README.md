@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Nano ESP32 · ABX00083 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00083-datasheet.pdf) · online
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [Nano ESP32 · ABX00083 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00083-schematics.pdf) · online
 
 Use the full pinout for a standalone Nano ESP32. The Alvik diagrams mark pins used by the robot as Busy.
 

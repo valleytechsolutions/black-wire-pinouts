@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/giga-r1-wifi/)
 
 - **hardware-guide / board**: [GIGA R1 WiFi · ABX00063 · Arduino user manual and specifications](https://docs.arduino.cc/resources/datasheets/ABX00063-datasheet.pdf) · online
+- **schematic / board**: [GIGA R1 WiFi · ABX00063 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00063-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

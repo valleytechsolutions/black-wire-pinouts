@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://wiki.seeedstudio.com/xiao_nrf54l15_sense_getting_started/)
 
 - **source / board**: [Manufacturer background and documentation](https://wiki.seeedstudio.com/Seeed_Elderly/weekly_wiki/2026/wiki261116/) · online
+- **schematic / board**: [XIAO nRF54L15 schematic · V1.2](https://files.seeedstudio.com/wiki/XIAO_nRF54L15/res/202004629_XIAO_nRF54L15_V1.2_SCH_260605.pdf.pdf) · online
 
 Identify V1.2 by the rear PCB silkscreen. The 3V3, RST2, SWCLK2 and SWDIO2 rear pads moved. The side headers retain the earlier layout. Seeed uses the same rear pinout artwork for both variants. Dedicated V1.2 front artwork is pending manufacturer approval. Exact hardware launch date unknown. Seeed documented the revised rear pinout in its November 16, 2026 weekly update.
 

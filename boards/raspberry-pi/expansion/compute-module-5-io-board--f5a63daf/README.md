@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 - **datasheet / board**: [Compute Module 5 IO Board datasheet](https://pip-assets.raspberrypi.com/categories/1097-raspberry-pi-compute-module-5-io-board/documents/RP-008182-DS-3-cm5io-datasheet.pdf) · [saved document](../../../../library/media/4fd7f9edea384ccec4710943a886c5cd922dcdcd3b17f519325d3c70933f8f8e.pdf)
 - **hardware-guide / board**: [Raspberry Pi · GPIO header and orientation](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc) · online
 - **hardware-guide / board**: [Raspberry Pi · standard GPIO reference](https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png) · online
+- **schematic / board**: [Compute Module 5 IO Board · IO board only · Appendix A · PDF p. 12](https://pip-assets.raspberrypi.com/categories/1097-raspberry-pi-compute-module-5-io-board/documents/RP-008182-DS-3-cm5io-datasheet.pdf#page=12) · [saved document](../../../../library/media/4fd7f9edea384ccec4710943a886c5cd922dcdcd3b17f519325d3c70933f8f8e.pdf)
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

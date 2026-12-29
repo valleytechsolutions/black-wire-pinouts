@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://wiki.seeedstudio.com/reComputer_Jetson_Series_Introduction/)
 
 - **datasheet / board**: [Seeed Studio · J101 carrier in J1010 · pages 5–17 · datasheet (PDF)](https://files.seeedstudio.com/wiki/reComputer/reComputer-J1010-datasheet.pdf) · online
+- **schematic / board**: [reComputer J101 carrier schematic · V2.0 only](https://files.seeedstudio.com/wiki/reComputer-Jetson/reComputer%20J101_V2.0_SCH_240822.pdf) · online
 
 Verify the connector ID, PCB revision, pin 1, and voltage first. Only named contacts are shown. Module names only. SPI1_CSI1* and SPI1_CSI0* are chip-select labels as printed. Verify pin multiplexing.
 

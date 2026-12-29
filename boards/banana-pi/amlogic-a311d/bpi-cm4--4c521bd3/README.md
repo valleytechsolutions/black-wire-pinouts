@@ -10,10 +10,12 @@ Coverage: Module contacts by number. Odd on the left, even on the right. Read do
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.banana-pi.org/en/BPI-CM4/BananaPi_BPI-CM4)
 
+- **datasheet / board**: [BPI-CM4 · datasheet · 2023-08-07](https://drive.google.com/file/d/1FQzHy510SBKjwisMDWA-bZmt8fkb_wxs/view?usp=sharing) · online
+- **schematic / board**: [BPI-CM4 · schematic · V1.0, reduced, 2022-12](https://drive.google.com/file/d/1IXXok1P2OLiW3p8tavkbfEPTGTrM3b-R/view?usp=sharing) · online
 
 Module contacts by number. Odd on the left, even on the right. Read down each column. Read the BPI-CM4 column. Raspberry Pi CM4 assignments differ. NC contacts must stay open.
 

@@ -12,10 +12,12 @@ Device category: **Displays & HMI**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Wio-Terminal-IO-Overview/)
 
+- **schematic / board**: [Wio Terminal schematic · v1.2 file](https://files.seeedstudio.com/wiki/Wio-Terminal/res/Wio-Terminal-SCH-v1.2.pdf) · online
+- **datasheet / board**: [Wio Terminal product datasheet · SKU 102991299](https://files.seeedstudio.com/Bazaar/product_pdf/102991299.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

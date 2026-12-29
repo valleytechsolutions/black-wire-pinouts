@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ODYSSEY-STM32MP157C/)
 
 - **datasheet / board**: [Seeed Studio · ODYSSEY STM32MP157C · SKU 102110319 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110319.pdf) · online
+- **schematic / board**: [ODYSSEY STM32MP157C carrier schematic · v1.01](https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20NPi%20-%20STM32MP157C%20v1.0_191212.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

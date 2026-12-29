@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `177080b3470253c2a00b6d3ce8297b188848884cb841c42337f94511939c42f5`
 
 - **hardware-guide / board**: [Orange Pi CM5 User Manual v1.3 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_CM5_Base_RK3588S_user%20manual_v1.3.pdf) · online
+- **schematic / board**: [Schematic · Base board V1.2 only. JP1/JP2 on PDF page 1 and JP3 on page 10.](https://drive.google.com/file/d/1t4WmXGWed8NnS0m2PWE7p5YLiR1dbnvP/view) · online
 
 Orange Pi CM5 User Manual v1.3 (PDF page 60). Three-pin debug UART on the CM5 base board.
 

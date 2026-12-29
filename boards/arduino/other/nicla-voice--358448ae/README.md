@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nicla-voice/)
 
 - **datasheet / board**: [Nicla Voice · ABX00061 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00061-datasheet.pdf) · online
+- **schematic / board**: [Nicla Voice · ABX00061 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00061-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

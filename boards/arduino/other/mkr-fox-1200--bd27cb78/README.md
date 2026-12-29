@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/mkr-fox-1200/)
 
+- **schematic / board**: [MKR FOX 1200 · ABX00014 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00014-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

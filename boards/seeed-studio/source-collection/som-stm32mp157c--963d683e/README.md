@@ -15,6 +15,8 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/SEEED-SOM-STM32MP157C/)
 
 - **datasheet / board**: [Seeed Studio · SOM STM32MP157C · SKU 102110318 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110318.pdf) · online
+- **schematic / board**: [Seeed SoM STM32MP157C schematic · v1.01](https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20SoM%20-%20STM32MP157C%20v1.0_191212.pdf) · online
+- **connector-reference / connector**: [STM32MP157C SoM · J1, J2 and J4 contact map · sheet 7](https://files.seeedstudio.com/wiki/Seeed-NPi-STM32MP157C/Hardware/Seeed%20SoM%20-%20STM32MP157C%20v1.0_191212.pdf#page=7) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -18,6 +18,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **datasheet / board**: [Nesso N1 · TPX00227 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/TPX00227-datasheet.pdf) · online
 - **datasheet / component**: [ESP32-C6 silicon datasheet](https://documentation.espressif.com/esp32-c6_datasheet_en.pdf) · online
+- **schematic / board**: [Nesso N1 · TPX00227 · Arduino schematic](https://docs.arduino.cc/resources/schematics/TPX00227-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

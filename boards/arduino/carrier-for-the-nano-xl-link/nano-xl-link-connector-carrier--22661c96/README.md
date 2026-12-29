@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 - **connector-reference / connector**: [Nano XL Link Connector Carrier ASX00090 printable pinout](https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/nano/carriers/nano-xl-connector-carrier/downloads/ASX00090-full-pinout.pdf) · [saved document](../../../../library/media/6cc56a9434f5cbab7e154aa1b3add5b8f79bd42c96216504c94d3b295f1caf2f.pdf)
 - **source / board**: [Manufacturer background and documentation](https://blog.arduino.cc/2026/11/10/just-announced-at-electronica-the-arduino-nano-family-is-now-xl/) · online
 - **datasheet / board**: [Manufacturer board datasheet](https://docs.arduino.cc/resources/datasheets/ASX00090-datasheet.pdf) · online
+- **schematic / board**: [Nano XL Link Connector Carrier · ASX00090 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ASX00090-schematics.pdf) · online
 
 Carrier connector layout, screw-terminal pin assignments, Wi-Fi expansion header, debug and breakout headers. Arduino announced the hardware on November 10. Its product landing page links to the technical documentation. 2026-11-10 (announcement; no shipping date verified)
 

@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nicla-sense-env/)
 
 - **datasheet / board**: [Nicla Sense Env · ABX00089 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00089-datasheet.pdf) · online
+- **schematic / board**: [Nicla Sense Env · ABX00089 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00089-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

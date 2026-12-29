@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `096c585ec87c0fe1473ffb110fdccd39ca5ca508f08bf
 
 - **datasheet / board**: [Pico 2 official board datasheet (release 5)](https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008299-DS-3-pico-2-datasheet.pdf) · online
 - **datasheet / component**: [RP2350 silicon datasheet](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf) · online
+- **schematic / board**: [Raspberry Pi Pico 2 · Appendix B · PDF p. 21](https://pip-assets.raspberrypi.com/categories/1005-raspberry-pi-pico-2/documents/RP-008299-DS-3-pico-2-datasheet.pdf#page=21) · online
 
 Underside facing you. Keep the USB connector at the top. Header pin 40 is on the left and pin 1 on the right. TP1–TP7 and debug contacts. GPIO25 serves the LED. GPIO23 controls the regulator mode. Leave TP4 open. Avoid using TP5 externally. Leave TP7 open. The USB pair is not a UART. Positions are illustrative.
 

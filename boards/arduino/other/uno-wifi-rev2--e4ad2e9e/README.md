@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/uno-wifi-rev2/)
 
+- **schematic / board**: [UNO WiFi Rev2 · ABX00021 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00021-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

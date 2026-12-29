@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.arduino.cc/hardware/nano-33-iot/)
 
 - **datasheet / board**: [Nano 33 IoT · ABX00027 · Arduino datasheet (User Manual)](https://docs.arduino.cc/resources/datasheets/ABX00027-datasheet.pdf) · online
+- **schematic / board**: [Nano 33 IoT · ABX00027 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00027-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

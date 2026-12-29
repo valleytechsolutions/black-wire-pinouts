@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/Tiny_BLE/)
 
 - **datasheet / board**: [Seeed Studio · Tiny BLE · SKU 102080005 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102080005.pdf) · online
+- **schematic / board**: [Tiny BLE v1.0 schematic · BLE Smurfs](https://files.seeedstudio.com/wiki/Tiny_BLE/res/BLE_Smurfs_v1.0_PDF.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

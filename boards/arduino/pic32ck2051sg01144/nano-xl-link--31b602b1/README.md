@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 - **connector-reference / connector**: [Nano XL Link ABX00182 printable pinout](https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/nano/boards/nano-xl-link/downloads/ABX00182-full-pinout.pdf) · [saved document](../../../../library/media/d9c914b2fdcdf8453524bab511b74c16525b184d2bc702e84ba3180adbd1f4db.pdf)
 - **source / board**: [Manufacturer background and documentation](https://blog.arduino.cc/2026/11/10/just-announced-at-electronica-the-arduino-nano-family-is-now-xl/) · online
 - **datasheet / board**: [Manufacturer board datasheet](https://docs.arduino.cc/resources/datasheets/ABX00182-datasheet.pdf) · online
+- **schematic / board**: [Nano XL Link · ABX00182 · Arduino schematic](https://docs.arduino.cc/resources/schematics/ABX00182-schematics.pdf) · online
 
 Physical layout of the two extended Nano header rows and Qwiic connector with pin functions. Arduino announced the hardware on November 10. Its product landing page links to the technical documentation. 2026-11-10 (announcement; no shipping date verified)
 

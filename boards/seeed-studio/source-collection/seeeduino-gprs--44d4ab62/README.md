@@ -10,12 +10,13 @@ Coverage: Match the PCB revision, footprint ID and pad 1 before wiring. Only nam
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Seeeduino_GPRS/)
 
 - **schematic / board**: [Seeeduino GPRS V1.0 schematic](https://files.seeedstudio.com/wiki/Seeeduino_GPRS/res/Seeeduino_GPRS_v1.0_Schematic.pdf) · online
 - **design-files / board**: [Seeed Studio · PCB v1.0 · Seeeduino GPRS v1.0 · EAGLE layout and schematic (ZIP)](https://files.seeedstudio.com/wiki/Seeeduino_GPRS/res/Seeeduino_GPRS_v1.0_Eagle.zip) · online
+- **datasheet / board**: [Seeeduino GPRS product datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/102010016.pdf) · online
 
 Match the PCB revision, footprint ID and pad 1 before wiring. Only named connectors are shown. Verify voltage, direction and shared signals separately.
 
