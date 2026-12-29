@@ -3,6 +3,8 @@ import hashlib,json,pathlib,sys
 ROOT=pathlib.Path(__file__).resolve().parents[1];LIB=ROOT/'library'
 def main():
  c=json.loads((LIB/'catalog.json').read_text('utf-8'));manifest=json.loads((LIB/'manifest.json').read_text('utf-8'));errors=[]
+ if ' · Collection ' in c.get('edition','') and c['edition'].rsplit(' · Collection ',1)[1]!=c['editionInfo']['snapshot']:
+  errors.append('Display edition and collection snapshot differ')
  records=[*c['boards'],*c.get('makerParts',[])];ids=[r['id'] for r in records]
  if json.loads((LIB/'maker-parts.json').read_text('utf-8'))['parts']!=c.get('makerParts',[]):errors.append('Standalone maker catalog differs from app catalog')
  if len(ids)!=len(set(ids)):errors.append('Duplicate listing IDs')

@@ -34,6 +34,8 @@ def main():
     for a in assets:
         if a.get('vector'):media[a['vector']]=(LIB/a['vector']).stat().st_size
     c['stats'].update(boardsWithFiles=len(boards),trackedBoards=len(c['boards']),referenceEntries=len(assets),physicalPinouts=sum(a['type']=='pinout image' for a in assets),brands=len({b['brand'] for b in boards}),uniqueMedia=len(media),libraryBytes=sum(media.values()),devicesWithFiles=sum(bool(b.get('device')) for b in boards),devicePinouts=sum(a['type']=='pinout image' for b in boards if b.get('device') for a in b['assets']))
+    if 'editionInfo' in c and ' · Collection ' in c.get('edition',''):
+        c['edition']=c['edition'].rsplit(' · Collection ',1)[0]+' · Collection '+c['editionInfo']['snapshot']
     c['generatedAt']=datetime.datetime.now(datetime.timezone.utc).isoformat()
     for b in documented:
         if b['id'] not in paths:
