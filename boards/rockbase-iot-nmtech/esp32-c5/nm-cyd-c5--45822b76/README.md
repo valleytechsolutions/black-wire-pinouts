@@ -20,12 +20,12 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.rockbaseiot.com/docs/products/nm-cyd-c5/)
 
-- **hardware-guide / board**: [Manufacturer repository — NM-CYD-C5](https://github.com/RockBase-iot/NM-CYD-C5) · online
-- **hardware-guide / board**: [Pinned manufacturer README — pin functions, connectors, GPS and variants](https://github.com/RockBase-iot/NM-CYD-C5/blob/a1366c3d63363019371dac476a03a01b821ec5de/README.md) · online
-- **schematic / board**: [Pinned C5 schematic v1.0 — display FPC1 and expansion FPC2](https://github.com/RockBase-iot/NM-CYD-C5/blob/a1366c3d63363019371dac476a03a01b821ec5de/Documention/2-sch/SCH_NM-CYD-C5-v1.0.pdf) · online
+- **hardware-guide / board**: [Manufacturer repository — NM-CYD-C5](https://github.com/RockBase-lab/NM-CYD-C5) · online
+- **hardware-guide / board**: [Pinned manufacturer README — pin functions, connectors, GPS and variants](https://raw.githubusercontent.com/RockBase-lab/NM-CYD-C5/a1366c3d63363019371dac476a03a01b821ec5de/README.md) · online
+- **schematic / board**: [Pinned C5 schematic v1.0 — display FPC1 and expansion FPC2](https://raw.githubusercontent.com/RockBase-lab/NM-CYD-C5/a1366c3d63363019371dac476a03a01b821ec5de/Documention/2-sch/SCH_NM-CYD-C5-v1.0.pdf) · online
 - **hardware-guide / board**: [Manufacturer wiki — C5 setup and connector tables](https://wiki.rockbaseiot.com/docs/products/nm-cyd-c5/) · online
 - **datasheet / component**: [Chip manufacturer — ESP32-C5 capabilities](https://www.espressif.com/en/products/socs/esp32-c5) · online
-- **hardware-guide / accessory**: [Compatible accessory — NM-RF-HAT manufacturer documentation](https://github.com/RockBase-iot/NM-RF-HAT/blob/88e943a4b74b999d6a26156e8e8566949e18c646/README.md) · online
+- **hardware-guide / board**: [Compatible accessory — NM-RF-HAT manufacturer documentation](https://raw.githubusercontent.com/RockBase-lab/NM-RF-HAT/88e943a4b74b999d6a26156e8e8566949e18c646/README.md) · online
 - **hardware-guide / assembly**: [Manufacturer combined quick-start — separate C5 versus Classic CYD assembly](https://wiki.rockbaseiot.com/docs/products/nm-rf-hat-quick-start/) · online
 - **hardware-guide / assembly**: [Manufacturer assembly photographs and troubleshooting article](https://rockbase.shop/en/blogs/tech-news/nm-rf-hat-quick-start) · online
 - **datasheet / component**: [ESP32-C5 silicon datasheet](https://documentation.espressif.com/esp32-c5_datasheet_en.pdf) · online

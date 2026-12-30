@@ -1310,7 +1310,7 @@ banana-pi-other-sbc-bpi-3a5000,BPI-3A5000,Banana Pi,board,missing,0,,0,0,0,False
 banana-pi-other-sbc-bpi-3a6000,BPI-3A6000,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-ai,BPI-AI,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-ai2h,BPI-AI2H,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-banana-pi-other-sbc-bpi-ai2n,BPI-AI2N,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+banana-pi-other-sbc-bpi-ai2n,BPI-AI2N,Banana Pi,board,functions-only,0,,4,4,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-ai2n-carrier,BPI-AI2N-Carrier,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-aim7,BPI-AIM7,Banana Pi,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 banana-pi-other-sbc-bpi-canmv-k230d,BPI-CanMV-K230D,Banana Pi,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -1408,7 +1408,7 @@ orange-pi-other-sbc-5,Orange Pi 5,Orange Pi,board,pinout-source,3,,0,0,0,False,I
 orange-pi-other-sbc-5-plus,Orange Pi 5 Plus,Orange Pi,board,pinout-source,5,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-5-ultra,Orange Pi 5 Ultra,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-800,Orange Pi 800,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-orange-pi-other-sbc-cm4,Orange Pi CM4,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+orange-pi-other-sbc-cm4,Orange Pi CM4,Orange Pi,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-cm4-with-expansion-board,Orange Pi CM4 with expansion board,Orange Pi,board,pinout-source,3,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-i96,Orange Pi i96,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 orange-pi-other-sbc-lite,Orange Pi Lite,Orange Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -2189,7 +2189,7 @@ source-board-769f4e73d34427714a,reComputer RK3576 Module Dev Kit,Seeed Studio,bo
 source-board-4eeb492918be405a72,reComputer RK3576-20,Seeed Studio,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-fd10e45093cc77bb26,reComputer RK3576-30,Seeed Studio,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-d58ca32f6fa0b35423,reComputer RK3588-30,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-source-board-b4dea0da76a7bbd456,SOM STM32MP157C,Seeed Studio,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+source-board-b4dea0da76a7bbd456,SOM STM32MP157C,Seeed Studio,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 source-board-1bc9746fa7191f556e,4WD Driver Platform V1.0,Seeed Studio,board,pinout-source,1,,0,9,38,False,Independent all-connector completeness review; Revision match and electrical limits
 source-board-127efc76086a5f08cd,AI Assistant (STM32N657),Seeed Studio,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 source-board-3a69c1ce6cc7bc4ff9,Atom Node,Seeed Studio,board,pinout-source,1,,0,4,18,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -2506,8 +2506,8 @@ lattepanda-iota,IOTA,LattePanda,board,pinout-source,2,,0,0,0,False,Independent a
 lattepanda-sigma,Sigma,LattePanda,board,pinout-source,5,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 lattepanda-v1,V1,LattePanda,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 lattepanda-3-delta,3 Delta,LattePanda,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-lattepanda-mu,Mu,LattePanda,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-lattepanda-mu-ultra,Mu Ultra,LattePanda,board,reference-only,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+lattepanda-mu,Mu,LattePanda,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+lattepanda-mu-ultra,Mu Ultra,LattePanda,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 milk-v-mars,Mars,Milk-V,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 lattepanda-alpha,Alpha,LattePanda,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 lattepanda-delta,Delta,LattePanda,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -2967,8 +2967,8 @@ sipeed-maix-ii-dock-v831,Maix-II Dock,Sipeed,board,linked-pinout,0,1,0,0,0,False
 sipeed-m1s-dock,M1s Dock,Sipeed,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 sipeed-m0p-dock,M0P Dock,Sipeed,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 sipeed-m0sense,M0sense,Sipeed,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
-sipeed-m0s-module,M0S module,Sipeed,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
-sipeed-maix-m1-m1w,Maix M1 / M1W modules,Sipeed,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+sipeed-m0s-module,M0S module,Sipeed,board,linked-pinout,0,1,1,1,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+sipeed-maix-m1-m1w,Maix M1 / M1W modules,Sipeed,board,linked-pinout,0,1,2,2,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 radxa-cm4-io-board,CM4 IO Board,Radxa,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 radxa-cm-a7-development-kit,CM-A7 development kit,Radxa,board,pinout-source,1,,0,1,40,False,Independent all-connector completeness review; Revision match and electrical limits
 particle-argon,Argon,Particle,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
@@ -3061,9 +3061,9 @@ pcbcupid-glyph-s3-lucid-gd008,GLYPH S3 Lucid,PCBCupid,board,linked-pinout,0,1,0,
 pcbcupid-glyph-s3-motor-driver-gd011,GLYPH S3 Motor Driver,PCBCupid,board,linked-pinout,0,1,0,0,0,False,Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
 raspberry-pi-compute-module-5,Compute Module 5,Raspberry Pi,board,pinout-source,2,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 raspberry-pi-compute-module-4s,Compute Module 4S,Raspberry Pi,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-raspberry-pi-compute-module-1,Compute Module 1,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-raspberry-pi-compute-module-3,Compute Module 3,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
-raspberry-pi-compute-module-3-plus,Compute Module 3+,Raspberry Pi,board,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-1,Compute Module 1,Raspberry Pi,board,pinout-source,1,,2,2,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-3,Compute Module 3,Raspberry Pi,board,pinout-source,1,,2,2,0,False,Independent all-connector completeness review; Revision match and electrical limits
+raspberry-pi-compute-module-3-plus,Compute Module 3+,Raspberry Pi,board,pinout-source,1,,2,2,0,False,Independent all-connector completeness review; Revision match and electrical limits
 bigtreetech-cb1,CB1,BIGTREETECH,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 bigtreetech-cb2,CB2,BIGTREETECH,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 radxa-cm4,Radxa CM4,Radxa,board,functions-only,0,,3,3,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
@@ -3079,9 +3079,9 @@ orange-pi-cm5,Orange Pi CM5,Orange Pi,board,functions-only,0,,3,3,0,False,Physic
 banana-pi-bpi-lm7,BPI-LM7,Banana Pi,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 spacemit-k3-pico-itx,K3 Pico-ITX,SpacemiT,board,missing,0,,0,0,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 seeed-studio-recomputer-rk3576-module,reComputer RK3576 Module,Seeed Studio,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
-milk-v-mars-cm-lite,Mars CM Lite,Milk-V,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
-milk-v-mars-cm-emmc,Mars CM eMMC,Milk-V,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
-pine64-soquartz,SOQuartz,PINE64,board,linked-reference,0,0,0,0,0,False,Physical connector map; Offline physical pinout; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-mars-cm-lite,Mars CM Lite,Milk-V,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+milk-v-mars-cm-emmc,Mars CM eMMC,Milk-V,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
+pine64-soquartz,SOQuartz,PINE64,board,functions-only,0,,2,2,0,False,Physical connector map; Independent all-connector completeness review; Revision match and electrical limits
 maker-adafruit-ca3cc11716cc,Adafruit MAX98357 I2S Class-D Amps - Stereo and Mono,Adafruit,maker,pinout-source,1,,0,1,9,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-m5stack-expansion-module-gps-v2-0,Module GPS v2.0,M5Stack,maker,pinout-source,1,,0,0,0,False,Independent all-connector completeness review; Revision match and electrical limits
 maker-existing-source-board-44364c1110885a327e,Module GPS v2.1,M5Stack,maker,pinout-source,2,,0,1,30,False,Independent all-connector completeness review; Revision match and electrical limits

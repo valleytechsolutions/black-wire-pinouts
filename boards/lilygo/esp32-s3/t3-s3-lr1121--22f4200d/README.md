@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t3-series/t3-s3-lr1121/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [T3-S3-LR1121 V1.3 Schematic](https://wiki.lilygo.cc/products/t3-series/t3-s3-v1.3/index/hardware/T3_S3_V1.3.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

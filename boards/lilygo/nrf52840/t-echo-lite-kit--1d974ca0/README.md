@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-echo-series/t-echo-lite-kit/)
 
+- **schematic / board**: [T-Echo-Lite V1.0 Schematic](https://wiki.lilygo.cc/products/t-echo-series/t-echo-lite/index/hardware/T-Echo-Lite_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

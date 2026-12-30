@@ -20,6 +20,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **datasheet / board**: [Particle Muon (PDF)](https://docs.particle.io/assets/pdfs/datasheets/muon-datasheet.pdf) · online
 - **datasheet / board**: [Particle Muon specifications and pin definitions](https://docs.particle.io/reference/datasheets/m-series/muon-datasheet/) · online
+- **schematic / board**: [Muon · schematic section](https://docs.particle.io/reference/datasheets/m-series/muon-datasheet/#schematics) · online
 
 The two center columns number the top-side 2×20 header. Use the cyan Muon names with the gray schematic nets. The outer columns give Raspberry Pi equivalents. Some lines are shared with onboard peripherals.
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-display-series/t-display-s3-amoled-1.64/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [T-Display-S3-AMOLED-1.64 V1.0 Schematic](https://wiki.lilygo.cc/products/t-display-series/t-display-s3-amoled-1.64/index/hardware/T-Display-AMOLED-1.64_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

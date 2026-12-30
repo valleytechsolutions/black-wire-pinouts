@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **datasheet / component**: [SX1262 datasheet](https://wiki.lilygo.cc/datasheet/DS_SX1261_SX1262.pdf) · online
 - **datasheet / component**: [BHI260AP datasheet](https://wiki.lilygo.cc/datasheet/bst-bhi260ap-ds000.pdf) · online
 - **datasheet / component**: [MIA-M10Q datasheet](https://wiki.lilygo.cc/datasheet/MIA-M10Q_DataSheet_UBX-22015849.pdf) · online
+- **schematic / board**: [T-Lora Pager Schematic PDF](https://wiki.lilygo.cc/products/t-lora-series/t-lora-pager/index/hardware/T-Lora%20Pager%20V1.0%20SCH%2025-06-13.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

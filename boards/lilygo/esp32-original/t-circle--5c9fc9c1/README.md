@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/other/t-circle/)
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
+- **schematic / board**: [T-Circle V1.0 schematic](https://wiki.lilygo.cc/products/other/t-circle/index/hardware/T-Circle-V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

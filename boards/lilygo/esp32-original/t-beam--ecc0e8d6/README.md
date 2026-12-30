@@ -18,6 +18,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [ESP32 silicon datasheet](https://documentation.espressif.com/esp32_datasheet_en.pdf) · online
 - **datasheet / component**: [SX1276 datasheet](https://wiki.lilygo.cc/datasheet/SX1276-7-8-9_Datasheet.pdf) · online
+- **schematic / board**: [T-Beam V1.0 Schematic](https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/hardware/LilyGo_TBeam_V1.0.pdf) · online
+- **schematic / board**: [T-Beam V1.1 Schematic](https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/hardware/LilyGo_TBeam_V1.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

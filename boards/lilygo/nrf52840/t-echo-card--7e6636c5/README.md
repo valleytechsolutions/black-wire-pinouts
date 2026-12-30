@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [SX1262 datasheet](https://wiki.lilygo.cc/datasheet/DS_SX1261_SX1262.pdf) · online
 - **datasheet / component**: [ICM-20948 datasheet](https://wiki.lilygo.cc/datasheet/ds-000189-icm-20948-datasheet.pdf) · online
+- **schematic / board**: [T-Echo Card Schematic](https://wiki.lilygo.cc/products/t-echo-series/t-echo-card/index/hardware/T-Echo-Lite-Card_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

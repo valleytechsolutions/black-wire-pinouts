@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **datasheet / component**: [MAX-M10S datasheet](https://wiki.lilygo.cc/datasheet/MAX-M10S_DataSheet_UBX-20035208.pdf) · online
 - **datasheet / component**: [QMI8658 datasheet](https://wiki.lilygo.cc/datasheet/QMI8658A%20Datasheet%20Rev1.0.pdf) · online
 - **datasheet / component**: [BME280 datasheet](https://wiki.lilygo.cc/datasheet/bst-bme280-ds002.pdf) · online
+- **schematic / board**: [T-Beam Supreme Schematic PDF](https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/hardware/T-Beam-S3-Supreme-V3.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

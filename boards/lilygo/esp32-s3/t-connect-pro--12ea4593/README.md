@@ -18,6 +18,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 - **datasheet / component**: [SX1262 datasheet](https://wiki.lilygo.cc/datasheet/DS_SX1261-2_V2_1.pdf) · online
+- **schematic / board**: [T-Connect-Pro_V1.0 Schematic](https://wiki.lilygo.cc/products/t-connect-series/t-connect-pro/index/hardware/T-Connect-Pro_V1.0.pdf) · online
+- **schematic / board**: [T-Connect-Pro_V1.1 Schematic](https://wiki.lilygo.cc/products/t-connect-series/t-connect-pro/index/hardware/T-Connect-Pro_v1.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

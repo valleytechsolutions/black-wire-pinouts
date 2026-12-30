@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-halow-series/t-halow-p4/)
 
 - **datasheet / component**: [ESP32-P4 silicon datasheet · preliminary](https://documentation.espressif.com/esp32-p4_datasheet_en.pdf) · online
+- **schematic / board**: [T-Halow P4 V0.2 Schematic](https://wiki.lilygo.cc/products/t-halow-series/t-halow-p4/index/hardware/T-Halow-P4-V0.2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

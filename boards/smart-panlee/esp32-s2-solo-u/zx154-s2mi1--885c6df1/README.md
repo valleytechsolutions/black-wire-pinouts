@@ -16,17 +16,18 @@ The PCB connector drawing associates the programming and expansion contacts with
 
 Board datasheet: **recorded**. Visual reference: **available**.
 
-[Manufacturer model documentation](https://doc.panel-tag.com/ESP32-S2/board.html)
+[Smart Panlee · ZX154-S2MI1](https://doc.panel-tag.cn/ESP32-S2/board.html)
 
-- **connector-reference / connector**: [Physical programming and expansion contact diagram](https://doc.panel-tag.com/_static/espboard/ESP32S2/ZX154-S2MI1-DATASHEET.pdf#page=13) · online
+- **connector-reference / connector**: [Physical programming and expansion contact diagram · V1.0.0 (Chinese PDF)](https://doc.panel-tag.cn/_static/espboard/ESP32S2/ZX154-S2MI1-DATASHEET.pdf#page=13) · online
 
 The PCB connector drawing associates the programming and expansion contacts with labeled signals. The preceding page locates the display FPC.
 
-Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The commercial guide links to the original. Manufacturer retains rights.
+Shenzhen QM Smart Panlee Technology Co., Ltd. manufacturer documentation. The guide links to the original. Manufacturer retains rights.
 
 SHA-256 of manufacturer original: `784c777e19f2746f87265cc25f46003514fdc033f4b138d6893863aba1bb8c71`
 
-- **datasheet / board**: [Manufacturer model datasheet](https://doc.panel-tag.com/_static/espboard/ESP32S2/ZX154-S2MI1-DATASHEET.pdf) · online
+- **datasheet / board**: [ZX154-S2MI1 V1.0.0 · datasheet (Chinese)](https://doc.panel-tag.cn/_static/espboard/ESP32S2/ZX154-S2MI1-DATASHEET.pdf) · online
+- **schematic / board**: [ZX154-S2MI1 · reduced schematic · PDF pp. 11–13](https://doc.panel-tag.cn/_static/espboard/ESP32S2/ZX154-S2MI1-DATASHEET.pdf#page=11) · online
 
 The PCB connector drawing associates the programming and expansion contacts with labeled signals. The preceding page locates the display FPC.
 

@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/)
 
 - **datasheet / component**: [ESP32-S3 datasheet](https://wiki.lilygo.cc/datasheet/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [T-Deck Pro V1.0 Schematic](https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/hardware/T-DeckPro-V1.0-24-05-16.pdf) · online
+- **schematic / board**: [T-Deck Pro V1.1 Schematic](https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/hardware/H693-H779-T-DeckPro-V1.1-25-09-15.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

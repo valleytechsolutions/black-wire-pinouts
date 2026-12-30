@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [T-TWR-Plus Rev2.1 Schematic](https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/hardware/T-TWR-Plus_Rev2.1.pdf) · online
+- **schematic / board**: [T-TWR-Plus Rev2.0 Schematic](https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/hardware/T-TWR-Plus_Rev2.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

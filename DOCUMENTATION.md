@@ -4,7 +4,7 @@ Every catalog listing has an explicit datasheet, original-website and visual sta
 
 | Listings | Board datasheet | Board schematic | Both | Hardware manual | Visual reference | Recorded manufacturer link | Checked model page |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| board: 3083 | 508 | 982 | 160 | 1248 | 2694 | 2670 | 1660 |
+| board: 3083 | 569 | 1311 | 236 | 1260 | 2696 | 2696 | 1686 |
 | maker: 1058 | 233 | 363 | 56 | 527 | 1032 | 1022 | 778 |
 
 [Compute modules and revision notes](docs/COMPUTE-MODULES.md) · [Contact assignments](catalog/compute-module-contacts.csv)

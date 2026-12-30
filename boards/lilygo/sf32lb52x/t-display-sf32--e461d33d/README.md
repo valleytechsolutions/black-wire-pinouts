@@ -17,6 +17,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-display-series/t-display-sf32/)
 
 - **datasheet / component**: [BME280 datasheet](https://wiki.lilygo.cc/datasheet/BME280.pdf) · online
+- **schematic / board**: [T-Display SF32 V1.0 Schematic (2026-04-02)](https://wiki.lilygo.cc/products/t-display-series/t-display-sf32/index/hardware/T-Display-SF32-V1.0-2026-04-02.pdf) · online
+- **schematic / board**: [T-Display SF32 V1.0 Schematic (2026-05-11)](https://wiki.lilygo.cc/products/t-display-series/t-display-sf32/index/hardware/T-Display-SF32-V1.0-2026-05-11.pdf) · online
+- **schematic / board**: [T-Display SF32 V1.0 Schematic](https://wiki.lilygo.cc/products/t-display-series/t-display-sf32/index/hardware/T-Display-SF32-V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -2,7 +2,7 @@
 
 [Search devices in the browser guide](https://valleytech-black-wire-guide.pages.dev/?tab=devices) · [All boards](BROWSE.md) · [First Edition](EDITION.md)
 
-**426 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
+**428 device records with saved files or linked hardware documentation.** Includes handhelds, radio nodes, wearables, cameras, displays and controllers. Counts include unreviewed source records and supporting references; not every record has a full physical pinout.
 
 Original manufacturer images remain unchanged. Revision and partial-map notes live on each device page.
 
@@ -240,6 +240,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | Inland | [Inland ESP32-32E 2.8-inch display / SKU 954578](boards/inland/esp32/inland-esp32-32e-2-8-inch-display-sku-954578--a84ce85f/README.md) | ESP32 | 0 | 1 |
 | LILYGO | [Mini E-Paper 1.02 Core](boards/lilygo/esp32-original/mini-e-paper-1.02-core--2baac416/README.md) | ESP32 original | 1 | 1 |
 | LILYGO | [T-Circle](boards/lilygo/esp32-original/t-circle--5c9fc9c1/README.md) | ESP32 original | 1 | 1 |
+| LILYGO | [T-Circle S3](boards/lilygo/esp32-s3/t-circle-s3--c11642c3/README.md) | ESP32-S3 | 0 | 0 |
 | LILYGO | [T-Circle-S3](boards/lilygo/esp32-s3/t-circle-s3--182be220/README.md) | ESP32-S3 | 0 | 2 |
 | LILYGO | [T-Display](boards/lilygo/esp32-original/t-display--ff5a78e3/README.md) | ESP32 original | 1 | 1 |
 | LILYGO | [T-Display Bar](boards/lilygo/esp32-s3/t-display-bar--4b837e60/README.md) | ESP32-S3 | 1 | 1 |
@@ -252,6 +253,7 @@ Original manufacturer images remain unchanged. Revision and partial-map notes li
 | LILYGO | [T-Display RP2040](boards/lilygo/rp2040/t-display-rp2040--252a27aa/README.md) | RP2040 | 1 | 1 |
 | LILYGO | [T-Display S3 AMOLED 1.43](boards/lilygo/esp32-s3/t-display-s3-amoled-1.43--110e3894/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-Display S3 AMOLED 1.64](boards/lilygo/esp32-s3/t-display-s3-amoled-1.64--8a772267/README.md) | ESP32-S3 | 1 | 1 |
+| LILYGO | [T-Display S3 AMOLED 1.75](boards/lilygo/esp32-s3/t-display-s3-amoled-1-75--e9eb394a/README.md) | ESP32-S3 | 0 | 0 |
 | LILYGO | [T-Display S3 AMOLED Plus](boards/lilygo/esp32-s3/t-display-s3-amoled-plus--7bf2bdb8/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-Display S3 Long](boards/lilygo/esp32-s3/t-display-s3-long--a3f39c9c/README.md) | ESP32-S3 | 1 | 1 |
 | LILYGO | [T-Display S3 Pro](boards/lilygo/esp32-s3/t-display-s3-pro--e088979a/README.md) | ESP32-S3 | 2 | 2 |

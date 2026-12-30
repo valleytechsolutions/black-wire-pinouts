@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-halow-series/t-halow/)
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
+- **schematic / board**: [T-Halow V1.0 (Version 1) Schematic](https://wiki.lilygo.cc/products/t-halow-series/t-halow/index/hardware/T-Halow-V1.0-24-08-23-Version1.pdf) · online
+- **schematic / board**: [T-Halow V1.0 (Version 2) Schematic](https://wiki.lilygo.cc/products/t-halow-series/t-halow/index/hardware/T-Halow-V1.0-24-04-16-Version2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

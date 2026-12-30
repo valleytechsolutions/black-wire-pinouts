@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-halow-series/t-halow-rj45/)
 
+- **schematic / board**: [T-Halow RJ45 V0.1 Schematic](https://wiki.lilygo.cc/products/t-halow-series/t-halow-rj45/index/hardware/T-Halow-RJ45-V0.1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

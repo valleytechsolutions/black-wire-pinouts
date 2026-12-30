@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **datasheet / component**: [SSD1306 datasheet](https://wiki.lilygo.cc/datasheet/SSD1306.pdf) · online
 - **datasheet / component**: [SX1276 datasheet](https://wiki.lilygo.cc/datasheet/SX1276-7-8-9_Datasheet.pdf) · online
 - **datasheet / component**: [ESP32-Pico-D4 datasheet](https://wiki.lilygo.cc/datasheet/esp32-pico-d4_datasheet_en.pdf) · online
+- **schematic / board**: [T3-TCXO V3.0 Schematic](https://wiki.lilygo.cc/products/t3-series/t3-txco/index/hardware/T3_V3.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

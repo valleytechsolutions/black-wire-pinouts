@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **datasheet / component**: [ESP32-S3 silicon datasheet](https://documentation.espressif.com/esp32-s3_datasheet_en.pdf) · online
 - **datasheet / component**: [ED047TC1 datasheet](https://wiki.lilygo.cc/datasheet/ED047TC1.pdf) · online
+- **schematic / board**: [T5 E-Paper S3 Pro V1.0 Schematic](https://wiki.lilygo.cc/products/t5-series/t5-e-paper-s3-pro/index/hardware/T5-E-paper-S3-Pro-V1.0-24-12-24.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

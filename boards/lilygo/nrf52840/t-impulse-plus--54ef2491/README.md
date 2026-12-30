@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.lilygo.cc/products/t-impulse-series/t-impulse-plus/)
 
+- **schematic / board**: [T-Impulse-Plus_V1.0 Schematic](https://wiki.lilygo.cc/products/t-impulse-series/t-impulse-plus/index/hardware/T-Impulse-Plus_V1.0.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

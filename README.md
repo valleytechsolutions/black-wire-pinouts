@@ -16,7 +16,13 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.17**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.18**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Module contacts and board documents / 2026.12.18
+
+Find the [module directory](docs/COMPUTE-MODULES.md), [board coverage](DOCUMENTATION.md) and [manufacturer evidence](catalog/module-documentation-2026.12.18.json). This update adds 2,585 positions across 29 sheets, including front and back views for LattePanda Mu and Mu Ultra. Check the connector side, option links and hardware revision before wiring. Unspecified contacts are unresolved.
+
+The Smart Panlee ETH01-Evo diagrams and interface table disagree on B3 and B12. Leave both contacts disconnected pending confirmation. Check the revision notes on the UR-4848 before using its drawings.
 
 ## Compute modules and board schematics / 2026.12.17
 
