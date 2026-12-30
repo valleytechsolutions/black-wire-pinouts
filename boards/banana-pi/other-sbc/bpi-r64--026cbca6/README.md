@@ -4,7 +4,7 @@
 
 Revision: Not identified
 
-Coverage: Numbered connector reference. Check shared RF control at 7 and 15. Use routed labels for UART. PCM legend differs from I²S nets.
+Coverage: CON2 only. Check shared RF control at 7 and 15. Use routed labels for UART. PCM legend differs from I²S nets.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-r64)
 
@@ -19,6 +19,24 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Banana Pi BPI-R64 · CON2 · 1–40
+
+**pinout image** · Component side. Pin 1 beside PoE header. Ethernet jacks at top. PoE above the pin strip. Checked 40 positions against the published header record. No bench test. · PNG
+
+[![BPI-R64 reference preview](../../../../library/thumbs/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.webp)](../../../../library/media/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.png)
+
+[Open original reference](../../../../library/media/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.png) · [Source 2](https://drive.google.com/file/d/1HIqlbDJ1nRUE5OWEKelv1hYq7iH0LhkL/view#page=14) · [Source 3](https://docs.banana-pi.org/picture/banana_pi_bpi-r64_interface.jpg) · [Source 4](https://creativecommons.org/licenses/by/4.0/)
+
+Check shared RF control at 7 and 15. Use routed labels for UART. PCM legend differs from I²S nets.
+
+Image revision: MT7622 V1.2 · 2G iPA  /  Schematic p. 14
+
+SHA-256: `6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2`
 
 ## Banana Pi BPI-R64 · CON2 · 1–40
 

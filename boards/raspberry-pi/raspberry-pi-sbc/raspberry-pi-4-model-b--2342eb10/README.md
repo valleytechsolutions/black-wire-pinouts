@@ -18,6 +18,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 
 - **datasheet / board**: [Raspberry Pi 4 Model B datasheet](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf) · online
 - **schematic / board**: [Raspberry Pi 4 Model B · Reduced schematic](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf) · online
+- **mechanical-drawing / board**: [Raspberry Pi 4 Model B · mechanical drawing · RP-008343](https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008343-DS-1-raspberry-pi-4-mechanical-drawing.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

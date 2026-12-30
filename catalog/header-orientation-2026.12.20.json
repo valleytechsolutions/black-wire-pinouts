@@ -1,0 +1,73 @@
+{
+  "checked": "2026-12-29",
+  "scope": "Six Banana Pi headers. Photo hashes identify the manufacturer orientation evidence. Pin assignments come from the cited schematic or table. Original photographs remain with the publisher.",
+  "records": [
+    {
+      "id": "banana-pi-other-sbc-bpi-m2-zero",
+      "photo": "https://docs.banana-pi.org/bpi-m2zero/banana_pi_bpi-m2_zero_interface.jpg",
+      "photoSha256": "883c19af9f432b610c1dfa8b4070f72b382423b5790f4be40e3b4a796fe1ad7b",
+      "marker": "Square pad at the microSD end",
+      "orientation": "microSD at top, camera below. HDMI and USB face left.",
+      "connector": "CON2",
+      "signals": [
+        "https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r4",
+      "photo": "https://docs.banana-pi.org/r4_251119_.jpg",
+      "photoSha256": "87b1439e8f0aef643a2e569e9750428ed9c3049d5aa3d4615693e7216eaa6b76",
+      "marker": "Pin 1 dot on component side",
+      "orientation": "SIM sockets at top. Ethernet and SFP cages below.",
+      "connector": "CON2",
+      "signals": [
+        "https://drive.google.com/file/d/1r-c2urU-DFVHpZ7cRk2qzKtVB8tg82mZ/view#page=2"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-f3",
+      "photo": "https://docs.banana-pi.org/bpi-f3/banana_pi_bpi-f3_interface_new.jpg",
+      "photoSha256": "c5656406c7bb67421b442a2705b25e23aed745e974dfea84e89ad1e8ef5948f6",
+      "marker": "Dot below the debug header",
+      "orientation": "microSD at upper right. USB and Ethernet below.",
+      "connector": "J24",
+      "signals": [
+        "https://drive.google.com/file/d/19iLJ5xnCB_oK8VeQjkPGjzAn39WYyylv/view#page=28",
+        "https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r3",
+      "photo": "https://docs.banana-pi.org/picture/banana_pi_bpi-r3_interface.jpg",
+      "photoSha256": "0127819bf211f5fef4776ced09b23b63eab21d9eaffa6682d5d7e77f98bb575e",
+      "marker": "Pin 1 at the WPS end",
+      "orientation": "WPS above header. LAN jacks face left.",
+      "connector": "CON1",
+      "signals": [
+        "https://drive.google.com/file/d/1ED2z_e01Y0e6LDzMC_vLhCsTHEZTGwcg/view#page=6"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r64",
+      "photo": "https://docs.banana-pi.org/picture/banana_pi_bpi-r64_interface.jpg",
+      "photoSha256": "350209c9a160e7c8bf8d4a10c7b069fff820b1d78707e178f22057dea71cf738",
+      "marker": "Pin 1 beside PoE header",
+      "orientation": "Ethernet jacks at top. PoE above the pin strip.",
+      "connector": "CON2",
+      "signals": [
+        "https://drive.google.com/file/d/1HIqlbDJ1nRUE5OWEKelv1hYq7iH0LhkL/view#page=14"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m2c",
+      "photo": "https://docs.banana-pi.org/bpi-m2c/m2c_interface_en_2000px_261204.jpg",
+      "photoSha256": "5226251f205cf42d6cc455e6a44161e8d9d24b3cc6959462344af95a7f8db5cf",
+      "marker": "Pin 1 beside outer pin 2",
+      "orientation": "Ethernet and USB below. HDMI faces left.",
+      "connector": "J9101",
+      "signals": [
+        "https://drive.google.com/file/d/1ReHhmQ-2j-pg0f_MR709SlUuxch-1xtc/view#page=32"
+      ]
+    }
+  ]
+}

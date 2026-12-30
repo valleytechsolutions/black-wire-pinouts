@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-R2/BananaPi_BPI-R2)
 
 - **schematic / board**: [BPI-R2 · V1.2 · schematic](https://drive.google.com/file/d/1ndEGlHUe73mitA_HaJL5q4hFzes5pJdn/view) · online
+- **schematic / board**: [BPI-R2 · V1.1 schematic · June 2017](https://drive.google.com/file/d/0B4PAo2nW2KfnbVZzeDJERGd2SDg/view?resourcekey=0-U7Lm2a1usbC3PW6yfORkMg) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -12,10 +12,11 @@ Architecture: **x86**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.lattepanda.com/content/1st_edition/hardware_introduction/)
 
+- **datasheet / board**: [LattePanda V1 · Z8350 product specification · verify storage by SKU](https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20V1%20Specs_Selection%20Guide%5BDFR0444%5D%5BDFR0418%5D%5BDFR0419%5D%5BDFR0470-ENT%5D.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

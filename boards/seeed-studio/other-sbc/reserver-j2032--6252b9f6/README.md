@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reServer_J2032_Flash_Jetpack/)
 
 - **datasheet / board**: [reServer J2032 · Jetson NX 16 GB datasheet](https://files.seeedstudio.com/products/reServer%20J2032%20datasheet.pdf) · online
+- **schematic / carrier**: [reServer J2032 · carrier schematic · V1.2](https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reServer%20Jetson%20carrier%20board/reServer%20J2032/Schematic/reServer%20J2032%20V1.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

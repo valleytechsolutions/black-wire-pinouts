@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Raspberry Pi · standard GPIO reference](https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png) · online
 - **hardware-guide / board**: [Raspberry Pi · model guide](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc) · online
 - **schematic / board**: [Raspberry Pi · reduced schematics](https://datasheets.raspberrypi.com/rpizero/raspberry-pi-zero-reduced-schematics.pdf) · online
+- **mechanical-drawing / board**: [Raspberry Pi Zero · mechanical drawing · RP-008365](https://pip-assets.raspberrypi.com/categories/579-raspberry-pi-zero/documents/RP-008365-DS-1-raspberry-pi-zero-mechanical-drawing.pdf) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

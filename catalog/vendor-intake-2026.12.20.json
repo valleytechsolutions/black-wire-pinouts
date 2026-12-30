@@ -1,0 +1,934 @@
+{
+  "snapshot": "2026.12.20",
+  "checked": "2026-12-29",
+  "records": [
+    {
+      "id": "banana-pi-other-sbc-bpi-aim7",
+      "name": "BPI-AIM7",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 2,
+      "references": 2,
+      "launch": "Documented",
+      "revision": "BPI-AIM7 · Development carrier only",
+      "scope": "CON2 on the AIM7 V1.2 module has 260 contacts. The 40-pin map is for the carrier. Confirm contacts 96 and 235 and fitted options at 98 and 100.",
+      "source": "https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7",
+      "sources": [
+        "https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing",
+        "https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing",
+        "https://docs.armsom.org/assets/images/armsom-aim7-front&back-8b3892a9763917c78fcd9523dc0cbf4b.png",
+        "https://docs.armsom.org/armsom-aim7",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-f3",
+      "name": "BPI-F3",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J24 only. Pin 26 per J24. Check JTAG and SPI LCD sharing on GPIO70–74, 91–92. Debug UART on 8/10. See p. 12.",
+      "source": "https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3",
+      "sources": [
+        "https://drive.google.com/file/d/19iLJ5xnCB_oK8VeQjkPGjzAn39WYyylv/view#page=28",
+        "https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3",
+        "https://docs.banana-pi.org/bpi-f3/banana_pi_bpi-f3_interface_new.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m1",
+      "name": "BPI-M1",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.banana-pi.org/en/BPI-M1/BananaPi_BPI-M1",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfncXZoNEJ1bzRUeXM/view?resourcekey=0-025Tqs3P5dzoHU0OwtXC2A",
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnUmpzOGVRal93VWs/view?resourcekey=0-jFsV51Lge5_6JFXyjASjkg"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m2-magic",
+      "name": "BPI-M2 Magic",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-M2 Magic · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-M2_Magic/BananaPi_BPI-M2_Magic",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfndHY1VF9UWXl2Rm8/view?resourcekey=0-S-QWW1PRYCWpnsezmGYJ7w"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m2-ultra",
+      "name": "BPI-M2 Ultra",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-M2 Ultra · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfndUZobUNSQ0YtalE/view?resourcekey=0-XfExSWAEL4uJJvvz5X910w",
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnMVRHR1NlVEw1dEE/view?resourcekey=0-a94kq8-18L8WkggdWAdElQ"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m2-zero",
+      "name": "BPI-M2 Zero",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON2 only. CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART.",
+      "source": "https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero",
+      "sources": [
+        "https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero",
+        "https://docs.banana-pi.org/bpi-m2zero/banana_pi_bpi-m2_zero_interface.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m2c",
+      "name": "BPI-M2C",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J9101 only. Net labels override generic symbols. Pins 8/10 route UART7 and 11/13 UART6. Check pin 26 before SPI use.",
+      "source": "https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C",
+      "sources": [
+        "https://drive.google.com/file/d/1ReHhmQ-2j-pg0f_MR709SlUuxch-1xtc/view#page=32",
+        "https://docs.banana-pi.org/bpi-m2c/m2c_interface_en_2000px_261204.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m3",
+      "name": "BPI-M3",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-M3 · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-M3/BananaPi_BPI-M3",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnY2dSS1ZzUlpyTDQ/view?resourcekey=0-WdF9yYKr5CF7-5VDdLakMA",
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnTFMza29rZkpNZUU/view?resourcekey=0-mo8BTJ1y7Ajc2c9r3U_T-Q"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m4s",
+      "name": "BPI-M4S",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-M4S · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-M4S/BananaPi_BPI-M4S",
+      "sources": [
+        "https://drive.google.com/file/d/1xjWPhV-MmnkWYA3UbQ8IsfPALohz1iFM/view"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m7s",
+      "name": "BPI-M7S",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-M7S/BananaPi_BPI-M7S",
+      "sources": [
+        "https://drive.google.com/file/d/1ISVjJtv5FUzyiztoZTvDC2zNl_UeeghF/view",
+        "https://drive.google.com/file/d/1e5nymUfofSMiNzY7mOQDOzy0FcipPZKV/view"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r1",
+      "name": "BPI-R1",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://docs.banana-pi.org/en/BPI-R1/BananaPi_BPI-R1",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnNTBaVENGeHZfSzA/view?resourcekey=0-OAIaxA0OBePQR21xEDSRhw",
+        "https://drive.google.com/file/d/0B4PAo2nW2Kfnc1FERlV6U1N0MTQ/view?resourcekey=0--jX76ZorcTWRD-gkY1SJxA",
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnOTN4R2VRUXFGazg/view?resourcekey=0-5mPGxzCAbHU0puUhwAPkYw"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r2",
+      "name": "BPI-R2",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://docs.banana-pi.org/en/BPI-R2/BananaPi_BPI-R2",
+      "sources": [
+        "https://drive.google.com/file/d/0B4PAo2nW2KfnbVZzeDJERGd2SDg/view?resourcekey=0-U7Lm2a1usbC3PW6yfORkMg"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r3",
+      "name": "BPI-R3",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON1 only. Use routed nets. Pins 8/10/11/13 differ from the generic UART legend. Verify SPI mux at 19/21/23/24.",
+      "source": "https://docs.banana-pi.org/en/BPI-R3/BananaPi_BPI-R3",
+      "sources": [
+        "https://drive.google.com/file/d/1ED2z_e01Y0e6LDzMC_vLhCsTHEZTGwcg/view#page=6",
+        "https://docs.banana-pi.org/picture/banana_pi_bpi-r3_interface.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r4",
+      "name": "BPI-R4",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON2 only. Use net labels. Check mux before use. UART and JTAG share lines. Pin 26 is PCM/I²S on the net.",
+      "source": "https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4",
+      "sources": [
+        "https://drive.google.com/file/d/1r-c2urU-DFVHpZ7cRk2qzKtVB8tg82mZ/view#page=2",
+        "https://docs.banana-pi.org/r4_251119_.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-r64",
+      "name": "BPI-R64",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON2 only. Check shared RF control at 7 and 15. Use routed labels for UART. PCM legend differs from I²S nets.",
+      "source": "https://docs.banana-pi.org/en/BPI-R64/BananaPi_BPI-R64",
+      "sources": [
+        "https://drive.google.com/file/d/1HIqlbDJ1nRUE5OWEKelv1hYq7iH0LhkL/view#page=14",
+        "https://docs.banana-pi.org/picture/banana_pi_bpi-r64_interface.jpg",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-w3",
+      "name": "BPI-W3",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-W3 · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing. Unspecified contacts 37 must be left open.",
+      "source": "https://docs.banana-pi.org/en/BPI-W3/BananaPi_BPI-W3",
+      "sources": [
+        "https://drive.google.com/file/d/1xR-_73RTY7T9nsMaYFg6a1wgkXybtk15/view",
+        "https://drive.google.com/file/d/1K2vrI0MfX7pz_FqNclAYYkgT9Ede1sAW/view",
+        "https://drive.google.com/file/d/1LPEwbBAjbJN5pBa4kvv9gTvGSwMxc9sB/view"
+      ]
+    },
+    {
+      "id": "lattepanda-3-delta",
+      "name": "3 Delta",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/3rd_delta_edition/io_playability/",
+      "sources": [
+        "https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%203%20Delta%20Specs_Selection%20Guide%5BDFR0981%5D%5BDFR0982%5D.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-alpha",
+      "name": "Alpha",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/alpha_edition/io_playability/",
+      "sources": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/761/DFR0545_Web.pdf",
+        "https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/DFR0546_Web.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-delta",
+      "name": "Delta",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/alpha_edition/io_playability/",
+      "sources": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/764/DFR0543_Web.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-iota",
+      "name": "IOTA",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/iota_edition/io_playability_Internal/",
+      "sources": [
+        "https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/2026%20LattePanda%20catalog.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-mu",
+      "name": "Mu",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Edge connector mapped on both faces. Gold contacts at bottom. Front odd pins run left to right. Back even pins run right to left. Check the key and BIOS settings.",
+      "source": "https://docs.lattepanda.com/content/mu_edition/introduction/",
+      "sources": [
+        "https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20Mu%20Specs_Selection%20Guide%5BDFR1146%5D%5BDFR1147%5D%5BDFR1149%5D.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-sigma",
+      "name": "Sigma",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/sigma_edition/IO_Playability_Internal/",
+      "sources": [
+        "https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20Sigma%20Specs_Selection%20Guide%5BDFR1080%5D%5BDFR1081%5D%5BDFR1090%5D%5BDFR1091%5D.pdf"
+      ]
+    },
+    {
+      "id": "lattepanda-v1",
+      "name": "V1",
+      "brand": "LattePanda",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See original diagram",
+      "scope": "Physical pinout source collected; scope and revision require confirmation",
+      "source": "https://docs.lattepanda.com/content/1st_edition/hardware_introduction/",
+      "sources": [
+        "https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20V1%20Specs_Selection%20Guide%5BDFR0444%5D%5BDFR0418%5D%5BDFR0419%5D%5BDFR0470-ENT%5D.pdf"
+      ]
+    },
+    {
+      "id": "milk-v-other-sbc-duo",
+      "name": "Duo",
+      "brand": "Milk-V",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://github.com/milkv-duo/duo-files",
+      "sources": [
+        "https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo/hardware/duo-datasheet-v1.2.pdf"
+      ]
+    },
+    {
+      "id": "milk-v-other-sbc-duo-module-01-evb",
+      "name": "Duo Module 01 EVB",
+      "brand": "Milk-V",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J7 only. Component side, manufacturer photo rotated clockwise. J7 on the right with CAM connectors above, ARM / RV switch below. Contacts 1 and 2 at the top.",
+      "source": "https://milkv.io/docs/duo/getting-started/duo-module-01",
+      "sources": [
+        "https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo-module-01/evaluation-board/duomodule%2001%20evaluation%20board%20v1.1%20Schematic.pdf",
+        "https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo-module-01/duo-module-01/Duo_Module_V1.1_Schematic.pdf",
+        "https://raw.githubusercontent.com/milk-v/milkv.io/01bc64d3d71bce30faec2bc4ba6dd34310e4ac8c/static/docs/duo/dm01/dm01-evb-pinout.webp",
+        "https://milkv.io/docs/duo/getting-started/duo-module-01",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-4-pro",
+      "name": "Orange Pi 4 Pro",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.3.1; Orange Pi 4 Pro User Manual v1.4",
+      "scope": "Manufacturer diagram available online. Orange Pi 4 Pro User Manual v1.4 (PDF page 13). 40-pin expansion header and debug contacts.",
+      "source": "https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi4pro.conf",
+      "sources": [
+        "https://drive.google.com/file/d/1uBjcmxtbsLXRwO0SNQnwHng_JTqoSl7X/view"
+      ]
+    },
+    {
+      "id": "orange-pi-5b",
+      "name": "Orange Pi 5B",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "V1.0; Orange Pi 5B User Manual v1.5.1",
+      "scope": "Manufacturer diagram available online. Orange Pi 5B User Manual v1.5.1 (PDF page 16). 26-pin expansion and debug header.",
+      "source": "https://github.com/orangepi-xunlong/orangepi-build/blob/next/external/config/boards/orangepi5b.conf",
+      "sources": [
+        "https://drive.google.com/file/d/19iPdpAXhA1vFkVOgG5Sz7L6cV8BB6004/view"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-4b",
+      "name": "Orange Pi 4B",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4B",
+      "sources": [
+        "https://drive.google.com/file/d/1dvIoI21qW0P_cC69ABTM7r42iOzy4-Qn/view"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-r1-plus",
+      "name": "Orange Pi R1 Plus",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Orange Pi R1 Plus · v1.2",
+      "scope": "Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Ethernet jacks at bottom. Count from the square 5V pad up the right edge. Excludes debug UART.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1_Plus",
+      "sources": [
+        "https://drive.google.com/file/d/1SfniyIkr9pG5Okb4EgflQWtuVqUzVfVe/view"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-zero-plus-2",
+      "name": "Orange Pi Zero Plus 2",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Orange Pi Zero Plus 2 · OrangePi_zeroplus2(H5)",
+      "scope": "Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. H5 version only. Verify chip and board revision. This pin map does not cover the H2+ model.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_Plus_2",
+      "sources": [
+        "https://drive.google.com/file/d/1PSTZDrdCZjuWMRUX9DQTm2e7De6TXdnm/view"
+      ]
+    },
+    {
+      "id": "radxa-other-sbc-c200",
+      "name": "C200",
+      "brand": "Radxa",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J2 only. Ports at top. Pin 1 is below the USB-C end. Pins 27 and 28 are ID lines. Pin 26 routes to SPI0_CS1. Check pinmux.",
+      "source": "https://github.com/radxa/radxa-som-projects/tree/cf5a4b1984fb4321233d2439320bcaea05af4817/c200/radxa-c200",
+      "sources": [
+        "https://raw.githubusercontent.com/radxa/radxa-som-projects/cf5a4b1984fb4321233d2439320bcaea05af4817/c200/radxa-c200/radxa_c200_schematic_v1.11.pdf",
+        "https://raw.githubusercontent.com/radxa-docs/docs/df97d99c4e1a12f8f9d2afb129ed86bc33c050b5/static/img/c200/c200-40-pin-gpio.webp",
+        "https://raw.githubusercontent.com/radxa-docs/docs/e4cd27af6538bb1429a8a4d399dbf5ec1a0ba2f9/i18n/en/docusaurus-plugin-content-docs/current/som/nx/orin-nx/c200-orin/hardware-use/pin-gpio.md",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-3-model-a",
+      "name": "Raspberry Pi 3 Model A+",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 3 Model A+ · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/512-raspberry-pi-3-model-a/documents/RP-008330-DS-1-raspberry-pi-3-a-plus-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-3-model-b",
+      "name": "Raspberry Pi 3 Model B+",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 3 Model B+ · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/532-raspberry-pi-3-model-b/documents/RP-008337-DS-2-raspberry-pi-3-b-plus-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-4-model-b",
+      "name": "Raspberry Pi 4 Model B",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/545-raspberry-pi-4-model-b/documents/RP-008343-DS-1-raspberry-pi-4-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-5",
+      "name": "Raspberry Pi 5",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 5 · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008347-DS-1-raspberry-pi-5-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-500-plus",
+      "name": "Raspberry Pi 500 Plus",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 500 Plus · match the board revision and header markings",
+      "scope": "Rotated view. Pin 1 is at lower right, 40 at upper left. Match the printed rear-panel numbers. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/keyboard-computers/intro.adoc",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/1271-raspberry-pi-500/documents/RP-009158-MM-8-Raspberry%20Pi%20500_%20product%20brief.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-rpi3-b",
+      "name": "RPi3 B",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "RPi3 B · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/520-raspberry-pi-3-model-b/documents/RP-008335-DS-1-raspberry-pi-3-b-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero",
+      "name": "Raspberry Pi Zero",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Zero · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/579-raspberry-pi-zero/documents/RP-008365-DS-1-raspberry-pi-zero-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "name": "Raspberry Pi Zero 2 W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Underside only. Header at top. The numbers are drawing IDs, not GPIO numbers. Do not power internal rails.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf",
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008359-DS-1-raspberry-pi-zero-2-w-product-brief.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-w",
+      "name": "Raspberry Pi Zero W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Zero W · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "sources": [
+        "https://pip-assets.raspberrypi.com/categories/592-raspberry-pi-zero-w/documents/RP-008367-DS-1-raspberry-pi-zero-w-mechanical-drawing.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-recomputer-classic-j501",
+      "name": "reComputer Classic J501",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://wiki.seeedstudio.com/ai_robotics_seeed_agx_orin_dev_kit_getting_started/",
+      "sources": [
+        "https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Manual/AGX_P3737_A05_V1_20260605.pdf",
+        "https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Datasheet/100006184.pdf",
+        "https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Datasheet/100003716.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-reserver-j2032",
+      "name": "reServer J2032",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://wiki.seeedstudio.com/reServer_J2032_Flash_Jetpack/",
+      "sources": [
+        "https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reServer%20Jetson%20carrier%20board/reServer%20J2032/Schematic/reServer%20J2032%20V1.pdf"
+      ]
+    },
+    {
+      "id": "sipeed-lichee-pi-4a",
+      "name": "Lichee Pi 4A",
+      "brand": "Sipeed",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Lichee Pi 4A as illustrated by Sipeed. PCB revision unspecified.",
+      "scope": "J2501 and J2500 only. Component side with header pointing right. Each view keeps the white socket on the left and power contacts below ground. Lower row exposed without flipping the board.",
+      "source": "https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/th1520/lpi4a/1_intro.md",
+      "sources": [
+        "https://dl.sipeed.com/fileList/LICHEE/licheepi4a/02_Schematic/SIPEED_TH1520_EXPAND_LPI4A_51602_SCH.pdf",
+        "https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/lichee/th1520/lpi4a/assets/peripheral/io_map.png",
+        "https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/th1520/lpi4a/6_peripheral.md",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "sipeed-longan-pi-3h",
+      "name": "Longan Pi 3H",
+      "brand": "Sipeed",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Longan Pi 3H as illustrated by Sipeed. PCB revision unspecified.",
+      "scope": "J2 only. Component side, USB-C up. Even pins 40 to 2 down the outer left column. Odd pins 39 to 1 down the inner column.",
+      "source": "https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/1_intro.md",
+      "sources": [
+        "https://dl.sipeed.com/fileList/LONGAN/LonganPi3H/02_Schematic/LPi3H_33081_Schematic.pdf",
+        "https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/zh/longan/h618/lpi3h/assets/peripheral/io_map.jpeg",
+        "https://raw.githubusercontent.com/sipeed/sipeed_wiki/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/6_peripheral.md",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "recordId": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "label": "Raspberry Pi Zero 2 W · Underside test pads · guide IDs · 1–23",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/06bad47ea16f2c09863541d6f369272f3f5f3c970fa4846c09ebb9d95d1470d3.png",
+      "sourcePage": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "sha256": "06bad47ea16f2c09863541d6f369272f3f5f3c970fa4846c09ebb9d95d1470d3",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "RP-008361-DS-1 · PCB revision unspecified",
+      "review": "Checked the 23 functions and X/Y locations against the Raspberry Pi underside map and table. No bench test.",
+      "scope": "Underside only. Header at top. The numbers are drawing IDs, not GPIO numbers. Do not power internal rails.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/06bad47ea16f2c09863541d6f369272f3f5f3c970fa4846c09ebb9d95d1470d3.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "radxa-other-sbc-c200",
+      "label": "Radxa C200 · J2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d5b1d5484fc0d0d7ff59fd070dda7d3e5ee0c21bae6a6df6e1870c4607053fb2.png",
+      "sourcePage": "https://github.com/radxa/radxa-som-projects/tree/cf5a4b1984fb4321233d2439320bcaea05af4817/c200/radxa-c200",
+      "sha256": "d5b1d5484fc0d0d7ff59fd070dda7d3e5ee0c21bae6a6df6e1870c4607053fb2",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Radxa.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V1.11 · 40-pin header · component side",
+      "review": "Radxa board photo cross-checked with routed nets on page 18 of the C200 V1.11 schematic. The generic J2 symbol labels differ. Use the net names. No bench test.",
+      "scope": "Ports at top. Pin 1 is below the USB-C end. Pins 27 and 28 are ID lines. Pin 26 routes to SPI0_CS1. Check pinmux.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/d5b1d5484fc0d0d7ff59fd070dda7d3e5ee0c21bae6a6df6e1870c4607053fb2.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-aim7",
+      "label": "Banana Pi BPI-AIM7 · CON2 · Underside · 260–2",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7",
+      "sha256": "107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "ArmSoM AIM7 V1.2 · CON2 · 10 Nov 2026 reference",
+      "review": "ArmSoM V1.2 CON2 pin table, module photos and schematic page 24. Match the notch between positions 144 and 145. Edge coverage only. No bench test.",
+      "scope": "Gold edge down. Underside even 260–2, left to right. Check HPD level on pin 96 and assembly options on 98 and 100. Check mux and level translators.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-aim7",
+      "label": "Banana Pi BPI-AIM7 · CON2 · Component side · 1–259",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7",
+      "sha256": "06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "ArmSoM AIM7 V1.2 · CON2 · 10 Nov 2026 reference",
+      "review": "ArmSoM V1.2 CON2 pin table, module photos and schematic page 24. Match the notch between positions 144 and 145. Edge coverage only. No bench test.",
+      "scope": "Gold edge down. Component side odd 1–259, left to right. Verify backup supply range on pin 235 before use. Check mux and level translators.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "milk-v-other-sbc-duo-module-01-evb",
+      "label": "Milk-V Duo Module 01 EVB · J7 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7865daab6f9f111dafe286520bae88ec6f038e4df10321bef4be946833162f88.png",
+      "sourcePage": "https://milkv.io/docs/duo/getting-started/duo-module-01",
+      "sha256": "7865daab6f9f111dafe286520bae88ec6f038e4df10321bef4be946833162f88",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Milk-V.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "MC003_IOB V1.1",
+      "review": "Checked EVB V1.1 J7 pin order against the physical photo and 26-pin table. Cross-checked each GPIO and selected function with module V1.1 mux labels. J7 contacts 8 and 10 follow wired UART0 nets and the 26-pin table. Module sheet 6 confirms UART0_TX boot strap and UART0_RX on XGPIOA17. No bench test.",
+      "scope": "Component side, manufacturer photo rotated clockwise. J7 on the right with CAM connectors above, ARM / RV switch below. Contacts 1 and 2 at the top.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/7865daab6f9f111dafe286520bae88ec6f038e4df10321bef4be946833162f88.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "sipeed-lichee-pi-4a",
+      "label": "Sipeed Lichee Pi 4A · J2501 and J2500 · 1–10",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/702938690f4e047602cedd323178c2431f6beb99c6709a20f7c62d3db25b3db8.png",
+      "sourcePage": "https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/th1520/lpi4a/1_intro.md",
+      "sha256": "702938690f4e047602cedd323178c2431f6beb99c6709a20f7c62d3db25b3db8",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Sipeed.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "51602",
+      "review": "Checked J2501 and J2500 against carrier 51602 p. 17 and the Sipeed physical I/O map. The map gives TOP/BOTTOM aliases. The schematic identifies headers by power rail and signal sequence. Checked translated UART0 nets and resistor networks on the RX lines. Excludes 51601. No bench test.",
+      "scope": "Component side with header pointing right. Each view keeps the white socket on the left and power contacts below ground. Lower row exposed without flipping the board.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/702938690f4e047602cedd323178c2431f6beb99c6709a20f7c62d3db25b3db8.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "sipeed-longan-pi-3h",
+      "label": "Sipeed Longan Pi 3H · J2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5aba1b8c2e27edde949e55eb65abd4029975436cd9bca6cdc8b583c977ff30ff.png",
+      "sourcePage": "https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/1_intro.md",
+      "sha256": "5aba1b8c2e27edde949e55eb65abd4029975436cd9bca6cdc8b583c977ff30ff",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Sipeed.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "33081",
+      "review": "Checked J2 positions against the physical I/O map and 33081 schematic p. 2. Cross-checked selected functions against H618 mux labels on the same sheet. No bench test.",
+      "scope": "Component side, USB-C up. Even pins 40 to 2 down the outer left column. Odd pins 39 to 1 down the inner column.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/5aba1b8c2e27edde949e55eb65abd4029975436cd9bca6cdc8b583c977ff30ff.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-m2c",
+      "label": "Banana Pi BPI-M2C · J9101 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/99b411142009a78204a027f45e40e4dd89383bf5d17caaa5220c53ac83db2bae.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C",
+      "sha256": "99b411142009a78204a027f45e40e4dd89383bf5d17caaa5220c53ac83db2bae",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V10 release · sheet 39 T00  /  Schematic p. 32",
+      "review": "Component side. Pin 1 beside outer pin 2. Ethernet and USB below. HDMI faces left. Checked 40 positions against the published header record. No bench test.",
+      "scope": "Net labels override generic symbols. Pins 8/10 route UART7 and 11/13 UART6. Check pin 26 before SPI use.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/99b411142009a78204a027f45e40e4dd89383bf5d17caaa5220c53ac83db2bae.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-r64",
+      "label": "Banana Pi BPI-R64 · CON2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-R64/BananaPi_BPI-R64",
+      "sha256": "6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "MT7622 V1.2 · 2G iPA  /  Schematic p. 14",
+      "review": "Component side. Pin 1 beside PoE header. Ethernet jacks at top. PoE above the pin strip. Checked 40 positions against the published header record. No bench test.",
+      "scope": "Check shared RF control at 7 and 15. Use routed labels for UART. PCM legend differs from I²S nets.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/6c462cd9d49bdd1d262e3de42eb8f22db44f9b2299ebae6207292d2d5b4753f2.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-r3",
+      "label": "Banana Pi BPI-R3 · CON1 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/974a4815080e154ed62a73c86f1b192eb85f04bd545df20d1b10ea80b4732e17.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-R3/BananaPi_BPI-R3",
+      "sha256": "974a4815080e154ed62a73c86f1b192eb85f04bd545df20d1b10ea80b4732e17",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "MT7986A V1.1  /  Schematic p. 6",
+      "review": "Component side. Pin 1 at the WPS end. WPS above header. LAN jacks face left. Checked 26 positions against the published header record. No bench test.",
+      "scope": "Use routed nets. Pins 8/10/11/13 differ from the generic UART legend. Verify SPI mux at 19/21/23/24.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/974a4815080e154ed62a73c86f1b192eb85f04bd545df20d1b10ea80b4732e17.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-f3",
+      "label": "Banana Pi BPI-F3 · J24 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/40e480f05710fc6340fc7cdedd3145aa0183eb45e1213d7d97e2201f5901ef58.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3",
+      "sha256": "40e480f05710fc6340fc7cdedd3145aa0183eb45e1213d7d97e2201f5901ef58",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "V3 · LP4XP200_32X1  /  Schematic p. 28",
+      "review": "Component side. Dot below the debug header. microSD at upper right. USB and Ethernet below. Checked 26 positions against the published header record. No bench test.",
+      "scope": "Pin 26 per J24. Check JTAG and SPI LCD sharing on GPIO70–74, 91–92. Debug UART on 8/10. See p. 12.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/40e480f05710fc6340fc7cdedd3145aa0183eb45e1213d7d97e2201f5901ef58.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-r4",
+      "label": "Banana Pi BPI-R4 · CON2 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/ea92e0417fe9c8289f8feab0cc31c597054e1071721e4f4189a6961645d18063.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4",
+      "sha256": "ea92e0417fe9c8289f8feab0cc31c597054e1071721e4f4189a6961645d18063",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Main board V1.1  /  Schematic p. 2",
+      "review": "Component side. Pin 1 dot on component side. SIM sockets at top. Ethernet and SFP cages below. Checked 26 positions against the published header record. No bench test.",
+      "scope": "Use net labels. Check mux before use. UART and JTAG share lines. Pin 26 is PCM/I²S on the net.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/ea92e0417fe9c8289f8feab0cc31c597054e1071721e4f4189a6961645d18063.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-m2-zero",
+      "label": "Banana Pi BPI-M2 Zero · CON2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero",
+      "sha256": "0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "GPIO table · PCB revision unspecified",
+      "review": "Component side. Square pad at the microSD end. microSD at top, camera below. HDMI and USB face left. Checked 40 positions against the published header record. No bench test.",
+      "scope": "CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    }
+  ],
+  "onlineReferences": []
+}

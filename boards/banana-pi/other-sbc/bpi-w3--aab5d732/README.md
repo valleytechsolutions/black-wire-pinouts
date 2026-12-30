@@ -16,6 +16,9 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [BPI-W3 GPIO Pin Define · manufacturer assignments](https://docs.banana-pi.org/en/BPI-W3/BananaPi_BPI-W3) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/banana_pi_bpi-w3_interface_800.jpg) · online
+- **schematic / carrier**: [BPI-W3 · V1.2 baseboard schematic · GPIO on p. 9](https://drive.google.com/file/d/1xR-_73RTY7T9nsMaYFg6a1wgkXybtk15/view) · online
+- **schematic / carrier**: [BPI-W3 · V1.1 baseboard schematic · GPIO on p. 9](https://drive.google.com/file/d/1K2vrI0MfX7pz_FqNclAYYkgT9Ede1sAW/view) · online
+- **mechanical-drawing / carrier**: [BPI-W3 · V1.2 baseboard component placement · both sides](https://drive.google.com/file/d/1LPEwbBAjbJN5pBa4kvv9gTvGSwMxc9sB/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing. Unspecified contacts 37 must be left open.
 

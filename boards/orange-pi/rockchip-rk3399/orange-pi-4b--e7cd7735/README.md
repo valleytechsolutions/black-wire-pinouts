@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `8daff18d429605f35a770e0262f3bb7d110de2e64fea2ca4025592605b4e8f93`
 
 - **hardware-guide / board**: [Orange Pi 4B User Manual v1.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_4B_User%20Manual%20_v1.1.pdf) · online
+- **schematic / board**: [Orange Pi 4B V1.4 · schematic preview](https://drive.google.com/file/d/1dvIoI21qW0P_cC69ABTM7r42iOzy4-Qn/view) · online
 
 Orange Pi 4B User Manual v1.1 (PDF page 8). 40-pin header layout and signal table.
 

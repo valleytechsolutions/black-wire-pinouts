@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.lattepanda.com/content/alpha_edition/io_playability/)
 
+- **hardware-guide / board**: [LattePanda Delta 432 · DFR0543, N4100 · preliminary specifications pp. 8–9 (DigiKey)](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/764/DFR0543_Web.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

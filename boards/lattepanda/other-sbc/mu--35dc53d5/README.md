@@ -24,6 +24,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 - **mechanical-drawing / board**: [LattePanda Mu · manufacturer dimension drawing](https://raw.githubusercontent.com/LattePandaTeam/LattePanda-Mu/1f65a60f90b566f2510deee5d31f41dea7b1de6c/Mechanicals/LattePanda_Mu_Dimension_Drawing.pdf) · online
 - **schematic / carrier**: [DFR1142 Lite Carrier for Mu · V2.0.0 · 2025-07-17](https://raw.githubusercontent.com/LattePandaTeam/LattePanda-Mu/1f65a60f90b566f2510deee5d31f41dea7b1de6c/Electricals/Examples/%5BDFR1142%5DLite%20Carrier%20for%20LattePanda%20Mu%28V2%29/%5BDFR1142%5DLite%20Carrier%20for%20LattePanda%20Mu%28V2%29.pdf) · online
 - **datasheet / board**: [LattePanda Mu DFR1146 · N100 8/64 GB · KIT0200 module data pp. 1–2](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6546/KIT0200.pdf) · online
+- **datasheet / board**: [LattePanda Mu · N100 and N305 module product specification](https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20Mu%20Specs_Selection%20Guide%5BDFR1146%5D%5BDFR1147%5D%5BDFR1149%5D.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

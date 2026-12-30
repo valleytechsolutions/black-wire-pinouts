@@ -17,6 +17,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-M1/BananaPi_BPI-M1)
 
 - **schematic / board**: [Banana Pi M1 · A20 revision 1.4 · schematic](https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-Schematics/452a0bd6d31ad8114cbf78d4771155576e9190c9/M1/M1-Schematic.pdf) · online
+- **hardware-guide / board**: [BPI-M1 · user manual V2.0 · V1.4 GPIO on pp. 16–19](https://drive.google.com/file/d/0B4PAo2nW2KfncXZoNEJ1bzRUeXM/view?resourcekey=0-025Tqs3P5dzoHU0OwtXC2A) · online
+- **specifications / board**: [BPI-M1 · A20 hardware specification · p. 2](https://drive.google.com/file/d/0B4PAo2nW2KfnUmpzOGVRal93VWs/view?resourcekey=0-jFsV51Lge5_6JFXyjASjkg) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

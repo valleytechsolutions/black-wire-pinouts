@@ -17,6 +17,9 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer model documentation](https://wiki.seeedstudio.com/ai_robotics_seeed_agx_orin_dev_kit_getting_started/)
 
 - **datasheet / board**: [reComputer Classic J501 datasheet](https://files.seeedstudio.com/wiki/reComputer-Jetson/Classic_J501/reComputer_classic_j501_datasheet.pdf) · online
+- **schematic / carrier**: [reComputer Classic J501 · P3737-A05 carrier schematic · V1.0](https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Manual/AGX_P3737_A05_V1_20260605.pdf) · online
+- **datasheet / board**: [reComputer Classic J5011 · AGX Orin 32 GB · industrial product datasheet](https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Datasheet/100006184.pdf) · online
+- **datasheet / board**: [reComputer Classic J5012 · AGX Orin 64 GB · industrial product datasheet](https://raw.githubusercontent.com/Seeed-Studio/OSHW-Jetson-Series/478242344e9d087fd270b79a0841ccc91618b132/reComputer%20Jetson%20carrier%20board/reComputer%20Classic%20J501/Datasheet/100003716.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

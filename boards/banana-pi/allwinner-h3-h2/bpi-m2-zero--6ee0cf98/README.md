@@ -4,7 +4,7 @@
 
 Revision: Not identified
 
-Coverage: Numbered connector reference. CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART.
+Coverage: CON2 only. CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-m2-zero)
 
@@ -35,6 +35,24 @@ SHA-256 of manufacturer original: `7d0bb4a5a976d2d28510530272806f3980b7972e21150
 Only the four Ethernet pads are shown. The labels identify the receive and transmit pairs. Use the location photo to find the pads and the manufacturer schematic to verify orientation. The 40-pin GPIO header is outside this diagram. The red circle locates the four Ethernet pads between the USB connectors. Pair this orientation photo with the separate pad map.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Banana Pi BPI-M2 Zero · CON2 · 1–40
+
+**pinout image** · Component side. Square pad at the microSD end. microSD at top, camera below. HDMI and USB face left. Checked 40 positions against the published header record. No bench test. · PNG
+
+[![BPI-M2 Zero reference preview](../../../../library/thumbs/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.webp)](../../../../library/media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png)
+
+[Open original reference](../../../../library/media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png) · [Source 2](https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero) · [Source 3](https://docs.banana-pi.org/bpi-m2zero/banana_pi_bpi-m2_zero_interface.jpg) · [Source 4](https://creativecommons.org/licenses/by/4.0/)
+
+CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART.
+
+Image revision: GPIO table · PCB revision unspecified
+
+SHA-256: `0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174`
 
 ## Banana Pi BPI-M2 Zero · CON2 · 1–40
 

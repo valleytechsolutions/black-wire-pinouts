@@ -5,11 +5,11 @@
   "completeDeviceApprovals": 0,
   "summary": {
     "board": {
-      "pinout-source": 1769,
+      "pinout-source": 1778,
       "reference-only": 343,
       "missing": 359,
-      "linked-pinout": 390,
-      "functions-only": 196,
+      "linked-pinout": 386,
+      "functions-only": 191,
       "linked-reference": 26
     },
     "maker": {
@@ -22882,7 +22882,7 @@
       "brand": "Banana Pi",
       "kind": "board",
       "status": "pinout-source",
-      "physicalCount": 1,
+      "physicalCount": 3,
       "functionTableCount": 1,
       "functionSheetCount": 3,
       "purposeRows": 40,
@@ -23126,15 +23126,14 @@
       "name": "BPI-F3",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23350,16 +23349,15 @@
       "name": "BPI-M2 Zero",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23369,15 +23367,14 @@
       "name": "BPI-M2C",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23680,15 +23677,14 @@
       "name": "BPI-R3",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23716,15 +23712,14 @@
       "name": "BPI-R4",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -23788,15 +23783,14 @@
       "name": "BPI-R64",
       "brand": "Banana Pi",
       "kind": "board",
-      "status": "functions-only",
-      "physicalCount": 0,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 1,
       "functionSheetCount": 1,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Pin functions documented; use the matching source image to locate the connector. Physical order is not established by a function table.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Physical connector map",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -24259,16 +24253,15 @@
       "name": "Duo Module 01 EVB",
       "brand": "Milk-V",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -25035,7 +25028,7 @@
       "brand": "Radxa",
       "kind": "board",
       "status": "pinout-source",
-      "physicalCount": 2,
+      "physicalCount": 3,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
@@ -29799,7 +29792,7 @@
       "brand": "Raspberry Pi",
       "kind": "board",
       "status": "pinout-source",
-      "physicalCount": 1,
+      "physicalCount": 2,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
@@ -51968,16 +51961,15 @@
       "name": "Lichee Pi 4A",
       "brand": "Sipeed",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]
@@ -51987,16 +51979,15 @@
       "name": "Longan Pi 3H",
       "brand": "Sipeed",
       "kind": "board",
-      "status": "linked-pinout",
-      "physicalCount": 0,
       "linkedPhysicalCount": 1,
+      "status": "pinout-source",
+      "physicalCount": 1,
       "functionTableCount": 0,
       "functionSheetCount": 0,
       "purposeRows": 0,
       "completeDeviceApproved": false,
-      "scope": "Manufacturer-hosted physical diagram available online.",
+      "scope": "Source pinout available; check its connector scope and revision. All-pin completeness has not been independently approved.",
       "missing": [
-        "Offline physical pinout",
         "Independent all-connector completeness review",
         "Revision match and electrical limits"
       ]

@@ -24,6 +24,8 @@ SHA-256 of manufacturer original: `a218c014266d74dbc040f0375606c05f89e2e3972ab73
 
 - **hardware-guide / board**: [Banana Pi BPI-M7S specifications and pin table](https://docs.banana-pi.org/en/BPI-M7S/BananaPi_BPI-M7S) · online
 - **hardware-guide / board**: [ArmSoM Sige7S hardware manual and connector definitions](https://docs.armsom.org/armsom-sige7s) · online
+- **schematic / board**: [BPI-M7S (Sige7S) · V1.0 schematic · GPIO on p. 23](https://drive.google.com/file/d/1ISVjJtv5FUzyiztoZTvDC2zNl_UeeghF/view) · online
+- **mechanical-drawing / board**: [BPI-M7S (Sige7S) · V1.0 component placement · both sides](https://drive.google.com/file/d/1e5nymUfofSMiNzY7mOQDOzy0FcipPZKV/view) · online
 
 The manufacturer’s V1.0 review-preview drawing highlights the physical 40-pin header and pairs odd and even contacts with their GPIO and mux labels. The drawing identifies six contacts with level translators. The alternate functions shown are SoC options; board configuration and populated circuitry determine availability.
 

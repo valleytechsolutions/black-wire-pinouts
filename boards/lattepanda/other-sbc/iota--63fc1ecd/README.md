@@ -12,11 +12,12 @@ Architecture: **x86**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.lattepanda.com/content/iota_edition/io_playability_Internal/)
 
 - **hardware-guide / board**: [LattePanda IOTA · manufacturer specifications](https://docs.lattepanda.com/content/iota_edition/specification/) · online
+- **datasheet / board**: [LattePanda IOTA · N150 and RP2040 · 2026 product specification p. 7](https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/2026%20LattePanda%20catalog.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

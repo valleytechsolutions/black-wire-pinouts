@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi Zero Plus 2   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_Plus_2) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/4/41/Orange-pi-r1-img-3.png) · online
+- **schematic / board**: [Orange Pi Zero Plus 2 H3 V1.0 · schematic preview](https://drive.google.com/file/d/1PSTZDrdCZjuWMRUX9DQTm2e7De6TXdnm/view) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. H5 version only. Verify chip and board revision. This pin map does not cover the H2+ model.
 

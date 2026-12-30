@@ -12,11 +12,12 @@ Architecture: **x86**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.lattepanda.com/content/sigma_edition/IO_Playability_Internal/)
 
 - **hardware-guide / board**: [LattePanda Sigma · manufacturer specifications](https://docs.lattepanda.com/content/sigma_edition/Specification/) · online
+- **datasheet / board**: [LattePanda Sigma · i5-1340P product specification · four SKUs](https://raw.githubusercontent.com/LattePandaTeam/Docs/d420d70651a559b5e1c26cb89673c6fa1648ec4f/docs/assets/LattePanda%20Product%20Series_Selection%20Guide/LattePanda%20Sigma%20Specs_Selection%20Guide%5BDFR1080%5D%5BDFR1081%5D%5BDFR1090%5D%5BDFR1091%5D.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

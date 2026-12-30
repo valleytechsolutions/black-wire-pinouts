@@ -4,7 +4,7 @@
 
 Revision: BPI-AIM7 · Development carrier only
 
-Coverage: The 40-pin physical drawing covers the carrier. The CON2 index covers the 260-position module edge. Confirm the revision and key before wiring.
+Coverage: CON2 on the AIM7 V1.2 module has 260 contacts. The 40-pin map is for the carrier. Confirm contacts 96 and 235 and fitted options at 98 and 100.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-aim7)
 
@@ -77,6 +77,42 @@ Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring.
 | GPIO3_B3 / 40 | UART2_RTSN / I2S2_SDO_M1 |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0b76d0c8e96a4389590488aa5295a402b0370861221417e6bf9be20c1c699563.svg) · Banana Pi   /   BPI-AIM7   ·   GPIO assignment table · Model and physical connector checked against Banana Pi   /   BPI-AIM7   ·   GPIO assignment table. Match the printed board revision. No bench test.
+
+## Banana Pi BPI-AIM7 · CON2 · Component side · 1–259
+
+**pinout image** · ArmSoM V1.2 CON2 pin table, module photos and schematic page 24. Match the notch between positions 144 and 145. Edge coverage only. No bench test. · PNG
+
+[![BPI-AIM7 reference preview](../../../../library/thumbs/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.webp)](../../../../library/media/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.png)
+
+[Open original reference](../../../../library/media/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf.png) · [Source 2](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing) · [Source 3](https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing) · [Source 4](https://docs.armsom.org/assets/images/armsom-aim7-front&back-8b3892a9763917c78fcd9523dc0cbf4b.png) · [Source 5](https://docs.armsom.org/armsom-aim7) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Gold edge down. Component side odd 1–259, left to right. Verify backup supply range on pin 235 before use. Check mux and level translators.
+
+Image revision: ArmSoM AIM7 V1.2 · CON2 · 10 Nov 2026 reference
+
+SHA-256: `06f44183bf4acd8252449712ba875e3ad17427f9584d4464366a591bec76e4bf`
+
+## Banana Pi BPI-AIM7 · CON2 · Underside · 260–2
+
+**pinout image** · ArmSoM V1.2 CON2 pin table, module photos and schematic page 24. Match the notch between positions 144 and 145. Edge coverage only. No bench test. · PNG
+
+[![BPI-AIM7 reference preview](../../../../library/thumbs/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.webp)](../../../../library/media/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.png)
+
+[Open original reference](../../../../library/media/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93.png) · [Source 2](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing) · [Source 3](https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing) · [Source 4](https://docs.armsom.org/assets/images/armsom-aim7-front&back-8b3892a9763917c78fcd9523dc0cbf4b.png) · [Source 5](https://docs.armsom.org/armsom-aim7) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Gold edge down. Underside even 260–2, left to right. Check HPD level on pin 96 and assembly options on 98 and 100. Check mux and level translators.
+
+Image revision: ArmSoM AIM7 V1.2 · CON2 · 10 Nov 2026 reference
+
+SHA-256: `107ed7ba4e2dae8b58a3b67d966ce39f98ed46b406af8c8569328bedd7237a93`
 
 ## Carrier  /  40-pin GPIO · 40 positions
 

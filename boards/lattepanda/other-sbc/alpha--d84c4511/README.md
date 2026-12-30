@@ -16,6 +16,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.lattepanda.com/content/alpha_edition/io_playability/)
 
+- **hardware-guide / board**: [LattePanda Alpha 800 · DFR0545, m3-7Y30 · board specifications pp. 10–11 (DigiKey)](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/761/DFR0545_Web.pdf) · online
+- **hardware-guide / board**: [LattePanda Alpha 864s · DFR0546, m3-8100Y · preliminary specifications pp. 8–9 (DigiKey)](https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/DFR0546_Web.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

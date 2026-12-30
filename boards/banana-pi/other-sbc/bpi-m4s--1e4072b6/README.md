@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Hardware Pin Definitions · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M4S/BananaPi_BPI-M4S) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-m4_super/bpi-m4_supper_interface.jpg) · online
+- **schematic / board**: [BPI-M4 Super (Sige3) · V1.0 schematic · GPIO on p. 33](https://drive.google.com/file/d/1xjWPhV-MmnkWYA3UbQ8IsfPALohz1iFM/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

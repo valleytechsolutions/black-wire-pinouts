@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [BPI-M2 Magic 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M2_Magic/BananaPi_BPI-M2_Magic) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/bpi-m2_magic_interface.jpg) · online
+- **schematic / board**: [BPI-M2 Magic (M2M) · V1.2 schematic · published sheets 1–8](https://drive.google.com/file/d/0B4PAo2nW2KfndHY1VF9UWXl2Rm8/view?resourcekey=0-S-QWW1PRYCWpnsezmGYJ7w) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 
