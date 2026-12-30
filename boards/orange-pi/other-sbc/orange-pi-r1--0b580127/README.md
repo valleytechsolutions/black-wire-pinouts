@@ -4,7 +4,7 @@
 
 Revision: Orange Pi R1 · OrangePi_R1(H2)
 
-Coverage: Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. SPI bus numbers vary in the R1 pin table. Port identifiers shown for pins 19, 21, 23 and 24. Verify before enabling SPI.
+Coverage: CON4 only. CON4 in the V1.1 drawing is CON3 in the wiki table. Pins 21 and 23 use the schematic SPI1 labels. Check PA16 and PA14 against the mux before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-r1)
 
@@ -62,6 +62,24 @@ Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring.
 | PA10 / 26 | Signal |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/181e86161dd20c1f007d411afb4fe25bf6fbd0444e5e05b5a72a123761f69f16.svg) · Orange Pi   /   Orange Pi R1   ·   GPIO assignment table · Model and physical connector checked against Orange Pi   /   Orange Pi R1   ·   GPIO assignment table. Match the printed board revision. No bench test.
+
+## Orange Pi R1 · CON4 · 1–26
+
+**pinout image** · Both Ethernet ports face down. Use the 26 pads on the left. The corner square pad is pin 1. The single 13-pin row is on the right. Verified against the manufacturer image and schematic preview p. 13. No bench test. · PNG
+
+[![Orange Pi R1 reference preview](../../../../library/thumbs/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.webp)](../../../../library/media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png)
+
+[Open original reference](../../../../library/media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.. Source/manufacturer: Orange Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png) · [Source 2](https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view#page=13) · [Source 3](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1) · [Source 4](http://www.orangepi.org/orangepiwiki/images/b/b7/Orange-pi-r1-img-1.png) · [Source 5](http://www.orangepi.org/orangepiwiki/images/8/86/Orange-pi-r1-img-2.png) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+CON4 in the V1.1 drawing is CON3 in the wiki table. Pins 21 and 23 use the schematic SPI1 labels. Check PA16 and PA14 against the mux before wiring.
+
+Image revision: Schematic V1.1 · confirm PCB revision  /  p. 13
+
+SHA-256: `fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b`
 
 ## CON3 · 26 positions
 

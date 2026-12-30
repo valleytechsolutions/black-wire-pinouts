@@ -4,7 +4,7 @@
 
 Revision: BPI-CM6 · PCB revision unconfirmed
 
-Coverage: Module contacts by number. Odd on the left, even on the right. Read down each column. Use core-board numbering. OPEN marks dashes in the source. The separate IO carrier has its own numbering.
+Coverage: CN1, CN2 and CN6 on the BPI-CM6 IO carrier. All 300 contacts shown from the socket side. Check the orientation before using the loose module.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6)
 
@@ -14,6 +14,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6)
 
+- **schematic / carrier**: [BPI-CM6 carrier · V00 · circuit diagram](https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view) · online
+- **mechanical-drawing / carrier**: [BPI-CM6 carrier · V1.0 · top and bottom placements](https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view) · online
 
 Module contacts by number. Odd on the left, even on the right. Read down each column. Use core-board numbering. OPEN marks dashes in the source. The separate IO carrier has its own numbering.
 
@@ -355,6 +357,60 @@ Module contacts by number. Odd on the left, even on the right. Read down each co
 | PCIEB_WAKEn_3V3_CN / 300 | High-speed peripheral link. |  |
 
 [Source evidence](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/47371c524285e0277165eca8b8c11d2800989d58c05ef33fb292a31e43c73b01.svg) · Banana Pi · CM6 core board pin definitions · Module   /   201–300 · Checked against Banana Pi · CM6 core board pin definitions. Confirm PCB and contact numbering. No electrical test.
+
+## BPI-CM6 carrier · CN1 · carrier socket · 1–100
+
+**pinout image** · Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test. · PNG
+
+[![BPI-CM6 reference preview](../../../../library/thumbs/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.webp)](../../../../library/media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png)
+
+[Open original reference](../../../../library/media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png) · [Source 2](https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6#_bpi_cm6_core_board_pin_definitions) · [Source 3](https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view#page=2) · [Source 4](https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view#page=1) · [Source 5](https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Left socket. Pin 1 is upper left. Face the carrier underside. Confirm the GPIO supply and fitted options.
+
+Image revision: Carrier V1.0 assembly · circuit V00 · module revision unspecified
+
+SHA-256: `b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a`
+
+## BPI-CM6 carrier · CN2 · carrier socket · 101–200
+
+**pinout image** · Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test. · PNG
+
+[![BPI-CM6 reference preview](../../../../library/thumbs/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.webp)](../../../../library/media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png)
+
+[Open original reference](../../../../library/media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png) · [Source 2](https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6#_bpi_cm6_core_board_pin_definitions) · [Source 3](https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view#page=2) · [Source 4](https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view#page=1) · [Source 5](https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Middle socket. Pin 101 is upper left. Face the carrier underside. Check lane polarity and board routing before use.
+
+Image revision: Carrier V1.0 assembly · circuit V00 · module revision unspecified
+
+SHA-256: `6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895`
+
+## BPI-CM6 carrier · CN6 · carrier socket · 201–300
+
+**pinout image** · Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test. · PNG
+
+[![BPI-CM6 reference preview](../../../../library/thumbs/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.webp)](../../../../library/media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png)
+
+[Open original reference](../../../../library/media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png) · [Source 2](https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6#_bpi_cm6_core_board_pin_definitions) · [Source 3](https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view#page=2) · [Source 4](https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view#page=2) · [Source 5](https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Lower socket. Pin 201 is upper right. Face the carrier underside. Turn 90° counterclockwise to match this sheet. QSPI data lines 210, 212, 216 and 218 are boot straps.
+
+Image revision: Carrier V1.0 assembly · circuit V00 · module revision unspecified
+
+SHA-256: `98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4`
 
 ## BPI-CM6 · Module   /   1–100
 

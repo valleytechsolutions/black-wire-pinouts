@@ -276,11 +276,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-CM4](boards/banana-pi/amlogic-a311d/bpi-cm4--4c521bd3/README.md) | Amlogic A311D | 2 | 2 |
 | [BPI-CM4IO](boards/banana-pi/other-sbc/bpi-cm4io--8db3f7ca/README.md) | Other SBC | 1 | 1 |
 | [BPI-CM5 Pro](boards/banana-pi/other-sbc/bpi-cm5-pro--254ac723/README.md) | Rockchip RK3576 | 2 | 0 |
-| [BPI-CM6](boards/banana-pi/spacemit-k1/bpi-cm6--4e40a85e/README.md) | SpacemiT K1 | 3 | 3 |
+| [BPI-CM6](boards/banana-pi/spacemit-k1/bpi-cm6--4e40a85e/README.md) | SpacemiT K1 | 6 | 6 |
 | [BPI-CM7](boards/banana-pi/allwinner-h618/bpi-cm7--92944a6c/README.md) | Allwinner H618 | 2 | 0 |
 | [BPI-CM7IO](boards/banana-pi/other-sbc/bpi-cm7io--cb0bfa5d/README.md) | Other SBC | 1 | 1 |
 | [BPI-CM7s](boards/banana-pi/rockchip-rk3588s/bpi-cm7s--99a54827/README.md) | Rockchip RK3588S | 3 | 3 |
 | [BPI-F2P](boards/banana-pi/other-sbc/bpi-f2p--47a7f662/README.md) | Other SBC | 0 | 0 |
+| [BPI-F2S](boards/banana-pi/other-sbc/bpi-f2s--43b4fb41/README.md) | Other SBC | 0 | 0 |
 | [BPI-F3](boards/banana-pi/other-sbc/bpi-f3--acdf26e8/README.md) | Other SBC | 2 | 1 |
 | [BPI-F4](boards/banana-pi/other-sbc/bpi-f4--e4478057/README.md) | Other SBC | 1 | 1 |
 | [BPI-Forge1](boards/banana-pi/rockchip-rk3506j/bpi-forge1--967fd9bb/README.md) | Rockchip RK3506J | 2 | 2 |
@@ -288,6 +289,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-LM7](boards/banana-pi/rockchip-rk3588/bpi-lm7--fe9417f0/README.md) | Rockchip RK3588 | 9 | 0 |
 | [BPI-M1](boards/banana-pi/other-sbc/bpi-m1--048a6312/README.md) | Other SBC | 2 | 2 |
 | [BPI-M1 Plus](boards/banana-pi/other-sbc/bpi-m1-plus--ba28388f/README.md) | Other SBC | 1 | 1 |
+| [BPI-M1S](boards/banana-pi/other-sbc/bpi-m1s--93d99b9e/README.md) | Other SBC | 0 | 0 |
 | [BPI-M2 Berry](boards/banana-pi/other-sbc/bpi-m2-berry--2d949d32/README.md) | Other SBC | 1 | 1 |
 | [BPI-M2 Magic](boards/banana-pi/other-sbc/bpi-m2-magic--af0d4d75/README.md) | Other SBC | 1 | 1 |
 | [BPI-M2 Plus](boards/banana-pi/other-sbc/bpi-m2-plus--507913ff/README.md) | Other SBC | 1 | 1 |
@@ -320,6 +322,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-R4 Lite](boards/banana-pi/other-sbc/bpi-r4-lite--dd94b6e2/README.md) | Other SBC | 1 | 0 |
 | [BPI-R4 Pro](boards/banana-pi/other-sbc/bpi-r4-pro--83a13d3d/README.md) | Other SBC | 1 | 0 |
 | [BPI-R64](boards/banana-pi/other-sbc/bpi-r64--026cbca6/README.md) | Other SBC | 2 | 1 |
+| [BPI-RT2](boards/banana-pi/other-sbc/bpi-rt2--e5af8b71/README.md) | Other SBC | 0 | 0 |
 | [BPI-RV2](boards/banana-pi/other-sbc/bpi-rv2--6b9579ee/README.md) | Other SBC | 1 | 0 |
 | [BPI-Secure-Pi](boards/banana-pi/other-sbc/bpi-secure-pi--f9d615b8/README.md) | Other SBC | 1 | 1 |
 | [BPI-SM10](boards/banana-pi/spacemit-k3/bpi-sm10--146f0097/README.md) | SpacemiT K3 | 3 | 0 |
@@ -1742,19 +1745,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
-| [Orange Pi 2G-IoT](boards/orange-pi/other-sbc/orange-pi-2g-iot--877ec89b/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi 2G-IoT](boards/orange-pi/other-sbc/orange-pi-2g-iot--877ec89b/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi 3](boards/orange-pi/allwinner-h6/orange-pi-3--500afbc3/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi 3 LTS](boards/orange-pi/allwinner-h6/orange-pi-3-lts--2c06b5da/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi 3B V1.1.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v1-1-1--f4575070/README.md) | Rockchip RK3566 | 0 | 0 |
 | [Orange Pi 3B V2.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v2-1--b6dc0200/README.md) | Rockchip RK3566 | 0 | 0 |
-| [Orange Pi 3G- IoT -A](boards/orange-pi/other-sbc/orange-pi-3g-iot-a--349c114a/README.md) | Other SBC | 1 | 0 |
-| [Orange Pi 3G- IoT -B](boards/orange-pi/other-sbc/orange-pi-3g-iot-b--5b79c11b/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi 3G- IoT -A](boards/orange-pi/other-sbc/orange-pi-3g-iot-a--349c114a/README.md) | Other SBC | 2 | 1 |
+| [Orange Pi 3G- IoT -B](boards/orange-pi/other-sbc/orange-pi-3g-iot-b--5b79c11b/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi 4](boards/orange-pi/rockchip-rk3399/orange-pi-4--e57a7065/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 4 LTS](boards/orange-pi/rockchip-rk3399/orange-pi-4-lts--9c57d3d4/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 4 Pro](boards/orange-pi/allwinner-a733/orange-pi-4-pro--98c1a2c1/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi 4A](boards/orange-pi/other-sbc/orange-pi-4a--14dec36f/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 4B](boards/orange-pi/rockchip-rk3399/orange-pi-4b--e7cd7735/README.md) | Rockchip RK3399 | 0 | 0 |
-| [Orange Pi 4G- IoT](boards/orange-pi/other-sbc/orange-pi-4g-iot--dc1d30d6/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi 4G- IoT](boards/orange-pi/other-sbc/orange-pi-4g-iot--dc1d30d6/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi 5](boards/orange-pi/other-sbc/orange-pi-5--fe75cfa8/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 5 Max](boards/orange-pi/rockchip-rk3588/orange-pi-5-max--f5bf2960/README.md) | Rockchip RK3588 | 0 | 0 |
 | [Orange Pi 5 Plus](boards/orange-pi/other-sbc/orange-pi-5-plus--50e9862b/README.md) | Other SBC | 6 | 5 |
@@ -1762,12 +1765,13 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi 5 Ultra](boards/orange-pi/other-sbc/orange-pi-5-ultra--07a5ffa3/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 5B](boards/orange-pi/rockchip-rk3588s/orange-pi-5b--6a5e26c8/README.md) | Rockchip RK3588S | 0 | 0 |
 | [Orange Pi 6 Plus](boards/orange-pi/cix-cd8180-cd8160/orange-pi-6-plus--dbd089f9/README.md) | CIX CD8180/CD8160 | 0 | 0 |
-| [Orange Pi 800](boards/orange-pi/other-sbc/orange-pi-800--2d7ad675/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi 800](boards/orange-pi/other-sbc/orange-pi-800--2d7ad675/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi CM4](boards/orange-pi/other-sbc/orange-pi-cm4--fc89672a/README.md) | Other SBC | 3 | 0 |
 | [Orange Pi CM4 with expansion board](boards/orange-pi/other-sbc/orange-pi-cm4-with-expansion-board--48670832/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi CM5](boards/orange-pi/rockchip-rk3588s/orange-pi-cm5--573862b1/README.md) | Rockchip RK3588S | 3 | 0 |
 | [Orange Pi CM5 Base Board](boards/orange-pi/rockchip-rk3588s-on-the-cm5/orange-pi-cm5-base-board--19faf2b9/README.md) | Rockchip RK3588S on the CM5 | 0 | 0 |
-| [Orange Pi Lite](boards/orange-pi/other-sbc/orange-pi-lite--7bccabd2/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi i96](boards/orange-pi/other-sbc/orange-pi-i96--b6816c6c/README.md) | Other SBC | 0 | 0 |
+| [Orange Pi Lite](boards/orange-pi/other-sbc/orange-pi-lite--7bccabd2/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi Lite 2](boards/orange-pi/allwinner-h6/orange-pi-lite-2--05356ee7/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi One](boards/orange-pi/allwinner-h3/orange-pi-one--f08c3450/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi One Plus](boards/orange-pi/allwinner-h6/orange-pi-one-plus--a5f582b7/README.md) | Allwinner H6 | 0 | 0 |
@@ -1776,7 +1780,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi PC Plus](boards/orange-pi/allwinner-h3/orange-pi-pc-plus--e046f05e/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi Plus 2E](boards/orange-pi/allwinner-h3/orange-pi-plus-2e--45495c53/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi Prime](boards/orange-pi/allwinner-h5/orange-pi-prime--34a8acbb/README.md) | Allwinner H5 | 0 | 0 |
-| [Orange Pi R1](boards/orange-pi/other-sbc/orange-pi-r1--0b580127/README.md) | Other SBC | 2 | 1 |
+| [Orange Pi R1](boards/orange-pi/other-sbc/orange-pi-r1--0b580127/README.md) | Other SBC | 3 | 2 |
 | [Orange Pi R1 Plus](boards/orange-pi/other-sbc/orange-pi-r1-plus--a09c4a23/README.md) | Other SBC | 1 | 1 |
 | [Orange Pi R1 Plus LTS](boards/orange-pi/rockchip-rk3328/orange-pi-r1-plus-lts--00a477a3/README.md) | Rockchip RK3328 | 0 | 0 |
 | [Orange Pi R1 Plus LTS（With Metal Case）](boards/orange-pi/other-sbc/orange-pi-r1-plus-lts-with-metal-case--1bd3e611/README.md) | Other SBC | 1 | 1 |
@@ -1792,7 +1796,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi Zero 3W](boards/orange-pi/allwinner-a733/orange-pi-zero-3w--cae1f195/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi Zero 4](boards/orange-pi/allwinner-a733/orange-pi-zero-4--bef93d1a/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi Zero LTS](boards/orange-pi/other-sbc/orange-pi-zero-lts--a880746c/README.md) | Other SBC | 1 | 1 |
-| [Orange Pi Zero Plus](boards/orange-pi/other-sbc/orange-pi-zero-plus--53152c8a/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi Zero Plus](boards/orange-pi/other-sbc/orange-pi-zero-plus--53152c8a/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi Zero Plus 2](boards/orange-pi/other-sbc/orange-pi-zero-plus-2--8cb142ab/README.md) | Other SBC | 1 | 1 |
 
 ## OrangeCrab
@@ -2047,9 +2051,9 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Raspberry Pi Pico 2 W](boards/raspberry-pi/rp2350/raspberry-pi-pico-2-w--b350130d/README.md) | RP2350 | 5 | 5 |
 | [Raspberry Pi Pico H](boards/raspberry-pi/rp2040/raspberry-pi-pico-h--0bb33551/README.md) | RP2040 | 1 | 1 |
 | [Raspberry Pi Pico W](boards/raspberry-pi/rp2040/raspberry-pi-pico-w--81c54c66/README.md) | RP2040 | 5 | 4 |
-| [Raspberry Pi Zero](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero--75a3f3f6/README.md) | Raspberry Pi SBC | 1 | 1 |
-| [Raspberry Pi Zero 2 W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-2-w--1d6cce41/README.md) | Raspberry Pi SBC | 2 | 2 |
-| [Raspberry Pi Zero W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-w--6064b3a0/README.md) | Raspberry Pi SBC | 1 | 1 |
+| [Raspberry Pi Zero](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero--75a3f3f6/README.md) | Raspberry Pi SBC | 2 | 2 |
+| [Raspberry Pi Zero 2 W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-2-w--1d6cce41/README.md) | Raspberry Pi SBC | 3 | 3 |
+| [Raspberry Pi Zero W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-w--6064b3a0/README.md) | Raspberry Pi SBC | 2 | 2 |
 | [Raspberry Pi Zero WH](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-wh--882a3d7b/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [RPi3 B](boards/raspberry-pi/raspberry-pi-sbc/rpi3-b--847c1b54/README.md) | Raspberry Pi SBC | 1 | 1 |
 

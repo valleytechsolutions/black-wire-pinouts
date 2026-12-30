@@ -1,12 +1,16 @@
 # Compute modules and connector references
 
-First Edition / 2026 · Digital snapshot 2026.12.20 · Reviewed 29 December 2026
+First Edition / 2026 · Digital snapshot 2026.12.21 · Reviewed 30 December 2026
 
 Start with the module model and revision. Identify the mating connector and pin 1 before checking a signal. A matching outline or connector count does not guarantee that two modules can use the same carrier.
 
-[Numbered contacts](../catalog/compute-module-contacts.csv) · [SBC contacts](../catalog/sbc-contacts.csv) · [New documents](../catalog/module-documentation-2026.12.20.json) · [Previous documents](../catalog/module-documentation-2026.12.19.json) · [Earlier documents](../catalog/module-documentation-2026.12.18.json) · [Initial documents](../catalog/module-documentation-2026.12.17.json) · [All documentation gaps](../catalog/documentation-coverage.csv)
+[Numbered contacts](../catalog/compute-module-contacts.csv) · [SBC contacts](../catalog/sbc-contacts.csv) · [New documents](../catalog/module-documentation-2026.12.21.json) · [2026.12.20](../catalog/module-documentation-2026.12.20.json) · [2026.12.19](../catalog/module-documentation-2026.12.19.json) · [2026.12.18](../catalog/module-documentation-2026.12.18.json) · [2026.12.17](../catalog/module-documentation-2026.12.17.json) · [All documentation gaps](../catalog/documentation-coverage.csv)
+
+The two indexes cover 9,327 numbered positions across 42 module listings and 28 SBC listings. These totals include connector key positions and carrier sockets.
 
 ## Read the differences before wiring
+
+- **BPI-CM6** — Face the carrier underside. CN1 starts at 1, CN2 at 101 and CN6 at 201. Check the rotation shown for CN6 and the boot straps at 210, 212, 216 and 218. The module table gives no revision.
 
 - **Banana Pi BPI-AIM7** — CON2 has 260 positions with a key between 144 and 145. The separate 40-pin map belongs to the carrier. Confirm levels at 96 and 235 and the fitted options for 98 and 100.
 - **Particle** — Six M.2 tables include notch positions 24–31 as KEY. These 48 rows have no metal contacts. On E404X, the table and drawing disagree on CTS and RTS at 41 and 42. The index omits those aliases.
@@ -38,7 +42,7 @@ Start with the module model and revision. Identify the mating connector and pin 
 | [Banana Pi BPI-CM4](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm4) | Saved diagram | [Source](https://drive.google.com/file/d/1FQzHy510SBKjwisMDWA-bZmt8fkb_wxs/view?usp=sharing) | [Source](https://drive.google.com/file/d/1IXXok1P2OLiW3p8tavkbfEPTGTrM3b-R/view?usp=sharing) |
 | [Banana Pi BPI-CM5](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm5) | Review needed | — | — |
 | [Banana Pi BPI-CM5 Pro](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm5-pro) | 200 positions | — | [Source](https://drive.google.com/file/d/144J06sJoxvJGBPH1Lac2uimxRN9A9PI2/view?usp=sharing) |
-| [Banana Pi BPI-CM6](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6) | Saved diagram | — | — |
+| [Banana Pi BPI-CM6](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6) | 300 carrier socket positions + saved diagram | — | — |
 | [Banana Pi BPI-CM7](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm7) | 200 positions | — | — |
 | [Banana Pi BPI-CM7s](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm7s) | Saved diagram | — | [Source](https://drive.google.com/file/d/1oVJpAKiUTo4EhyUCRH5IXEIALPgJ1alD/view?usp=sharing) |
 | [Banana Pi BPI-LM7](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-bpi-lm7) | 506 positions | — | [Source](https://drive.google.com/file/d/1NJgIviD1CKJq6S8FEVKVZcvLGzA1LDTd/view?usp=sharing) |
@@ -88,7 +92,7 @@ Start with the module model and revision. Identify the mating connector and pin 
 
 ## SBC headers and pads
 
-The [SBC contact index](../catalog/sbc-contacts.csv) contains 803 positions across 26 listings. The [LicheeRV Nano edge drawing](https://valleytech-black-wire-guide.pages.dev/?board=sipeed-licheerv-nano) is oriented component-side up with USB-C down. Use the physical drawings below to orient the board. Numbered indexes alone cannot establish orientation.
+The [SBC contact index](../catalog/sbc-contacts.csv) contains 923 positions across 28 listings. The [LicheeRV Nano edge drawing](https://valleytech-black-wire-guide.pages.dev/?board=sipeed-licheerv-nano) is oriented component-side up with USB-C down. Use the physical drawings below to orient the board. Numbered indexes alone cannot establish orientation.
 
 - **Banana Pi** — On R4 Lite, leave CN1 pin 14 undriven during reset. On RV2, check the unpopulated J3 links. On F3, J24 pin 26 carries GPIO_50_3V3. The web table repeats 2 on its final row. The circuit drawing resolves the number.
 - **Orange Pi** — Check the model and connector ID. Zero Plus uses CON4. On 4G-IoT the HDMI path shares SDA2 and SCL2. The linked schematics were reviewed in public previews. The preview hashes in the ledger identify transcripts only.
@@ -96,10 +100,26 @@ The [SBC contact index](../catalog/sbc-contacts.csv) contains 803 positions acro
 
 ## Physical drawings
 
+The first 14 sheets cover 698 positions. [Orientation sources and hashes](../catalog/header-orientation-2026.12.21.json)
+
 Orient the hardware using the landmarks on each sheet. Check the exact PCB revision before connecting equipment. These drawings cover the named connectors or pads only. The two AIM7 drawings show opposite faces of one module.
 
 | Board | Header or face | Positions | How to read the sheet |
 |---|---|---:|---|
+| [Orange Pi 2G-IoT](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-2g-iot) | [J23](../library/media/a270cd48c00f36a3dc55fee84e7e20932022d06049e88c52543c744583af8cc4.png) | 40 | Pin 1 is marked 2.8 V in the schematic. Check V_PAD before use. GPIO_B_5, UART1, I²C1 and I²C3 share onboard circuits. Keep 5 V off signal pins. |
+| [Orange Pi 4G-IoT](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-4g-iot) | [J23](../library/media/b06b342304b337dc79364233509eb8986998abe0ccb7e7b3b5ef0f3059b5dd62.png) | 40 | SDA2 and SCL2 share the HDMI path. Use SPI_MO on 33. The PA9 alias is omitted. Check VIO28_PMU and level requirements before connecting. |
+| [Orange Pi Zero Plus](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-zero-plus) | [CON4](../library/media/1e0c4d6c0ed68b24a521f36f6166b977708989b141647823d17304a0e891b2bc.png) | 26 | The H5 schematic calls this CON4. The wiki table calls it CON3. These are routed signal names for V1.0. Check PG6 and PG7 on 8 and 10. PA10 is pin 26. |
+| [Orange Pi R1](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-r1) | [CON4](../library/media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png) | 26 | CON4 in the V1.1 drawing is CON3 in the wiki table. Pins 21 and 23 use the schematic SPI1 labels. Check PA16 and PA14 against the mux before wiring. |
+| [Orange Pi Lite](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-lite) | [CON3](../library/media/af73a7bc313f22d52a0c2ec3a9ccc279ea7d91203a8beb7198a3f0b9c1f886d8.png) | 40 | Check the V1.1 markings. UART3 uses 8 and 10. Pin 26 routes to PA21. Verify pin mux and bank levels. Power contacts 2 and 4 share DCIN-5V. |
+| [Orange Pi 800](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-800) | [CON12](../library/media/b3d7719575427bedccd99510245a8afb780030ba93fe5f2cd8ab1d8331a552a9.png) | 26 | Check debug UART on pins 11 and 13. Verify level conversion and bank limits. |
+| [Orange Pi 3G-IoT-A](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-3g-iot-a) | [J2](../library/media/d8d3b32a7b30d18548cca72573f9318d6b78eb0163c850326c684f6da146d8ab.png) | 40 | Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux. |
+| [Orange Pi 3G-IoT-B](https://valleytech-black-wire-guide.pages.dev/?board=orange-pi-other-sbc-3g-iot-b) | [J2](../library/media/2d36c2eb7ed35de24ea3e9917a97ec63e6322dc55ae172c4ae3973317ba7820d.png) | 40 | Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux. |
+| [Raspberry Pi Zero 2 W](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero-2-w) | [J8](../library/media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png) | 40 | Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic. |
+| [Raspberry Pi Zero W](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero-w) | [J8](../library/media/5f10739385f92b3494845e063233b6272d6a6cc2025cdf73b130e6ba5073b446.png) | 40 | Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic. |
+| [Raspberry Pi Zero](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero) | [J8](../library/media/8631afaf89b3c7a31ce299a8547a20a3dce779dc27d6b15f73cdd55b529616f9.png) | 40 | Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic. |
+| [BPI-CM6 carrier](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6) | [CN1 · carrier socket](../library/media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png) | 100 | Left socket. Pin 1 is upper left. Face the carrier underside. Confirm the GPIO supply and fitted options. |
+| [BPI-CM6 carrier](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6) | [CN2 · carrier socket](../library/media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png) | 100 | Middle socket. Pin 101 is upper left. Face the carrier underside. Check lane polarity and board routing before use. |
+| [BPI-CM6 carrier](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-cm6) | [CN6 · carrier socket](../library/media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png) | 100 | Lower socket. Pin 201 is upper right. Face the carrier underside. Turn 90° counterclockwise to match this sheet. QSPI data lines 210, 212, 216 and 218 are boot straps. |
 | [Banana Pi BPI-M2 Zero](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-m2-zero) | [CON2](../library/media/0802147d4c7dc946653fb745f10f4b52fe3b0ee90a66b6cb862f84b3098a8174.png) | 40 | CON2 uses SoC port names. EINT = interrupt. Check pin mux before enabling alternate SPI or UART. |
 | [Banana Pi BPI-R4](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-r4) | [CON2](../library/media/ea92e0417fe9c8289f8feab0cc31c597054e1071721e4f4189a6961645d18063.png) | 26 | Use net labels. Check mux before use. UART and JTAG share lines. Pin 26 is PCM/I²S on the net. |
 | [Banana Pi BPI-F3](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-f3) | [J24](../library/media/40e480f05710fc6340fc7cdedd3145aa0183eb45e1213d7d97e2201f5901ef58.png) | 26 | Pin 26 per J24. Check JTAG and SPI LCD sharing on GPIO70–74, 91–92. Debug UART on 8/10. See p. 12. |
@@ -118,13 +138,13 @@ Orient the hardware using the landmarks on each sheet. Check the exact PCB revis
 
 The [SBC and compute-module table](../catalog/sbc-module-coverage.csv) covers 293 computer listings and 55 module listings. Seven listings appear in both groups. “Listed” includes revision-specific and reduced schematics. “Needed” means the guide has no qualifying board document.
 
-- **SBCs** — 221 have board schematics and 38 have datasheets. Of these, 17 have both. The remaining gaps are 72 schematics and 255 datasheets.
+- **SBCs** — 231 have board schematics and 39 have datasheets. Of these, 18 have both. The remaining gaps are 62 schematics and 254 datasheets.
 - **Modules** — 22 schematics and 31 datasheets remain open. A drawing for a carrier does not document the module internals.
-- **Partial sheets** — Banana Pi R1, M2 Magic, M2 Ultra and M3 include their expansion headers in the published sheet sets. Check the revision notes before using these extracts.
+- **Partial sheets** — Banana Pi R1, M2 Magic, M2 Ultra, M3, M6 and Forge1 have selected circuit sheets. Match the printed revision to your hardware. Jetson Thor and Orin Nano downloads cover the carrier boards.
 - **Previews** — Orange Pi R1 Plus, 4B, 4 Pro, 5B and Zero Plus 2 H3 were reviewed in manufacturer previews. The ledger records transcript hashes. Full downloads were unavailable during review.
 - **Revision differences** — Check the LattePanda V1 storage option against its SKU. The Milk-V Duo CV1800B PDF has a revision 1.1 cover and a v1.2 filename. Its electrical tables apply to the original Duo.
 
 
-3083 listings · 583 with a datasheet · 1374 with a schematic · 242 with both. This includes development boards, computers, devices and expansion hardware. The [CSV](../catalog/documentation-coverage.csv) also covers maker listings. Filter by kind, manufacturer, boardDatasheets and schematics. The [endpoint report](../catalog/document-link-audit.json) tracks link responses independently of document identity.
+3083 listings · 584 with a datasheet · 1384 with a schematic · 243 with both. This includes development boards, computers, devices and expansion hardware. The [CSV](../catalog/documentation-coverage.csv) also covers maker listings. Filter by kind, manufacturer, boardDatasheets and schematics. The [endpoint report](../catalog/document-link-audit.json) tracks link responses independently of document identity.
 
 Original drawings by Kal / Valleytech Solutions are CC BY 4.0. Raspberry Pi PDFs are unchanged originals under the license stated in each file. External documents remain with their publishers. Manufacturer-derived assignments have not been bench tested.

@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Original manufacturer hardware website](https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/hardware_layout.html)
 
 - **datasheet / board**: [Jetson Thor Module Carrier Board Specification](https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/thor/docs/jetson-thor-developer-kit-carrier-board-specification.pdf) · [saved document](../../../../library/media/707e06290af1cb3be046957437d9c0af2f85e95304ee5ad1cfdead9d803762ca.pdf)
+- **schematic / carrier**: [Jetson Thor developer kit · P4071-A02 carrier design files · ZIP](https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/thor/docs/jetson_thor_devkit_carrier_board_design_files.zip) · online
 
 Thor uses different expansion connectors from the 40-pin Orin carrier headers. J47 CAN and J511 audio tables are partial connector references; do not apply an Orin header map.
 

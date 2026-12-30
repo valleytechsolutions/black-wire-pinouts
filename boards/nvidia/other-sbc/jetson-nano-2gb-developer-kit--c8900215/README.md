@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Nano 2GB hardware user guide](https://developer.nvidia.com/embedded/learn/jetson-nano-2gb-devkit-user-guide) · online
 - **hardware-guide / board**: [Connector position and board layout](https://d29g4g2dyqv443.cloudfront.net/sites/default/files/akamai/embedded/images/docs/jetson/646984561.png) · online
+- **specifications / board**: [Jetson Nano 2GB Developer Kit · Seeed 102110484 · I/O specifications pp. 3–4](https://media.distrelec.com/Web/Downloads/_t/ds/102110484_eng_tds.pdf) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. 2GB Developer Kit J6 only. Functions follow the NVIDIA diagram. Check current pinmux settings before enabling peripherals.
 

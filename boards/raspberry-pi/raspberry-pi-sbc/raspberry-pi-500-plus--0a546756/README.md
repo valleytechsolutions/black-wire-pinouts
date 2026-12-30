@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Raspberry Pi · standard GPIO reference](https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png) · online
 - **hardware-guide / board**: [Raspberry Pi · model guide](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/keyboard-computers/intro.adoc) · online
 - **hardware-guide / board**: [Raspberry Pi 500 Plus · product brief · April 2026](https://pip-assets.raspberrypi.com/categories/1271-raspberry-pi-500/documents/RP-009158-MM-8-Raspberry%20Pi%20500_%20product%20brief.pdf) · online
+- **specifications / board**: [Raspberry Pi 500+ · BerryBase RPI500P-KIT-DE · technical data p. 2](https://www.berrybase.de/en/product-datasheet/01998086662b73268b7ebc135c46591e/create) · online
 
 Rotated view. Pin 1 is at lower right, 40 at upper left. Match the printed rear-panel numbers. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

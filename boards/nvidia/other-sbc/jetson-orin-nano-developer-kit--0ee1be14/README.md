@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Original manufacturer hardware website](https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/hardware_layout.html)
 
 - **datasheet / board**: [Jetson Orin Nano Developer Kit Carrier Board Specification](https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_specification_sp.pdf) · [saved document](../../../../library/media/4a0f7ba948bce4881e176f0f8636ef3dbd40e3df9dd33134e6a7433359d18c02.pdf)
+- **schematic / carrier**: [Jetson Orin Nano developer kit · P3768-A04 carrier design files · ZIP](https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_reference_design_files_a04_20230320.zip/) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

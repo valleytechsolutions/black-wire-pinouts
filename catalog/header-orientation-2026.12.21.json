@@ -1,0 +1,324 @@
+{
+  "checked": "2026-12-30",
+  "scope": "Orientation evidence for eight Orange Pi headers, three Raspberry Pi J8 headers and three BPI-CM6 carrier sockets. Each hash identifies a source file or a drawing. Manufacturer material remains with its publisher.",
+  "records": [
+    {
+      "id": "orange-pi-other-sbc-2g-iot",
+      "connector": "J23",
+      "revision": "Schematic V1.4 · confirm PCB revision  /  p. 5",
+      "drawingSha256": "a270cd48c00f36a3dc55fee84e7e20932022d06049e88c52543c744583af8cc4",
+      "review": "USB-A faces right. Keep the 40-pin header on the left. The white triangle marks the outer top contact. Verified against the manufacturer image and schematic preview p. 5. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/5/51/Orange-pi-2g-iot-img1.png",
+          "sha256": "eb85bcaf5b7e9cc658679373e1fa82922524d03ee885579e49848b1bd73aad1f"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/b/bd/Orange-pi-2g-iot-img2.png",
+          "sha256": "6e39ea620fed28f0044b72dc6ecfc3e542be2b1e93bf8d5934e9d948ad539354"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-4g-iot",
+      "connector": "J23",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 16",
+      "drawingSha256": "b06b342304b337dc79364233509eb8986998abe0ccb7e7b3b5ef0f3059b5dd62",
+      "review": "USB-A faces down. HDMI is on the right. The pin 1 triangle and square rear pad are at the upper end of the left header. Verified against the manufacturer image and schematic preview p. 16. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/b/b9/Orange-pi-4g-iot-img1.png",
+          "sha256": "9853b81f19fac503101693ba9410df4887c87ec30b841990905a337142fac6dd"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/d/df/Orange-pi-4g-iot-img2.png",
+          "sha256": "757836adc8f758ff8a158800935c8df308af7aa26608d479755f695a86c5fa63"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-zero-plus",
+      "connector": "CON4",
+      "revision": "Schematic V1.0 · confirm PCB revision  /  p. 11",
+      "drawingSha256": "1e0c4d6c0ed68b24a521f36f6166b977708989b141647823d17304a0e891b2bc",
+      "review": "Ethernet and USB-A face down. Use the 26 pads at left. Pin 1 is the square pad at the outer top corner. The 13-pin row is on the right. Verified against the manufacturer image and schematic preview p. 11. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/b/b3/Orange-pi-zero-plus-img1.png",
+          "sha256": "2dffa8ce141489a2e726983af4ce655599f18bbcdb46ac48f8be41294273b4eb"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-r1",
+      "connector": "CON4",
+      "revision": "Schematic V1.1 · confirm PCB revision  /  p. 13",
+      "drawingSha256": "fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b",
+      "review": "Both Ethernet ports face down. Use the 26 pads on the left. The corner square pad is pin 1. The single 13-pin row is on the right. Verified against the manufacturer image and schematic preview p. 13. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/b/b7/Orange-pi-r1-img-1.png",
+          "sha256": "02b072cff289a25f8379c1ec0a6b2ac1d6ef10c205fe277a504b083aaefae3d5"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/8/86/Orange-pi-r1-img-2.png",
+          "sha256": "5aeae5d317b2227473cce15939304a342ab80f17f1161c7c3a66c6f71ecea46e"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-lite",
+      "connector": "CON3",
+      "revision": "Schematic V1.1 · confirm PCB revision  /  p. 15",
+      "drawingSha256": "af73a7bc313f22d52a0c2ec3a9ccc279ea7d91203a8beb7198a3f0b9c1f886d8",
+      "review": "Two USB-A ports face down. The microSD socket and HDMI are on the right. The pin 1 triangle is at the outer top of the left header. Verified against the manufacturer image and schematic preview p. 15. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/1/14/Orange-pi-lite-img1.png",
+          "sha256": "c310432d5d08390a1a924b6cf1fb97ecedee9105df9994b3363651a7aafc0583"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/1/10/Orange-pi-lite-img2.png",
+          "sha256": "6fe034b2f1de233f15ace62027add107444fcd9cc6b6bf7e9f313ff77bd2c9cd"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-800",
+      "connector": "CON12",
+      "revision": "Schematic V1.8 · confirm PCB revision  /  p. 19",
+      "drawingSha256": "b3d7719575427bedccd99510245a8afb780030ba93fe5f2cd8ab1d8331a552a9",
+      "review": "Look into the rear panel with USB-C to the left. Pin 1 is upper left and 26 lower right. Verified against the manufacturer image and schematic preview p. 19. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/8/8d/Orange-pi-800-img1.png",
+          "sha256": "ff31ca0813708c30a5bbfd428e1f4d0d55bb9e8b205019b961d67056940fab6c"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-3g-iot-a",
+      "connector": "J2",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 8",
+      "drawingSha256": "d8d3b32a7b30d18548cca72573f9318d6b78eb0163c850326c684f6da146d8ab",
+      "review": "USB-A faces down. Camera and LCD ribbons face right. Pin 1 is at the top of the outer column, marked by a square pad on the reverse. Verified against the manufacturer image and schematic preview p. 8. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/a/aa/Orange-pi-3g-iot-img1.png",
+          "sha256": "69b006e7b1548cdaf2204fb1a46a7c700c026118b996912f98ad79162a3025b5"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/7/78/Orange-pi-3g-iot-img2.png",
+          "sha256": "4f1101c3dac0b452ecd89076c1f4e2188cc5c4a0fe0542977f4408d405997d77"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/1/1e/Orange-pi-3g-iot-img3.png",
+          "sha256": "f0d5a9ccb4018f02e06b4870019181fadfcd029602ee0bf6b73c66fa4d994523"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/e/ec/Orange-pi-3g-iot-img4.png",
+          "sha256": "0eb7be723d0ef4893df5ee054f3cff93d2fb2b884fe65e3b6e8d026e13b9ee2a"
+        }
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-3g-iot-b",
+      "connector": "J2",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 8",
+      "drawingSha256": "2d36c2eb7ed35de24ea3e9917a97ec63e6322dc55ae172c4ae3973317ba7820d",
+      "review": "USB-A faces down. Camera and LCD ribbons face right. Pin 1 is at the top of the outer column, marked by a square pad on the reverse. Verified against the manufacturer image and schematic preview p. 8. No bench test.",
+      "sources": [
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/a/aa/Orange-pi-3g-iot-img1.png",
+          "sha256": "69b006e7b1548cdaf2204fb1a46a7c700c026118b996912f98ad79162a3025b5"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/7/78/Orange-pi-3g-iot-img2.png",
+          "sha256": "4f1101c3dac0b452ecd89076c1f4e2188cc5c4a0fe0542977f4408d405997d77"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/1/1e/Orange-pi-3g-iot-img3.png",
+          "sha256": "f0d5a9ccb4018f02e06b4870019181fadfcd029602ee0bf6b73c66fa4d994523"
+        },
+        {
+          "url": "http://www.orangepi.org/orangepiwiki/images/e/ec/Orange-pi-3g-iot-img4.png",
+          "sha256": "0eb7be723d0ef4893df5ee054f3cff93d2fb2b884fe65e3b6e8d026e13b9ee2a"
+        }
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "connector": "J8",
+      "revision": "J8  /  R1  /  RP-008360-DS-1",
+      "drawingSha256": "f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "sources": [
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008360-DS-1-raspberry-pi-zero-2-w-reduced-schematics.pdf",
+          "sha256": "ea9b808fce2cb6cada3f2364bf020afce86cb58f592b029c76e68e44c5806395"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+          "sha256": "2c6d14324ae8e4972b63e93d7e653c7117189ec9f061d033631a99bf3ca2519f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+          "sha256": "646c2db09e9eb5894440b22c9fe1b9623dfd4ecefcf3aaae7f554e5fd8c1c934"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+          "sha256": "9d7798a95338512b4d99b4e7f6698dd84e80940deb6edcc0a7b372d8d3678dae"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+          "sha256": "3a2f75e7e9abf9354e9ed630fb5387b851e699f6def3ce246a69bcc5981a6267"
+        },
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+          "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d"
+        },
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf",
+          "sha256": "1ed75848d85dc9666425c9e50b03a052d68e375879c7001547f1f473e1205cb6"
+        }
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-w",
+      "connector": "J8",
+      "revision": "J8  /  Rev 1.1  /  RP-008368-DS-1",
+      "drawingSha256": "5f10739385f92b3494845e063233b6272d6a6cc2025cdf73b130e6ba5073b446",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "sources": [
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/592-raspberry-pi-zero-w/documents/RP-008368-DS-1-raspberry-pi-zero-w-reduced-schematics.pdf",
+          "sha256": "737fdb376ee876b049d9523e1fc0e4098c3ac9707bbd2468f668f08326709816"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+          "sha256": "2c6d14324ae8e4972b63e93d7e653c7117189ec9f061d033631a99bf3ca2519f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+          "sha256": "646c2db09e9eb5894440b22c9fe1b9623dfd4ecefcf3aaae7f554e5fd8c1c934"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+          "sha256": "9d7798a95338512b4d99b4e7f6698dd84e80940deb6edcc0a7b372d8d3678dae"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+          "sha256": "3a2f75e7e9abf9354e9ed630fb5387b851e699f6def3ce246a69bcc5981a6267"
+        },
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/592-raspberry-pi-zero-w/documents/RP-008367-DS-1-raspberry-pi-zero-w-mechanical-drawing.pdf",
+          "sha256": "35f3760a5928a9ff8732f0cf1df6a216b3a66930d56cdf46362091ad47386645"
+        }
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero",
+      "connector": "J8",
+      "revision": "J8  /  Rev 1.3  /  RP-008366-DS-1",
+      "drawingSha256": "8631afaf89b3c7a31ce299a8547a20a3dce779dc27d6b15f73cdd55b529616f9",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "sources": [
+        {
+          "url": "https://pip-assets.raspberrypi.com/categories/579-raspberry-pi-zero/documents/RP-008366-DS-1-raspberry-pi-zero-reduced-schematics.pdf",
+          "sha256": "1eb1e7055028fc2971ead12c57d9e03758879c2c1a3336a644a77fa829ddb525"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+          "sha256": "2c6d14324ae8e4972b63e93d7e653c7117189ec9f061d033631a99bf3ca2519f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+          "sha256": "646c2db09e9eb5894440b22c9fe1b9623dfd4ecefcf3aaae7f554e5fd8c1c934"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+          "sha256": "9d7798a95338512b4d99b4e7f6698dd84e80940deb6edcc0a7b372d8d3678dae"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+          "sha256": "3a2f75e7e9abf9354e9ed630fb5387b851e699f6def3ce246a69bcc5981a6267"
+        }
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm6",
+      "connector": "CN1 · carrier socket",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "drawingSha256": "b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "sources": [
+        {
+          "url": "https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg",
+          "sha256": "63a079c659714a9d6f6fce7288d24a96b6844314aedcac30af0ea23106c12b97"
+        },
+        {
+          "url": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+          "sha256": "d6166f36c607afef3bfbe79578302cf67faed29e882323ba376ad863a498fa03"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view",
+          "sha256": "845d043473a2535b1d39fd91ecbc25ab3152ad1b33180660441745e2529091ff"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view",
+          "sha256": "7ebf50160eac38dc03624d5c61a0f1fd6236cede740e6d7271b273f7dd679802"
+        }
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm6",
+      "connector": "CN2 · carrier socket",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "drawingSha256": "6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "sources": [
+        {
+          "url": "https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg",
+          "sha256": "63a079c659714a9d6f6fce7288d24a96b6844314aedcac30af0ea23106c12b97"
+        },
+        {
+          "url": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+          "sha256": "d6166f36c607afef3bfbe79578302cf67faed29e882323ba376ad863a498fa03"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view",
+          "sha256": "845d043473a2535b1d39fd91ecbc25ab3152ad1b33180660441745e2529091ff"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view",
+          "sha256": "7ebf50160eac38dc03624d5c61a0f1fd6236cede740e6d7271b273f7dd679802"
+        }
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-cm6",
+      "connector": "CN6 · carrier socket",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "drawingSha256": "98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "sources": [
+        {
+          "url": "https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg",
+          "sha256": "63a079c659714a9d6f6fce7288d24a96b6844314aedcac30af0ea23106c12b97"
+        },
+        {
+          "url": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+          "sha256": "d6166f36c607afef3bfbe79578302cf67faed29e882323ba376ad863a498fa03"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view",
+          "sha256": "845d043473a2535b1d39fd91ecbc25ab3152ad1b33180660441745e2529091ff"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view",
+          "sha256": "7ebf50160eac38dc03624d5c61a0f1fd6236cede740e6d7271b273f7dd679802"
+        }
+      ]
+    }
+  ]
+}

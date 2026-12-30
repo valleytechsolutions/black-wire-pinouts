@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Raspberry Pi · model guide](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc) · online
 - **schematic / board**: [Raspberry Pi · reduced schematics](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-reduced-schematics.pdf) · online
 - **mechanical-drawing / board**: [RPi3 B · mechanical drawing · RP-008335](https://pip-assets.raspberrypi.com/categories/520-raspberry-pi-3-model-b/documents/RP-008335-DS-1-raspberry-pi-3-b-mechanical-drawing.pdf) · online
+- **specifications / board**: [Raspberry Pi 3 Model B · Seeed 114990584 · feature specifications p. 3](https://files.seeedstudio.com/Bazaar/product_pdf/114990584.pdf) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

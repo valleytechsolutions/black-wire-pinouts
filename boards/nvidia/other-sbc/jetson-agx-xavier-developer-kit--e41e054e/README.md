@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer hardware website](https://developer.nvidia.com/embedded/downloads#?search=Jetson%20AGX%20Xavier%20Developer%20Kit%20User%20Guide)
 
 - **hardware-guide / board**: [Jetson AGX Xavier Developer Kit User Guide](https://developer.nvidia.com/embedded/dlc/jetson_agx_xavier_developer_kit_user_guide) · [saved document](../../../../library/media/18b8de4ff56f482af06f7e0ff3b1118b167d776c776d180f0fb4497da3584aca.pdf)
+- **specifications / board**: [Jetson AGX Xavier Developer Kit · Seeed 102110406 · 32 GB kit I/O p. 2](https://media.distrelec.com/Web/Downloads/_t/ds/102110406_eng_tds.pdf) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

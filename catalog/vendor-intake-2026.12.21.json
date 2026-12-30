@@ -1,0 +1,838 @@
+{
+  "snapshot": "2026.12.21",
+  "checked": "2026-12-30",
+  "records": [
+    {
+      "id": "banana-pi-other-sbc-bpi-cm6",
+      "name": "BPI-CM6",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 3,
+      "references": 3,
+      "launch": "Documented",
+      "revision": "BPI-CM6 · PCB revision unconfirmed",
+      "scope": "CN1, CN2 and CN6 on the BPI-CM6 IO carrier. All 300 contacts shown from the socket side. Check the orientation before using the loose module.",
+      "source": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+      "sources": [
+        "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view",
+        "https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view",
+        "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6#_bpi_cm6_core_board_pin_definitions",
+        "https://drive.google.com/file/d/1JV8oqsVW1ZVe54ueGoo3womcHd12zRJ_/view#page=2",
+        "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view#page=2",
+        "https://docs.banana-pi.org/bpi-cm6/cm6-io-interface.jpg",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://drive.google.com/file/d/1lUk9K-nXuALNHHxsmmIGpDfmYsadAzFX/view#page=1"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-f2s",
+      "name": "BPI-F2S",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-F2S/BananaPi_BPI-F2S",
+      "sources": [
+        "https://drive.google.com/file/d/1c01DBIF7BK2RNRyMpij7w28JnKZPh2wA/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-f4",
+      "name": "BPI-F4",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://docs.banana-pi.org/en/BPI-F4/BananaPi_BPI-F4",
+      "sources": [
+        "https://drive.google.com/file/d/18YNQrI-Yw_ev_O3DS9Q7m81dfKv5FwBs/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-forge1",
+      "name": "BPI-Forge1",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-Forge1 · PCB revision unconfirmed",
+      "scope": "Start at pins 1 and 2. Read the odd column on the left. The # value is the manufacturer GPIO number. OPEN marks blank cells. Select one alternate function at a time. Confirm shared peripheral use.",
+      "source": "https://docs.banana-pi.org/en/BPI-Forge1/BananaPi_BPI-Forge1",
+      "sources": [
+        "https://drive.google.com/file/d/1x7kTrinKcPKvOYwjU_3SZkT64Iw558zW/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m1s",
+      "name": "BPI-M1S",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-M1S/BananaPi_BPI-M1S",
+      "sources": [
+        "https://drive.google.com/file/d/1KmIkDtWZLzmGMhExdWGBbMfmEDAoFpX0/view",
+        "https://drive.google.com/file/d/1hrqRu6ardM5BRd4QkXi6FT_jGMCLi0go/view"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-m6",
+      "name": "BPI-M6",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-M6 · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-M6/BananaPi_BPI-M6",
+      "sources": [
+        "https://drive.google.com/file/d/1z-o5dZWcYrmTqNH3Wz9ttWUzptveCS6s/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-p2-pro",
+      "name": "BPI-P2 Pro",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "BPI-P2 Pro · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.",
+      "source": "https://docs.banana-pi.org/en/BPI-P2_Pro/BananaPi_BPI-P2_Pro",
+      "sources": [
+        "https://drive.google.com/file/d/1ww1yuIxNNtCi-eISOmNVUahKQoFNysKz/view"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-rt2",
+      "name": "BPI-RT2",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "https://docs.banana-pi.org/en/BPI-RT2/BananaPi_BPI-RT2",
+      "sources": [
+        "https://drive.google.com/file/d/1t1pO8gN1v9Q2bq5pGJ9on1ZpqPjUqGAE/view?usp=sharing"
+      ]
+    },
+    {
+      "id": "banana-pi-other-sbc-bpi-vp10",
+      "name": "BPI-VP10",
+      "brand": "Banana Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Encoder, I/O and RS-485 debug connector indexes. Power and motor wiring excluded.",
+      "source": "https://docs.banana-pi.org/en/BPI-VP10/BananaPi_BPI-VP10",
+      "sources": [
+        "https://drive.google.com/file/d/1LRAIUI_Rsluw591VXfUl4_q98PePx1fQ/view"
+      ]
+    },
+    {
+      "id": "nvidia-other-jetson-agx-thor-developer-kit",
+      "name": "Jetson AGX Thor Developer Kit",
+      "brand": "NVIDIA",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See document version and carrier model",
+      "scope": "Supporting references collected; physical GPIO map still needed",
+      "source": "https://docs.nvidia.com/jetson/agx-thor-devkit/user-guide/latest/hardware_layout.html",
+      "sources": [
+        "https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/thor/docs/jetson_thor_devkit_carrier_board_design_files.zip"
+      ]
+    },
+    {
+      "id": "nvidia-other-jetson-agx-xavier-developer-kit",
+      "name": "Jetson AGX Xavier Developer Kit",
+      "brand": "NVIDIA",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Carrier revision: match source; document version 3.0",
+      "scope": "Supporting references collected; physical GPIO map still needed",
+      "source": "https://developer.nvidia.com/embedded/downloads#?search=Jetson%20AGX%20Xavier%20Developer%20Kit%20User%20Guide",
+      "sources": [
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110406_eng_tds.pdf"
+      ]
+    },
+    {
+      "id": "nvidia-other-jetson-nano-2gb-developer-kit",
+      "name": "Jetson Nano 2GB Developer Kit",
+      "brand": "NVIDIA",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Jetson Nano 2GB Developer Kit · 2GB Developer Kit",
+      "scope": "Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. 2GB Developer Kit J6 only. Functions follow the NVIDIA diagram. Check current pinmux settings before enabling peripherals.",
+      "source": "https://developer.nvidia.com/embedded/learn/jetson-nano-2gb-devkit-user-guide",
+      "sources": [
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110484_eng_tds.pdf"
+      ]
+    },
+    {
+      "id": "nvidia-other-jetson-orin-nano-developer-kit",
+      "name": "Jetson Orin Nano Developer Kit",
+      "brand": "NVIDIA",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Carrier revision: match source; document version 1.3",
+      "scope": "Physical pinout source collected; check exact connector scope and revision",
+      "source": "https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/hardware_layout.html",
+      "sources": [
+        "https://developer.nvidia.com/downloads/assets/embedded/secure/jetson/orin_nano/docs/jetson_orin_nano_devkit_carrier_board_reference_design_files_a04_20230320.zip/"
+      ]
+    },
+    {
+      "id": "nvidia-other-jetson-xavier-nx-developer-kit",
+      "name": "Jetson Xavier NX Developer Kit",
+      "brand": "NVIDIA",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "See document version and carrier model",
+      "scope": "Supporting references collected; physical GPIO map still needed",
+      "source": "https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit",
+      "sources": [
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110427_eng_tds.pdf"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-2g-iot",
+      "name": "Orange Pi 2G-IoT",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J23 only. Pin 1 is marked 2.8 V in the schematic. Check V_PAD before use. GPIO_B_5, UART1, I²C1 and I²C3 share onboard circuits. Keep 5 V off signal pins.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_2G-IoT",
+      "sources": [
+        "https://drive.google.com/file/d/1sbXSwA4D5MEcCy6N6F-CKoXmB2H2N4N1/view#page=5",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_2G-IoT",
+        "http://www.orangepi.org/orangepiwiki/images/5/51/Orange-pi-2g-iot-img1.png",
+        "http://www.orangepi.org/orangepiwiki/images/b/bd/Orange-pi-2g-iot-img2.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-3g-iot-a",
+      "name": "Orange Pi 3G- IoT -A",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J2 only. Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A",
+      "sources": [
+        "https://drive.google.com/file/d/1ADfuKEUcpfdpZ15MmV9f17jlXvoxmL4B/view#page=8",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A",
+        "http://www.orangepi.org/orangepiwiki/images/a/aa/Orange-pi-3g-iot-img1.png",
+        "http://www.orangepi.org/orangepiwiki/images/7/78/Orange-pi-3g-iot-img2.png",
+        "http://www.orangepi.org/orangepiwiki/images/1/1e/Orange-pi-3g-iot-img3.png",
+        "http://www.orangepi.org/orangepiwiki/images/e/ec/Orange-pi-3g-iot-img4.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-3g-iot-b",
+      "name": "Orange Pi 3G- IoT -B",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J2 only. Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-B",
+      "sources": [
+        "https://drive.google.com/file/d/1ADfuKEUcpfdpZ15MmV9f17jlXvoxmL4B/view#page=8",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-B",
+        "http://www.orangepi.org/orangepiwiki/images/a/aa/Orange-pi-3g-iot-img1.png",
+        "http://www.orangepi.org/orangepiwiki/images/7/78/Orange-pi-3g-iot-img2.png",
+        "http://www.orangepi.org/orangepiwiki/images/1/1e/Orange-pi-3g-iot-img3.png",
+        "http://www.orangepi.org/orangepiwiki/images/e/ec/Orange-pi-3g-iot-img4.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-4g-iot",
+      "name": "Orange Pi 4G- IoT",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J23 only. SDA2 and SCL2 share the HDMI path. Use SPI_MO on 33. The PA9 alias is omitted. Check VIO28_PMU and level requirements before connecting.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT",
+      "sources": [
+        "https://drive.google.com/file/d/1CKAmE2wZv1PwHW3kBnYq2aNH4jrA0ptO/view#page=16",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT",
+        "http://www.orangepi.org/orangepiwiki/images/b/b9/Orange-pi-4g-iot-img1.png",
+        "http://www.orangepi.org/orangepiwiki/images/d/df/Orange-pi-4g-iot-img2.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-800",
+      "name": "Orange Pi 800",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON12 only. Check debug UART on pins 11 and 13. Verify level conversion and bank limits.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_800",
+      "sources": [
+        "https://drive.google.com/file/d/1-bk4y6kkh5CQXQLok582IvtFZRN7lJD_/view#page=19",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_800",
+        "http://www.orangepi.org/orangepiwiki/images/8/8d/Orange-pi-800-img1.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-i96",
+      "name": "Orange Pi i96",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout search pending",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_i96",
+      "sources": [
+        "https://raw.githubusercontent.com/96boards/documentation/6d1bfef069e6462cbd34de6fc34793db73f88cf7/iot/orangepi-i96/hardware-docs/files/orangepi_i96_v1_2-print.pdf",
+        "https://raw.githubusercontent.com/96boards/documentation/6d1bfef069e6462cbd34de6fc34793db73f88cf7/iot/orangepi-i96/hardware-docs/files/OrangePi%20i96%20User%20Manual_v0.9.1.pdf"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-lite",
+      "name": "Orange Pi Lite",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON3 only. Check the V1.1 markings. UART3 uses 8 and 10. Pin 26 routes to PA21. Verify pin mux and bank levels. Power contacts 2 and 4 share DCIN-5V.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Lite",
+      "sources": [
+        "https://drive.google.com/file/d/1agPnwxGgLiTt7rW5jmugWyYlH8KlMBhF/view#page=15",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Lite",
+        "http://www.orangepi.org/orangepiwiki/images/1/14/Orange-pi-lite-img1.png",
+        "http://www.orangepi.org/orangepiwiki/images/1/10/Orange-pi-lite-img2.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-r1",
+      "name": "Orange Pi R1",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Orange Pi R1 · OrangePi_R1(H2)",
+      "scope": "CON4 only. CON4 in the V1.1 drawing is CON3 in the wiki table. Pins 21 and 23 use the schematic SPI1 labels. Check PA16 and PA14 against the mux before wiring.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1",
+      "sources": [
+        "https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view#page=13",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1",
+        "http://www.orangepi.org/orangepiwiki/images/b/b7/Orange-pi-r1-img-1.png",
+        "http://www.orangepi.org/orangepiwiki/images/8/86/Orange-pi-r1-img-2.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "orange-pi-other-sbc-zero-plus",
+      "name": "Orange Pi Zero Plus",
+      "brand": "Orange Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "CON4 only. The H5 schematic calls this CON4. The wiki table calls it CON3. These are routed signal names for V1.0. Check PG6 and PG7 on 8 and 10. PA10 is pin 26.",
+      "source": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_Plus",
+      "sources": [
+        "https://drive.google.com/file/d/1DZzfqF4ERNyEdWc25RTCRLrKGz_I7VjH/view#page=11",
+        "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_Plus",
+        "http://www.orangepi.org/orangepiwiki/images/b/b3/Orange-pi-zero-plus-img1.png",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-3-model-a",
+      "name": "Raspberry Pi 3 Model A+",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 3 Model A+ · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a4088a72e7acac30125feb34ee/create"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-3-model-b",
+      "name": "Raspberry Pi 3 Model B+",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 3 Model B+ · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a3dfd8712f8940cf12ce945539/create"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-5",
+      "name": "Raspberry Pi 5",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 5 · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/01910f97fcdb7386ae3aca1cb1f6bd85/create"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-500",
+      "name": "Raspberry Pi 500",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 500 · match the board revision and header markings",
+      "scope": "Rotated view. Pin 1 is at lower right, 40 at upper left. Match the printed rear-panel numbers. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/keyboard-computers/intro.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/01939c4a5c5f73b595ec8dcae9946de7/create"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-500-plus",
+      "name": "Raspberry Pi 500 Plus",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi 500 Plus · match the board revision and header markings",
+      "scope": "Rotated view. Pin 1 is at lower right, 40 at upper left. Match the printed rear-panel numbers. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/keyboard-computers/intro.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/01998086662b73268b7ebc135c46591e/create"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-rpi3-b",
+      "name": "RPi3 B",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "RPi3 B · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/sbcs/sbc-models.adoc",
+      "sources": [
+        "https://files.seeedstudio.com/Bazaar/product_pdf/114990584.pdf"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero",
+      "name": "Raspberry Pi Zero",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Zero · match the board revision and header markings",
+      "scope": "J8 only. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a3ebf7726fb7605d1dc0a6bb86/create",
+        "https://pip-assets.raspberrypi.com/categories/579-raspberry-pi-zero/documents/RP-008366-DS-1-raspberry-pi-zero-reduced-schematics.pdf",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "name": "Raspberry Pi Zero 2 W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "J8 front and solder side, plus a separate underside pad map. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a4efa871198e5c7a4f7a8eb05e/create",
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008360-DS-1-raspberry-pi-zero-2-w-reduced-schematics.pdf",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+        "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-w",
+      "name": "Raspberry Pi Zero W",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 1,
+      "references": 1,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Zero W · match the board revision and header markings",
+      "scope": "J8 only. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a3ebd870cbb16bdce1329f8757/create",
+        "https://pip-assets.raspberrypi.com/categories/592-raspberry-pi-zero-w/documents/RP-008368-DS-1-raspberry-pi-zero-w-reduced-schematics.pdf",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+        "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc",
+        "https://pip-assets.raspberrypi.com/categories/592-raspberry-pi-zero-w/documents/RP-008367-DS-1-raspberry-pi-zero-w-mechanical-drawing.pdf",
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "id": "raspberry-pi-raspberry-pi-sbc-zero-wh",
+      "name": "Raspberry Pi Zero WH",
+      "brand": "Raspberry Pi",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Raspberry Pi Zero WH · match the board revision and header markings",
+      "scope": "Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.",
+      "source": "https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc",
+      "sources": [
+        "https://www.berrybase.de/en/product-datasheet/019234a3a10071719c6f33d2f8776e13/create"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-odyssey-stm32mp135d",
+      "name": "ODYSSEY STM32MP135D",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Partial pinout collected; full reference still needed",
+      "source": "https://wiki.seeedstudio.com/ODYSSEY-STM32MP135D/",
+      "sources": [
+        "https://files.seeedstudio.com/wiki/Odyssey-STM32MP135D/ODYSSEY_STM32MP135D_SCH.pdf"
+      ]
+    },
+    {
+      "id": "seeed-studio-other-sbc-odyssey-x86j4125",
+      "name": "ODYSSEY X86J4125",
+      "brand": "Seeed Studio",
+      "kind": "existing-board",
+      "physicalPinouts": 0,
+      "references": 0,
+      "launch": "Documented",
+      "revision": "Not identified",
+      "scope": "Pinout image collected",
+      "source": "https://wiki.seeedstudio.com/ODYSSEY-X86J4105/",
+      "sources": [
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110550_eng_tds.pdf",
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110548_eng_tds.pdf",
+        "https://media.distrelec.com/Web/Downloads/_t/ds/102110549_eng_tds.pdf"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm6",
+      "label": "BPI-CM6 carrier · CN6 · carrier socket · 201–300",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+      "sha256": "98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "scope": "Lower socket. Pin 201 is upper right. Face the carrier underside. Turn 90° counterclockwise to match this sheet. QSPI data lines 210, 212, 216 and 218 are boot straps.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/98e33ecb98ee5340a6ed32bf0aba6820093a7d146c39fe166097f4473c1116e4.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm6",
+      "label": "BPI-CM6 carrier · CN2 · carrier socket · 101–200",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+      "sha256": "6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "scope": "Middle socket. Pin 101 is upper left. Face the carrier underside. Check lane polarity and board routing before use.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/6c0ae18d52ab7a721d5ec9d46e2f75a2bdefcad11ebbccf0f9051e908818e895.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "banana-pi-other-sbc-bpi-cm6",
+      "label": "BPI-CM6 carrier · CN1 · carrier socket · 1–100",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png",
+      "sourcePage": "https://docs.banana-pi.org/en/BPI-CM6/BananaPi_BPI-CM6",
+      "sha256": "b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Carrier V1.0 assembly · circuit V00 · module revision unspecified",
+      "review": "Signals from the module table. All printed positions checked against the carrier circuit and corner numbers against bottom placement. Carrier socket view only. No bench test.",
+      "scope": "Left socket. Pin 1 is upper left. Face the carrier underside. Confirm the GPIO supply and fitted options.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/b41f96b18eb7b97a73a127142e64f0b4961d1c2c2228f00513ecc46d7af8e08a.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-raspberry-pi-sbc-zero",
+      "label": "Raspberry Pi Zero · J8 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8631afaf89b3c7a31ce299a8547a20a3dce779dc27d6b15f73cdd55b529616f9.png",
+      "sourcePage": "https://www.raspberrypi.com/products/raspberry-pi-zero/",
+      "sha256": "8631afaf89b3c7a31ce299a8547a20a3dce779dc27d6b15f73cdd55b529616f9",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "J8  /  Rev 1.3  /  RP-008366-DS-1",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "scope": "Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/8631afaf89b3c7a31ce299a8547a20a3dce779dc27d6b15f73cdd55b529616f9.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-raspberry-pi-sbc-zero-w",
+      "label": "Raspberry Pi Zero W · J8 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5f10739385f92b3494845e063233b6272d6a6cc2025cdf73b130e6ba5073b446.png",
+      "sourcePage": "https://www.raspberrypi.com/products/raspberry-pi-zero-w/",
+      "sha256": "5f10739385f92b3494845e063233b6272d6a6cc2025cdf73b130e6ba5073b446",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "J8  /  Rev 1.1  /  RP-008368-DS-1",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "scope": "Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/5f10739385f92b3494845e063233b6272d6a6cc2025cdf73b130e6ba5073b446.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "raspberry-pi-raspberry-pi-sbc-zero-2-w",
+      "label": "Raspberry Pi Zero 2 W · J8 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png",
+      "sourcePage": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "sha256": "f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "J8  /  R1  /  RP-008360-DS-1",
+      "review": "Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test.",
+      "scope": "Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-3g-iot-b",
+      "label": "Orange Pi 3G-IoT-B · J2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2d36c2eb7ed35de24ea3e9917a97ec63e6322dc55ae172c4ae3973317ba7820d.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-B",
+      "sha256": "2d36c2eb7ed35de24ea3e9917a97ec63e6322dc55ae172c4ae3973317ba7820d",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 8",
+      "review": "USB-A faces down. Camera and LCD ribbons face right. Pin 1 is at the top of the outer column, marked by a square pad on the reverse. Verified against the manufacturer image and schematic preview p. 8. No bench test.",
+      "scope": "Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/2d36c2eb7ed35de24ea3e9917a97ec63e6322dc55ae172c4ae3973317ba7820d.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-3g-iot-a",
+      "label": "Orange Pi 3G-IoT-A · J2 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d8d3b32a7b30d18548cca72573f9318d6b78eb0163c850326c684f6da146d8ab.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A",
+      "sha256": "d8d3b32a7b30d18548cca72573f9318d6b78eb0163c850326c684f6da146d8ab",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 8",
+      "review": "USB-A faces down. Camera and LCD ribbons face right. Pin 1 is at the top of the outer column, marked by a square pad on the reverse. Verified against the manufacturer image and schematic preview p. 8. No bench test.",
+      "scope": "Check the 2.8 V VIO28_PMU rail on pins 1 and 17. Use EINT2 or GPIO128 on 15. The wiki confirms GPIO30 on 26. PWM_B appears on 26 and 38. Check mux.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/d8d3b32a7b30d18548cca72573f9318d6b78eb0163c850326c684f6da146d8ab.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-800",
+      "label": "Orange Pi 800 · CON12 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b3d7719575427bedccd99510245a8afb780030ba93fe5f2cd8ab1d8331a552a9.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_800",
+      "sha256": "b3d7719575427bedccd99510245a8afb780030ba93fe5f2cd8ab1d8331a552a9",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.8 · confirm PCB revision  /  p. 19",
+      "review": "Look into the rear panel with USB-C to the left. Pin 1 is upper left and 26 lower right. Verified against the manufacturer image and schematic preview p. 19. No bench test.",
+      "scope": "Check debug UART on pins 11 and 13. Verify level conversion and bank limits.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/b3d7719575427bedccd99510245a8afb780030ba93fe5f2cd8ab1d8331a552a9.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-lite",
+      "label": "Orange Pi Lite · CON3 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/af73a7bc313f22d52a0c2ec3a9ccc279ea7d91203a8beb7198a3f0b9c1f886d8.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Lite",
+      "sha256": "af73a7bc313f22d52a0c2ec3a9ccc279ea7d91203a8beb7198a3f0b9c1f886d8",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.1 · confirm PCB revision  /  p. 15",
+      "review": "Two USB-A ports face down. The microSD socket and HDMI are on the right. The pin 1 triangle is at the outer top of the left header. Verified against the manufacturer image and schematic preview p. 15. No bench test.",
+      "scope": "Check the V1.1 markings. UART3 uses 8 and 10. Pin 26 routes to PA21. Verify pin mux and bank levels. Power contacts 2 and 4 share DCIN-5V.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/af73a7bc313f22d52a0c2ec3a9ccc279ea7d91203a8beb7198a3f0b9c1f886d8.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-r1",
+      "label": "Orange Pi R1 · CON4 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1",
+      "sha256": "fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.1 · confirm PCB revision  /  p. 13",
+      "review": "Both Ethernet ports face down. Use the 26 pads on the left. The corner square pad is pin 1. The single 13-pin row is on the right. Verified against the manufacturer image and schematic preview p. 13. No bench test.",
+      "scope": "CON4 in the V1.1 drawing is CON3 in the wiki table. Pins 21 and 23 use the schematic SPI1 labels. Check PA16 and PA14 against the mux before wiring.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/fa6e170642f6d98f35b1c3af7c174ff716fb736b83610094d85faaa1416d9b8b.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-zero-plus",
+      "label": "Orange Pi Zero Plus · CON4 · 1–26",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/1e0c4d6c0ed68b24a521f36f6166b977708989b141647823d17304a0e891b2bc.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_Plus",
+      "sha256": "1e0c4d6c0ed68b24a521f36f6166b977708989b141647823d17304a0e891b2bc",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.0 · confirm PCB revision  /  p. 11",
+      "review": "Ethernet and USB-A face down. Use the 26 pads at left. Pin 1 is the square pad at the outer top corner. The 13-pin row is on the right. Verified against the manufacturer image and schematic preview p. 11. No bench test.",
+      "scope": "The H5 schematic calls this CON4. The wiki table calls it CON3. These are routed signal names for V1.0. Check PG6 and PG7 on 8 and 10. PA10 is pin 26.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/1e0c4d6c0ed68b24a521f36f6166b977708989b141647823d17304a0e891b2bc.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-4g-iot",
+      "label": "Orange Pi 4G-IoT · J23 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/b06b342304b337dc79364233509eb8986998abe0ccb7e7b3b5ef0f3059b5dd62.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT",
+      "sha256": "b06b342304b337dc79364233509eb8986998abe0ccb7e7b3b5ef0f3059b5dd62",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.1 · PCB revision unspecified  /  p. 16",
+      "review": "USB-A faces down. HDMI is on the right. The pin 1 triangle and square rear pad are at the upper end of the left header. Verified against the manufacturer image and schematic preview p. 16. No bench test.",
+      "scope": "SDA2 and SCL2 share the HDMI path. Use SPI_MO on 33. The PA9 alias is omitted. Check VIO28_PMU and level requirements before connecting.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/b06b342304b337dc79364233509eb8986998abe0ccb7e7b3b5ef0f3059b5dd62.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    },
+    {
+      "recordId": "orange-pi-other-sbc-2g-iot",
+      "label": "Orange Pi 2G-IoT · J23 · 1–40",
+      "source": "https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a270cd48c00f36a3dc55fee84e7e20932022d06049e88c52543c744583af8cc4.png",
+      "sourcePage": "http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_2G-IoT",
+      "sha256": "a270cd48c00f36a3dc55fee84e7e20932022d06049e88c52543c744583af8cc4",
+      "rights": "Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.",
+      "rightsSource": "https://creativecommons.org/licenses/by/4.0/",
+      "revision": "Schematic V1.4 · confirm PCB revision  /  p. 5",
+      "review": "USB-A faces right. Keep the 40-pin header on the left. The white triangle marks the outer top contact. Verified against the manufacturer image and schematic preview p. 5. No bench test.",
+      "scope": "Pin 1 is marked 2.8 V in the schematic. Check V_PAD before use. GPIO_B_5, UART1, I²C1 and I²C3 share onboard circuits. Keep 5 V off signal pins.",
+      "creator": "Kal / Valleytech Solutions",
+      "file": "media/a270cd48c00f36a3dc55fee84e7e20932022d06049e88c52543c744583af8cc4.png",
+      "type": "pinout image",
+      "physicalPinout": true,
+      "editorial": true
+    }
+  ],
+  "onlineReferences": []
+}

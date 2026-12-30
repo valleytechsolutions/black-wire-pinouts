@@ -4,7 +4,7 @@
 
 Revision: Not identified
 
-Coverage: Underside only. Header at top. The numbers are drawing IDs, not GPIO numbers. Do not power internal rails.
+Coverage: J8 front and solder side, plus a separate underside pad map. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero-2-w)
 
@@ -20,10 +20,29 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **mechanical-drawing / board**: [Raspberry Pi Zero 2 W · mechanical drawing · RP-008358](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf) · online
 - **connector-reference / connector**: [Raspberry Pi Zero 2 W · 23 underside test pads · X/Y table](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf) · online
 - **hardware-guide / board**: [Raspberry Pi Zero 2 W · product brief · April 2024](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008359-DS-1-raspberry-pi-zero-2-w-product-brief.pdf) · online
+- **specifications / board**: [Raspberry Pi Zero 2 W · BerryBase RPIZ-2W · technical data p. 2](https://www.berrybase.de/en/product-datasheet/019234a4efa871198e5c7a4f7a8eb05e/create) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Raspberry Pi Zero 2 W · J8 · 1–40
+
+**pinout image** · Checked J8 against the model schematic, all 40 header positions against the GPIO table and eleven SPI aliases against the SPI tables. Front and mirrored solder views. No bench test. · PNG
+
+[![Raspberry Pi Zero 2 W reference preview](../../../../library/thumbs/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.webp)](../../../../library/media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png)
+
+[Open original reference](../../../../library/media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752.png) · [Source 2](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008360-DS-1-raspberry-pi-zero-2-w-reduced-schematics.pdf) · [Source 3](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/gpio-on-raspberry-pi.adoc) · [Source 4](https://raw.githubusercontent.com/raspberrypi/documentation/34dfb87309abda0c73e8cbc454f999fd8eaca73f/documentation/asciidoc/computers/raspberry-pi/images/GPIO-Pinout-Diagram-2.png) · [Source 5](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/zero/zero-models.adoc) · [Source 6](https://raw.githubusercontent.com/raspberrypi/documentation/691dd2728542b8fe9942d92e195616a04547ee27/documentation/asciidoc/computers/raspberry-pi/spi-bus-on-raspberry-pi.adoc) · [Source 7](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf) · [Source 8](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf) · [Source 9](https://creativecommons.org/licenses/by/4.0/)
+
+Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.
+
+Image revision: J8  /  R1  /  RP-008360-DS-1
+
+SHA-256: `f32aedc785a37b9c5054de475beffaa857988588747cb621d36a48aea7b07752`
 
 ## Raspberry Pi Zero 2 W · Underside test pads · guide IDs · 1–23
 

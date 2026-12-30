@@ -12,10 +12,13 @@ Architecture: **x86**
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ODYSSEY-X86J4105/)
 
+- **datasheet / board**: [ODYSSEY X86J4125800 · 102110550 TELEC · 8 GB, no eMMC · specifications pp. 7–8](https://media.distrelec.com/Web/Downloads/_t/ds/102110550_eng_tds.pdf) · online
+- **datasheet / board**: [ODYSSEY X86J4125864 · 102110548 TELEC · 8 GB, 64 GB eMMC · specifications pp. 6–7](https://media.distrelec.com/Web/Downloads/_t/ds/102110548_eng_tds.pdf) · online
+- **datasheet / board**: [ODYSSEY X86J4125864 · 102110549 TELEC · 8 GB, 64 GB eMMC, activated Windows · specifications pp. 3–4](https://media.distrelec.com/Web/Downloads/_t/ds/102110549_eng_tds.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

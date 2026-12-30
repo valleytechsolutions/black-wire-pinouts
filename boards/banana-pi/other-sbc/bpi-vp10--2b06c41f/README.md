@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-VP10/BananaPi_BPI-VP10)
 
+- **schematic / board**: [BPI-VP10 · FU7512L servo board · interface circuits](https://drive.google.com/file/d/1LRAIUI_Rsluw591VXfUl4_q98PePx1fQ/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

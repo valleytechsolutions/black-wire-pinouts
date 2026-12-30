@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [40 Pin GPIO define · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M6/BananaPi_BPI-M6) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/banana_pi_bpi-m6_interface.jpg) · online
+- **schematic / board**: [BPI-M6 · reduced schematic · CON3 on p. 14](https://drive.google.com/file/d/1z-o5dZWcYrmTqNH3Wz9ttWUzptveCS6s/view?usp=sharing) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

@@ -15,6 +15,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ODYSSEY-STM32MP135D/)
 
 - **datasheet / board**: [Seeed Studio · ODYSSEY STM32MP135D · Base model · SKU 102110701 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102110701.pdf) · online
+- **schematic / board**: [ODYSSEY STM32MP135D · 40-pin header on p. 14](https://files.seeedstudio.com/wiki/Odyssey-STM32MP135D/ODYSSEY_STM32MP135D_SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

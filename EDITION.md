@@ -7,7 +7,7 @@ Three version numbers serve different purposes:
 | Version | Meaning | Current |
 |---|---|---|
 | Book edition | A future annual editorial edition with a frozen contents and rights review | First Edition / 2026, not yet frozen for print |
-| Collection snapshot | An immutable download of the images, catalog and attribution ledger | 2026.12.20 |
+| Collection snapshot | Images, catalog and attribution ledger | [2026.12.21 source](catalog/module-documentation-2026.12.21.json) · [2026.12.20 packaged download](https://github.com/valleytechsolutions/black-wire-pinouts/releases/tag/v2026.12.20) |
 | Application version | Software features and fixes | Published separately in the desktop repository |
 
 Adding references or fixing the app does **not** create a new book edition. Earlier collection snapshots remain downloadable and unchanged. A future annual edition will receive its own number, cutoff date, table of contents and publication record when ready.

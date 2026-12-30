@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.banana-pi.org/en/BPI-Forge1/BananaPi_BPI-Forge1)
 
+- **schematic / board**: [BPI-Forge1 · ArmSoM · J4 on p. 20](https://drive.google.com/file/d/1x7kTrinKcPKvOYwjU_3SZkT64Iw558zW/view?usp=sharing) · online
 
 Start at pins 1 and 2. Read the odd column on the left. The # value is the manufacturer GPIO number. OPEN marks blank cells. Select one alternate function at a time. Confirm shared peripheral use.
 

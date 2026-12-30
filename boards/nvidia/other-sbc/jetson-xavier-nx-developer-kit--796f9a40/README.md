@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Original manufacturer hardware website](https://developer.nvidia.com/embedded/learn/get-started-jetson-xavier-nx-devkit)
 
 - **hardware-guide / board**: [Jetson Xavier NX Developer Kit User Guide](https://developer.download.nvidia.com/embedded/L4T/r32_Release_v4.2/Jetson_Xavier_NX_Developer_Kit_User_Guide.pdf) · [saved document](../../../../library/media/a2bb6d5eeca2324f371dff46b198bb98625427fc5d7739acb9f11d1074537ea5.pdf)
+- **specifications / board**: [Jetson Xavier NX Developer Kit · Seeed 102110427 · carrier interfaces p. 4](https://media.distrelec.com/Web/Downloads/_t/ds/102110427_eng_tds.pdf) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

@@ -2,7 +2,7 @@
 
 Bounded public GET requests. HTTP availability does not verify document identity, all pages, revisions or electrical correctness. Deferred endpoints were not requested after repeated host errors. Access restrictions are not proof of a broken link.
 
-8008 distinct endpoints are associated with 4005 of 4141 listings. Missing original-site documentation remains an explicit gap.
+8040 distinct endpoints are associated with 4005 of 4141 listings. Missing original-site documentation remains an explicit gap.
 
 | Result | Endpoints |
 |---|---:|
@@ -10,7 +10,7 @@ Bounded public GET requests. HTTP availability does not verify document identity
 | connection-error | 43 |
 | deferred-host-errors | 76 |
 | not-found | 1 |
-| reachable | 7754 |
+| reachable | 7786 |
 | server-error | 3 |
 | unexpected-content | 1 |
 
