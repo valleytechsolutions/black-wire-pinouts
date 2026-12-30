@@ -4,7 +4,7 @@
 
 Revision: RPi3 B · match the board revision and header markings
 
-Coverage: Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
+Coverage: Separate underside view of selected test points only. Match the PCB and printed pad IDs before probing. Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-rpi3-b)
 
@@ -99,5 +99,23 @@ Connector view rotated to put pin 1 at upper left and 2 at upper right. Align bo
 Image revision: RPi3 B · match the board revision and header markings
 
 SHA-256: `2cd339039b16de2c4155cfbdd992c3ed264ea1459c5130eb6073f739214aa158`
+
+## Raspberry Pi 3 Model B · selected underside test points · 14 PP pads
+
+**pinout image** · 14 non-contiguous PP points only. Manufacturer reduced schematic RPI-3B 1.2, sheet 1. Position check against Adafruit 3055-09. The backside photo does not prove PCB revision. Check for the V1.2 marking. No bench test. · PNG
+
+[![RPi3 B reference preview](../../../../library/thumbs/2bc5cfa49339ef0f78bbc7c7f42efa895dea96229ef410e98d0a0ef2fdac5b0a.webp)](../../../../library/media/2bc5cfa49339ef0f78bbc7c7f42efa895dea96229ef410e98d0a0ef2fdac5b0a.png)
+
+[Open original reference](../../../../library/media/2bc5cfa49339ef0f78bbc7c7f42efa895dea96229ef410e98d0a0ef2fdac5b0a.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2bc5cfa49339ef0f78bbc7c7f42efa895dea96229ef410e98d0a0ef2fdac5b0a.png) · [Source 2](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-reduced-schematics.pdf) · [Source 3](https://www.adafruit.com/product/3055) · [Source 4](https://cdn-shop.adafruit.com/1200x900/3055-09.jpg) · [Source 5](https://cdn-shop.adafruit.com/1200x900/3055-12.jpg) · [Source 6](https://creativecommons.org/licenses/by/4.0/)
+
+Ethernet at lower left. Find the microSD socket on the right. PP35 sits after fuse F1 and before Q3. PP7 is on the 5 V system rail. Match each printed pad ID before probing. Do not drive test pads.
+
+Image revision: RPI-3B 1.2 schematic · V1.2 model · confirm pad marks
+
+SHA-256: `2bc5cfa49339ef0f78bbc7c7f42efa895dea96229ef410e98d0a0ef2fdac5b0a`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

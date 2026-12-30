@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `982767a25f639ca7d910539ca965d2e3094e47527b7d6
 
 - **hardware-guide / board**: [Orange Pi One User Manual v0.9.4 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20One_H3%20User%20Manual_v0.9.4.pdf) · online
 - **schematic / board**: [Schematic · One · file V1.1](https://drive.google.com/file/d/1v7eg2mUVFYzQ1cR0aU7kFvgN-RGOvpY2/view) · online
+- **specifications / board**: [Orange Pi One · H3 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_One#Hardware_features_of_Orange_Pi_One) · online
 
 Orange Pi One User Manual v0.9.4 (PDF page 6). 40-pin CON3 header orientation and assignments.
 

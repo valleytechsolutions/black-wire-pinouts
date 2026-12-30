@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/m3-hdw-label.jpg) · online
 - **schematic / board**: [BPI-M3 · October 2015 schematic · published sheets 5–16 · check revision](https://drive.google.com/file/d/0B4PAo2nW2KfnY2dSS1ZzUlpyTDQ/view?resourcekey=0-WdF9yYKr5CF7-5VDdLakMA) · online
 - **hardware-guide / board**: [BPI-M3 · user manual V1.0 · CON1 GPIO on pp. 14–16](https://drive.google.com/file/d/0B4PAo2nW2KfnTFMza29rZkpNZUU/view?resourcekey=0-mo8BTJ1y7Ajc2c9r3U_T-Q) · online
+- **specifications / board**: [BPI-M3 · A83T · LPDDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-M3/BananaPi_BPI-M3#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

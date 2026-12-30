@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Radxa E24C product brief](https://dl.radxa.com/e/e24c/docs/rad-doc-0116_radxa_e24c_product_brief__revision_1.1_gc0fb69b.pdf) · online
 - **schematic / board**: [Radxa E24C v1.2 schematic](https://dl.radxa.com/e/e24c/docs/radxa_e24c_v1200_schematic.pdf) · online
+- **specifications / board**: [E24C · RK3528A · LPDDR4 · Specs p. 5](https://dl.radxa.com/e/e24c/docs/rad-doc-0116_radxa_e24c_product_brief__revision_1.1_gc0fb69b.pdf#page=5) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

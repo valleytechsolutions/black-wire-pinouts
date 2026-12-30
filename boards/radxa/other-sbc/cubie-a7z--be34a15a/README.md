@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Radxa Cubie A7Z v1.10 schematic](https://dl.radxa.com/cubie/a7z/docs/hw/radxa_Cubie_A7Z_v1100__schematic.pdf) · online
 - **schematic / board**: [Radxa Cubie A7Z v1.11 schematic](https://dl.radxa.com/cubie/a7z/docs/hw/radxa_cubie_a7z_schematic_v1.11.pdf) · online
 - **schematic / board**: [Radxa Cubie A7Z v2.00 schematic](https://dl.radxa.com/cubie/a7z/docs/hw/radxa_cubie_a7z_schematic_v2.00.pdf) · online
+- **specifications / board**: [Cubie A7Z · A733 · LPDDR4/4X · Specs p. 7](https://dl.radxa.com/cubie/a7z/docs/radxa_cubie_a7z_product_brief.pdf#page=7) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

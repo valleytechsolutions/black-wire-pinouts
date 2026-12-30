@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO3_Plus) · online
 - **schematic / board**: [NanoPi_NEO3_Plus_2601_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/a/ae/NanoPi_NEO3_Plus_2601_SCH.pdf) · online
+- **specifications / board**: [NanoPi NEO3 Plus · RK3528A · LPDDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO3_Plus#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. * Supply labels follow the source. Confirm rail direction and limits on the matching PCB before applying power.
 

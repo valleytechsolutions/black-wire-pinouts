@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C)
 
 - **schematic / board**: [BPI-M2C · V10 release · partial schematic](https://drive.google.com/file/d/1ReHhmQ-2j-pg0f_MR709SlUuxch-1xtc/view) · online
+- **specifications / board**: [BPI-M2C · UIS7885 · LPDDR4X · Hardware table](https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

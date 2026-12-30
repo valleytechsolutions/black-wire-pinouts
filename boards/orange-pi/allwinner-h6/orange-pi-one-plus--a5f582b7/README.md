@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ed67e236f8f58838e06f42e05c893976eafddcfd04b85
 
 - **hardware-guide / board**: [Orange Pi One Plus User Manual v1.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20One_Plus_User%20Manual%20_v1.2.pdf) · online
 - **schematic / board**: [Schematic · One Plus V2.0](https://drive.google.com/file/d/1xavHFW8lmHDeLzATYsQ_PquShHm2_s2F/view) · online
+- **specifications / board**: [Orange Pi One Plus · H6 · LPDDR3 · Specs p. 4](https://www.orangepi.net/assets/manuals/OrangePi%20One_Plus_User%20Manual%20_v1.2.pdf#page=4) · online
 
 Orange Pi One Plus User Manual v1.2 (PDF page 7). 26-pin CON12 orientation and assignments.
 

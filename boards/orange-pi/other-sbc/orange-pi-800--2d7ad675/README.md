@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_800)
 
 - **schematic / board**: [Schematic · 800 V1.8 · published sheets](https://drive.google.com/file/d/1-bk4y6kkh5CQXQLok582IvtFZRN7lJD_/view) · online
+- **specifications / board**: [Orange Pi 800 · RK3399 · LPDDR4 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_800#Uses) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S) · online
 - **schematic / board**: [NanoPi-R4S-4GB-2008-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/c/c2/NanoPi-R4S-4GB-2008-Schematic.pdf) · online
+- **specifications / board**: [NanoPi R4S 4GB · RK3399 · LPDDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4S#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Pin 1 is VDD_5V. Pin 2 is VDD_3.3V. Match the pin numbers and check the rail direction before connecting.
 

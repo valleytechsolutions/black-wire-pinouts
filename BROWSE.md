@@ -308,7 +308,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-M64](boards/banana-pi/other-sbc/bpi-m64--efdfcfbe/README.md) | Other SBC | 1 | 1 |
 | [BPI-M7](boards/banana-pi/other-sbc/bpi-m7--8ba3acdc/README.md) | Other SBC | 1 | 1 |
 | [BPI-M7S](boards/banana-pi/rockchip-rk3588s/bpi-m7s--a7ea0b29/README.md) | Rockchip RK3588S | 0 | 0 |
-| [BPI-M8](boards/banana-pi/other-sbc/bpi-m8--68d35d0f/README.md) | Other SBC | 1 | 0 |
+| [BPI-M8](boards/banana-pi/other-sbc/bpi-m8--68d35d0f/README.md) | Other SBC | 2 | 1 |
 | [BPI-P2 Pro](boards/banana-pi/other-sbc/bpi-p2-pro--a03873cb/README.md) | Other SBC | 1 | 1 |
 | [BPI-P2 Zero](boards/banana-pi/other-sbc/bpi-p2-zero--eff00e3d/README.md) | Other SBC | 1 | 1 |
 | [BPI-Pico-2040](boards/banana-pi/rp2040/bpi-pico-2040--134a004e/README.md) | RP2040 | 0 | 0 |
@@ -319,20 +319,20 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-R3](boards/banana-pi/other-sbc/bpi-r3--92ba8bd9/README.md) | Other SBC | 2 | 1 |
 | [BPI-R3 Mini](boards/banana-pi/other-sbc/bpi-r3-mini--4081b2c4/README.md) | Other SBC | 0 | 0 |
 | [BPI-R4](boards/banana-pi/other-sbc/bpi-r4--3fce52c5/README.md) | Other SBC | 2 | 1 |
-| [BPI-R4 Lite](boards/banana-pi/other-sbc/bpi-r4-lite--dd94b6e2/README.md) | Other SBC | 1 | 0 |
-| [BPI-R4 Pro](boards/banana-pi/other-sbc/bpi-r4-pro--83a13d3d/README.md) | Other SBC | 1 | 0 |
+| [BPI-R4 Lite](boards/banana-pi/other-sbc/bpi-r4-lite--dd94b6e2/README.md) | Other SBC | 2 | 1 |
+| [BPI-R4 Pro](boards/banana-pi/other-sbc/bpi-r4-pro--83a13d3d/README.md) | Other SBC | 2 | 1 |
 | [BPI-R64](boards/banana-pi/other-sbc/bpi-r64--026cbca6/README.md) | Other SBC | 2 | 1 |
 | [BPI-RT2](boards/banana-pi/other-sbc/bpi-rt2--e5af8b71/README.md) | Other SBC | 0 | 0 |
-| [BPI-RV2](boards/banana-pi/other-sbc/bpi-rv2--6b9579ee/README.md) | Other SBC | 1 | 0 |
+| [BPI-RV2](boards/banana-pi/other-sbc/bpi-rv2--6b9579ee/README.md) | Other SBC | 2 | 1 |
 | [BPI-Secure-Pi](boards/banana-pi/other-sbc/bpi-secure-pi--f9d615b8/README.md) | Other SBC | 1 | 1 |
 | [BPI-SM10](boards/banana-pi/spacemit-k3/bpi-sm10--146f0097/README.md) | SpacemiT K3 | 3 | 0 |
-| [BPI-VP10](boards/banana-pi/other-sbc/bpi-vp10--2b06c41f/README.md) | Other SBC | 3 | 0 |
+| [BPI-VP10](boards/banana-pi/other-sbc/bpi-vp10--2b06c41f/README.md) | Other SBC | 7 | 4 |
 | [BPI-W2](boards/banana-pi/other-sbc/bpi-w2--98b7fb5e/README.md) | Other SBC | 2 | 1 |
 | [BPI-W3](boards/banana-pi/other-sbc/bpi-w3--aab5d732/README.md) | Other SBC | 1 | 1 |
 | [BPI-WiFi5](boards/banana-pi/other-sbc/bpi-wifi5--a2df025d/README.md) | Other SBC | 0 | 0 |
 | [BPI-WiFi6 Mini](boards/banana-pi/other-sbc/bpi-wifi6-mini--d76b2d72/README.md) | Other SBC | 0 | 0 |
 | [BPI-WiFi6 Router](boards/banana-pi/other-sbc/bpi-wifi6-router--fd819547/README.md) | Other SBC | 1 | 1 |
-| [OpenWRT-One](boards/banana-pi/other-sbc/openwrt-one--01e9bc40/README.md) | Other SBC | 1 | 0 |
+| [OpenWRT-One](boards/banana-pi/other-sbc/openwrt-one--01e9bc40/README.md) | Other SBC | 2 | 1 |
 
 ## BeagleBoard.org
 
@@ -2008,12 +2008,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orion O6](boards/radxa/other-sbc/orion-o6--3546eab4/README.md) | Other SBC | 3 | 1 |
 | [Radxa CM-A7](boards/radxa/allwinner-a733/radxa-cm-a7--b2cb9a65/README.md) | Allwinner A733 | 3 | 0 |
 | [Radxa CM-Q64](boards/radxa/qualcomm-dragonwing-qcs6490/radxa-cm-q64--b5e4f17f/README.md) | Qualcomm Dragonwing QCS6490 | 0 | 0 |
-| [Radxa CM3](boards/radxa/rockchip-rk3566/radxa-cm3--1141ebc3/README.md) | Rockchip RK3566 | 3 | 0 |
-| [Radxa CM3I](boards/radxa/rockchip-rk3568-rk3568j/radxa-cm3i--9dbba047/README.md) | Rockchip RK3568 / RK3568J | 4 | 0 |
+| [Radxa CM3](boards/radxa/rockchip-rk3566/radxa-cm3--1141ebc3/README.md) | Rockchip RK3566 | 6 | 3 |
+| [Radxa CM3I](boards/radxa/rockchip-rk3568-rk3568j/radxa-cm3i--9dbba047/README.md) | Rockchip RK3568 / RK3568J | 8 | 4 |
 | [Radxa CM3J](boards/radxa/rockchip-rk3568j/radxa-cm3j--c15c0b4c/README.md) | Rockchip RK3568J | 2 | 0 |
 | [Radxa CM3S](boards/radxa/rockchip-rk3566/radxa-cm3s--1dd2cf50/README.md) | Rockchip RK3566 | 2 | 0 |
-| [Radxa CM4](boards/radxa/rockchip-rk3576-rk3576j/radxa-cm4--eab27b3d/README.md) | Rockchip RK3576 / RK3576J | 3 | 0 |
-| [Radxa CM5](boards/radxa/rockchip-rk3588s2/radxa-cm5--6f6a27a9/README.md) | Rockchip RK3588S2 | 3 | 0 |
+| [Radxa CM4](boards/radxa/rockchip-rk3576-rk3576j/radxa-cm4--eab27b3d/README.md) | Rockchip RK3576 / RK3576J | 6 | 3 |
+| [Radxa CM5](boards/radxa/rockchip-rk3588s2/radxa-cm5--6f6a27a9/README.md) | Rockchip RK3588S2 | 6 | 3 |
 | [Radxa CM5 Lite](boards/radxa/rockchip-rk3582/radxa-cm5-lite--982f2053/README.md) | Rockchip RK3582 | 0 | 0 |
 | [Radxa X2L](boards/radxa/intel-celeron-j4125-rp2040/radxa-x2l--f62fd098/README.md) | Intel Celeron J4125 / RP2040 | 1 | 1 |
 | [Radxa X4](boards/radxa/intel-n100-rp2040/radxa-x4--50fd7a23/README.md) | Intel N100 / RP2040 | 1 | 1 |
@@ -2041,8 +2041,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Model B revisions and 40-pin header comparison](boards/raspberry-pi/raspberry-pi-sbc/model-b-revisions-and-40-pin-header-comparison--5de289de/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Pi 4 Model B](boards/raspberry-pi/raspberry-pi-sbc/pi-4-model-b--1f7b5154/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi 3 Model A+](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-3-model-a--9b8015d6/README.md) | Raspberry Pi SBC | 1 | 1 |
-| [Raspberry Pi 3 Model B+](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-3-model-b--13c1cb87/README.md) | Raspberry Pi SBC | 1 | 1 |
-| [Raspberry Pi 4 Model B](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-4-model-b--2342eb10/README.md) | Raspberry Pi SBC | 1 | 1 |
+| [Raspberry Pi 3 Model B+](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-3-model-b--13c1cb87/README.md) | Raspberry Pi SBC | 2 | 2 |
+| [Raspberry Pi 4 Model B](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-4-model-b--2342eb10/README.md) | Raspberry Pi SBC | 2 | 2 |
 | [Raspberry Pi 5](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-5--d7007ec8/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi 500](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-500--6e9b6261/README.md) | Raspberry Pi SBC | 1 | 1 |
 | [Raspberry Pi 500 Plus](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-500-plus--0a546756/README.md) | Raspberry Pi SBC | 1 | 1 |
@@ -2051,11 +2051,11 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Raspberry Pi Pico 2 W](boards/raspberry-pi/rp2350/raspberry-pi-pico-2-w--b350130d/README.md) | RP2350 | 5 | 5 |
 | [Raspberry Pi Pico H](boards/raspberry-pi/rp2040/raspberry-pi-pico-h--0bb33551/README.md) | RP2040 | 1 | 1 |
 | [Raspberry Pi Pico W](boards/raspberry-pi/rp2040/raspberry-pi-pico-w--81c54c66/README.md) | RP2040 | 5 | 4 |
-| [Raspberry Pi Zero](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero--75a3f3f6/README.md) | Raspberry Pi SBC | 2 | 2 |
+| [Raspberry Pi Zero](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero--75a3f3f6/README.md) | Raspberry Pi SBC | 3 | 3 |
 | [Raspberry Pi Zero 2 W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-2-w--1d6cce41/README.md) | Raspberry Pi SBC | 3 | 3 |
 | [Raspberry Pi Zero W](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-w--6064b3a0/README.md) | Raspberry Pi SBC | 2 | 2 |
 | [Raspberry Pi Zero WH](boards/raspberry-pi/raspberry-pi-sbc/raspberry-pi-zero-wh--882a3d7b/README.md) | Raspberry Pi SBC | 1 | 1 |
-| [RPi3 B](boards/raspberry-pi/raspberry-pi-sbc/rpi3-b--847c1b54/README.md) | Raspberry Pi SBC | 1 | 1 |
+| [RPi3 B](boards/raspberry-pi/raspberry-pi-sbc/rpi3-b--847c1b54/README.md) | Raspberry Pi SBC | 2 | 2 |
 
 ## Renesas
 

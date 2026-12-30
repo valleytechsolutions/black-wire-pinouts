@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_K2) · online
 - **schematic / board**: [NanoPi-K2-1701-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/d/d1/NanoPi-K2-1701-Schematic.pdf) · online
+- **specifications / board**: [NanoPi K2 · S905 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_K2#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

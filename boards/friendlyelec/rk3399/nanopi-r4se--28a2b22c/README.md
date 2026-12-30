@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4SE) · online
 - **schematic / board**: [NanoPi_R4SE_2205_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/c/cf/NanoPi_R4SE_2205_SCH.PDF) · online
+- **specifications / board**: [NanoPi R4SE · RK3399 · LPDDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R4SE#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

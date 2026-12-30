@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2C_Plus) · online
 - **schematic / board**: [NanoPi_R2C_Plus_2109_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/2/22/NanoPi_R2C_Plus_2109_SCH.PDF) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/b/bc/NanoPi_R2C_Plus-layout.jpg) · online
+- **specifications / board**: [NanoPi R2C Plus · RK3328 · DDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2C_Plus#Hardware_Spec) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align contact 1 before use. Confirm the connector and cable orientation on the physical board.
 

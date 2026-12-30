@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `65fca5488e281605aa3b3ae94bf210ced2d0c3c6f0d93
 
 - **hardware-guide / board**: [Orange Pi 6 Plus Linux System User Manual v0.7 (manufacturer manual via Mobismart)](https://mobismart.ru/wp-content/uploads/2026/10/orangepi_6_plus_cix_linux-system_user-manual_v0.7.pdf) · online
 - **schematic / board**: [Schematic · 6 Plus V1.1](https://drive.google.com/file/d/1RqcQ1QOiHdUSWrTapIcdr3X1zWgUlrVK/view) · online
+- **specifications / board**: [Orange Pi 6 Plus · Cortex-A720 · LPDDR5 · Specs p. 9](https://mobismart.ru/wp-content/uploads/2026/10/orangepi_6_plus_cix_linux-system_user-manual_v0.7.pdf#page=9) · online
 
 Page 134 (printed 127) illustrates the V1.1 board with its 40-contact expansion header at right and the separate 10-contact UART header at left. The photograph marks positions 1, 2, 39 and 40. The larger color key and mux table follow on pages 135–136.
 

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `3e71f4b9d3068a17862546f6fb5019feb054f7ce901a1
 
 - **hardware-guide / board**: [Orange Pi Zero 2 User Manual v3.7 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_Zero2_H616_User%20manual_v3.7.pdf) · online
 - **schematic / board**: [Schematic · Zero 2 · H616 V1.3](https://drive.google.com/file/d/11VIu2ysLwq79uppQTI7hnUWHLaikA17z/view) · online
+- **specifications / board**: [Orange Pi Zero 2 · H616 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_2#Hardware_Features_of_Orange_Pi_Zero_2) · online
 
 Orange Pi Zero 2 User Manual v3.7 (PDF page 14). Expansion and UART header signals.
 

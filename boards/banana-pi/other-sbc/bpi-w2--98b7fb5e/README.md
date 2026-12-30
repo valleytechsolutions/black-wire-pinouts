@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [BPI-W2 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-W2/BananaPi_BPI-W2) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/w2interface.jpg) · online
 - **schematic / board**: [BPI-W2 · V1.1 · schematic](https://drive.google.com/file/d/1Xn7-nlY0kVJacnRh_EpuS5Fw92_b6qqu/view) · online
+- **specifications / board**: [BPI-W2 · RTD1296 · DDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-W2/BananaPi_BPI-W2#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

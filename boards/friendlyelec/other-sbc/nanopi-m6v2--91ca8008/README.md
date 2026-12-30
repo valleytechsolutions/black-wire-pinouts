@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M6V2) · online
 - **schematic / board**: [NanoPi_M6V2_2603_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/b/b6/NanoPi_M6V2_2603_SCH.pdf) · online
+- **specifications / board**: [NanoPi M6V2 · RK3588S · LPDDR5 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M6V2#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. * Supply labels follow the source. Confirm rail direction and limits on the matching PCB before applying power.
 

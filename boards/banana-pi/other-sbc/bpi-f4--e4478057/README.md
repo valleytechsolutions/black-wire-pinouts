@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-F4/BananaPi_BPI-F4)
 
 - **schematic / board**: [BPI-F4 · C3V-W core and carrier schematics · ZIP](https://drive.google.com/file/d/18YNQrI-Yw_ev_O3DS9Q7m81dfKv5FwBs/view?usp=sharing) · online
+- **specifications / board**: [BPI-F4 · SP7350 · LPDDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-F4/BananaPi_BPI-F4#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

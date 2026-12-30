@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Radxa Orion O6 product brief](https://dl.radxa.com/orion/o6/docs/radxa_orion_o6_product_brief.pdf) · online
 - **hardware-guide / board**: [Orion O6 · User manual V0.8](https://dl.radxa.com/orion/o6/docs/rad-doc-0123_radxa_orion_o6_user_manual__version_0.8_g148a184.pdf) · online
 - **schematic / board**: [Radxa Orion O6 · schematic V1.2 · 40-pin header p. 20](https://dl.radxa.com/orion/o6/hw/radxa_orion_o6_v1.20_schematic.pdf) · online
+- **specifications / board**: [Orion O6 · CIX P1 · LPDDR5 · Specs p. 5](https://dl.radxa.com/orion/o6/docs/radxa_orion_o6_product_brief.pdf#page=5) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

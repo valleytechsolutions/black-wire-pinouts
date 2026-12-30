@@ -27,6 +27,7 @@ SHA-256 of manufacturer original: `4186a0b4d243801c747b68b916ffc1f4c6655cda3b418
 - **datasheet / component**: [RP2040 silicon datasheet](https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf) · online
 - **hardware-guide / board**: [Radxa   /   Radxa X2L   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/x/x2l/software-development/gpio.md) · online
 - **schematic / board**: [Radxa X2L · X2L V1.3 · schematic](https://dl.radxa.com/x/x2l/radxa_x2l_v1300_schematic.pdf) · online
+- **specifications / board**: [Radxa X2L · J4125 · LPDDR4 · Specs p. 5](https://dl.radxa.com/x/x2l/radxa_x2l_product_brief.pdf#page=5) · online
 
 Pin 1 at upper left. The second column counts downward from 40. X2L only. Pin 40 faces pin 1. Do not use odd and even row numbering.
 

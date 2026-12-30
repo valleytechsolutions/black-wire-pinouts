@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `f03e84692049371cd9e712d971509363b019f9588c694
 
 - **hardware-guide / board**: [Orange Pi Plus 2E User Manual v0.9.4 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20Plus2E_H3%20User%20Manual_v0.9.4.pdf) · online
 - **schematic / board**: [Schematic · Plus 2E · file V1.1](https://drive.google.com/file/d/1ixa_MLvYkBiRRt6mqDsd4F7820vDr4UC/view) · online
+- **specifications / board**: [Orange Pi Plus 2E · H3 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Plus_2E#Hardware_specification_of_Orange_Pi_Plus_2E) · online
 
 Orange Pi Plus 2E User Manual v0.9.4 (PDF page 7). 40-pin expansion header orientation and assignments.
 

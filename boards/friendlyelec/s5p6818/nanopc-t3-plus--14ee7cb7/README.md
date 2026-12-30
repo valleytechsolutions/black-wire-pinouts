@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T3_Plus) · online
 - **schematic / board**: [NanoPC-T3_Plus_1709-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/d/d0/NanoPC-T3_Plus_1709-Schematic.pdf) · online
+- **specifications / board**: [NanoPC-T3 Plus · S5P6818 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T3_Plus#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO4) · online
 - **schematic / board**: [NanoPi-NEO4-1808-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/5/5c/NanoPi-NEO4-1808-Schematic.pdf) · online
 - **schematic / board**: [NanoPi_NEO4_2008_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/b/bb/NanoPi_NEO4_2008_SCH.pdf) · online
+- **specifications / board**: [NanoPi NEO4 · RK3399 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO4#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

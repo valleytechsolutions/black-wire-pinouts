@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_2W)
 
 - **schematic / board**: [Schematic · Zero 2W V1.0](https://drive.google.com/file/d/1qHSjTOwCahCU6UsTiKuX7-MC0GXugBHZ/view) · online
+- **specifications / board**: [Orange Pi Zero 2W · H618 · LPDDR4 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_2W#Hardware_features_of_Orange_Pi_Zero_2w) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

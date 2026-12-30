@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6) · online
 - **schematic / board**: [NanoPC-T6_LTS_2310_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/4/44/NanoPC-T6_LTS_2310_SCH.pdf) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/8/8c/NanoPC-T6LTS_Layout-L.jpg) · online
+- **specifications / board**: [NanoPC-T6 LTS · RK3588 · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T6#Hardware_Spec) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Verify the PCB revision and the pad marked 1. Alternate functions depend on pin configuration.
 

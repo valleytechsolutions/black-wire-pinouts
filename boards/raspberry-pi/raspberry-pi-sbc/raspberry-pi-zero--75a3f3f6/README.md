@@ -4,7 +4,7 @@
 
 Revision: Raspberry Pi Zero · match the board revision and header markings
 
-Coverage: J8 only. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.
+Coverage: Separate underside view of selected test points only. Match the PCB and printed pad IDs before probing. J8 header. Match the microSD end and square pin 1. Swap columns when viewing the solder side. Reserve pins 27 and 28 for the HAT ID EEPROM. Use 3.3 V logic.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero)
 
@@ -117,5 +117,23 @@ Connector view rotated to put pin 1 at upper left and 2 at upper right. Align bo
 Image revision: Raspberry Pi Zero · match the board revision and header markings
 
 SHA-256: `60d7cfbe8b32f4b45c796b08a1cf1f6f68ca2e18ab625b927d63ce56b7dc8fb1`
+
+## Raspberry Pi Zero · selected underside test points · 8 PP pads
+
+**pinout image** · 8 non-contiguous PP points only. Manufacturer reduced schematic RPI-ZERO 1.3, sheet 1. Position check against Adafruit 2885-01. PP40 and the right-hand pad cluster lack full assignments in the reduced circuit. No bench test. · PNG
+
+[![Raspberry Pi Zero reference preview](../../../../library/thumbs/4c04e7ef0854035b856d4ed231bd086a5dd8ab56d57b76ea09a1683618c3837f.webp)](../../../../library/media/4c04e7ef0854035b856d4ed231bd086a5dd8ab56d57b76ea09a1683618c3837f.png)
+
+[Open original reference](../../../../library/media/4c04e7ef0854035b856d4ed231bd086a5dd8ab56d57b76ea09a1683618c3837f.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/4c04e7ef0854035b856d4ed231bd086a5dd8ab56d57b76ea09a1683618c3837f.png) · [Source 2](https://datasheets.raspberrypi.com/rpizero/raspberry-pi-zero-reduced-schematics.pdf) · [Source 3](https://www.adafruit.com/product/2885) · [Source 4](https://cdn-shop.adafruit.com/1200x900/2885-01.jpg) · [Source 5](https://creativecommons.org/licenses/by/4.0/)
+
+Camera connector on the left. The power socket is below PP1 and PP6. At J10, PP22 is USB D+ and PP23 is USB D−. Check the pair before use. Match each printed pad ID before probing. Do not drive test pads.
+
+Image revision: RPI-ZERO 1.3 schematic · V1.3 printed on PCB
+
+SHA-256: `4c04e7ef0854035b856d4ed231bd086a5dd8ab56d57b76ea09a1683618c3837f`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5C) · online
 - **schematic / board**: [NanoPi_R5C_2209_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/4/45/NanoPi_R5C_2209_SCH.PDF) · online
+- **specifications / board**: [NanoPi R5C · RK3568B2 · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5C#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

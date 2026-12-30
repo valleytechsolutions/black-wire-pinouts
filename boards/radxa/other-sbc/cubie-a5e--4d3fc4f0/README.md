@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Radxa   /   Cubie A5E   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/cubie/a5e/hardware-use/pin-gpio.md) · online
 - **hardware-guide / board**: [Connector position and board layout](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/static/img/cubie/a5e/a5e_gpio.webp) · online
 - **schematic / board**: [Radxa Cubie A5E v1.2 schematic](https://dl.radxa.com/cubie/a5e/docs/hw/v1.2/radxa_cubie_a5e_schematic_v1.2_20250113.pdf) · online
+- **specifications / board**: [Cubie A5E · A527/T527 · LPDDR4X · Specs pp. 4-5](https://dl.radxa.com/cubie/a5e/radxa_cubie_a5e_product_brief.pdf#page=4) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

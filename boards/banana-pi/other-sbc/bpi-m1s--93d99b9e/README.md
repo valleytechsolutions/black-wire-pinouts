@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 
 - **schematic / board**: [BPI-M1S · ArmSoM Sige1 · V1.1 file · CON3100 on p. 22](https://drive.google.com/file/d/1KmIkDtWZLzmGMhExdWGBbMfmEDAoFpX0/view) · online
 - **schematic / board**: [BPI-M1S · ArmSoM Sige1 · V1.2 · CON3100 on p. 26](https://drive.google.com/file/d/1hrqRu6ardM5BRd4QkXi6FT_jGMCLi0go/view) · online
+- **specifications / board**: [BPI-M1S · RK3528 · LPDDR4X · Hardware table](https://docs.banana-pi.org/en/BPI-M1S/BananaPi_BPI-M1S#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T4) · online
 - **schematic / board**: [NanoPC-T4-1802-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/f/f4/NanoPC-T4-1802-Schematic.pdf) · online
 - **schematic / board**: [NanoPC-T4-1902-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/e/e0/NanoPC-T4-1902-Schematic.pdf) · online
+- **specifications / board**: [NanoPC-T4 · RK3399 · LPDDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPC-T4#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

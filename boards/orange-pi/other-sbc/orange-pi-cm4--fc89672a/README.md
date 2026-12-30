@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **connector-reference / connector**: [CM4 interface definition V1.4 · publisher preview](https://drive.google.com/file/d/1exsPfdbVvJP4GkX-t5m5zDJ77SWoUEL9/view) · online
 - **connector-reference / connector**: [MB_CON Rev 1.1 · connector schematic only](https://drive.google.com/file/d/122ypM8RTYAGpwBrHZJAGSTmSZYV8jLCX/view) · online
+- **specifications / board**: [Orange Pi CM4 · RK3566 · LPDDR4/4X · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_CM4#Hardware_specifications_of_Orange_Pi_CM4_core_board) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

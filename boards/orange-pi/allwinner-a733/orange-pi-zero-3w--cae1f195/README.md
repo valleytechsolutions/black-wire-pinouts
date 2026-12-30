@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `a4593068bf885296ea204529b880e874acb8f060bb217
 
 - **hardware-guide / board**: [Orange Pi Zero 3W User Manual v1.0 · manufacturer manual via Promelec](https://cdn.promelec.ru/upload/items/2026/10/22/OrangePi_Zero3W_A733_User%20Manual_v1.0.pdf) · online
 - **schematic / board**: [Schematic · Zero 3W V1.2](https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view) · online
+- **specifications / board**: [Orange Pi Zero 3W · A733 · LPDDR5 · Specs p. 9](https://cdn.promelec.ru/upload/items/2026/10/22/OrangePi_Zero3W_A733_User%20Manual_v1.0.pdf#page=9) · online
 
 Orange Pi Zero 3W User Manual v1.0 (PDF page 13). 40-pin expansion header with alternate functions.
 

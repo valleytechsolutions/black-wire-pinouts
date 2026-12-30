@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R1S-H3) · online
 - **schematic / board**: [NanoPi_R1S-H3_H5-V1.0-1908.pdf](https://wiki.friendlyelec.com/wiki/images/4/4c/NanoPi_R1S-H3_H5-V1.0-1908.pdf) · online
+- **specifications / board**: [NanoPi R1S-H3 · H3 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R1S-H3#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

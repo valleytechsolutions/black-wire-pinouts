@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3)
 
 - **schematic / board**: [BPI-F3 · V3 · LP4XP200_32X1 · May 2024 · schematic](https://drive.google.com/file/d/19iLJ5xnCB_oK8VeQjkPGjzAn39WYyylv/view) · online
+- **specifications / board**: [BPI-F3 · SpacemiT K1 · LPDDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-F3/BananaPi_BPI-F3#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

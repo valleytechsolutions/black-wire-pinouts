@@ -27,6 +27,7 @@ SHA-256 of manufacturer original: `c38c47c50354ac92d468be3541ddcb8556011ee57113d
 - **hardware-guide / board**: [Radxa ROCK 5B product brief](https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_product_brief_Revision_1.2.pdf) · online
 - **hardware-guide / board**: [Radxa   /   ROCK 5B   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/rock5/rock5b/hardware-design/hardware-interface.md) · online
 - **schematic / board**: [Radxa ROCK 5B v2.20 schematic](https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock_5b_schematic_v2.20.pdf) · online
+- **specifications / board**: [ROCK 5B · RK3588 · LPDDR4X · Specs p. 6](https://dl.radxa.com/rock5/5b/docs/hw/radxa_rock5b_product_brief_Revision_1.2.pdf#page=6) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `89d9235891962a475aa6f1c64660c6dcd1527e6fbdc6e
 
 - **hardware-guide / board**: [Orange Pi Lite 2 User Manual v1.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/orange%20pi%20%20lite2%20user%20manual%20v1_2.pdf) · online
 - **schematic / board**: [Schematic · Lite 2 V2.0](https://drive.google.com/file/d/1ubb8y4SxdqlQxNRfLy0aq69uhNtp78JX/view) · online
+- **specifications / board**: [Orange Pi Lite 2 · H6 · LPDDR3 · Specs p. 4](https://www.orangepi.net/assets/manuals/orange%20pi%20%20lite2%20user%20manual%20v1_2.pdf#page=4) · online
 
 Orange Pi Lite 2 User Manual v1.2 (PDF page 7). 26-pin CON12 orientation and assignments.
 

@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Connector position and board layout](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/static/img/rock4/4d/rock4d-40-pin-gpio.webp) · online
 - **schematic / board**: [Radxa ROCK 4D v1.11 schematic](https://dl.radxa.com/rock4/4d/docs/hw/Radxa_ROCK_4D_SCH_V1.11.pdf) · online
 - **schematic / board**: [Radxa ROCK 4D v1.12 schematic](https://dl.radxa.com/rock4/4d/docs/hw/Radxa_ROCK_4D_SCH_V1.12.pdf) · online
+- **specifications / board**: [ROCK 4D · RK3576 · LPDDR5 · Specs p. 5](https://dl.radxa.com/rock4/4d/docs/radxa_rock4d_product_brief.pdf#page=5) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

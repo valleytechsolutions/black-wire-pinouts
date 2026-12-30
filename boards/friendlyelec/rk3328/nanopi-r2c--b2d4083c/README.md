@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2C) · online
 - **schematic / board**: [NanoPi_R2C_2107_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/b/b1/NanoPi_R2C_2107_SCH.pdf) · online
+- **specifications / board**: [NanoPi R2C · RK3328 · DDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2C#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Pin 10 shows UART1_RX only. The alternate GPIO name has an unresolved spelling in the source.
 

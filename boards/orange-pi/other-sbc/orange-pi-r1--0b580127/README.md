@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi R1   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/4/41/Orange-pi-r1-img-3.png) · online
 - **schematic / board**: [Schematic · R1 · file V1.1](https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view) · online
+- **specifications / board**: [Orange Pi R1 · H2 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1#Hardware_specification_of_Orange_Pi_R1) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. SPI bus numbers vary in the R1 pin table. Port identifiers shown for pins 19, 21, 23 and 24. Verify before enabling SPI.
 

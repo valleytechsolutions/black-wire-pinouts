@@ -28,6 +28,7 @@ SHA-256 of manufacturer original: `a711343d9a3b6257c462605a58491d7d0c48b420a447c
 - **hardware-guide / board**: [Radxa X4 product brief](https://dl.radxa.com/x/x4/radxa_x4_product_brief.pdf) · online
 - **hardware-guide / board**: [Radxa   /   Radxa X4   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/x/x4/software/gpio.md) · online
 - **schematic / board**: [Radxa X4 · X4 V1.11 · schematic](https://dl.radxa.com/x/x4/radxa_x4_v1.11_schematic.pdf) · online
+- **specifications / board**: [Radxa X4 · Intel N100 · LPDDR5 · Specs pp. 4-5](https://dl.radxa.com/x/x4/radxa_x4_product_brief.pdf#page=4) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. X4 v1.110 only. Earlier X4 boards use a different numbering pattern. Check the PCB version before wiring.
 

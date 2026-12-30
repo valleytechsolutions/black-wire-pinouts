@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/bpi-m64_interface.jpg) · online
 - **schematic / board**: [Banana Pi M64 · V1.1 · archived mirror · schematic](https://raw.githubusercontent.com/devdotnetorg/Banana-Pi-BPI-M64/6f4360e8296ec20e17eb0a562f5d76b1b0c48dcb/Documents/banana%20pi%20BPI-M64-V1_1-Release%20201609.pdf) · online
 - **hardware-guide / board**: [Banana Pi M64 · hardware and software manual · archived mirror](https://raw.githubusercontent.com/devdotnetorg/Banana-Pi-BPI-M64/6f4360e8296ec20e17eb0a562f5d76b1b0c48dcb/Documents/BPI-M64.pdf) · online
+- **specifications / board**: [BPI-M64 · Cortex-A53 · LPDDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-M64/BananaPi_BPI-M64#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

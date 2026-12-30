@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C) · online
 - **schematic / board**: [NanoPi_R6C_2302_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/f/f7/NanoPi_R6C_2302_SCH.PDF) · online
+- **specifications / board**: [NanoPi R6C · RK3588S · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R6C#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. * Supply labels follow the source. Confirm rail direction and limits on the matching PCB before applying power.
 

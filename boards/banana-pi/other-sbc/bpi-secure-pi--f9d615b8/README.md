@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [40 Pin GPIO define · manufacturer assignments](https://docs.banana-pi.org/en/BPI-Secure-Pi/BananaPi_Secure-Pi) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-secure-pi/banana_pi_bpi-secure-pi_interface.jpg) · online
+- **specifications / board**: [BPI-Secure-Pi · MH1905 · DDR3L · Hardware table](https://docs.banana-pi.org/en/BPI-Secure-Pi/BananaPi_Secure-Pi#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

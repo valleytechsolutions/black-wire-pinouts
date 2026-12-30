@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-WiFi5/BananaPi_BPI-WiFi5_Router)
 
 - **schematic / board**: [BPI-WiFi5 · SF19A2890S · L2 design · schematic](https://drive.google.com/file/d/1Ke_JQV_0mZqQrLQPE43WIEMS-vUOM-eW/view) · online
+- **specifications / board**: [BPI-WiFi5 · SF19A2890S2 · DDR2 · Hardware table](https://docs.banana-pi.org/en/BPI-WiFi5/BananaPi_BPI-WiFi5_Router#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

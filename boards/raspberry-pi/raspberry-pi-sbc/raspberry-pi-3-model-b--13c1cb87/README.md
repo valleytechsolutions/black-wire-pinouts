@@ -4,7 +4,7 @@
 
 Revision: Raspberry Pi 3 Model B+ · match the board revision and header markings
 
-Coverage: Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
+Coverage: Separate underside view of selected test points only. Match the PCB and printed pad IDs before probing. Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-3-model-b)
 
@@ -23,6 +23,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Raspberry Pi · reduced schematics](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-plus-reduced-schematics.pdf) · online
 - **mechanical-drawing / board**: [Raspberry Pi 3 Model B+ · mechanical drawing · RP-008337](https://pip-assets.raspberrypi.com/categories/532-raspberry-pi-3-model-b/documents/RP-008337-DS-2-raspberry-pi-3-b-plus-mechanical-drawing.pdf) · online
 - **specifications / board**: [Raspberry Pi 3 Model B+ · BerryBase RPI3-BP · technical data p. 2](https://www.berrybase.de/en/product-datasheet/019234a3dfd8712f8940cf12ce945539/create) · online
+- **specifications / board**: [Raspberry Pi 3 Model B+ · BCM2837B0 · 1GB · Specs p. 3](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-plus-product-brief.pdf#page=3) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 
@@ -100,5 +101,23 @@ Connector view rotated to put pin 1 at upper left and 2 at upper right. Align bo
 Image revision: Raspberry Pi 3 Model B+ · match the board revision and header markings
 
 SHA-256: `4ed669eec30ecf05aeaa24e858fc2327db3ebfa11f46d69a31526ce7ac421559`
+
+## Raspberry Pi 3 Model B+ · selected underside test points · 16 PP pads
+
+**pinout image** · 16 non-contiguous PP points only. Manufacturer reduced schematic RPI-3B+ V1.0, sheet 1. Position check against Adafruit 3775-05. Check pad markings before use. This map does not apply to the Pi 3 Model B. No bench test. · PNG
+
+[![Raspberry Pi 3 Model B+ reference preview](../../../../library/thumbs/800f757d71b43867d56dbcfa89855a5a1f809ed7ef850addf0505ed0fd37446f.webp)](../../../../library/media/800f757d71b43867d56dbcfa89855a5a1f809ed7ef850addf0505ed0fd37446f.png)
+
+[Open original reference](../../../../library/media/800f757d71b43867d56dbcfa89855a5a1f809ed7ef850addf0505ed0fd37446f.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/800f757d71b43867d56dbcfa89855a5a1f809ed7ef850addf0505ed0fd37446f.png) · [Source 2](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-b-plus-reduced-schematics.pdf) · [Source 3](https://www.adafruit.com/product/3775) · [Source 4](https://cdn-shop.adafruit.com/1200x900/3775-05.jpg) · [Source 5](https://creativecommons.org/licenses/by/4.0/)
+
+Ethernet at lower left. The four PoE holes are near the top left. PP15 is RUN. PP30, PP31 and PP32 belong to power management. Match each printed pad ID before probing. Do not drive test pads.
+
+Image revision: RPI-3B+ V1.0 schematic · PCB revision unconfirmed
+
+SHA-256: `800f757d71b43867d56dbcfa89855a5a1f809ed7ef850addf0505ed0fd37446f`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

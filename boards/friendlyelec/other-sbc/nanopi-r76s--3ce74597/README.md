@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [NanoPi_R76S_LP5_2411_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/9/90/NanoPi_R76S_LP5_2411_SCH.pdf) · online
 - **hardware-guide / board**: [FriendlyELEC   /   NanoPi R76S   ·   CON7 circuit and GPIO table](https://wiki.friendlyelec.com/wiki/images/0/0c/NanoPi_R76S_Gpio.jpg) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/8/8d/NanoPi_R76S_Layout.jpg) · online
+- **specifications / board**: [NanoPi R76S · RK3576 · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R76S#Hardware_Spec) · online
 
 Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Pin 2 is an analog ID line pulled up to a separate rail. Verify signal limits and flex cable orientation.
 

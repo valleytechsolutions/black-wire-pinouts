@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Lite)
 
 - **schematic / board**: [Schematic · Lite · file V1.1](https://drive.google.com/file/d/1agPnwxGgLiTt7rW5jmugWyYlH8KlMBhF/view) · online
+- **specifications / board**: [Orange Pi Lite · H3 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Lite#Hardware_features_of_Orange_Pi_Lite) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

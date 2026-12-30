@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [SCH_NanoPi_R2S_V1.0-1912.pdf](https://wiki.friendlyelec.com/wiki/images/5/59/SCH_NanoPi_R2S_V1.0-1912.pdf) · online
 - **schematic / board**: [NanoPi-R2S-V1.1-2009-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/0/0f/NanoPi-R2S-V1.1-2009-Schematic.pdf) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/2/20/NanoPi_R2S-layout.jpg) · online
+- **specifications / board**: [NanoPi R2S · RK3328 · DDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2S#Hardware_Spec) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Only the ten GPIO1 pads. The conflicting wiki heading says 24 pins. Verify the board revision and pin 1 mark.
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi RK3399   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_RK3399) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/c/cc/Orange-pi-rk3399-img3.png) · online
 - **schematic / board**: [Schematic · RK3399 V1.5](https://drive.google.com/file/d/1iDkHu_wSkNacgAYSK6NZa_ogHQb9Ez_S/view) · online
+- **specifications / board**: [Orange Pi RK3399 · RK3399 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_RK3399#Orange_Pi_RK3399_Hardware_specification) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Pins 19 and 21 have conflicting SPI names in the manual. Use GPIO IDs and verify SPI direction. Check shared camera pins.
 

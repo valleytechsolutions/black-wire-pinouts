@@ -16,7 +16,13 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The web guide and source include **2026.12.21**, First Edition / 2026. Desktop 0.20.1 includes the [2026.12.20 collection](https://github.com/valleytechsolutions/black-wire-pinouts/releases/tag/v2026.12.20). [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The web guide and source include **2026.12.22**, First Edition / 2026. Desktop 0.20.1 includes the [2026.12.20 collection](https://github.com/valleytechsolutions/black-wire-pinouts/releases/tag/v2026.12.20). [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Test points and mating connectors / 2026.12.22
+
+Look up the [Pi Zero underside](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-zero), find [BPI-R4 Pro CON1](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-r4-pro) or compare a [Radxa CM5](https://valleytech-black-wire-guide.pages.dev/?board=radxa-cm5) contact with the route on its IO board. The [26 new drawings](docs/COMPUTE-MODULES.md#physical-drawings) cover 1,511 positions. Match the board revision and viewing side first.
+
+[Board specifications](docs/BOARD-SPECIFICATIONS.md) · [Printable PDF](docs/BOARD-SPECIFICATIONS.pdf) · [195 document reviews](catalog/module-documentation-2026.12.22.json) · [Orientation evidence](catalog/header-orientation-2026.12.22.json)
 
 ## Headers and carrier sockets / 2026.12.21
 

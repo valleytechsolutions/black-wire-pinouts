@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_2G-IoT)
 
 - **schematic / board**: [Schematic · 2G-IoT V1.4](https://drive.google.com/file/d/1sbXSwA4D5MEcCy6N6F-CKoXmB2H2N4N1/view) · online
+- **specifications / board**: [Orange Pi 2G-IoT · Cortex-A5 · LPDDR2 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_2G-IoT#Hardware.C2.A0specification) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

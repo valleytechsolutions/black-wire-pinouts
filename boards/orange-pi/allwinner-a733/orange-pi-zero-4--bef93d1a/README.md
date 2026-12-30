@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `3045e84c96baacb2b29b40159128640a613a41343b87254dee9266910a345b6c`
 
 - **hardware-guide / board**: [Orange Pi Zero 4 User Manual v1.0 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_Zero4_A733_User%20Manual_v1.0.pdf) · online
+- **specifications / board**: [Orange Pi Zero 4 · A733 · LPDDR5 · Specs p. 9](https://www.orangepi.net/assets/manuals/OrangePi_Zero4_A733_User%20Manual_v1.0.pdf#page=9) · online
 
 Orange Pi Zero 4 User Manual v1.0 (PDF page 13). Expansion and side header signals.
 

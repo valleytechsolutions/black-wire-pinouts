@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `a9f79a7fe043bd6b1bfbef13ad72a3399c2f5e42de1f3
 
 - **hardware-guide / board**: [Orange Pi 3B User Manual v1.9 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_3B_RK3566_user%20manual_v1.9.pdf) · online
 - **schematic / board**: [Schematic · 3B V2.1 only](https://drive.google.com/file/d/1oyozD-EEQKczGPXWlmkygSNtAl-OAftn/view) · online
+- **specifications / board**: [Orange Pi 3B V2.1 · RK3566 · LPDDR4/4X · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3B#Hardware_Features_of_Orange_Pi_3B) · online
 
 Orange Pi 3B User Manual v1.9 (PDF page 18). 40-pin expansion header and debug contacts.
 

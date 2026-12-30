@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [BPI-M2 Berry 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M2_Berry/BananaPi_BPI-M2_Berry) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/bpi-m2_berry.jpg) · online
 - **schematic / board**: [BPI-M2 Berry · Berry V1.0 · schematic](https://drive.google.com/file/d/1U_v17Z-RXhSB5Supv4sdAl1O8eWw_pjn/view) · online
+- **specifications / board**: [BPI-M2 Berry · A40i/R40/V40 · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-M2_Berry/BananaPi_BPI-M2_Berry#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

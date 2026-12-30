@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Fire3) · online
 - **schematic / board**: [NanoPi_Fire_3_2A_1709_Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/7/72/NanoPi_Fire_3_2A_1709_Schematic.pdf) · online
+- **specifications / board**: [NanoPi Fire3 · S5P6818 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Fire3#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [BPI-P2 Pro 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-P2_Pro/BananaPi_BPI-P2_Pro) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/banana_pi_bpi-p2_pro.jpg) · online
 - **schematic / board**: [BPI-P2 Pro · ArmSoM V1.1 · J4 on p. 15](https://drive.google.com/file/d/1ww1yuIxNNtCi-eISOmNVUahKQoFNysKz/view) · online
+- **specifications / board**: [BPI-P2 Pro · RK3308B-S · 512 MB · Hardware table](https://docs.banana-pi.org/en/BPI-P2_Pro/BananaPi_BPI-P2_Pro#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

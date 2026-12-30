@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `0711772c2cafa2fb959f1b92d1775af791e228e3dd11b
 
 - **hardware-guide / board**: [Orange Pi PC User Manual v3.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/Orange-Pi-PC-User-Manual-v3.2.pdf) · online
 - **schematic / board**: [Schematic · PC · file V1.3](https://drive.google.com/file/d/1LCdeQd-hCJHnaDygkb7JsFMZuFGe4Eh3/view) · online
+- **specifications / board**: [Orange Pi PC · H3 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_PC#Orange_Pi_PC_Hardware_Specification) · online
 
 Orange Pi PC User Manual v3.2 (PDF page 64). 40-pin header orientation and pin table, continued on PDF page 65.
 

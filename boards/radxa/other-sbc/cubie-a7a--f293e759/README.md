@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Radxa   /   Cubie A7A   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/cubie/a7a/hardware-use/pin-gpio.md) · online
 - **hardware-guide / board**: [Connector position and board layout](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/static/img/cubie/a7a/a7a-gpio.webp) · online
 - **schematic / board**: [Radxa Cubie A7A v1.10 schematic](https://dl.radxa.com/cubie/a7a/docs/hw/radxa_cubie_a7a_v1.10_schematic.pdf) · online
+- **specifications / board**: [Cubie A7A · A733 · LPDDR5 · Specs pp. 4-5](https://dl.radxa.com/cubie/a7a/docs/radxa_cubie_a7a_product_brief.pdf#page=4) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

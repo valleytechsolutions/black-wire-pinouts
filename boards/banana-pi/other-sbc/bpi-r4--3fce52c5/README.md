@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4)
 
 - **schematic / board**: [BPI-R4 · Main board V1.1 · reduced schematic](https://drive.google.com/file/d/1r-c2urU-DFVHpZ7cRk2qzKtVB8tg82mZ/view) · online
+- **specifications / board**: [BPI-R4 · MT7988A · DDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-R4/BananaPi_BPI-R4#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

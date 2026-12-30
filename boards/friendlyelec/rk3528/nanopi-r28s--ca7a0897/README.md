@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R28S) · online
 - **schematic / board**: [NanoPi_R28S_2605_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/7/7c/NanoPi_R28S_2605_SCH.pdf) · online
+- **specifications / board**: [NanoPi R28S · RK3528A · LPDDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R28S#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

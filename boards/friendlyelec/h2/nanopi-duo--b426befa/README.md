@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Duo) · online
 - **schematic / board**: [Schematic_NanoPi_Duo-v1.1.pdf](https://wiki.friendlyelec.com/wiki/images/8/8a/Schematic_NanoPi_Duo-v1.1.pdf) · online
 - **schematic / board**: [Schematic_NanoPi_Duo-V1.0_1706.pdf](https://wiki.friendlyelec.com/wiki/images/9/9a/Schematic_NanoPi_Duo-V1.0_1706.pdf) · online
+- **specifications / board**: [NanoPi Duo · H2+ · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_Duo#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

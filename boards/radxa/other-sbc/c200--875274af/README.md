@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Radxa C200 product brief](https://dl.radxa.com/c200/docs/radxa_c200_orin_developer_kit_product_brief_en.pdf) · online
 - **schematic / board**: [Radxa C200 · V1.11 carrier schematic · GPIO header p. 18](https://raw.githubusercontent.com/radxa/radxa-som-projects/cf5a4b1984fb4321233d2439320bcaea05af4817/c200/radxa-c200/radxa_c200_schematic_v1.11.pdf) · online
+- **specifications / board**: [C200 · Orin · LPDDR5 · Specs p. 6](https://dl.radxa.com/c200/docs/radxa_c200_orin_developer_kit_product_brief_en.pdf#page=6) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO2) · online
 - **schematic / board**: [Schematic_NanoPi_NEO2-V1.1-1711.pdf](https://wiki.friendlyelec.com/wiki/images/d/db/Schematic_NanoPi_NEO2-V1.1-1711.pdf) · online
 - **schematic / board**: [Schematic_NanoPi_NEO2-v1.0_1701.pdf](https://wiki.friendlyelec.com/wiki/images/a/a1/Schematic_NanoPi_NEO2-v1.0_1701.pdf) · online
+- **specifications / board**: [NanoPi NEO2 · H5 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO2#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

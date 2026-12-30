@@ -22,6 +22,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Raspberry Pi · product brief](https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf) · online
 - **mechanical-drawing / board**: [Raspberry Pi 5 · mechanical drawing · RP-008347](https://pip-assets.raspberrypi.com/categories/892-raspberry-pi-5/documents/RP-008347-DS-1-raspberry-pi-5-mechanical-drawing.pdf) · online
 - **specifications / board**: [Raspberry Pi 5, 4GB RAM · BerryBase RPI5-4GB · technical data p. 3](https://www.berrybase.de/en/product-datasheet/01910f97fcdb7386ae3aca1cb1f6bd85/create) · online
+- **specifications / board**: [Raspberry Pi 5 · BCM2712 · LPDDR4X · Specs p. 3](https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-product-brief.pdf#page=3) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_3)
 
 - **schematic / board**: [Schematic · Zero 3 · 4 GB V1.2](https://drive.google.com/file/d/1GelRJz-6Dg4i_EQ1SwrfHeqfLOPw9kdO/view) · online
+- **specifications / board**: [Orange Pi Zero 3 · H618 · LPDDR4 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_3#Hardware_Features_of_Orange_Pi_Zero_3) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

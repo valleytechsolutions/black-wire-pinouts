@@ -31,6 +31,7 @@ Banana Pi documentation. Redistribution and print permissions are unconfirmed. T
 SHA-256 of manufacturer original: `7d0bb4a5a976d2d28510530272806f3980b7972e21150e83517a8999f146fe5e`
 
 - **schematic / board**: [Banana Pi M2 Zero · V1.0 · partial drawing · archive · schematic](https://www.ombertech.com/cnk/pitrex/BPi-M2-Zero-schematic%20V1_0-R.pdf) · online
+- **specifications / board**: [BPI-M2 Zero · H3/H2+ · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-M2_Zero/BananaPi_BPI-M2_Zero#_hardware_spec) · online
 
 Only the four Ethernet pads are shown. The labels identify the receive and transmit pairs. Use the location photo to find the pads and the manufacturer schematic to verify orientation. The 40-pin GPIO header is outside this diagram. The red circle locates the four Ethernet pads between the USB connectors. Pair this orientation photo with the separate pad map.
 

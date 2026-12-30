@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `5decf9cf2a5aa538a78fd1fd223b3b965a1931d97ed975f9cb86fd5914c00f65`
 
 - **hardware-guide / board**: [Orange Pi R2S User Manual v1.0 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_R2S_X1_User%20Manual_v1.0.pdf) · online
+- **specifications / board**: [Orange Pi R2S · X1 · LPDDR4X · Specs p. 7](https://www.orangepi.net/assets/manuals/OrangePi_R2S_X1_User%20Manual_v1.0.pdf#page=7) · online
 
 Orange Pi R2S User Manual v1.0 (PDF page 26). Three-pin debug UART connector only.
 

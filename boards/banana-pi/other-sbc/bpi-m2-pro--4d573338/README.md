@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [BPI-M2 Pro 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M2_Pro/BananaPi_BPI-M2_Pro) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-m2pro/bpi-m2_pro_interface.jpg) · online
 - **schematic / board**: [BPI-M2 Pro · V1.0 · M2 Pro variant · schematic](https://drive.google.com/file/d/1mGiJr_XhT5tRKOx1ssE9mCC8WEH-5rPz/view) · online
+- **specifications / board**: [BPI-M2 Pro · S905X3 · LPDDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-M2_Pro/BananaPi_BPI-M2_Pro#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

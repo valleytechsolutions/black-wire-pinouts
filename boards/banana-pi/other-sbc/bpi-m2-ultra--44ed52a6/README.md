@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/bpi-m2_ultra_interface_.jpg) · online
 - **schematic / board**: [BPI-M2 Ultra · V1.0 schematic · November 2016 · sheets 1–11](https://drive.google.com/file/d/0B4PAo2nW2KfndUZobUNSQ0YtalE/view?resourcekey=0-XfExSWAEL4uJJvvz5X910w) · online
 - **mechanical-drawing / board**: [BPI-M2 Ultra · V1.0 component placement · both sides](https://drive.google.com/file/d/0B4PAo2nW2KfnMVRHR1NlVEw1dEE/view?resourcekey=0-a94kq8-18L8WkggdWAdElQ) · online
+- **specifications / board**: [BPI-M2 Ultra · A40i/R40/V40 · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-M2_Ultra/BananaPi_BPI-M2_Ultra#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

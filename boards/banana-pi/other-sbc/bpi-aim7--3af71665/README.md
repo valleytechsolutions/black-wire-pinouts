@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Connector position and board layout](https://docs.banana-pi.org/bpi-aim7/banana_pi_bpi-aim7_kit_interface.jpg) · online
 - **schematic / board**: [BPI-AIM7 · schematic · V1.2 · ArmSoM-AIM7-1V2_Sch.pdf](https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing) · online
 - **connector-reference / connector**: [ArmSoM AIM7 V1.2 · CON2 · 260-pin module interface · 2026-11-10](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing) · online
+- **specifications / board**: [BPI-AIM7 · RK3588 · LPDDR4X · Hardware table](https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7#_hardware_spec) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. AIM7 development carrier only. This map excludes the module edge connector. Pin 22 is analog.
 

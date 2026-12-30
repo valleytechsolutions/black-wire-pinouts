@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `a10a5966d2faa0867bdfa104382d94b7a3c48ff4c9be3
 
 - **hardware-guide / board**: [Orange Pi 3 LTS User Manual v2.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_3_LTS_H6_User%20Manul_v2.1.pdf) · online
 - **schematic / board**: [Schematic · 3 LTS V1.4](https://drive.google.com/file/d/11tVALHvTHNn3oUxkV5ggLSKQVnBsGRnp/view) · online
+- **specifications / board**: [Orange Pi 3 LTS · H6 · LPDDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3_LTS#Hardware_specification) · online
 
 Orange Pi 3 LTS User Manual v2.1 (PDF page 15). 26-pin expansion and debug header.
 

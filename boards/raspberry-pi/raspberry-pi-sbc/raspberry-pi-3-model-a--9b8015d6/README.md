@@ -23,6 +23,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Raspberry Pi · reduced schematics](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-a-plus-reduced-schematics.pdf) · online
 - **mechanical-drawing / board**: [Raspberry Pi 3 Model A+ · mechanical drawing · RP-008330](https://pip-assets.raspberrypi.com/categories/512-raspberry-pi-3-model-a/documents/RP-008330-DS-1-raspberry-pi-3-a-plus-mechanical-drawing.pdf) · online
 - **specifications / board**: [Raspberry Pi 3 Model A+ · BerryBase RPI3-AP · technical data p. 2](https://www.berrybase.de/en/product-datasheet/019234a4088a72e7acac30125feb34ee/create) · online
+- **specifications / board**: [Raspberry Pi 3 Model A+ · BCM2837B0 · LPDDR2 · Specs p. 3](https://datasheets.raspberrypi.com/rpi3/raspberry-pi-3-a-plus-product-brief.pdf#page=3) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. BCM GPIO numbers. Functions are examples. Actual routing depends on configuration. Pins 27 and 28 are reserved for HAT ID.
 

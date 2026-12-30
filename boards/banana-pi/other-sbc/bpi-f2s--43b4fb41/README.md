@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-F2S/BananaPi_BPI-F2S)
 
 - **schematic / board**: [BPI-F2S · SP7021 · J45 on p. 10](https://drive.google.com/file/d/1c01DBIF7BK2RNRyMpij7w28JnKZPh2wA/view?usp=sharing) · online
+- **specifications / board**: [BPI-F2S · SP7021 · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-F2S/BananaPi_BPI-F2S#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

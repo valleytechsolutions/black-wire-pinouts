@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Schematic_NanoPi-M1-V1.1_1804.pdf](https://wiki.friendlyelec.com/wiki/images/1/1e/Schematic_NanoPi-M1-V1.1_1804.pdf) · online
 - **schematic / board**: [NanoPi-M1-1603-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/d/d8/NanoPi-M1-1603-Schematic.pdf) · online
 - **schematic / board**: [NanoPi-M1-1603B-Schematic.pdf](https://wiki.friendlyelec.com/wiki/images/6/68/NanoPi-M1-1603B-Schematic.pdf) · online
+- **specifications / board**: [NanoPi M1 · H3 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M1#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. Align by the pin markers. Match your PCB revision. Rail labels alone do not specify permitted input voltages.
 

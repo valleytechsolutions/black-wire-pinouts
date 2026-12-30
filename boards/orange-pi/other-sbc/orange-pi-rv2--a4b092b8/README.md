@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_RV2)
 
 - **schematic / board**: [Schematic · RV2 V1.1](https://drive.google.com/file/d/1khxGa6cg54TZWGz3lDXrAq5N21SrEeBi/view) · online
+- **specifications / board**: [Orange Pi RV2 · RISC-V · LPDDR4X · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_RV2#Hardware_Features_of_Orange_Pi_RV2) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `1a25b75f2c948ea7309801a1aea91553febcc975f363d
 
 - **hardware-guide / board**: [Orange Pi 5B User Manual v1.5.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_5B_RK3588S_User%20Manual_v1.5.1.pdf) · online
 - **schematic / board**: [Orange Pi 5B V1.2 · schematic preview](https://drive.google.com/file/d/19iPdpAXhA1vFkVOgG5Sz7L6cV8BB6004/view) · online
+- **specifications / board**: [Orange Pi 5B · RK3588S · LPDDR4/4X · Specs p. 11](https://www.orangepi.net/assets/manuals/OrangePi_5B_RK3588S_User%20Manual_v1.5.1.pdf#page=11) · online
 
 Orange Pi 5B User Manual v1.5.1 (PDF page 16). 26-pin expansion and debug header.
 

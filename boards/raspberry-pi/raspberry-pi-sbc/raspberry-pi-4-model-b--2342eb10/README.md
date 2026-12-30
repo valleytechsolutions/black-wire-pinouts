@@ -4,7 +4,7 @@
 
 Revision: Not identified
 
-Coverage: Pinout image collected
+Coverage: Separate underside view of selected test points only. Match the PCB and printed pad IDs before probing. Pinout image collected
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=raspberry-pi-raspberry-pi-sbc-4-model-b)
 
@@ -41,5 +41,23 @@ Official Raspberry Pi GPIO diagram depicting the Pi 4 board layout. Covers the 4
 Image revision: Not identified
 
 SHA-256: `4cf35f3e8d37f79acfc8cb2d558ca7bfeec6c8474fc53e529aaa47032c94ca00`
+
+## Raspberry Pi 4 Model B · selected underside test points · 18 TP pads
+
+**pinout image** · 18 non-contiguous TP points only. Manufacturer reduced schematic RPI-4B Rev 4, sheet 1. Position check against Adafruit 4292-14. The schematic revision is a drawing identifier. Match the TP labels on your PCB. No bench test. · PNG
+
+[![Raspberry Pi 4 Model B reference preview](../../../../library/thumbs/0314c1b4c4e1348be92e7121951763c0d1fd9edb47ab9d1787cd817c572febe3.webp)](../../../../library/media/0314c1b4c4e1348be92e7121951763c0d1fd9edb47ab9d1787cd817c572febe3.png)
+
+[Open original reference](../../../../library/media/0314c1b4c4e1348be92e7121951763c0d1fd9edb47ab9d1787cd817c572febe3.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Raspberry Pi.. Source/manufacturer: Raspberry Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0314c1b4c4e1348be92e7121951763c0d1fd9edb47ab9d1787cd817c572febe3.png) · [Source 2](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf) · [Source 3](https://www.adafruit.com/product/4292) · [Source 4](https://cdn-shop.adafruit.com/1200x900/4292-14.jpg) · [Source 5](https://creativecommons.org/licenses/by/4.0/)
+
+Ethernet at upper left. Keep the USB-C socket at the lower right. TP15 is VDD_CORE. The DDR and audio rails are separate test points. Match each printed pad ID before probing. Do not drive test pads.
+
+Image revision: RPI-4B Rev 4 schematic · PCB revision unconfirmed
+
+SHA-256: `0314c1b4c4e1348be92e7121951763c0d1fd9edb47ab9d1787cd817c572febe3`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

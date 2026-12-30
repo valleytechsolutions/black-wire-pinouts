@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M5) · online
 - **schematic / board**: [NanoPi_M5_LP5_2411_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/9/97/NanoPi_M5_LP5_2411_SCH.pdf) · online
+- **specifications / board**: [NanoPi M5 LPDDR5 · RK3576 · LPDDR5 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_M5#Hardware_Spec) · online
 
 Match the marked pin 1 and the adjacent pin 2 before using the odd and even columns. Contact numbers identify header pads, independent of board rotation. * Supply labels follow the source. Confirm rail direction and limits on the matching PCB before applying power.
 

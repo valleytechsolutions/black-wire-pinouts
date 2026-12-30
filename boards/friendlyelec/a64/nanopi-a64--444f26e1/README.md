@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_A64) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/a/a4/NanoPi-A64-1602-if01.png) · online
 - **schematic / board**: [NanoPi A64 1610 schematic](https://wiki.friendlyelec.com/wiki/images/c/c8/NanoPi-A64-1610-Schematic.pdf) · online
+- **specifications / board**: [NanoPi A64 · A64 · DDR3 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_A64#Hardware_Spec) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. GOIOH10 and GOIOH11 are printed net names. Schematic sheet 6 traces these to PH10 and PH11.
 

@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT)
 
 - **schematic / board**: [Schematic · 4G-IoT V1.1](https://drive.google.com/file/d/1CKAmE2wZv1PwHW3kBnYq2aNH4jrA0ptO/view) · online
+- **specifications / board**: [Orange Pi 4G- IoT · MT6737 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4G-_IoT#Orange_Pi_4G-IoT_Hardware_Specification) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

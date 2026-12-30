@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `bde04c4f022a2633c10da354d45c22d84f8305bf406fc
 
 - **hardware-guide / board**: [Orange Pi Prime User Manual v0.9.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20Prime_H5%20User%20Manual_v0.9.1.pdf) · online
 - **schematic / board**: [Schematic · Prime · file V1.2](https://drive.google.com/file/d/1f12eYuqDsl46UGo9hIHXtJ-WbdEPNu0e/view) · online
+- **specifications / board**: [Orange Pi Prime · H5 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Prime#Hardware_specification_of_Orange_Pi_Prime) · online
 
 Orange Pi Prime User Manual v0.9.1 (PDF page 7). 40-pin expansion header orientation and assignments.
 

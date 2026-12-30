@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R3S) · online
 - **schematic / board**: [NanoPi_R3S_2406_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/a/a3/NanoPi_R3S_2406_SCH.PDF) · online
 - **schematic / board**: [NanoPi_R3S_LTS_2411_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/f/fd/NanoPi_R3S_LTS_2411_SCH.pdf) · online
+- **specifications / board**: [NanoPi R3S LTS · RK3566 · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R3S#Hardware_Spec) · online
 
 LTS layout. Read 0.5 mm FPC contacts from pin 1. Check the cable contact side before insertion. Pins 5 and 6 have I²C pull-ups. Check PWM selection at pin 10. The DSI lane pairs must retain polarity.
 

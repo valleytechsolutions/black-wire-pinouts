@@ -19,6 +19,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [BPI-R1 · R1-V3_SD schematic · published sheets 1–14](https://drive.google.com/file/d/0B4PAo2nW2KfnNTBaVENGeHZfSzA/view?resourcekey=0-OAIaxA0OBePQR21xEDSRhw) · online
 - **hardware-guide / board**: [BPI-R1 · user manual · pin assignments on pp. 15–18](https://drive.google.com/file/d/0B4PAo2nW2Kfnc1FERlV6U1N0MTQ/view?resourcekey=0--jX76ZorcTWRD-gkY1SJxA) · online
 - **specifications / board**: [BPI-R1 · hardware specification · p. 2](https://drive.google.com/file/d/0B4PAo2nW2KfnOTN4R2VRUXFGazg/view?resourcekey=0-5mPGxzCAbHU0puUhwAPkYw) · online
+- **specifications / board**: [BPI-R1 · A20 · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-R1/BananaPi_BPI-R1#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

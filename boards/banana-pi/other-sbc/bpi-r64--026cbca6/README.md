@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-R64/BananaPi_BPI-R64)
 
 - **schematic / board**: [BPI-R64 · V1.2 · 2G iPA · schematic](https://drive.google.com/file/d/1HIqlbDJ1nRUE5OWEKelv1hYq7iH0LhkL/view) · online
+- **specifications / board**: [BPI-R64 · MT7622 · DDR3 · Hardware table](https://docs.banana-pi.org/en/BPI-R64/BananaPi_BPI-R64#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -20,6 +20,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [NanoPi_R5S_2204_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/0/0f/NanoPi_R5S_2204_SCH.PDF) · online
 - **schematic / board**: [NanoPi_R5S_LTS_2308_SCH.pdf](https://wiki.friendlyelec.com/wiki/images/e/e9/NanoPi_R5S_LTS_2308_SCH.pdf) · online
 - **hardware-guide / board**: [Connector position and board layout](https://wiki.friendlyelec.com/wiki/images/4/4e/NanoPi_R5S_Layout.jpg) · online
+- **specifications / board**: [NanoPi R5S · RK3568B2 · LPDDR4X · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R5S#Hardware_Spec) · online
 
 Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. FPC contact numbers in order. Match the contact side to the socket. A flipped flex cable reverses the pin order.
 

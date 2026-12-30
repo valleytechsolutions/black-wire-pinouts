@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Radxa   /   Dragon Q8B   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/dragon/q8b/hardware-use/pin-gpio.md) · online
 - **hardware-guide / board**: [Connector position and board layout](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/static/img/dragon/q8b/q8b_gpio.webp) · online
 - **schematic / board**: [Radxa Dragon Q8B v1.30 schematic](https://dl.radxa.com/dragon/q8b/hw/radxa_dragon_q8b_schematic_v1.30.pdf) · online
+- **specifications / board**: [Dragon Q8B · 8cx Gen 3 · LPDDR4X · Specs p. 5](https://dl.radxa.com/dragon/q8b/docs/radxa_dragon_q8b_product_brief_en.pdf#page=5) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Align 1 and 2 before use. Alternate functions depend on board configuration. Check the manual for shared signals.
 

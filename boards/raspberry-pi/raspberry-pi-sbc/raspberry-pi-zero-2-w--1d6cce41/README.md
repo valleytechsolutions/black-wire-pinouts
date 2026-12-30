@@ -21,6 +21,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **connector-reference / connector**: [Raspberry Pi Zero 2 W · 23 underside test pads · X/Y table](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008361-DS-1-raspberry-pi-zero-2-w-test-pads.pdf) · online
 - **hardware-guide / board**: [Raspberry Pi Zero 2 W · product brief · April 2024](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008359-DS-1-raspberry-pi-zero-2-w-product-brief.pdf) · online
 - **specifications / board**: [Raspberry Pi Zero 2 W · BerryBase RPIZ-2W · technical data p. 2](https://www.berrybase.de/en/product-datasheet/019234a4efa871198e5c7a4f7a8eb05e/create) · online
+- **specifications / board**: [Raspberry Pi Zero 2 W · BCM2710A1 · LPDDR2 · Specs p. 3](https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008359-DS-1-raspberry-pi-zero-2-w-product-brief.pdf#page=3) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

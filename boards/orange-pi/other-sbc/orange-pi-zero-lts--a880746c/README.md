@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi Zero LTS   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_LTS) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/4/41/Orange-pi-r1-img-3.png) · online
+- **specifications / board**: [Orange Pi Zero LTS · H2 · DDR3 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_LTS#Hardware_specification_of_Orange_Pi_Zero_LTS) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Pin labels follow the board table. Check header and PCB revision before use. Alternate functions require pin configuration.
 

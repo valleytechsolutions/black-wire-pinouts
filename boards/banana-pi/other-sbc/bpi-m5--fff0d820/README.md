@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [BPI-M5 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M5/BananaPi_BPI-M5) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-m5/m5_interface_260224.png) · online
 - **schematic / board**: [BPI-M5 · V1.0 · schematic](https://drive.google.com/file/d/1XgLfMfPWYZv-Xtp9BCIv5C4GgrOtVvJZ/view) · online
+- **specifications / board**: [BPI-M5 · S905X3 · LPDDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-M5/BananaPi_BPI-M5#_hardware_spec) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

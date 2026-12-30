@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `91197f6046cb59a7032ee5fc45f08cafa9986e213bff7
 
 - **hardware-guide / board**: [Orange Pi 4 Pro User Manual v1.4 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_4_Pro_A733_User%20Manual_v1.4.pdf) · online
 - **schematic / board**: [Orange Pi 4 Pro · V1.3.2 file · schematic preview](https://drive.google.com/file/d/1uBjcmxtbsLXRwO0SNQnwHng_JTqoSl7X/view) · online
+- **specifications / board**: [Orange Pi 4 Pro · A733 · LPDDR5 · Specs p. 9](https://www.orangepi.net/assets/manuals/OrangePi_4_Pro_A733_User%20Manual_v1.4.pdf#page=9) · online
 
 Orange Pi 4 Pro User Manual v1.4 (PDF page 13). 40-pin expansion header and debug contacts.
 

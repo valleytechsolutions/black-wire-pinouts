@@ -18,6 +18,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Manufacturer hardware manual and specifications](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2S_Plus) · online
 - **schematic / board**: [NanoPi_R2S_Plus_2309_SCH.PDF](https://wiki.friendlyelec.com/wiki/images/d/da/NanoPi_R2S_Plus_2309_SCH.PDF) · online
+- **specifications / board**: [NanoPi R2S Plus · RK3328 · DDR4 · Hardware table](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_R2S_Plus#Hardware_Spec) · online
 
 Match the exact board, carrier and PCB revision. A component datasheet does not define the board header or input-power limits.
 

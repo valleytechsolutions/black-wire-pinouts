@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-R3/BananaPi_BPI-R3)
 
 - **schematic / board**: [BPI-R3 · MT7986A V1.1 · reduced schematic](https://drive.google.com/file/d/1ED2z_e01Y0e6LDzMC_vLhCsTHEZTGwcg/view) · online
+- **specifications / board**: [BPI-R3 · MT7986 · DDR4 · Hardware table](https://docs.banana-pi.org/en/BPI-R3/BananaPi_BPI-R3#_hardware_spec) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -15,6 +15,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A)
 
 - **schematic / board**: [Schematic · 3G-IoT V1.1 · common A/B drawing](https://drive.google.com/file/d/1ADfuKEUcpfdpZ15MmV9f17jlXvoxmL4B/view) · online
+- **specifications / board**: [Orange Pi 3G- IoT -A · MT6572 · 256MB DDR2 · Hardware table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_3G-_IoT_-A#Orange_Pi_3G-IoT_Hardware_Specification) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
