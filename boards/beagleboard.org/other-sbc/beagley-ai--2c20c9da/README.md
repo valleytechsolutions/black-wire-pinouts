@@ -16,6 +16,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.beagleboard.org/boards/beagley/ai/index.html)
 
+- **hardware-guide / board**: [BeagleY AI · Board manual · June 2026](https://docs.beagleboard.org/beagley-ai.pdf) · online
+- **schematic / board**: [BeagleY AI · Rev A · schematic](https://raw.githubusercontent.com/beagleboard/beagley-ai/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/BeagleY-AI_SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

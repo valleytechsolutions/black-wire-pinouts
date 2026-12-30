@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `89d9235891962a475aa6f1c64660c6dcd1527e6fbdc6efb2600bee9d07f1e0e2`
 
 - **hardware-guide / board**: [Orange Pi Lite 2 User Manual v1.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/orange%20pi%20%20lite2%20user%20manual%20v1_2.pdf) · online
+- **schematic / board**: [Schematic · Lite 2 V2.0](https://drive.google.com/file/d/1ubb8y4SxdqlQxNRfLy0aq69uhNtp78JX/view) · online
 
 Orange Pi Lite 2 User Manual v1.2 (PDF page 7). 26-pin CON12 orientation and assignments.
 

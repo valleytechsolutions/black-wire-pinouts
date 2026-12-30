@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_CM4)
 
+- **schematic / carrier**: [Schematic · CM4 base board rev 1.1 only](https://drive.google.com/file/d/1zBLO1mGSXa0IAoiuQH77tK1-c__tVZa8/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

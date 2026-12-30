@@ -23,6 +23,7 @@ Original reference credited to Shenzhen Xunlong Software Co., Ltd.. The guide li
 SHA-256 of manufacturer original: `15b7bef0f23e36001e13a2f48fd8412527ffb91d7d4876e4082eb464f6842544`
 
 - **hardware-guide / board**: [Orange Pi 4 LTS user manual v2.1 (manufacturer document)](https://www.orangepi.net/assets/manuals/OrangePi_4_LTS_User%20manual_v2.1.pdf) · online
+- **schematic / board**: [Schematic · 4 LTS V1.2](https://drive.google.com/file/d/1DZRaUS89xhMClzSVBWZlJqYf68FcgYlR/view) · online
 
 The manufacturer photo on PDF page 183 marks physical pins 1, 2, 25 and 26; the assignment table continues on page 184. The section title, photo, board specifications and V1.2 header drawing identify a 26-pin connector. The sentence immediately below the photo incorrectly says 40 pins.
 

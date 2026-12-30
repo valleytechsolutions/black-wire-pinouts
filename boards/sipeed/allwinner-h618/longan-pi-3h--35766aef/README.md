@@ -23,6 +23,7 @@ Sipeed documentation. The repository includes an MIT license. Coverage of this p
 SHA-256 of manufacturer original: `2b6440381b9335c46edeccf8ebf7f1368e0c865b7795f2890c5d360e6764ccf9`
 
 - **hardware-guide / board**: [Longan Pi 3H connector reference and pin functions](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/longan/h618/lpi3h/6_peripheral.md) · online
+- **schematic / carrier**: [Longan Pi 3H · LPi3H 33081 carrier schematic](https://dl.sipeed.com/fileList/LONGAN/LonganPi3H/02_Schematic/LPi3H_33081_Schematic.pdf) · online
 
 The board photo has USB at top and the 40-pin header at left. Pin 1 is at the lower right of the connector. The chart shows alternate functions, including PWM, I²C, SPI, UART and I²S.
 

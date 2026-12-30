@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `a3dd72f28ed01ef2f22ae3b90ec0dfaa41c334398492ae58e0e84caa3255db4c`
 
 - **hardware-guide / board**: [Orange Pi 4 User Manual v2.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/orangepi_4_User%20Manual_v2.1.pdf) · online
+- **schematic / board**: [Schematic · 4 · drawing V1.0, file marked V1.3](https://drive.google.com/file/d/1Ylo3aZqe5T_8rvpyt1LBPyI32DlgARsx/view) · online
 
 Orange Pi 4 User Manual v2.1 (PDF page 81). 40-pin header orientation and numbered pin table.
 

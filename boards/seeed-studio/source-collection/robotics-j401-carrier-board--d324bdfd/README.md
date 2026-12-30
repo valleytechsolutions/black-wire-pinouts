@@ -10,7 +10,7 @@ Coverage: Connector views for Robotics J401 Carrier Board. Match the indicated b
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/)
 
@@ -57,6 +57,7 @@ SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce
 
 - **schematic / board**: [Robotics J401 Carrier Board V1.0 schematic](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer%20Robotics%20J401_V1.0_SCH_250421.pdf) · online
 - **hardware-guide / board**: [Robotics J401 Carrier Board hardware guide](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/) · online
+- **datasheet / board**: [reComputer Robotics J401 carrier · industrial datasheet · SKU 114110327](https://files.seeedstudio.com/Bazaar/product_pdf/114110327.pdf) · online
 
 Connector views for Robotics J401 Carrier Board. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

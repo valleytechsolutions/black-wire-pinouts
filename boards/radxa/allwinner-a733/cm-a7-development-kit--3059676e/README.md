@@ -25,6 +25,7 @@ SHA-256 of manufacturer original: `f9c83b41d42a6ff6bf9b954bb519c18ec55df46c6c493
 - **hardware-guide / board**: [CM-A7 development kit connector reference and pin functions](https://github.com/radxa-docs/docs/blob/8dd1fef56d2ddfdbd89f0674d9b45e0ea827078c/i18n/en/docusaurus-plugin-content-docs/current/som/cm/cm-a7/hardware-use/pin-gpio.md) · online
 - **hardware-guide / board**: [Radxa   /   CM-A7 development kit   ·   GPIO pin assignments](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/i18n/en/docusaurus-plugin-content-docs/current/som/cm/cm-a7/hardware-use/pin-gpio.md) · online
 - **hardware-guide / board**: [Connector position and board layout](https://raw.githubusercontent.com/radxa-docs/docs/d53475df3b000a748d2b2819ce9fa8169d4332e1/static/img/cm-a7/cm-a7-dev-kit-40-pin-gpio.webp) · online
+- **schematic / carrier**: [Radxa CM-A7 kit · Raspberry Pi CM5 IO Board carrier only · circuit diagrams p. 12](https://pip-assets.raspberrypi.com/categories/1097-raspberry-pi-compute-module-5-io-board/documents/RP-008182-DS-3-cm5io-datasheet.pdf) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Development carrier GPIO only. Check the baseboard revision. This drawing excludes the module edge connector.
 

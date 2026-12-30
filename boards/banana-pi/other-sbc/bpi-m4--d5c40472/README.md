@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [BPI-M4 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M4/BananaPi_BPI-M4) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/picture/banana_pi_bpi-m4_interface.jpg) · online
+- **schematic / board**: [BPI-M4 · V1.0 · schematic](https://drive.google.com/file/d/1A6pj8Y9Ru1_qfMapIdiQnMavEs5xzN5H/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

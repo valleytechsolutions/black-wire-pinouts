@@ -12,8 +12,10 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[BeagleBoard.org · BeagleBone AI-64](https://docs.beagleboard.org/boards/beaglebone/ai-64/index.html)
 
+- **hardware-guide / board**: [BeagleBone AI-64 · Board manual · June 2026](https://docs.beagleboard.org/beaglebone-ai-64.pdf) · online
+- **schematic / board**: [BeagleBone AI-64 · Rev B1 · schematic](https://raw.githubusercontent.com/beagleboard/beaglebone-ai-64/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/hw/BeagleBone_AI-64_Rev_B1_SCH_220602.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

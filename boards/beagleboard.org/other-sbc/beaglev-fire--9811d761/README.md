@@ -14,8 +14,10 @@ Architecture: **RISC-V**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[BeagleBoard.org · BeagleV Fire](https://docs.beagleboard.org/boards/beaglev/fire/index.html)
 
+- **hardware-guide / board**: [BeagleV Fire · Board manual · June 2026](https://docs.beagleboard.org/beaglev-fire.pdf) · online
+- **schematic / board**: [BeagleV Fire · October 2023 · V0.2 title block · schematic](https://raw.githubusercontent.com/beagleboard/beaglev-fire/cdbd4b6892cebc5eab2d73c5a098b73aa0c2612c/BeagleV-Fire_sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

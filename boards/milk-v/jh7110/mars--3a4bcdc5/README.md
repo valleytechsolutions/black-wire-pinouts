@@ -16,6 +16,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://milkv.io/docs/mars/getting-started/gpio)
 
+- **schematic / board**: [Milk-V Mars · schematic V1.21](https://raw.githubusercontent.com/milkv-mars/mars-files/944f0a15fcc87d48bfba14a324e12bf98e791508/Mars_Hardware_Schematics/Milk-V_Mars_SCH_V1.21_2024-0510.pdf) · online
+- **schematic / board**: [Milk-V Mars · schematic V1.11](https://raw.githubusercontent.com/milkv-mars/mars-files/944f0a15fcc87d48bfba14a324e12bf98e791508/Mars_Hardware_Schematics/Milk-V_Mars_SCH_V1.11_2023-0821.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

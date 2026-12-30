@@ -14,8 +14,10 @@ Architecture: **RISC-V**
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[BeagleBoard.org · BeagleV Ahead](https://docs.beagleboard.org/boards/beaglev/ahead/index.html)
 
+- **hardware-guide / board**: [BeagleV Ahead · Board manual · June 2026](https://docs.beagleboard.org/beaglev-ahead.pdf) · online
+- **schematic / board**: [BeagleV Ahead · V1.0 · schematic](https://raw.githubusercontent.com/beagleboard/beaglev-ahead/6b56e2d69485c375c5912eaa2791f79f1d089c07/BeagleV-Ahead_SCH.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

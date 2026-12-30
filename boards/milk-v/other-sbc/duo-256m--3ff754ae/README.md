@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://milkv.io/docs/duo/getting-started/duo256m)
 
+- **schematic / board**: [Duo 256M · SG2002 · V1.01 file, V1.0 title · partial schematic](https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo-256M/hardware/duo-256m-v1.01-schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

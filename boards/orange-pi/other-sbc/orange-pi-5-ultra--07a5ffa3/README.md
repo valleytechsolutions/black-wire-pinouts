@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5_Ultra)
 
+- **schematic / board**: [Schematic · 5 Ultra V1.0](https://drive.google.com/file/d/1wCiwwCzbzlT-wYzwzLW391qg_-1tmk02/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

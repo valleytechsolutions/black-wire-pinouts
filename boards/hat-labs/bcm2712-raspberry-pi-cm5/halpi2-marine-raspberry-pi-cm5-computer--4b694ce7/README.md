@@ -22,6 +22,10 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Serial, CAN, 1-Wire and GPIO interface reference](https://docs.hatlabs.fi/halpi2/user-guide/interfaces/) · online
 - **hardware-guide / board**: [Hardware specification and revision constraints](https://docs.hatlabs.fi/halpi2/technical-reference/hardware/) · online
+- **schematic / board**: [HALPI2 · schematic v0.4.0](https://raw.githubusercontent.com/hatlabs/HALPI2/76ce5b2b29cb241e5ea83219d66816c1be8c94dc/docs/en/appendices/HALPI2-schematic_v0.4.0.pdf) · online
+- **schematic / board**: [HALPI2 · schematic v0.5.0](https://raw.githubusercontent.com/hatlabs/HALPI2/76ce5b2b29cb241e5ea83219d66816c1be8c94dc/docs/en/appendices/HALPI2-schematic_v0.5.0.pdf) · online
+- **schematic / board**: [HALPI2 · schematic v0.6.0](https://raw.githubusercontent.com/hatlabs/HALPI2/76ce5b2b29cb241e5ea83219d66816c1be8c94dc/docs/en/appendices/HALPI2-schematic_v0.6.0.pdf) · online
+- **schematic / board**: [HALPI2 · schematic v0.6.1](https://raw.githubusercontent.com/hatlabs/HALPI2/76ce5b2b29cb241e5ea83219d66816c1be8c94dc/docs/en/appendices/HALPI2-schematic_v0.6.1.pdf) · online
 
 Source identity and visual scope reviewed. Pin assignments and electrical limits are not independently bench-verified. Match the exact PCB revision, connector view and populated options. Carrier connector groups and occupied GPIO functions must be checked against the hardware revision. A generic Raspberry Pi header alone does not describe this carrier.
 

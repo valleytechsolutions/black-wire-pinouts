@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [GPIO Pin Define · manufacturer assignments](https://docs.banana-pi.org/en/BPI-M4_Zero/BananaPi_BPI-M4_Zero) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-m4zero/bpi-m4_zero_interface.jpg) · online
+- **schematic / board**: [BPI-M4 Zero · H618 V2.0 · 40-pin header · schematic](https://drive.google.com/file/d/1AtKZROqmdPSz2XQzdeQLL4K6wCPerqeu/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

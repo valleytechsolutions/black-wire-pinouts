@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `9b4e460b27eea845be205425e552642119f3314436baa048bc7556405baa6772`
 
 - **hardware-guide / board**: [Orange Pi 5 Pro User Manual v1.3 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_5_Pro_RK3588S_User%20Manual_v1.3.pdf) · online
+- **schematic / board**: [Schematic · 5 Pro V1.2](https://drive.google.com/file/d/1qs1DratHuh7C6J6MEtQIwUsiSrg8qgTi/view) · online
 
 Orange Pi 5 Pro User Manual v1.3 (PDF page 17). 40-pin expansion header with alternate functions.
 

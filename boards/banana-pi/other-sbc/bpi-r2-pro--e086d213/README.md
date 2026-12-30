@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [BPI-R2 Pro 40PIN GPIO · manufacturer assignments](https://docs.banana-pi.org/en/BPI-R2_Pro/BananaPi_BPI-R2_Pro) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-r2pro/banana_pi_bpi-r2_pro_int_750.jpg) · online
+- **schematic / board**: [BPI-R2 Pro · RK3568 V1.1 · schematic](https://drive.google.com/file/d/1aDOL8U6-4bxn7iB_MzCOgHoDhUu0wuQu/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

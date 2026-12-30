@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `536e301e7d9daf20c1d71dfefe68f906b3937926a3c6f65a8a6553b42308ef09`
 
 - **hardware-guide / board**: [Orange Pi 3 User Manual v1.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/orange%20pi%203%20user%20manual-v_1.2.pdf) · online
+- **schematic / board**: [Schematic · 3 · file V1.6](https://drive.google.com/file/d/1Aq6uhWHwyO5w97tRGxPTH55q5epFmQDS/view) · online
 
 Orange Pi 3 User Manual v1.2 (PDF page 8). 26-pin CON12 numbered header and assignments.
 

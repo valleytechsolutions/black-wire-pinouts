@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `f03e84692049371cd9e712d971509363b019f9588c694c7660e2471ddfaec836`
 
 - **hardware-guide / board**: [Orange Pi Plus 2E User Manual v0.9.4 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20Plus2E_H3%20User%20Manual_v0.9.4.pdf) · online
+- **schematic / board**: [Schematic · Plus 2E · file V1.1](https://drive.google.com/file/d/1ixa_MLvYkBiRRt6mqDsd4F7820vDr4UC/view) · online
 
 Orange Pi Plus 2E User Manual v0.9.4 (PDF page 7). 40-pin expansion header orientation and assignments.
 

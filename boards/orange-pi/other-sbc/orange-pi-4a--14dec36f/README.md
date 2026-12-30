@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_4A)
 
+- **schematic / board**: [Schematic · 4A · drawing V1.0, file marked V1.1](https://drive.google.com/file/d/1yxtXcPPyzCohB3Kg-vU8_i0-_BOxgrJk/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

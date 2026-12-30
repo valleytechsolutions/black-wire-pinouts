@@ -16,7 +16,13 @@
 
 Board and device references for **ESP32, Arduino, Raspberry Pi, RP2040/RP2350**, displays, sensors, buttons, interfaces and power modules. Find physical pinout sources, supporting photos, pin-purpose tables and manufacturer documentation, with revision and coverage notes. Generic modules and documentation gaps remain visible.
 
-The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.18**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+The companion app provides a single Windows installer, Linux packages and in-app updates that retain downloaded references and saved workbench data. Search and previews are included; download original files inside the app for complete offline access. [Install and update](https://valleytech-black-wire-guide.pages.dev/wiki/desktop-updates/). The hardware collection is snapshot **2026.12.19**, First Edition / 2026. [How to read a pinout](https://valleytech-black-wire-guide.pages.dev/wiki/reading-pinouts/) · [Contribute or report a correction](CONTRIBUTING.md).
+
+## Module lands and SBC headers / 2026.12.19
+
+Locate the **28 edge pads** on the [Sipeed LicheeRV Nano](https://valleytech-black-wire-guide.pages.dev/?board=sipeed-licheerv-nano), look up an [LM7 land ID](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-bpi-lm7) or check the [R4 Lite boot strap](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-r4-lite) before attaching hardware.
+
+This snapshot adds one physical drawing and 48 numbered references. The [module directory](docs/COMPUTE-MODULES.md) explains revision and orientation limits. Search the [module positions](catalog/compute-module-contacts.csv) and [SBC positions](catalog/sbc-contacts.csv) or check the [manufacturer documents and review notes](catalog/module-documentation-2026.12.19.json). KEY denotes a gap in the connector.
 
 ## Module contacts and board documents / 2026.12.18
 

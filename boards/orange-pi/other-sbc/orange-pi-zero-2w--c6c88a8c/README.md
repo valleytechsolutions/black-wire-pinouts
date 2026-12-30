@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_Zero_2W)
 
+- **schematic / board**: [Schematic · Zero 2W V1.0](https://drive.google.com/file/d/1qHSjTOwCahCU6UsTiKuX7-MC0GXugBHZ/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -4,7 +4,7 @@
 
 Revision: BPI-AIM7 · Development carrier only
 
-Coverage: Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. AIM7 development carrier only. This map excludes the module edge connector. Pin 22 is analog.
+Coverage: The 40-pin physical drawing covers the carrier. The CON2 index covers the 260-position module edge. Confirm the revision and key before wiring.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-aim7)
 
@@ -17,6 +17,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **hardware-guide / board**: [Banana Pi   /   BPI-AIM7   ·   GPIO assignment table](https://docs.banana-pi.org/en/BPI-AIM7/BananaPi_BPI-AIM7) · online
 - **hardware-guide / board**: [Connector position and board layout](https://docs.banana-pi.org/bpi-aim7/banana_pi_bpi-aim7_kit_interface.jpg) · online
 - **schematic / board**: [BPI-AIM7 · schematic · V1.2 · ArmSoM-AIM7-1V2_Sch.pdf](https://drive.google.com/file/d/1TZir8OXdDJs9wKw_kCtAw0Jek2Q6os24/view?usp=sharing) · online
+- **connector-reference / connector**: [ArmSoM AIM7 V1.2 · CON2 · 260-pin module interface · 2026-11-10](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. AIM7 development carrier only. This map excludes the module edge connector. Pin 22 is analog.
 
@@ -94,5 +95,59 @@ Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. AI
 Image revision: BPI-AIM7 · Development carrier only
 
 SHA-256: `0b76d0c8e96a4389590488aa5295a402b0370861221417e6bf9be20c1c699563`
+
+## Banana Pi BPI-AIM7 · CON2 · 1–88
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![BPI-AIM7 reference preview](../../../../library/thumbs/5612c23d828ec3ad42e63f0161a8a9f88a799964a01b5f20807da2a69ded51de.webp)](../../../../library/media/5612c23d828ec3ad42e63f0161a8a9f88a799964a01b5f20807da2a69ded51de.png)
+
+[Open original reference](../../../../library/media/5612c23d828ec3ad42e63f0161a8a9f88a799964a01b5f20807da2a69ded51de.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/5612c23d828ec3ad42e63f0161a8a9f88a799964a01b5f20807da2a69ded51de.png) · [Source 2](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=3) · [Source 3](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=4) · [Source 4](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=5) · [Source 5](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=6) · [Source 6](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=7) · [Source 7](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=8) · [Source 8](https://creativecommons.org/licenses/by/4.0/)
+
+Check HPD 96 and backup 235. Pins 98 and 100 depend on assembly. Confirm translators and mux. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: ArmSoM AIM7 V1.2  /  CON2  /  10 Nov 2026
+
+SHA-256: `5612c23d828ec3ad42e63f0161a8a9f88a799964a01b5f20807da2a69ded51de`
+
+## Banana Pi BPI-AIM7 · CON2 · 89–176
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![BPI-AIM7 reference preview](../../../../library/thumbs/2a57cee948be42825d8fa9d2888b1811133cf0d1f96fa9ac8ca1ab3989bd60b3.webp)](../../../../library/media/2a57cee948be42825d8fa9d2888b1811133cf0d1f96fa9ac8ca1ab3989bd60b3.png)
+
+[Open original reference](../../../../library/media/2a57cee948be42825d8fa9d2888b1811133cf0d1f96fa9ac8ca1ab3989bd60b3.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/2a57cee948be42825d8fa9d2888b1811133cf0d1f96fa9ac8ca1ab3989bd60b3.png) · [Source 2](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=8) · [Source 3](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=9) · [Source 4](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=10) · [Source 5](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=11) · [Source 6](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=12) · [Source 7](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=13) · [Source 8](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=14) · [Source 9](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=15) · [Source 10](https://creativecommons.org/licenses/by/4.0/)
+
+Check HPD 96 and backup 235. Pins 98 and 100 depend on assembly. Confirm translators and mux. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: ArmSoM AIM7 V1.2  /  CON2  /  10 Nov 2026
+
+SHA-256: `2a57cee948be42825d8fa9d2888b1811133cf0d1f96fa9ac8ca1ab3989bd60b3`
+
+## Banana Pi BPI-AIM7 · CON2 · 177–260
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![BPI-AIM7 reference preview](../../../../library/thumbs/8302bbdda050d67d075bb1c0e7c3238c26cade3e5a80a755b1445d6e6a3eae76.webp)](../../../../library/media/8302bbdda050d67d075bb1c0e7c3238c26cade3e5a80a755b1445d6e6a3eae76.png)
+
+[Open original reference](../../../../library/media/8302bbdda050d67d075bb1c0e7c3238c26cade3e5a80a755b1445d6e6a3eae76.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/8302bbdda050d67d075bb1c0e7c3238c26cade3e5a80a755b1445d6e6a3eae76.png) · [Source 2](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=15) · [Source 3](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=16) · [Source 4](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=17) · [Source 5](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=18) · [Source 6](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=19) · [Source 7](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=20) · [Source 8](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=21) · [Source 9](https://drive.google.com/file/d/14nW1fGbBQN_Z_FCgClx2a02CxWvz4FQa/view?usp=sharing#page=22) · [Source 10](https://creativecommons.org/licenses/by/4.0/)
+
+Check HPD 96 and backup 235. Pins 98 and 100 depend on assembly. Confirm translators and mux. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: ArmSoM AIM7 V1.2  /  CON2  /  10 Nov 2026
+
+SHA-256: `8302bbdda050d67d075bb1c0e7c3238c26cade3e5a80a755b1445d6e6a3eae76`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

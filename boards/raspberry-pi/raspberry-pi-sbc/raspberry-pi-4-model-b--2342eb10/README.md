@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#gpio-and-the-40-pin-header)
 
 - **datasheet / board**: [Raspberry Pi 4 Model B datasheet](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf) · online
+- **schematic / board**: [Raspberry Pi 4 Model B · Reduced schematic](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-reduced-schematics.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

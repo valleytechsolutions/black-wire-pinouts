@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_5_Plus)
 
+- **schematic / board**: [Schematic · 5 Plus V1.3.1](https://drive.google.com/file/d/1cVT7lSLlgtIvHh4PllijP5E4zz7pxCyh/view) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

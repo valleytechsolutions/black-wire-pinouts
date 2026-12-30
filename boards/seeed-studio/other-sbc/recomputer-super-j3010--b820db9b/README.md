@@ -10,11 +10,13 @@ Coverage: Pinout image collected
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_jetson_super_hardware_interfaces_usage/)
 
 - **hardware-guide / board**: [reComputer Super user manual · J3010 included](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer_super_user_manual.pdf) · online
+- **schematic / carrier**: [reComputer Super J3010 · J401 carrier schematic V1.0](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer%20Super%20J401_v1.0_SCH_PDF_250401.pdf) · online
+- **datasheet / board**: [reComputer Super J3010 · industrial product datasheet · SKU 114110311](https://files.seeedstudio.com/Bazaar/product_pdf/114110311.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

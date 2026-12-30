@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `982767a25f639ca7d910539ca965d2e3094e47527b7d681cce5fcf93fa7773f1`
 
 - **hardware-guide / board**: [Orange Pi One User Manual v0.9.4 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20One_H3%20User%20Manual_v0.9.4.pdf) · online
+- **schematic / board**: [Schematic · One · file V1.1](https://drive.google.com/file/d/1v7eg2mUVFYzQ1cR0aU7kFvgN-RGOvpY2/view) · online
 
 Orange Pi One User Manual v0.9.4 (PDF page 6). 40-pin CON3 header orientation and assignments.
 

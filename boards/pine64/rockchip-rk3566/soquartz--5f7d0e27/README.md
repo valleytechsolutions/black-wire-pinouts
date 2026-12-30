@@ -4,7 +4,7 @@
 
 Revision: V1.1 · 2021-08-16
 
-Coverage: Module connector symbols on schematic page 18. Confirm the connector side before use.
+Coverage: CM1 pin 20 depends on R4303 (NC). Unspecified means no net shown. Check connector orientation.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=pine64-soquartz)
 
@@ -33,5 +33,41 @@ A chip datasheet, schematic and board datasheet have different scopes. Match the
 ## Specifications and hardware documentation
 
 - [Manufacturer documentation](https://pine64.org/documentation/SOQuartz/Further_information/Schematics_and_certifications/)
+
+## PINE64 SOQuartz · CM1 · 1–100
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![SOQuartz reference preview](../../../../library/thumbs/7ca3e9c394833eeb84c8331127353e040b5d419f9422a53618a7854e75c77b84.webp)](../../../../library/media/7ca3e9c394833eeb84c8331127353e040b5d419f9422a53618a7854e75c77b84.png)
+
+[Open original reference](../../../../library/media/7ca3e9c394833eeb84c8331127353e040b5d419f9422a53618a7854e75c77b84.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to PINE64.. Source/manufacturer: PINE64.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/7ca3e9c394833eeb84c8331127353e040b5d419f9422a53618a7854e75c77b84.png) · [Source 2](https://files.pine64.org/doc/quartz64/SOQuartz_SOM_schematic_v1.1_20210816.pdf#page=18) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+CM1 pin 20 depends on R4303 (NC). Unspecified means no net shown. Check connector orientation.
+
+Image revision: V1.1  /  Schematic p. 18
+
+SHA-256: `7ca3e9c394833eeb84c8331127353e040b5d419f9422a53618a7854e75c77b84`
+
+## PINE64 SOQuartz · CM2 · 1–100
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![SOQuartz reference preview](../../../../library/thumbs/980718bdf052ee7a405f406cd93ea92652a53962b06be5fd235cc4607192d317.webp)](../../../../library/media/980718bdf052ee7a405f406cd93ea92652a53962b06be5fd235cc4607192d317.png)
+
+[Open original reference](../../../../library/media/980718bdf052ee7a405f406cd93ea92652a53962b06be5fd235cc4607192d317.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to PINE64.. Source/manufacturer: PINE64.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/980718bdf052ee7a405f406cd93ea92652a53962b06be5fd235cc4607192d317.png) · [Source 2](https://files.pine64.org/doc/quartz64/SOQuartz_SOM_schematic_v1.1_20210816.pdf#page=18) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+CM1 pin 20 depends on R4303 (NC). Unspecified means no net shown. Check connector orientation.
+
+Image revision: V1.1  /  Schematic p. 18
+
+SHA-256: `980718bdf052ee7a405f406cd93ea92652a53962b06be5fd235cc4607192d317`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

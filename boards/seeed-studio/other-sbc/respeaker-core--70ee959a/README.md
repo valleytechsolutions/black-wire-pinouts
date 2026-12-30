@@ -17,6 +17,7 @@ Board datasheet: **recorded**. Visual reference: **available**.
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/ReSpeaker_Core/)
 
 - **datasheet / board**: [Seeed Studio · reSpeaker Core · SKU 102010088 · product datasheet (PDF)](https://files.seeedstudio.com/Bazaar/product_pdf/102010088.pdf) · online
+- **schematic / board**: [Seeed reSpeaker Core V1.0 · schematic](https://raw.githubusercontent.com/respeaker/get_started_with_respeaker/ec859759fcec7e683a5e09328a8ea307046f353d/files/RespeakerCorev1.0_Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

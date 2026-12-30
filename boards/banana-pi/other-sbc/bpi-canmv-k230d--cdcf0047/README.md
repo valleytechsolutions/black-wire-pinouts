@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [GPIO Pin define · manufacturer assignments](https://docs.banana-pi.org/en/BPI-CanMV-K230D/BananaPi_BPI-CanMV-K230D-Zero) · online
 - **hardware-guide / board**: [Board layout and connector location](https://docs.banana-pi.org/bpi-k230d/bpi-canmv-k230d-zero_interface_1.jpg) · online
+- **schematic / board**: [BPI-CanMV-K230D · Zero V1.1 design only · schematic](https://drive.google.com/file/d/1OL0th-8sUaoSTe_JDoHtI3H66p_a0VLr/view) · online
 
 Connector view rotated to put pin 1 at upper left and 2 at upper right. Align both pin markers before wiring. Use the primary signal or GPIO label shown. Consult the model table for alternate functions and routing.
 

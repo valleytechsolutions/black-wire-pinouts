@@ -10,7 +10,7 @@ Coverage: Connector views for J501 Carrier Board. Match the indicated board revi
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/j501_carrier_board_interfaces_usage/)
 
@@ -31,6 +31,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `63d1d814d89225a5730ae4e04f4508a4a349bc6bce3d9ae725841d7336071b2b`
 
 - **hardware-guide / board**: [J501 Carrier Board hardware guide](https://wiki.seeedstudio.com/j501_carrier_board_interfaces_usage/) · online
+- **datasheet / board**: [reServer Industrial J501 carrier · industrial datasheet · SKU 102991854](https://files.seeedstudio.com/Bazaar/product_pdf/102991854.pdf) · online
 
 Connector views for J501 Carrier Board. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

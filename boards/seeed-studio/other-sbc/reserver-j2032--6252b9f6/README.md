@@ -10,10 +10,11 @@ Coverage: Partial pinout collected; full reference still needed
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://wiki.seeedstudio.com/reServer_J2032_Flash_Jetpack/)
 
+- **datasheet / board**: [reServer J2032 · Jetson NX 16 GB datasheet](https://files.seeedstudio.com/products/reServer%20J2032%20datasheet.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

@@ -22,6 +22,11 @@ PINE64 / Yuzuki documentation. Redistribution and print permissions are unconfir
 
 SHA-256 of manufacturer original: `1ffd70444f5626db21546a4810de8c7bd9f5c468ad7bc083fface6ce637a9d12`
 
+- **schematic / board**: [Avaota A1 · Hardware folder v1.3 · drawing rev 1.0 · schematic](https://raw.githubusercontent.com/AvaotaSBC/Avaota-A1/bbd81c54c9a971e8fd9397fec958a9d9afebdffe/hardware/v1.3/01_SCH/SCH_Avaota%20Pi%20A_2024-04-06.pdf) · online
+- **schematic / board**: [Avaota A1 · Hardware folder v1.4 · drawing rev 1.0 · schematic](https://raw.githubusercontent.com/AvaotaSBC/Avaota-A1/bbd81c54c9a971e8fd9397fec958a9d9afebdffe/hardware/v1.4/01_SCH/SCH_Avaota%20Pi%20A_2024-05-20.pdf) · online
+- **schematic / board**: [Avaota A1 · Hardware folder v1.5 · drawing rev 1.0 · schematic](https://raw.githubusercontent.com/AvaotaSBC/Avaota-A1/bbd81c54c9a971e8fd9397fec958a9d9afebdffe/hardware/v1.5/SCH_Avaota%20A1_PINE64_2024-07-02.pdf) · online
+- **schematic / board**: [Avaota A1 · Hardware folder v1.6 · drawing rev 1.0 · schematic](https://raw.githubusercontent.com/AvaotaSBC/Avaota-A1/bbd81c54c9a971e8fd9397fec958a9d9afebdffe/hardware/v1.6/01_SCH/SCH_Avaota%20Pi%20A_2024-08-17.pdf) · online
+- **schematic / board**: [Avaota A1 · Hardware folder v1.7 · drawing rev 1.0 · schematic](https://raw.githubusercontent.com/AvaotaSBC/Avaota-A1/bbd81c54c9a971e8fd9397fec958a9d9afebdffe/hardware/v1.7/01_SCH/SCH_Avaota%20Pi%20A_2_2024-08-30.pdf) · online
 
 The two columns show numbered physical positions with power, ground and alternate functions fanning out on both sides. Check header orientation on the board before wiring.
 

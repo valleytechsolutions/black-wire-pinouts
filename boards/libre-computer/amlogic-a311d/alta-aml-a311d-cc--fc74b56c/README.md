@@ -24,6 +24,7 @@ SHA-256 of manufacturer original: `ff7355b0197b76d726dfc1ea2e97558e4d32f465904a0
 
 - **hardware-guide / board**: [Alta hardware specifications](https://libre.computer/products/aml-a311d-cc/) · online
 - **hardware-guide / board**: [AML-A311D-CC manufacturer header sheet](https://docs.google.com/spreadsheets/d/1Ho4OXLqECX-Hy3DQ7zY0UbvHj-qfWhi_P0kPF80lTp4/edit?usp=drive_link) · online
+- **schematic / board**: [Alta (AML-A311D-CC) · V1 file · V02 title block · schematic](https://drive.google.com/file/d/1WpGbswyBbADGBfeISO8Z7znUfUxOnInX/view) · online
 
 Oriented 40-pin 7J1 header map with physical row numbers and alternate functions. The three-pin 2J1 UART is oriented between the IR and USB sides.
 

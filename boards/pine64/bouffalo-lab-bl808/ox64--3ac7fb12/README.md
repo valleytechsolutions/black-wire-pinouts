@@ -22,6 +22,8 @@ PINE64 documentation. Redistribution and print permissions are unconfirmed. The 
 
 SHA-256 of manufacturer original: `1d3a809f5780432f7acdc27131ceb20fc247b771b8b5aa175d6f92c0f26a30c2`
 
+- **schematic / board**: [Ox64 · V1.0 · 17 October 2022 · schematic](https://files.pine64.org/doc/ox64/PINE64_Ox64-Schematic-202221018.pdf) · online
+- **schematic / board**: [Ox64 · V1.0 · 7 October 2022 · schematic](https://files.pine64.org/doc/ox64/PINE64_Ox64-Schematic-202221007.pdf) · online
 
 The power-only USB connector is at the top. Both side rows show pin numbers, GPIO names, alternate functions, supply and ground.
 

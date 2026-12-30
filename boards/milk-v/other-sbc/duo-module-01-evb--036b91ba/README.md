@@ -23,7 +23,7 @@ Publisher-hosted reference. Redistribution permission for this artwork has not b
 SHA-256 of manufacturer original: `4db03edfceba6dc4a1cb3876bce3df767d3f415fcd99ec9d0b3b16a56b5367b3`
 
 - **hardware-guide / board**: [Duo Module 01 and evaluation carrier guide](https://milkv.io/docs/duo/getting-started/duo-module-01) · online
-- **schematic / board**: [Duo Module 01 evaluation carrier V1.1 schematic](https://github.com/milkv-duo/duo-files/blob/main/duo-module-01/evaluation-board/duomodule%2001%20evaluation%20board%20v1.1%20Schematic.pdf) · online
+- **schematic / board**: [Duo Module 01 evaluation carrier V1.1 schematic](https://raw.githubusercontent.com/milkv-duo/duo-files/main/duo-module-01/evaluation-board/duomodule%2001%20evaluation%20board%20v1.1%20Schematic.pdf) · online
 
 Annotated photograph identifies the three debug UART contacts on the evaluation carrier. The connection table on the manufacturer page gives ground, TX and RX as pins 6, 8 and 10.
 

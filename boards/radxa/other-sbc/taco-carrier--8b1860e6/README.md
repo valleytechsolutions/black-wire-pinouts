@@ -12,9 +12,10 @@ Coverage: Partial pinout collected; full reference still needed
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Radxa · TACO carrier](https://dl.radxa.com/taco/)
 
 - **hardware-guide / board**: [Radxa TACO carrier product brief](https://dl.radxa.com/taco/rad-doc-0030_radxa_taco_product_brief__revision_1.2_g4dfad65.pdf) · online
+- **schematic / board**: [TACO carrier · Carrier V1.61 · schematic](https://dl.radxa.com/taco/radxa_taco_schematic_v1.61.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

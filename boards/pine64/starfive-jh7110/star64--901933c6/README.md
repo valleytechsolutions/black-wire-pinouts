@@ -22,6 +22,8 @@ PINE64 documentation. Redistribution and print permissions are unconfirmed. The 
 
 SHA-256 of manufacturer original: `1fd98733953240260f0ecb305341e510c0905a38bbbe1b70f0ca5c3991106e47`
 
+- **schematic / board**: [STAR64 · V1.1 · May 2023 · schematic](https://files.pine64.org/doc/star64/Star64_Schematic_V1.1_20230504.pdf) · online
+- **schematic / board**: [STAR64 · V1.0 · July 2022 · schematic](https://files.pine64.org/doc/star64/Star64_Schematic_V1.0_20220721.pdf) · online
 
 The drawing positions the two rows on the right edge and shows GPIO, serial, bus and supply labels. Use the physical positions shown when matching the connector.
 

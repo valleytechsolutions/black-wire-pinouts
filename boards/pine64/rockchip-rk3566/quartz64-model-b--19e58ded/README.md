@@ -22,6 +22,7 @@ PINE64 documentation. Redistribution and print permissions are unconfirmed. The 
 
 SHA-256 of manufacturer original: `b5909a6cd18ca08e4bd939aa6540699b7f8d095025e6d67680d86ae2af4d3408`
 
+- **schematic / board**: [Quartz64 Model B · Model B V1.3 · schematic](https://files.pine64.org/doc/quartz64/Quartz64_model-B_Schematic-V1.3_20220124.pdf) · online
 
 The Model B drawing pairs the 40 positions on the right edge with bank names, I2C, UART, ADC, supply and ground. Model A has a different header.
 

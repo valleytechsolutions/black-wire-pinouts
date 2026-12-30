@@ -22,6 +22,8 @@ PINE64 documentation. Redistribution and print permissions are unconfirmed. The 
 
 SHA-256 of manufacturer original: `01fb7e4eb2f77891109a769a39c97270adf3a769c930d42b198ab777140f664d`
 
+- **schematic / board**: [PineCube · Mainboard V1.0 · schematic](https://files.pine64.org/doc/PineCube/PineCube%20MainBoard%20Schematic%20ver%201.0-20200727.pdf) · online
+- **schematic / board**: [PineCube · Face board V1.0 · schematic](https://files.pine64.org/doc/PineCube/PineCube%20FaceBoard%20Schematic%20ver%201.0-20200727.pdf) · online
 
 The white dot on the board marks pin 1. The drawing pairs the 26 positions with pad names, alternate functions and Linux GPIO numbers.
 

@@ -10,7 +10,7 @@ Coverage: Figure 18 locates the connector next to the ARTIK module. Match the 1/
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/Eagleye_530s/)
 
@@ -23,6 +23,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `26df3641590bc32ca93530e168961389d01985392c15e304a25ca5956319adef`
 
 - **hardware-guide / board**: [Eagleye 530s user guide · expansion port on page 22](https://files.seeedstudio.com/wiki/Eagleye_530s/res/Eagleye%20530s%20User%20Guide.pdf) · online
+- **datasheet / board**: [Eagleye 530s · 114991433 · datasheet](https://files.seeedstudio.com/Bazaar/product_pdf/114991433.pdf) · online
 
 Figure 18 locates the connector next to the ARTIK module. Match the 1/2 end first, then use the adjacent odd and even columns in table 3.
 

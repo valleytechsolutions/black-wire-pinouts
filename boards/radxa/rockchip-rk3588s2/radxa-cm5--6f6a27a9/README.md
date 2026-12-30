@@ -20,6 +20,8 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 - **schematic / board**: [Schematic · Radxa CM5 V2.21, connector pages 4 (PDF page count)](https://dl.radxa.com/cm5/v2210/radxa_cm5_v2210_schematic.pdf) · online
 - **hardware-guide / board**: [Connector assignments · Manufacturer connector assignments for V2.21](https://dl.radxa.com/cm5/v2210/radxa_cm5_v2210_pinout.xlsx) · online
 - **hardware-guide / board**: [Design note · CM5 carrier design considerations, not a module schematic](https://dl.radxa.com/cm5/radxa_cm5_carrier_board_design_note.pdf) · online
+- **schematic / board**: [Radxa CM5 · X2.1 only · 2023-10-11 · connectors p. 4](https://dl.radxa.com/cm5/x2100/radxa_cm5_x2100_schematic.pdf) · online
+- **mechanical-drawing / board**: [Radxa CM5 V2.21 · component placement · two faces](https://dl.radxa.com/cm5/v2210/radxa_cm5_v2210_components_placement_map.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

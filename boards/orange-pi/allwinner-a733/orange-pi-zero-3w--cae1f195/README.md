@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `a4593068bf885296ea204529b880e874acb8f060bb21735c833f63305adb8cdf`
 
 - **hardware-guide / board**: [Orange Pi Zero 3W User Manual v1.0 · manufacturer manual via Promelec](https://cdn.promelec.ru/upload/items/2026/10/22/OrangePi_Zero3W_A733_User%20Manual_v1.0.pdf) · online
+- **schematic / board**: [Schematic · Zero 3W V1.2](https://drive.google.com/file/d/1layhtSvMpQo-z_iMJjNfNVvhPhObpsvW/view) · online
 
 Orange Pi Zero 3W User Manual v1.0 (PDF page 13). 40-pin expansion header with alternate functions.
 

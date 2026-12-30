@@ -40,6 +40,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `ee11fc915adc3d8bd7bae3595db8ebba87e0f946381ce2a666b53e43b20eb92e`
 
 - **hardware-guide / board**: [reComputer Robotics J3010 hardware guide](https://wiki.seeedstudio.com/recomputer_jetson_robotics_j401_getting_started/) · online
+- **schematic / carrier**: [reComputer Robotics J3010 · Robotics J401 carrier schematic V1.0](https://files.seeedstudio.com/products/NVIDIA-Jetson/reComputer%20Robotics%20J401_V1.0_SCH_250421.pdf) · online
 
 Connector views for reComputer Robotics J3010. Match the indicated board revision and contact orientation in each drawing. Coverage is limited to the illustrated connectors.
 

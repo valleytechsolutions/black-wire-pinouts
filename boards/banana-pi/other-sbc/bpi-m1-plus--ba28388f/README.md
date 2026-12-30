@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-M1_Plus/BananaPi_BPI-M1_Plus)
 
+- **schematic / board**: [Banana Pi M1 Plus · M1-PRO V1.0 · schematic](https://raw.githubusercontent.com/BPI-SINOVOIP/BPI-Schematics/452a0bd6d31ad8114cbf78d4771155576e9190c9/M1_Plus/M1_Plus-Schematic.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

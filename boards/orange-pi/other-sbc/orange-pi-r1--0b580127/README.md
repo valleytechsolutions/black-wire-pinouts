@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi R1   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/4/41/Orange-pi-r1-img-3.png) · online
+- **schematic / board**: [Schematic · R1 · file V1.1](https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. SPI bus numbers vary in the R1 pin table. Port identifiers shown for pins 19, 21, 23 and 24. Verify before enabling SPI.
 
@@ -79,5 +80,23 @@ Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. SP
 Image revision: Orange Pi R1 · OrangePi_R1(H2)
 
 SHA-256: `181e86161dd20c1f007d411afb4fe25bf6fbd0444e5e05b5a72a123761f69f16`
+
+## Orange Pi R1 · CON4 · 1–26
+
+**pin function reference** · CON4 nets on sheet 13 and GPIO banks on page 6. UART1 on pins 8 and 10. Pin 26 is PA10. No bench test. · PNG
+
+[![Orange Pi R1 reference preview](../../../../library/thumbs/f023d5ffece6a11262c9568d3fc16f71befda26208860626d23f986acc709406.webp)](../../../../library/media/f023d5ffece6a11262c9568d3fc16f71befda26208860626d23f986acc709406.png)
+
+[Open original reference](../../../../library/media/f023d5ffece6a11262c9568d3fc16f71befda26208860626d23f986acc709406.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Orange Pi.. Source/manufacturer: Orange Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/f023d5ffece6a11262c9568d3fc16f71befda26208860626d23f986acc709406.png) · [Source 2](https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view) · [Source 3](https://drive.google.com/file/d/18U8UTQ0WD3llePlmKo5VXKY64raDEwDX/view#page=13) · [Source 4](https://creativecommons.org/licenses/by/4.0/)
+
+Check CON4 against bank names on page 6. Pins 8 and 10 use UART1. Pin 26 is PA10. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: Schematic V1.1 · confirm PCB revision  /  p. 13
+
+SHA-256: `f023d5ffece6a11262c9568d3fc16f71befda26208860626d23f986acc709406`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

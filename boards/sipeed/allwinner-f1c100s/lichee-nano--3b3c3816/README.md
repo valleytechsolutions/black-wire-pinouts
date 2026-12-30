@@ -10,7 +10,7 @@ Coverage: Manufacturer diagram available online. The outline places the LCD pad 
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/Nano/Nano.md)
 
@@ -23,6 +23,8 @@ Sipeed documentation. The repository includes an MIT license. Coverage of this p
 SHA-256 of manufacturer original: `ffe3fe6c4769c7b4a29f0799701606cbf322d5c2153385218816dc660891e82e`
 
 - **hardware-guide / board**: [Lichee Nano hardware guide and specifications](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/Nano/Nano.md) · online
+- **schematic / board**: [Lichee Nano · schematic · nano_20211016](https://dl.sipeed.com/fileList/LICHEE/Nano/HDK/lichee_nano_8.16%28Schematic%29.pdf) · online
+- **datasheet / board**: [Lichee Nano · specifications V1.0 · Chinese](https://dl.sipeed.com/fileList/LICHEE/Specifications%28PDF%29/Sipeed%20lichee_Nano%20Specifications%20V1.0.pdf) · online
 
 The outline places the LCD pad column on the left. The edge rows group UART, camera, SPI, audio and USB functions. Match the board outline before locating the contacts.
 

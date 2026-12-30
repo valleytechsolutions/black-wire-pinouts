@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `15d77645d23b32ca66b7631af5ef7a3229abcf6b55ec4b410bbebe29d0e2e65b`
 
 - **hardware-guide / board**: [Orange Pi 5 MAX User Manual v1.3 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_5_Max_RK3588_User%20Manual_v1.3.pdf) · online
+- **schematic / board**: [Schematic · 5 Max V1.1](https://drive.google.com/file/d/1cAKUBHF2yXtmmLJaVtK17nOKoMlI02wA/view) · online
 
 Orange Pi 5 MAX User Manual v1.3 (PDF page 16). 40-pin expansion header with alternate functions.
 

@@ -22,6 +22,7 @@ PINE64 documentation. Redistribution and print permissions are unconfirmed. The 
 
 SHA-256 of manufacturer original: `56d80a270ba975eda7403de2c95572250ca4ff5fe933f5cec8ac3ea1543dae77`
 
+- **schematic / board**: [Quartz64 Model A · Model A V2.0 · schematic](https://files.pine64.org/doc/quartz64/Quartz64_model-A_schematic_v2.0_20210427.pdf) · online
 
 Use the 2 by 10 header in the Model A drawing. The product overview also mentions 40 pins, but the Model A connector drawing and connection list show 20. Confirm the board before wiring.
 

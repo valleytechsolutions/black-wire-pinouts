@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `a10a5966d2faa0867bdfa104382d94b7a3c48ff4c9be30088acc2a3bdb62d564`
 
 - **hardware-guide / board**: [Orange Pi 3 LTS User Manual v2.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_3_LTS_H6_User%20Manul_v2.1.pdf) · online
+- **schematic / board**: [Schematic · 3 LTS V1.4](https://drive.google.com/file/d/11tVALHvTHNn3oUxkV5ggLSKQVnBsGRnp/view) · online
 
 Orange Pi 3 LTS User Manual v2.1 (PDF page 15). 26-pin expansion and debug header.
 

@@ -10,7 +10,7 @@ Coverage: Each socket shows pin 1 on the left. Follow the TXD and RXD net names.
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/)
 
@@ -24,6 +24,7 @@ Seeed Studio original. Manufacturer-hosted link only. Redistribution and print r
 SHA-256 of manufacturer original: `8c2cdacee8f3431e08483303d8c5ef07049190c3113280f8b6272636244417e1`
 
 - **hardware-guide / board**: [J401-Mini Carrier Board hardware guide](https://wiki.seeedstudio.com/recomputer_mini_j401_getting_started/) · online
+- **datasheet / board**: [reComputer Mini J401 carrier · industrial datasheet · SKU 114993592](https://files.seeedstudio.com/Bazaar/product_pdf/114993592.pdf) · online
 
 Each socket shows pin 1 on the left. Follow the TXD and RXD net names. The direction column is ambiguous. Pin 4 on J47 is unused.
 

@@ -268,7 +268,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BananaPi BPI-CM5 Pro](boards/banana-pi/rockchip-rk3576/bananapi-bpi-cm5-pro--01ae2207/README.md) | Rockchip RK3576 | 0 | 0 |
 | [BPI-AI2N](boards/banana-pi/other-sbc/bpi-ai2n--46ab717d/README.md) | Other SBC | 4 | 0 |
 | [BPI-AI2N-Carrier](boards/banana-pi/other-sbc/bpi-ai2n-carrier--3c7e35c9/README.md) | Other SBC | 0 | 0 |
-| [BPI-AIM7](boards/banana-pi/other-sbc/bpi-aim7--3af71665/README.md) | Other SBC | 1 | 1 |
+| [BPI-AIM7](boards/banana-pi/other-sbc/bpi-aim7--3af71665/README.md) | Other SBC | 4 | 1 |
 | [BPI-Bit](boards/banana-pi/esp32/bpi-bit--441110c0/README.md) | ESP32 | 0 | 0 |
 | [BPI-Bit-S2](boards/banana-pi/esp32-s2/bpi-bit-s2--2682ffd0/README.md) | ESP32-S2 | 1 | 1 |
 | [BPI-CanMV-K230D](boards/banana-pi/other-sbc/bpi-canmv-k230d--cdcf0047/README.md) | Other SBC | 1 | 1 |
@@ -281,11 +281,11 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-CM7IO](boards/banana-pi/other-sbc/bpi-cm7io--cb0bfa5d/README.md) | Other SBC | 1 | 1 |
 | [BPI-CM7s](boards/banana-pi/rockchip-rk3588s/bpi-cm7s--99a54827/README.md) | Rockchip RK3588S | 3 | 3 |
 | [BPI-F2P](boards/banana-pi/other-sbc/bpi-f2p--47a7f662/README.md) | Other SBC | 0 | 0 |
-| [BPI-F3](boards/banana-pi/other-sbc/bpi-f3--acdf26e8/README.md) | Other SBC | 0 | 0 |
+| [BPI-F3](boards/banana-pi/other-sbc/bpi-f3--acdf26e8/README.md) | Other SBC | 1 | 0 |
 | [BPI-F4](boards/banana-pi/other-sbc/bpi-f4--e4478057/README.md) | Other SBC | 1 | 1 |
 | [BPI-Forge1](boards/banana-pi/rockchip-rk3506j/bpi-forge1--967fd9bb/README.md) | Rockchip RK3506J | 2 | 2 |
 | [BPI-Leaf-S3](boards/banana-pi/esp32-s3/bpi-leaf-s3--5c821d98/README.md) | ESP32-S3 | 0 | 0 |
-| [BPI-LM7](boards/banana-pi/rockchip-rk3588/bpi-lm7--fe9417f0/README.md) | Rockchip RK3588 | 0 | 0 |
+| [BPI-LM7](boards/banana-pi/rockchip-rk3588/bpi-lm7--fe9417f0/README.md) | Rockchip RK3588 | 9 | 0 |
 | [BPI-M1](boards/banana-pi/other-sbc/bpi-m1--048a6312/README.md) | Other SBC | 2 | 2 |
 | [BPI-M1 Plus](boards/banana-pi/other-sbc/bpi-m1-plus--ba28388f/README.md) | Other SBC | 1 | 1 |
 | [BPI-M2 Berry](boards/banana-pi/other-sbc/bpi-m2-berry--2d949d32/README.md) | Other SBC | 1 | 1 |
@@ -294,8 +294,8 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-M2 Pro](boards/banana-pi/other-sbc/bpi-m2-pro--4d573338/README.md) | Other SBC | 1 | 1 |
 | [BPI-M2 Super](boards/banana-pi/other-sbc/bpi-m2-super--976eb5a1/README.md) | Other SBC | 1 | 1 |
 | [BPI-M2 Ultra](boards/banana-pi/other-sbc/bpi-m2-ultra--44ed52a6/README.md) | Other SBC | 1 | 1 |
-| [BPI-M2 Zero](boards/banana-pi/allwinner-h3-h2/bpi-m2-zero--6ee0cf98/README.md) | Allwinner H3 / H2+ | 0 | 0 |
-| [BPI-M2C](boards/banana-pi/other-sbc/bpi-m2c--62846696/README.md) | Other SBC | 0 | 0 |
+| [BPI-M2 Zero](boards/banana-pi/allwinner-h3-h2/bpi-m2-zero--6ee0cf98/README.md) | Allwinner H3 / H2+ | 1 | 0 |
+| [BPI-M2C](boards/banana-pi/other-sbc/bpi-m2c--62846696/README.md) | Other SBC | 1 | 0 |
 | [BPI-M3](boards/banana-pi/other-sbc/bpi-m3--0a90561c/README.md) | Other SBC | 1 | 1 |
 | [BPI-M4](boards/banana-pi/other-sbc/bpi-m4--d5c40472/README.md) | Other SBC | 1 | 1 |
 | [BPI-M4 Berry](boards/banana-pi/other-sbc/bpi-m4-berry--4dce36ad/README.md) | Other SBC | 1 | 1 |
@@ -306,7 +306,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-M64](boards/banana-pi/other-sbc/bpi-m64--efdfcfbe/README.md) | Other SBC | 1 | 1 |
 | [BPI-M7](boards/banana-pi/other-sbc/bpi-m7--8ba3acdc/README.md) | Other SBC | 1 | 1 |
 | [BPI-M7S](boards/banana-pi/rockchip-rk3588s/bpi-m7s--a7ea0b29/README.md) | Rockchip RK3588S | 0 | 0 |
-| [BPI-M8](boards/banana-pi/other-sbc/bpi-m8--68d35d0f/README.md) | Other SBC | 0 | 0 |
+| [BPI-M8](boards/banana-pi/other-sbc/bpi-m8--68d35d0f/README.md) | Other SBC | 1 | 0 |
 | [BPI-P2 Pro](boards/banana-pi/other-sbc/bpi-p2-pro--a03873cb/README.md) | Other SBC | 1 | 1 |
 | [BPI-P2 Zero](boards/banana-pi/other-sbc/bpi-p2-zero--eff00e3d/README.md) | Other SBC | 1 | 1 |
 | [BPI-Pico-2040](boards/banana-pi/rp2040/bpi-pico-2040--134a004e/README.md) | RP2040 | 0 | 0 |
@@ -314,20 +314,22 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [BPI-R1](boards/banana-pi/other-sbc/bpi-r1--bb309d40/README.md) | Other SBC | 1 | 1 |
 | [BPI-R2](boards/banana-pi/other-sbc/bpi-r2--64095ef9/README.md) | Other SBC | 1 | 1 |
 | [BPI-R2 Pro](boards/banana-pi/other-sbc/bpi-r2-pro--e086d213/README.md) | Other SBC | 1 | 1 |
-| [BPI-R3](boards/banana-pi/other-sbc/bpi-r3--92ba8bd9/README.md) | Other SBC | 0 | 0 |
+| [BPI-R3](boards/banana-pi/other-sbc/bpi-r3--92ba8bd9/README.md) | Other SBC | 1 | 0 |
 | [BPI-R3 Mini](boards/banana-pi/other-sbc/bpi-r3-mini--4081b2c4/README.md) | Other SBC | 0 | 0 |
-| [BPI-R4](boards/banana-pi/other-sbc/bpi-r4--3fce52c5/README.md) | Other SBC | 0 | 0 |
-| [BPI-R4 Lite](boards/banana-pi/other-sbc/bpi-r4-lite--dd94b6e2/README.md) | Other SBC | 0 | 0 |
-| [BPI-R4 Pro](boards/banana-pi/other-sbc/bpi-r4-pro--83a13d3d/README.md) | Other SBC | 0 | 0 |
-| [BPI-R64](boards/banana-pi/other-sbc/bpi-r64--026cbca6/README.md) | Other SBC | 0 | 0 |
-| [BPI-RV2](boards/banana-pi/other-sbc/bpi-rv2--6b9579ee/README.md) | Other SBC | 0 | 0 |
+| [BPI-R4](boards/banana-pi/other-sbc/bpi-r4--3fce52c5/README.md) | Other SBC | 1 | 0 |
+| [BPI-R4 Lite](boards/banana-pi/other-sbc/bpi-r4-lite--dd94b6e2/README.md) | Other SBC | 1 | 0 |
+| [BPI-R4 Pro](boards/banana-pi/other-sbc/bpi-r4-pro--83a13d3d/README.md) | Other SBC | 1 | 0 |
+| [BPI-R64](boards/banana-pi/other-sbc/bpi-r64--026cbca6/README.md) | Other SBC | 1 | 0 |
+| [BPI-RV2](boards/banana-pi/other-sbc/bpi-rv2--6b9579ee/README.md) | Other SBC | 1 | 0 |
 | [BPI-Secure-Pi](boards/banana-pi/other-sbc/bpi-secure-pi--f9d615b8/README.md) | Other SBC | 1 | 1 |
 | [BPI-SM10](boards/banana-pi/spacemit-k3/bpi-sm10--146f0097/README.md) | SpacemiT K3 | 3 | 0 |
+| [BPI-VP10](boards/banana-pi/other-sbc/bpi-vp10--2b06c41f/README.md) | Other SBC | 3 | 0 |
 | [BPI-W2](boards/banana-pi/other-sbc/bpi-w2--98b7fb5e/README.md) | Other SBC | 2 | 1 |
 | [BPI-W3](boards/banana-pi/other-sbc/bpi-w3--aab5d732/README.md) | Other SBC | 1 | 1 |
 | [BPI-WiFi5](boards/banana-pi/other-sbc/bpi-wifi5--a2df025d/README.md) | Other SBC | 0 | 0 |
 | [BPI-WiFi6 Mini](boards/banana-pi/other-sbc/bpi-wifi6-mini--d76b2d72/README.md) | Other SBC | 0 | 0 |
 | [BPI-WiFi6 Router](boards/banana-pi/other-sbc/bpi-wifi6-router--fd819547/README.md) | Other SBC | 1 | 1 |
+| [OpenWRT-One](boards/banana-pi/other-sbc/openwrt-one--01e9bc40/README.md) | Other SBC | 1 | 0 |
 
 ## BeagleBoard.org
 
@@ -445,6 +447,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
 | [PicoADK - Audio Development Kit](boards/datanoisetv/rp2040/picoadk-audio-development-kit--41db8044/README.md) | RP2040 | 1 | 1 |
+
+## Diodes Delight
+
+| Board / device | Processor / family | References | Pinout images |
+|---|---|---:|---:|
+| [Piunora](boards/diodes-delight/raspberry-pi-sbc/piunora--22643f2b/README.md) | Raspberry Pi SBC | 0 | 0 |
 
 ## Elechouse
 
@@ -1708,7 +1716,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
-| [AM3352-SOM](boards/olimex/am3352/am3352-som--11d78063/README.md) | AM3352 | 3 | 2 |
+| [AM3352-SOM](boards/olimex/am3352/am3352-som--11d78063/README.md) | AM3352 | 8 | 2 |
 | [ESP32-C3-DevKit-Lipo](boards/olimex/esp32-c3/esp32-c3-devkit-lipo--8791b1f1/README.md) | ESP32-C3 | 1 | 1 |
 | [ESP32-C5-DevKit-Lipo](boards/olimex/esp32-c5/esp32-c5-devkit-lipo--bc46626a/README.md) | ESP32-C5 | 3 | 1 |
 | [ESP32-C5-EVB](boards/olimex/esp32-c5/esp32-c5-evb--e7c38036/README.md) | ESP32-C5 | 3 | 1 |
@@ -1734,15 +1742,19 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 
 | Board / device | Processor / family | References | Pinout images |
 |---|---|---:|---:|
+| [Orange Pi 2G-IoT](boards/orange-pi/other-sbc/orange-pi-2g-iot--877ec89b/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi 3](boards/orange-pi/allwinner-h6/orange-pi-3--500afbc3/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi 3 LTS](boards/orange-pi/allwinner-h6/orange-pi-3-lts--2c06b5da/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi 3B V1.1.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v1-1-1--f4575070/README.md) | Rockchip RK3566 | 0 | 0 |
 | [Orange Pi 3B V2.1](boards/orange-pi/rockchip-rk3566/orange-pi-3b-v2-1--b6dc0200/README.md) | Rockchip RK3566 | 0 | 0 |
+| [Orange Pi 3G- IoT -A](boards/orange-pi/other-sbc/orange-pi-3g-iot-a--349c114a/README.md) | Other SBC | 1 | 0 |
+| [Orange Pi 3G- IoT -B](boards/orange-pi/other-sbc/orange-pi-3g-iot-b--5b79c11b/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi 4](boards/orange-pi/rockchip-rk3399/orange-pi-4--e57a7065/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 4 LTS](boards/orange-pi/rockchip-rk3399/orange-pi-4-lts--9c57d3d4/README.md) | Rockchip RK3399 | 0 | 0 |
 | [Orange Pi 4 Pro](boards/orange-pi/allwinner-a733/orange-pi-4-pro--98c1a2c1/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi 4A](boards/orange-pi/other-sbc/orange-pi-4a--14dec36f/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 4B](boards/orange-pi/rockchip-rk3399/orange-pi-4b--e7cd7735/README.md) | Rockchip RK3399 | 0 | 0 |
+| [Orange Pi 4G- IoT](boards/orange-pi/other-sbc/orange-pi-4g-iot--dc1d30d6/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi 5](boards/orange-pi/other-sbc/orange-pi-5--fe75cfa8/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 5 Max](boards/orange-pi/rockchip-rk3588/orange-pi-5-max--f5bf2960/README.md) | Rockchip RK3588 | 0 | 0 |
 | [Orange Pi 5 Plus](boards/orange-pi/other-sbc/orange-pi-5-plus--50e9862b/README.md) | Other SBC | 6 | 5 |
@@ -1750,10 +1762,12 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi 5 Ultra](boards/orange-pi/other-sbc/orange-pi-5-ultra--07a5ffa3/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi 5B](boards/orange-pi/rockchip-rk3588s/orange-pi-5b--6a5e26c8/README.md) | Rockchip RK3588S | 0 | 0 |
 | [Orange Pi 6 Plus](boards/orange-pi/cix-cd8180-cd8160/orange-pi-6-plus--dbd089f9/README.md) | CIX CD8180/CD8160 | 0 | 0 |
+| [Orange Pi 800](boards/orange-pi/other-sbc/orange-pi-800--2d7ad675/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi CM4](boards/orange-pi/other-sbc/orange-pi-cm4--fc89672a/README.md) | Other SBC | 3 | 0 |
 | [Orange Pi CM4 with expansion board](boards/orange-pi/other-sbc/orange-pi-cm4-with-expansion-board--48670832/README.md) | Other SBC | 4 | 3 |
 | [Orange Pi CM5](boards/orange-pi/rockchip-rk3588s/orange-pi-cm5--573862b1/README.md) | Rockchip RK3588S | 3 | 0 |
 | [Orange Pi CM5 Base Board](boards/orange-pi/rockchip-rk3588s-on-the-cm5/orange-pi-cm5-base-board--19faf2b9/README.md) | Rockchip RK3588S on the CM5 | 0 | 0 |
+| [Orange Pi Lite](boards/orange-pi/other-sbc/orange-pi-lite--7bccabd2/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi Lite 2](boards/orange-pi/allwinner-h6/orange-pi-lite-2--05356ee7/README.md) | Allwinner H6 | 0 | 0 |
 | [Orange Pi One](boards/orange-pi/allwinner-h3/orange-pi-one--f08c3450/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi One Plus](boards/orange-pi/allwinner-h6/orange-pi-one-plus--a5f582b7/README.md) | Allwinner H6 | 0 | 0 |
@@ -1762,7 +1776,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi PC Plus](boards/orange-pi/allwinner-h3/orange-pi-pc-plus--e046f05e/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi Plus 2E](boards/orange-pi/allwinner-h3/orange-pi-plus-2e--45495c53/README.md) | Allwinner H3 | 0 | 0 |
 | [Orange Pi Prime](boards/orange-pi/allwinner-h5/orange-pi-prime--34a8acbb/README.md) | Allwinner H5 | 0 | 0 |
-| [Orange Pi R1](boards/orange-pi/other-sbc/orange-pi-r1--0b580127/README.md) | Other SBC | 1 | 1 |
+| [Orange Pi R1](boards/orange-pi/other-sbc/orange-pi-r1--0b580127/README.md) | Other SBC | 2 | 1 |
 | [Orange Pi R1 Plus](boards/orange-pi/other-sbc/orange-pi-r1-plus--a09c4a23/README.md) | Other SBC | 1 | 1 |
 | [Orange Pi R1 Plus LTS](boards/orange-pi/rockchip-rk3328/orange-pi-r1-plus-lts--00a477a3/README.md) | Rockchip RK3328 | 0 | 0 |
 | [Orange Pi R1 Plus LTS（With Metal Case）](boards/orange-pi/other-sbc/orange-pi-r1-plus-lts-with-metal-case--1bd3e611/README.md) | Other SBC | 1 | 1 |
@@ -1778,6 +1792,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 | [Orange Pi Zero 3W](boards/orange-pi/allwinner-a733/orange-pi-zero-3w--cae1f195/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi Zero 4](boards/orange-pi/allwinner-a733/orange-pi-zero-4--bef93d1a/README.md) | Allwinner A733 | 0 | 0 |
 | [Orange Pi Zero LTS](boards/orange-pi/other-sbc/orange-pi-zero-lts--a880746c/README.md) | Other SBC | 1 | 1 |
+| [Orange Pi Zero Plus](boards/orange-pi/other-sbc/orange-pi-zero-plus--53152c8a/README.md) | Other SBC | 1 | 0 |
 | [Orange Pi Zero Plus 2](boards/orange-pi/other-sbc/orange-pi-zero-plus-2--8cb142ab/README.md) | Other SBC | 1 | 1 |
 
 ## OrangeCrab
@@ -1835,23 +1850,23 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [Argon](boards/particle/nordic-nrf52840/argon--2289cdcb/README.md) | Nordic nRF52840 | 1 | 1 |
 | [B-Series Evaluation Board](boards/particle/particle-b-series-som/b-series-evaluation-board--7c3671c1/README.md) | Particle B-Series SoM | 1 | 1 |
-| [B-SoM B404 / B402](boards/particle/nordic-nrf52840/b-som-b404-b402--aa95c289/README.md) | Nordic nRF52840 | 1 | 1 |
-| [B-SoM B404X](boards/particle/nordic-nrf52840/b-som-b404x--50462c19/README.md) | Nordic nRF52840 | 1 | 1 |
-| [B-SoM B504e](boards/particle/nordic-nrf52840/b-som-b504e--c4d608cb/README.md) | Nordic nRF52840 | 1 | 1 |
-| [B-SoM B524 / B523](boards/particle/nordic-nrf52840/b-som-b524-b523--42662472/README.md) | Nordic nRF52840 | 1 | 1 |
+| [B-SoM B404 / B402](boards/particle/nordic-nrf52840/b-som-b404-b402--aa95c289/README.md) | Nordic nRF52840 | 2 | 1 |
+| [B-SoM B404X](boards/particle/nordic-nrf52840/b-som-b404x--50462c19/README.md) | Nordic nRF52840 | 2 | 1 |
+| [B-SoM B504e](boards/particle/nordic-nrf52840/b-som-b504e--c4d608cb/README.md) | Nordic nRF52840 | 2 | 1 |
+| [B-SoM B524 / B523](boards/particle/nordic-nrf52840/b-som-b524-b523--42662472/README.md) | Nordic nRF52840 | 2 | 1 |
 | [Boron](boards/particle/nordic-nrf52840/boron--c0379bfb/README.md) | Nordic nRF52840 | 1 | 1 |
 | [Boron BRN404X](boards/particle/nordic-nrf52840/boron-brn404x--56db681d/README.md) | Nordic nRF52840 | 1 | 1 |
-| [E-Series cellular module](boards/particle/stm32f205rgt6/e-series-cellular-module--f395a3d1/README.md) | STM32F205RGT6 | 1 | 1 |
+| [E-Series cellular module](boards/particle/stm32f205rgt6/e-series-cellular-module--f395a3d1/README.md) | STM32F205RGT6 | 2 | 1 |
 | [E-Series Evaluation Board](boards/particle/stm32f205rgt6/e-series-evaluation-board--91c4e4d5/README.md) | STM32F205RGT6 | 1 | 1 |
-| [E404X cellular module](boards/particle/nordic-nrf52840/e404x-cellular-module--e8c4f975/README.md) | Nordic nRF52840 | 1 | 1 |
+| [E404X cellular module](boards/particle/nordic-nrf52840/e404x-cellular-module--e8c4f975/README.md) | Nordic nRF52840 | 2 | 1 |
 | [Electron](boards/particle/stm32f205rgt6/electron--e8aeff64/README.md) | STM32F205RGT6 | 1 | 1 |
 | [M-HAT for Raspberry Pi](boards/particle/b504e-b524-on-carrier/m-hat-for-raspberry-pi--90de5049/README.md) | B504e / B524 on carrier | 2 | 2 |
-| [M-SoM M404 / M524](boards/particle/realtek-rtl8722dm/m-som-m404-m524--2755a426/README.md) | Realtek RTL8722DM | 1 | 1 |
-| [M-SoM M635e](boards/particle/realtek-rtl8722dm/m-som-m635e--221a5f26/README.md) | Realtek RTL8722DM | 1 | 1 |
+| [M-SoM M404 / M524](boards/particle/realtek-rtl8722dm/m-som-m404-m524--2755a426/README.md) | Realtek RTL8722DM | 2 | 1 |
+| [M-SoM M635e](boards/particle/realtek-rtl8722dm/m-som-m635e--221a5f26/README.md) | Realtek RTL8722DM | 2 | 1 |
 | [M.2 Breakout Board](boards/particle/particle-m-som-b-som/m-2-breakout-board--de3a9f47/README.md) | Particle M-SoM / B-SoM | 4 | 4 |
 | [Monitor One](boards/particle/nordic-nrf52840/monitor-one--8a06cf3e/README.md) | Nordic nRF52840 | 1 | 1 |
 | [Muon](boards/particle/realtek-rtl8722dm/muon--a01d09c3/README.md) | Realtek RTL8722DM | 1 | 1 |
-| [P2 Wi-Fi module](boards/particle/realtek-rtl8721dm/p2-wi-fi-module--bcf48dff/README.md) | Realtek RTL8721DM | 1 | 1 |
+| [P2 Wi-Fi module](boards/particle/realtek-rtl8721dm/p2-wi-fi-module--bcf48dff/README.md) | Realtek RTL8721DM | 2 | 1 |
 | [Photon](boards/particle/stm32f205rgy6/photon--74d5fd28/README.md) | STM32F205RGY6 | 1 | 1 |
 | [Photon 2](boards/particle/realtek-rtl8721dm/photon-2--e6181515/README.md) | Realtek RTL8721DM | 1 | 1 |
 | [Shield Shield](boards/particle/txb0108pwr/shield-shield--ce617cd8/README.md) | TXB0108PWR | 1 | 1 |
@@ -2594,7 +2609,7 @@ Board diagrams, GPIO references and additional source documents are labeled sepa
 |---|---|---:|---:|
 | [Lichee Nano](boards/sipeed/allwinner-f1c100s/lichee-nano--3b3c3816/README.md) | Allwinner F1C100s | 0 | 0 |
 | [Lichee Pi 4A](boards/sipeed/t-head-th1520/lichee-pi-4a--15958f9b/README.md) | T-Head TH1520 | 0 | 0 |
-| [LicheeRV Nano](boards/sipeed/sophgo-sg2002/licheerv-nano--9513ede4/README.md) | SOPHGO SG2002 | 0 | 0 |
+| [LicheeRV Nano](boards/sipeed/sophgo-sg2002/licheerv-nano--9513ede4/README.md) | SOPHGO SG2002 | 1 | 1 |
 | [Longan Pi 3H](boards/sipeed/allwinner-h618/longan-pi-3h--35766aef/README.md) | Allwinner H618 | 0 | 0 |
 | [M0P Dock](boards/sipeed/bouffalo-lab-bl618/m0p-dock--730fd4ed/README.md) | Bouffalo Lab BL618 | 0 | 0 |
 | [M0S module](boards/sipeed/bouffalo-lab-bl616/m0s-module--030f4032/README.md) | Bouffalo Lab BL616 | 1 | 0 |

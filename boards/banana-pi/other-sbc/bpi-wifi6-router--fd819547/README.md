@@ -14,6 +14,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://docs.banana-pi.org/en/BPI-WiFi6_Router/BananaPi_BPI-WiFi6_Router)
 
+- **schematic / board**: [BPI-WiFi6 Router · TR6560 and TR5220 iPA · partial schematic](https://drive.google.com/file/d/1ACCs0LddjU0Za6j25xwjp2C_CsRR9AMN/view) · online
 
 J3 in contact order from pin 1. Board RX receives and TX transmits. The board specifies 3.3 V TTL serial. Keep NC open. Do not feed power into the 3.3 V contact.
 

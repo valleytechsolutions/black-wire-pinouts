@@ -4,13 +4,13 @@
 
 Revision: Not identified
 
-Coverage: Pinout search pending
+Coverage: Numbered connector reference. Use routed nets. Pins 8/10/11/13 differ from the generic UART legend. Verify SPI mux at 19/21/23/24.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-r3)
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **still needed**.
+Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-R3/BananaPi_BPI-R3)
 
@@ -19,5 +19,23 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Banana Pi BPI-R3 · CON1 · 1–26
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![BPI-R3 reference preview](../../../../library/thumbs/0e5f3a2ddc9ed20ea582f51ab1ff94d3c1caa3b86b82878d5b81b4f6eed7cc04.webp)](../../../../library/media/0e5f3a2ddc9ed20ea582f51ab1ff94d3c1caa3b86b82878d5b81b4f6eed7cc04.png)
+
+[Open original reference](../../../../library/media/0e5f3a2ddc9ed20ea582f51ab1ff94d3c1caa3b86b82878d5b81b4f6eed7cc04.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/0e5f3a2ddc9ed20ea582f51ab1ff94d3c1caa3b86b82878d5b81b4f6eed7cc04.png) · [Source 2](https://drive.google.com/file/d/1ED2z_e01Y0e6LDzMC_vLhCsTHEZTGwcg/view#page=6) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Use routed nets. Pins 8/10/11/13 differ from the generic UART legend. Verify SPI mux at 19/21/23/24. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: MT7986A V1.1  /  Schematic p. 6
+
+SHA-256: `0e5f3a2ddc9ed20ea582f51ab1ff94d3c1caa3b86b82878d5b81b4f6eed7cc04`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

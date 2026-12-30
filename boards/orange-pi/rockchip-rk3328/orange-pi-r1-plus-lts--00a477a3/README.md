@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `99d5a27abcc4be1e279354a3213d7956fa2911c614b2c3d4903fa0172c851df2`
 
 - **hardware-guide / board**: [Orange Pi R1 Plus LTS User Manual v2.0 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_R1_Plus_LTS_RK3328_User%20Manual_v2.0.pdf) · online
+- **schematic / board**: [Schematic · R1 Plus LTS V1.2](https://drive.google.com/file/d/1tcbpgG2HmFgdcK-O32CSMbOeYYUsnccx/view) · online
 
 Orange Pi R1 Plus LTS User Manual v2.0 (PDF page 12). Expansion signals, power and UART headers.
 

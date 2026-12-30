@@ -4,13 +4,13 @@
 
 Revision: Not identified
 
-Coverage: Pinout search pending
+Coverage: Numbered connector reference. DNI = link not fitted. Check D9 on pin 13. Pins 12/15/22/26 are NC despite the connector legend.
 
 [Browse all manufacturers](../../../../BROWSE.md) · [Devices & IoT](../../../../DEVICES.md) · [Open in the browser guide](https://valleytech-black-wire-guide.pages.dev/?board=banana-pi-other-sbc-bpi-rv2)
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **still needed**.
+Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 [Manufacturer source (recorded link)](https://docs.banana-pi.org/en/BPI-RV2/BananaPi_BPI-RV2)
 
@@ -19,5 +19,23 @@ Board datasheet: **not yet recorded**. Visual reference: **still needed**.
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 
 [Documentation coverage and remaining gaps](../../../../DOCUMENTATION.md)
+
+## Banana Pi BPI-RV2 · J3 · 1–26
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![BPI-RV2 reference preview](../../../../library/thumbs/d1f0254a040a5aaa6ad9c169c70ce00e3cc7a0538cbb5d8836a00c7f8f27ece3.webp)](../../../../library/media/d1f0254a040a5aaa6ad9c169c70ce00e3cc7a0538cbb5d8836a00c7f8f27ece3.png)
+
+[Open original reference](../../../../library/media/d1f0254a040a5aaa6ad9c169c70ce00e3cc7a0538cbb5d8836a00c7f8f27ece3.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Banana Pi.. Source/manufacturer: Banana Pi.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/d1f0254a040a5aaa6ad9c169c70ce00e3cc7a0538cbb5d8836a00c7f8f27ece3.png) · [Source 2](https://drive.google.com/file/d/1AUH27rbHZarVmgD7Y-irOCWQNWNwVC_t/view#page=10) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+DNI = link not fitted. Check D9 on pin 13. Pins 12/15/22/26 are NC despite the connector legend. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: H8898 V1.1  /  Schematic p. 10
+
+SHA-256: `d1f0254a040a5aaa6ad9c169c70ce00e3cc7a0538cbb5d8836a00c7f8f27ece3`
 
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

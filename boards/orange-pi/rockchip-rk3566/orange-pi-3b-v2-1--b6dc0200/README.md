@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `a9f79a7fe043bd6b1bfbef13ad72a3399c2f5e42de1f33ffc0d7ad6f3500dbe8`
 
 - **hardware-guide / board**: [Orange Pi 3B User Manual v1.9 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi_3B_RK3566_user%20manual_v1.9.pdf) · online
+- **schematic / board**: [Schematic · 3B V2.1 only](https://drive.google.com/file/d/1oyozD-EEQKczGPXWlmkygSNtAl-OAftn/view) · online
 
 Orange Pi 3B User Manual v1.9 (PDF page 18). 40-pin expansion header and debug contacts.
 

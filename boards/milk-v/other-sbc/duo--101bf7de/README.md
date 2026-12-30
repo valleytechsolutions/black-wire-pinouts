@@ -12,8 +12,10 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[Milk-V · Duo](https://github.com/milkv-duo/duo-files)
 
+- **schematic / board**: [Duo · CV1800B V1.1 · schematic](https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo/hardware/duo-schematic-v1.1.pdf) · online
+- **schematic / board**: [Duo · CV1800B V1.2 · partial schematic](https://raw.githubusercontent.com/milkv-duo/duo-files/b98e4af6688639640cb4c37dbb75aa7130710cda/duo/hardware/duo-schematic-v1.2.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

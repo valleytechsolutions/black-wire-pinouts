@@ -43,4 +43,22 @@ Image revision: P2 Wi-Fi module · PCB revision unspecified
 
 SHA-256: `2725d993d2ccb2dc27093c2c47520fa012be8e1f65419d06eb61c2f24156b273`
 
+## Particle P2 Wi-Fi module · Module pads · 1–75
+
+**pin function reference** · Checked against manufacturer documents. Confirm orientation, bank voltage and revision. No bench test. · PNG
+
+[![P2 Wi-Fi module reference preview](../../../../library/thumbs/a3c5c668bde987e8c62b23a40b1f831143a8d41b2f996c65b972cb7e304d9cbf.webp)](../../../../library/media/a3c5c668bde987e8c62b23a40b1f831143a8d41b2f996c65b972cb7e304d9cbf.png)
+
+[Open original reference](../../../../library/media/a3c5c668bde987e8c62b23a40b1f831143a8d41b2f996c65b972cb7e304d9cbf.png)
+
+**Credit and rights:** Original Black Wire diagram © 2026 Kal / Valleytech Solutions, CC BY 4.0. Signal data credited to Particle.. Source/manufacturer: Particle.
+
+[Source 1](https://raw.githubusercontent.com/valleytechsolutions/black-wire-pinouts/main/library/media/a3c5c668bde987e8c62b23a40b1f831143a8d41b2f996c65b972cb7e304d9cbf.png) · [Source 2](https://docs.particle.io/reference/datasheets/wi-fi/p2-datasheet/#complete-module-pin-listing) · [Source 3](https://creativecommons.org/licenses/by/4.0/)
+
+Check boot states at 54, 55 and 64. Ground 65–73. Leave 74–75 open. Numbered index only. Verify connector orientation against the original drawing.
+
+Image revision: Manufacturer table  /  Confirm PCB revision
+
+SHA-256: `a3c5c668bde987e8c62b23a40b1f831143a8d41b2f996c65b972cb7e304d9cbf`
+
 Pin assignments have not been independently electrically verified. Check board revision before wiring.

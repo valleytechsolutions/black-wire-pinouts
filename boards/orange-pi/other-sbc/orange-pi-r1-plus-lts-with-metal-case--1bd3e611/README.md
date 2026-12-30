@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi R1 Plus LTS（With Metal Case）   ·   Expansion pin diagram](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_R1_Plus_LTS%EF%BC%88With_Metal_Case%EF%BC%89) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/3/3b/Orange-pi-r1-plus-lts-img4.png) · online
+- **schematic / board**: [Schematic · R1 Plus LTS V1.2 · board only](https://drive.google.com/file/d/1tcbpgG2HmFgdcK-O32CSMbOeYYUsnccx/view) · online
 
 Linear connector in contact-number order. Pin 1 shown first. Check the pin 1 mark and the cable side on your assembly. Ethernet jacks at bottom. Count from the square 5V pad up the right edge. Excludes debug UART.
 

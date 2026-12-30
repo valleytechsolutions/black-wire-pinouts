@@ -10,7 +10,7 @@ Coverage: Manufacturer diagram available online. The photo and table pair ten po
 
 ## Datasheets and original documentation
 
-Board datasheet: **not yet recorded**. Visual reference: **available**.
+Board datasheet: **recorded**. Visual reference: **available**.
 
 [Manufacturer model documentation](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/th1520/lpi4a/1_intro.md)
 
@@ -23,6 +23,9 @@ Sipeed documentation. The repository includes an MIT license. Coverage of this p
 SHA-256 of manufacturer original: `1e97807a65e108a89d63cddf082517fcce2a3fdbeea8eebbdfc7b7ba22d085d4`
 
 - **hardware-guide / board**: [Lichee Pi 4A connector reference and pin functions](https://github.com/sipeed/sipeed_wiki/blob/630b14726dfbf306e450cb20084abc2ee0cee6a3/docs/hardware/en/lichee/th1520/lpi4a/6_peripheral.md) · online
+- **schematic / carrier**: [Lichee Pi 4A · carrier schematic · file 51601](https://dl.sipeed.com/fileList/LICHEE/licheepi4a/02_Schematic/SIPEED_TH1520_EXPAND_LPI4A_51601_SCH.pdf) · online
+- **schematic / carrier**: [Lichee Pi 4A · carrier schematic · file 51602](https://dl.sipeed.com/fileList/LICHEE/licheepi4a/02_Schematic/SIPEED_TH1520_EXPAND_LPI4A_51602_SCH.pdf) · online
+- **datasheet / board**: [Lichee Pi 4A · datasheet rev 1.0](https://dl.sipeed.com/fileList/LICHEE/licheepi4a/01_Specification/SIPEED_LPi4A_DataSheet_EN_V1.0.pdf) · online
 
 The photo and table pair ten positions on each row with GPIO, UART, I²C and QSPI names. Sipeed defines TOP as left and BOTTOM as right when looking down at the front of the baseplate. Sipeed warns that internal test boards can have incorrect silkscreen and that native SoC I/O uses 1.8 V logic.
 

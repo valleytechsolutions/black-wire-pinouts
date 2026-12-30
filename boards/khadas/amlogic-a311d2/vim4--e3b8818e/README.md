@@ -25,6 +25,8 @@ SHA-256 of manufacturer original: `906e5a191a1ff09423b8add2b2c3715230106963b1f80
 - **datasheet / board**: [VIM4 board specifications](https://dl.khadas.com/products/vim4/specs/vim4-specs.pdf) · online
 - **schematic / board**: [VIM4 board schematic](https://dl.khadas.com/products/vim4/schematics/vim4-sch-v12.pdf) · online
 - **hardware-guide / board**: [VIM4 hardware guide and connector location](https://docs.khadas.com/products/sbc/vim4/hardware/start) · online
+- **schematic / board**: [VIM4 · V1.3 only · schematic](https://dl.khadas.com/products/vim4/schematics/vim4-sch-v13.pdf) · online
+- **schematic / board**: [VIM4 · V1.3A only · schematic](https://dl.khadas.com/products/vim4/schematics/vim4-sch-v13a.pdf) · online
 
 The 40-contact map numbers the left side 1–20 and the right side 21–40. It identifies the MCU debug contacts, I²S, serial, analog inputs and power rails. The hardware overview separately locates the header on the PCB.
 

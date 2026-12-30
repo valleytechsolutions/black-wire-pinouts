@@ -23,6 +23,7 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `1e996400f6064c21e9e594b975bb453377d95538f7baf4116b518b2bfaba1370`
 
 - **hardware-guide / board**: [Orange Pi PC Plus User Manual v3.2 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/Orange%20Pi%20PC%20Plus%20User%20Manual_v3.2.pdf) · online
+- **schematic / board**: [Schematic · PC Plus · file V1.1](https://drive.google.com/file/d/1E1EBJ9CN2z88foJw_LQxCYC60NSTF5zc/view) · online
 
 Orange Pi PC Plus User Manual v3.2 (PDF page 76). 40-pin header orientation and pin table, continued on PDF page 77.
 

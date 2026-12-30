@@ -16,6 +16,7 @@ Board datasheet: **not yet recorded**. Visual reference: **available**.
 
 - **hardware-guide / board**: [Orange Pi   /   Orange Pi PC 2   ·   GPIO assignment table](http://www.orangepi.org/orangepiwiki/index.php/Orange_Pi_PC_2) · online
 - **hardware-guide / board**: [Connector position and board layout](http://www.orangepi.org/orangepiwiki/images/9/99/Orange-pi-pc2-img5.png) · online
+- **schematic / board**: [Schematic · PC 2 · file V1.2](https://drive.google.com/file/d/1YcMsBXp2AxbbSXXgaLxMOGsfuwJ_HPCl/view) · online
 
 Pin 1 at top left, pin 2 at top right. Align the numbered pads before wiring. Function names only. The PC 2 table repeats PA2 for pins 13 and 22. Verify UART2 routing against the schematic before use.
 

@@ -30,6 +30,7 @@ Milk-V original. Redistribution and print permissions are unconfirmed. The guide
 
 SHA-256 of manufacturer original: `426fac3ed0737ee206fa8aa803b7e746b3b5c7b1f00f1a8dcaba0205f0b3c42d`
 
+- **schematic / board**: [Jupiter · Motherboard V1.0 · schematic](https://raw.githubusercontent.com/milkv-jupiter/jupiter-files/main/hardware/v1_0/jupiter-sch-v1_0.pdf) · online
 
 The missing pin 10 is at the upper right in this connector view. The paired rows identify drive activity, power LED, power switch and reset. Pin 9 is reserved. Coverage is limited to the case header. The manufacturer close-up locates the color-coded front-panel header beside the board edge. Use the separate F_PANEL drawing for individual functions.
 

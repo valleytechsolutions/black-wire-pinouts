@@ -12,8 +12,10 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[BeagleBoard.org · PocketBeagle](https://docs.beagleboard.org/boards/pocketbeagle/index.html)
 
+- **hardware-guide / board**: [PocketBeagle · Board manual · June 2026](https://docs.beagleboard.org/pocketbeagle.pdf) · online
+- **schematic / board**: [PocketBeagle · 2017 design · schematic](https://raw.githubusercontent.com/beagleboard/pocketbeagle/d793a63f48dd3041e333362d5ec870377d255f89/PocketBeagle_sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

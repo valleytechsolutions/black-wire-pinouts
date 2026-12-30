@@ -12,8 +12,10 @@ Coverage: Pinout image collected
 
 Board datasheet: **not yet recorded**. Visual reference: **available**.
 
-Original manufacturer website still needs identification.
+[BeagleBoard.org · BeagleBone Blue](https://docs.beagleboard.org/boards/beaglebone/blue/index.html)
 
+- **hardware-guide / board**: [BeagleBone Blue · Board manual · June 2026](https://docs.beagleboard.org/beaglebone-blue.pdf) · online
+- **schematic / board**: [BeagleBone Blue · Controller · schematic](https://raw.githubusercontent.com/beagleboard/beaglebone-blue/9812bd927a0157a0a326debb858e36678e6eed64/BeagleBone_Blue_sch.pdf) · online
 
 A chip datasheet, schematic and board datasheet have different scopes. Match the exact hardware revision.
 

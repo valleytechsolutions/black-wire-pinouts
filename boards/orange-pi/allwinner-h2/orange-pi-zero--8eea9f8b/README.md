@@ -23,6 +23,8 @@ Shenzhen Xunlong Software Co., Ltd. All rights reserved in the manufacturer manu
 SHA-256 of manufacturer original: `a9cab188538104dd3bf48a78440c5f1d5c744cc567384a97716556cd0cfc8f90`
 
 - **hardware-guide / board**: [Orange Pi Zero User Manual v0.9.1 · manufacturer manual via OrangePi.net](https://www.orangepi.net/assets/manuals/OrangePi%20Zero_H2%20User%20Manual_v0.9.1.pdf) · online
+- **schematic / board**: [Schematic · Zero · file V1.1](https://drive.google.com/file/d/1ibA3aa_uEFHgdyoP33yUmvvHIt-rUXZ0/view) · online
+- **schematic / board**: [Schematic · Zero V1.5](https://drive.google.com/file/d/1C-PzHX9tD5qNk-7km-nvQyelS1QmOp3P/view) · online
 
 Orange Pi Zero User Manual v0.9.1 (PDF page 7). 26-pin expansion header orientation and assignments.
 
